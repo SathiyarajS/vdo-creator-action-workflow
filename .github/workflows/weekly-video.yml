@@ -88,8 +88,6 @@ jobs:
         # run's summary page. Blank means the pipeline's own default applies.
         env:
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
-          IMAGE_FALLBACK_MODELS: ${{ vars.IMAGE_FALLBACK_MODELS }}
-          THUMBNAIL_FALLBACK_MODELS: ${{ vars.THUMBNAIL_FALLBACK_MODELS }}
           POLLINATIONS_MODEL: ${{ vars.POLLINATIONS_MODEL }}
           POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
           PIPELINE: ${{ vars.PIPELINE }}
@@ -98,9 +96,8 @@ jobs:
           NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
           EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
         run: |
-          line=""
-          for name in OPENAI_IMAGE_MODEL IMAGE_FALLBACK_MODELS THUMBNAIL_FALLBACK_MODELS \
-                      POLLINATIONS_MODEL POLLINATIONS_REFERENCE_MODEL PIPELINE STORY_MODEL \
+          line="IMAGE_FALLBACK_MODELS=(pipeline default: x-ai/grok-imagine-image); THUMBNAIL_FALLBACK_MODELS=(pipeline default: x-ai/grok-imagine-image-2.0); "
+          for name in OPENAI_IMAGE_MODEL POLLINATIONS_MODEL POLLINATIONS_REFERENCE_MODEL PIPELINE STORY_MODEL \
                       WRITER_MODEL NARRATION_MODEL EDITORIAL_MODEL; do
             value="${!name}"
             line="$line$name=${value:-(default)}; "
@@ -166,8 +163,8 @@ jobs:
           IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER }}
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
           OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
-          IMAGE_FALLBACK_MODELS: ${{ vars.IMAGE_FALLBACK_MODELS }}
-          THUMBNAIL_FALLBACK_MODELS: ${{ vars.THUMBNAIL_FALLBACK_MODELS }}
+          # Image fallbacks are the pipeline's own (Grok via Pollinations): the
+          # IMAGE_FALLBACK_MODELS / THUMBNAIL_FALLBACK_MODELS variables still named Flux.
           POLLINATIONS_MODEL: ${{ vars.POLLINATIONS_MODEL }}
           POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
           IMAGE_WORKERS: ${{ vars.IMAGE_WORKERS }}
