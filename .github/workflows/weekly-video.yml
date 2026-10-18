@@ -83,6 +83,30 @@ jobs:
           pip install -r code/requirements.txt
 
       # A broken commit must never reach the paid run.
+      - name: Show the model settings
+        # Repository variables (not secrets): which models this run will use, on the
+        # run's summary page. Blank means the pipeline's own default applies.
+        env:
+          OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
+          IMAGE_FALLBACK_MODELS: ${{ vars.IMAGE_FALLBACK_MODELS }}
+          THUMBNAIL_FALLBACK_MODELS: ${{ vars.THUMBNAIL_FALLBACK_MODELS }}
+          POLLINATIONS_MODEL: ${{ vars.POLLINATIONS_MODEL }}
+          POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
+          PIPELINE: ${{ vars.PIPELINE }}
+          STORY_MODEL: ${{ vars.STORY_MODEL }}
+          WRITER_MODEL: ${{ vars.WRITER_MODEL }}
+          NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
+        run: |
+          line=""
+          for name in OPENAI_IMAGE_MODEL IMAGE_FALLBACK_MODELS THUMBNAIL_FALLBACK_MODELS \
+                      POLLINATIONS_MODEL POLLINATIONS_REFERENCE_MODEL PIPELINE STORY_MODEL \
+                      WRITER_MODEL NARRATION_MODEL EDITORIAL_MODEL; do
+            value="${!name}"
+            line="$line$name=${value:-(default)}; "
+          done
+          echo "::notice title=Model settings::$line"
+
       - name: Run the test suite
         # Only on a tests-only run: a video or script run goes straight to the
         # pipeline (the suite is run before code is pushed to main).
