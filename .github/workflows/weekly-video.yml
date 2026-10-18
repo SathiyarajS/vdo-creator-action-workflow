@@ -79,6 +79,9 @@ jobs:
 
       # A broken commit must never reach the paid run.
       - name: Run the test suite
+        # Only on a tests-only run: a video or script run goes straight to the
+        # pipeline (the suite is run before code is pushed to main).
+        if: ${{ inputs.tests_only }}
         env:
           TARGET_FOLDER: /tmp/video-tests
         run: python -m unittest discover -s tests
