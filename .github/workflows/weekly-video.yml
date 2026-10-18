@@ -12,10 +12,15 @@ on:
   workflow_dispatch:
     inputs:
       build_teaser_short:
-        description: 'Build the Short in addition to the main video'
+        description: 'Build the usual Short (loop teaser) with the main video'
         required: true
         type: boolean
         default: true
+      build_grip_short:
+        description: 'Build the grip Short (high-energy opening) with the main video'
+        required: false
+        type: boolean
+        default: false
       person_override:
         description: 'Optional subject name (blank = next subject from the roster)'
         required: false
@@ -94,6 +99,8 @@ jobs:
           PYTHONUNBUFFERED: '1'
           TARGET_FOLDER: /tmp/video-output
           BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
+          # Off on the Saturday schedule; on only when its checkbox is ticked.
+          BUILD_GRIP_SHORT: ${{ inputs.build_grip_short == true && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
           YOUTUBE_RETENTION_DAYS: '14'
           # Secrets: credentials and personal details.
