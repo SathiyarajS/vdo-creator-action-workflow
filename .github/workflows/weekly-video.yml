@@ -21,6 +21,11 @@ on:
         required: false
         type: boolean
         default: false
+      shorts_only:
+        description: 'Shorts only: build the ticked Short(s) for a finished film (needs the subject name below)'
+        required: false
+        type: boolean
+        default: false
       person_override:
         description: 'Optional subject name (blank = next subject from the roster)'
         required: false
@@ -102,6 +107,7 @@ jobs:
           # Off on the Saturday schedule; on only when its checkbox is ticked.
           BUILD_GRIP_SHORT: ${{ inputs.build_grip_short == true && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
+          SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
           # Secrets: credentials and personal details.
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
