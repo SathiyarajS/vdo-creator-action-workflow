@@ -10,6 +10,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: narration-comparison
@@ -42,6 +43,40 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
               for key in ('baseline', 'candidate', 'name', 'about'):
                   out.write(f'{key}={request[key]}\n')
+              run_id = request.get('baseline_run_id')
+              if run_id is not None:
+                  if type(run_id) is not int or run_id < 1:
+                      raise ValueError('baseline_run_id must be a positive run ID')
+                  out.write(f'baseline_run_id={run_id}\n')
+          PY
+
+      - name: Reuse a completed baseline when requested
+        if: steps.request.outputs.baseline_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: narration-comparison
+          path: prior-comparison
+          run-id: ${{ steps.request.outputs.baseline_run_id }}
+          github-token: ${{ github.token }}
+
+      - name: Validate and stage the saved baseline
+        if: steps.request.outputs.baseline_run_id != ''
+        env:
+          BASELINE_SHA: ${{ steps.request.outputs.baseline }}
+          SUBJECT_NAME: ${{ steps.request.outputs.name }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os
+          from pathlib import Path
+          data = Path('prior-comparison/before.json').read_bytes()
+          row = json.loads(data)
+          assert row['commit'] == os.environ['BASELINE_SHA'], 'Wrong baseline revision'
+          assert row['subject']['name'] == os.environ['SUBJECT_NAME'], 'Wrong subject'
+          digest = lambda x: hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
+          assert row['facts_sha256'] == digest(row['script']['facts']), 'Invalid facts digest'
+          assert row['source_sha256'] == digest(row['source']), 'Invalid source digest'
+          Path('comparison-output').mkdir(exist_ok=True)
+          Path('comparison-output/before.json').write_bytes(data)
           PY
 
       - name: Check out baseline code
@@ -97,11 +132,14 @@ jobs:
           PYTHONUNBUFFERED: '1'
           SUBJECT_NAME: ${{ steps.request.outputs.name }}
           SUBJECT_ABOUT: ${{ steps.request.outputs.about }}
+          BASELINE_RUN_ID: ${{ steps.request.outputs.baseline_run_id }}
         run: |
           mkdir -p comparison-output
-          python candidate/code/engagement_compare.py generate \
-            --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
-            --out comparison-output/before.json
+          if [ -z "$BASELINE_RUN_ID" ]; then
+            python candidate/code/engagement_compare.py generate \
+              --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
+              --out comparison-output/before.json
+          fi
           python candidate/code/engagement_compare.py generate \
             --repo candidate --baseline comparison-output/before.json \
             --out comparison-output/after.json

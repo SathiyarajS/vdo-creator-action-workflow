@@ -83,3 +83,9 @@ Estimates use the pipeline's rate table; the baseline includes research costs th
 the candidate reuses. No images, TTS, video rendering, uploads, subject-state writes
 or Telegram/email notifications run. This comparison evaluates writing; viewer
 engagement still needs to be measured after publication.
+
+For a follow-up candidate, add `baseline_run_id` to the request to reuse a completed
+comparison's `before.json`. The action checks its subject, baseline commit and
+source/evidence hashes before generating only the new candidate. The earlier run's
+artifact must still be available. This keeps the baseline fixed and avoids paying
+for its research and narration again.
