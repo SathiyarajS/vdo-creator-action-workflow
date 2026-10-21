@@ -109,3 +109,13 @@ Set `candidate_mode` to `review` together with `baseline_run_id` to reuse that r
 candidate narration as well and rerun only the final editorial review. The report
 labels this mode, records the original generation commit and separates the extra
 review cost. Omit the field (or use `generate`) for a fresh candidate screenplay.
+
+
+For a fresh comparison on already frozen evidence, set `candidate_mode` to
+`generate` and add `fresh_baseline: true` to each case with a `baseline_run_id`.
+The selected artifact provides only source, fact ledger and word budget. Both
+pinned revisions generate new outlines, narration and packaging and receive exactly
+one normal final review. The runner verifies the evidence hashes and review-call
+count. This avoids comparing a freshly generated candidate with a baseline that
+received extra review passes. It does not remove stochastic variation or measure
+viewer engagement. No images, voice, publishing or notifications are produced.

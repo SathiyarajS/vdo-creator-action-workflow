@@ -54,6 +54,9 @@ jobs:
               run_id = case.get('baseline_run_id')
               if run_id is not None and (type(run_id) is not int or run_id < 1):
                   raise ValueError('baseline_run_id must be a positive integer')
+              fresh = case.get('fresh_baseline', False)
+              if type(fresh) is not bool or (fresh and (run_id is None or mode != 'generate')):
+                  raise ValueError('fresh_baseline requires saved evidence and generate mode')
               if mode == 'review' and run_id is None:
                   raise ValueError('Review mode requires a saved candidate for every case')
               if case.get('baseline_file', 'before.json') not in ('before.json', 'after.json'):
@@ -107,6 +110,7 @@ jobs:
         run: |
           python -m compileall -q code
           python -m unittest discover -s tests -p 'test_narration_polish.py'
+          python -m unittest discover -s tests -p 'test_pipeline_review.py'
           python -m unittest discover -s tests -p 'test_engagement_revision.py'
           python -m unittest discover -s tests -p 'test_pipeline_v2_text.py'
           python -m unittest discover -s tests -p 'test_scene_writer.py'
@@ -124,19 +128,23 @@ jobs:
           BASELINE_SHA: ${{ needs.request.outputs.baseline }}
           SUBJECT_NAME: ${{ matrix.case.name }}
           BASELINE_FILE: ${{ matrix.case.baseline_file || 'before.json' }}
+          FRESH_BASELINE: ${{ matrix.case.fresh_baseline || false }}
         run: |
           python - <<'PY'
           import hashlib, json, os
           from pathlib import Path
           data = (Path('saved-baseline') / os.environ['BASELINE_FILE']).read_bytes()
           row = json.loads(data)
-          assert row['commit'] == os.environ['BASELINE_SHA'], 'Wrong baseline revision'
+          fresh = os.environ['FRESH_BASELINE'] == 'true'
+          if not fresh:
+              assert row['commit'] == os.environ['BASELINE_SHA'], 'Wrong baseline revision'
           assert row['subject']['name'] == os.environ['SUBJECT_NAME'], 'Wrong subject'
           digest = lambda x: hashlib.sha256(json.dumps(x, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
           assert row['facts_sha256'] == digest(row['script']['facts']), 'Invalid facts digest'
           assert row['source_sha256'] == digest(row['source']), 'Invalid source digest'
           Path('comparison-output').mkdir(exist_ok=True)
-          Path('comparison-output/before.json').write_bytes(data)
+          filename = 'frozen-evidence.json' if fresh else 'before.json'
+          (Path('comparison-output') / filename).write_bytes(data)
           PY
       - name: Generate text samples with the same source and evidence
         timeout-minutes: 30
@@ -158,9 +166,14 @@ jobs:
           SUBJECT_ABOUT: ${{ matrix.case.about }}
           BASELINE_RUN_ID: ${{ matrix.case.baseline_run_id }}
           CANDIDATE_MODE: ${{ needs.request.outputs.candidate_mode }}
+          FRESH_BASELINE: ${{ matrix.case.fresh_baseline || false }}
         run: |
           mkdir -p comparison-output
-          if [ -z "$BASELINE_RUN_ID" ]; then
+          if [ "$FRESH_BASELINE" = true ]; then
+            python candidate/code/engagement_compare.py generate \
+              --repo baseline --evidence-from comparison-output/frozen-evidence.json \
+              --out comparison-output/before.json
+          elif [ -z "$BASELINE_RUN_ID" ]; then
             python candidate/code/engagement_compare.py generate \
               --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
               --out comparison-output/before.json
