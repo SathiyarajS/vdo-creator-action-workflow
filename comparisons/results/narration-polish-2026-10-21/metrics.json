@@ -1,0 +1,884 @@
+{
+  "generation_run_id": 39613945538,
+  "review_run_id": 39616257694,
+  "ci_run_id": 39615964062,
+  "cases": [
+    {
+      "id": "bert-trautmann",
+      "subject": "Bert Trautmann",
+      "baseline_commit": "6f45a11722e4ebfa6d73c214bbee20c03566d250",
+      "baseline_reused_generation_commit": "1e7faadfe433bae95396a08f55a90f8fad202c9d",
+      "candidate_generation_commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+      "candidate_review_commit": "b3b6098d329f98b888abc20909ebd972f842754f",
+      "source_url": "https://en.wikipedia.org/wiki/Bert_Trautmann",
+      "source_sha256": "7963520178a2e4dfaff9a0f9feb08137b21e93dd74bbd30b8ec52954f709e78a",
+      "facts_sha256": "90efece8ad30c5ad7fa7ee0c204e94fa59e2ad05afbe9fba8d32b3d7502f3356",
+      "target_words": 960,
+      "before": {
+        "words": 806,
+        "title": "Bert Trautmann: The Broken Neck He Played Through",
+        "thumbnail_copy": "KNOCKED OUT PLAYED ON",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 29208,
+            "output": 925,
+            "reasoning": 0,
+            "usd": 0.067666
+          }
+        ],
+        "reused_generation": {
+          "commit": "1e7faadfe433bae95396a08f55a90f8fad202c9d",
+          "usage": [
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "repair",
+              "calls": 1,
+              "input": 29021,
+              "output": 863,
+              "reasoning": 0,
+              "usd": 0.06667200000000001
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "story_pick",
+              "calls": 2,
+              "input": 29687,
+              "output": 2111,
+              "reasoning": 0,
+              "usd": 0.080484
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "writer",
+              "calls": 2,
+              "input": 45544,
+              "output": 2745,
+              "reasoning": 0,
+              "usd": 0.118538
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "metadata",
+              "calls": 1,
+              "input": 18881,
+              "output": 417,
+              "reasoning": 99,
+              "usd": 0.0020966
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "poster",
+              "calls": 1,
+              "input": 18873,
+              "output": 1852,
+              "reasoning": 358,
+              "usd": 0.0028133000000000003
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "screenplay",
+              "calls": 1,
+              "input": 5331,
+              "output": 4874,
+              "reasoning": 358,
+              "usd": 0.0029701
+            }
+          ]
+        }
+      },
+      "generated": {
+        "words": 822,
+        "title": "Bert Trautmann: Played On with Five Vertebrae Dislocated",
+        "thumbnail_copy": "HATED KEEPER STOOD FIRM",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 31074,
+            "output": 1175,
+            "reasoning": 0,
+            "usd": 0.073898
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 31105,
+            "output": 2499,
+            "reasoning": 0,
+            "usd": 0.0872
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 46247,
+            "output": 2876,
+            "reasoning": 0,
+            "usd": 0.121254
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 19381,
+            "output": 360,
+            "reasoning": 94,
+            "usd": 0.0021181
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 19302,
+            "output": 1000,
+            "reasoning": 350,
+            "usd": 0.0024302
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5478,
+            "output": 4685,
+            "reasoning": 238,
+            "usd": 0.0028903
+          }
+        ]
+      },
+      "reviewed": {
+        "words": 818,
+        "title": "Bert Trautmann: Played On with Five Vertebrae Dislocated",
+        "thumbnail_copy": "HATED KEEPER STOOD FIRM",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 31348,
+            "output": 743,
+            "reasoning": 0,
+            "usd": 0.07012600000000001
+          }
+        ],
+        "reused_generation": {
+          "commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+          "usage": [
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "repair",
+              "calls": 1,
+              "input": 31074,
+              "output": 1175,
+              "reasoning": 0,
+              "usd": 0.073898
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "story_pick",
+              "calls": 2,
+              "input": 31105,
+              "output": 2499,
+              "reasoning": 0,
+              "usd": 0.0872
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "writer",
+              "calls": 2,
+              "input": 46247,
+              "output": 2876,
+              "reasoning": 0,
+              "usd": 0.121254
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "metadata",
+              "calls": 1,
+              "input": 19381,
+              "output": 360,
+              "reasoning": 94,
+              "usd": 0.0021181
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "poster",
+              "calls": 1,
+              "input": 19302,
+              "output": 1000,
+              "reasoning": 350,
+              "usd": 0.0024302
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "screenplay",
+              "calls": 1,
+              "input": 5478,
+              "output": 4685,
+              "reasoning": 238,
+              "usd": 0.0028903
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "eugene-debs",
+      "subject": "Eugene V. Debs",
+      "baseline_commit": "6f45a11722e4ebfa6d73c214bbee20c03566d250",
+      "baseline_reused_generation_commit": null,
+      "candidate_generation_commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+      "candidate_review_commit": "b3b6098d329f98b888abc20909ebd972f842754f",
+      "source_url": "https://en.wikipedia.org/wiki/Eugene_V._Debs",
+      "source_sha256": "e0727f6cb8d932e50d26c860bfc788c35282fc2f912c62782926ff13127e28b4",
+      "facts_sha256": "66c6070eabf4e61e85548e4be8ec224b5819e32ffb0799e0335390c8cf9994fb",
+      "target_words": 1170,
+      "before": {
+        "words": 981,
+        "title": "Eugene V. Debs: The Strike He Warned Against",
+        "thumbnail_copy": "STRIKE SKEPTIC SOCIALIST",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 31126,
+            "output": 999,
+            "reasoning": 0,
+            "usd": 0.072242
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 30078,
+            "output": 2288,
+            "reasoning": 0,
+            "usd": 0.083036
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 51959,
+            "output": 2908,
+            "reasoning": 0,
+            "usd": 0.132998
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "ledger",
+            "calls": 11,
+            "input": 28380,
+            "output": 10374,
+            "reasoning": 2220,
+            "usd": 0.008025
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 20712,
+            "output": 286,
+            "reasoning": 0,
+            "usd": 0.0022142000000000004
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 20387,
+            "output": 1752,
+            "reasoning": 287,
+            "usd": 0.0029147
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5719,
+            "output": 5715,
+            "reasoning": 345,
+            "usd": 0.0034294
+          }
+        ]
+      },
+      "generated": {
+        "words": 1031,
+        "title": "Eugene V. Debs Ran for President From Prison",
+        "thumbnail_copy": "FROM STRIKE TO PRESIDENT",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 34922,
+            "output": 719,
+            "reasoning": 0,
+            "usd": 0.077034
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 31541,
+            "output": 2689,
+            "reasoning": 0,
+            "usd": 0.089972
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 56755,
+            "output": 3247,
+            "reasoning": 0,
+            "usd": 0.14598
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 22586,
+            "output": 418,
+            "reasoning": 146,
+            "usd": 0.0024676
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 22060,
+            "output": 611,
+            "reasoning": 0,
+            "usd": 0.0025115
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 6161,
+            "output": 5533,
+            "reasoning": 362,
+            "usd": 0.0033826
+          }
+        ]
+      },
+      "reviewed": {
+        "words": 1040,
+        "title": "Eugene V. Debs Ran for President From Prison",
+        "thumbnail_copy": "FROM STRIKE TO PRESIDENT",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 35180,
+            "output": 779,
+            "reasoning": 0,
+            "usd": 0.07815000000000001
+          }
+        ],
+        "reused_generation": {
+          "commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+          "usage": [
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "repair",
+              "calls": 1,
+              "input": 34922,
+              "output": 719,
+              "reasoning": 0,
+              "usd": 0.077034
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "story_pick",
+              "calls": 2,
+              "input": 31541,
+              "output": 2689,
+              "reasoning": 0,
+              "usd": 0.089972
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "writer",
+              "calls": 2,
+              "input": 56755,
+              "output": 3247,
+              "reasoning": 0,
+              "usd": 0.14598
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "metadata",
+              "calls": 1,
+              "input": 22586,
+              "output": 418,
+              "reasoning": 146,
+              "usd": 0.0024676
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "poster",
+              "calls": 1,
+              "input": 22060,
+              "output": 611,
+              "reasoning": 0,
+              "usd": 0.0025115
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "screenplay",
+              "calls": 1,
+              "input": 6161,
+              "output": 5533,
+              "reasoning": 362,
+              "usd": 0.0033826
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "frida-kahlo",
+      "subject": "Frida Kahlo",
+      "baseline_commit": "6f45a11722e4ebfa6d73c214bbee20c03566d250",
+      "baseline_reused_generation_commit": null,
+      "candidate_generation_commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+      "candidate_review_commit": "b3b6098d329f98b888abc20909ebd972f842754f",
+      "source_url": "https://en.wikipedia.org/wiki/Frida_Kahlo",
+      "source_sha256": "e1b66fac5ff647aecda8494fd178f878fe125033cd497b195b75db3c3a89fb9d",
+      "facts_sha256": "9b6ab7627b89c2ebfc93a711aeb4f843fb3657399161e725c0249acc09f7475b",
+      "target_words": 1020,
+      "before": {
+        "words": 771,
+        "title": "The Mirror Above Her Bed: Frida Kahlo",
+        "thumbnail_copy": "THE WIFE THE ARTIST",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 24869,
+            "output": 609,
+            "reasoning": 0,
+            "usd": 0.055827999999999996
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 29539,
+            "output": 2051,
+            "reasoning": 0,
+            "usd": 0.07958799999999999
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 44046,
+            "output": 2784,
+            "reasoning": 0,
+            "usd": 0.11593200000000001
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "ledger",
+            "calls": 10,
+            "input": 23362,
+            "output": 10037,
+            "reasoning": 2749,
+            "usd": 0.0073547000000000005
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15917,
+            "output": 412,
+            "reasoning": 79,
+            "usd": 0.0017977000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15911,
+            "output": 1072,
+            "reasoning": 434,
+            "usd": 0.0021271000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5315,
+            "output": 5192,
+            "reasoning": 508,
+            "usd": 0.0031274999999999996
+          }
+        ]
+      },
+      "generated": {
+        "words": 854,
+        "title": "Frida Kahlo: The Mirror Above Her Bed",
+        "thumbnail_copy": "PAIN COULDN'T STOP HER",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 31292,
+            "output": 688,
+            "reasoning": 0,
+            "usd": 0.069464
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 31066,
+            "output": 2612,
+            "reasoning": 0,
+            "usd": 0.088252
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 51078,
+            "output": 2578,
+            "reasoning": 0,
+            "usd": 0.127936
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 19536,
+            "output": 257,
+            "reasoning": 0,
+            "usd": 0.0020821000000000004
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 19461,
+            "output": 669,
+            "reasoning": 0,
+            "usd": 0.0022806000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5908,
+            "output": 5463,
+            "reasoning": 674,
+            "usd": 0.0033223000000000003
+          }
+        ]
+      },
+      "reviewed": {
+        "words": 869,
+        "title": "Frida Kahlo: The Mirror Above Her Bed",
+        "thumbnail_copy": "PAIN COULDN'T STOP HER",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 31522,
+            "output": 739,
+            "reasoning": 0,
+            "usd": 0.070434
+          }
+        ],
+        "reused_generation": {
+          "commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+          "usage": [
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "repair",
+              "calls": 1,
+              "input": 31292,
+              "output": 688,
+              "reasoning": 0,
+              "usd": 0.069464
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "story_pick",
+              "calls": 2,
+              "input": 31066,
+              "output": 2612,
+              "reasoning": 0,
+              "usd": 0.088252
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "writer",
+              "calls": 2,
+              "input": 51078,
+              "output": 2578,
+              "reasoning": 0,
+              "usd": 0.127936
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "metadata",
+              "calls": 1,
+              "input": 19536,
+              "output": 257,
+              "reasoning": 0,
+              "usd": 0.0020821000000000004
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "poster",
+              "calls": 1,
+              "input": 19461,
+              "output": 669,
+              "reasoning": 0,
+              "usd": 0.0022806000000000002
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "screenplay",
+              "calls": 1,
+              "input": 5908,
+              "output": 5463,
+              "reasoning": 674,
+              "usd": 0.0033223000000000003
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "marie-curie",
+      "subject": "Marie Curie",
+      "baseline_commit": "6f45a11722e4ebfa6d73c214bbee20c03566d250",
+      "baseline_reused_generation_commit": null,
+      "candidate_generation_commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+      "candidate_review_commit": "b3b6098d329f98b888abc20909ebd972f842754f",
+      "source_url": "https://en.wikipedia.org/wiki/Marie_Curie",
+      "source_sha256": "910ba896b700ea57f07fb817ced092669f19d57e96c2d398240453e52eb3834e",
+      "facts_sha256": "eda99f993ac29c1c15a9fd21e7dd932f32fb51637d2e820402e12c4b3e210246",
+      "target_words": 900,
+      "before": {
+        "words": 783,
+        "title": "Marie Curie Carried Glowing Radioactive Tubes in Her Pocket",
+        "thumbnail_copy": "POOR STUDENT PROFESSOR",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 26216,
+            "output": 771,
+            "reasoning": 0,
+            "usd": 0.060142
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 29198,
+            "output": 2022,
+            "reasoning": 0,
+            "usd": 0.078616
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 45831,
+            "output": 2350,
+            "reasoning": 0,
+            "usd": 0.11516199999999999
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "ledger",
+            "calls": 10,
+            "input": 28590,
+            "output": 10188,
+            "reasoning": 2376,
+            "usd": 0.007953
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 16676,
+            "output": 442,
+            "reasoning": 123,
+            "usd": 0.0018886000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 16706,
+            "output": 2076,
+            "reasoning": 628,
+            "usd": 0.0027086000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5259,
+            "output": 4603,
+            "reasoning": 326,
+            "usd": 0.0028274
+          }
+        ]
+      },
+      "generated": {
+        "words": 723,
+        "title": "Marie Curie's Little Curies: X-Ray Cars at the Front",
+        "thumbnail_copy": "LIMBS AT RISK SHE ACTED",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 29285,
+            "output": 708,
+            "reasoning": 0,
+            "usd": 0.06565
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 30579,
+            "output": 2292,
+            "reasoning": 0,
+            "usd": 0.084078
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 48158,
+            "output": 2561,
+            "reasoning": 0,
+            "usd": 0.121926
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 18104,
+            "output": 427,
+            "reasoning": 113,
+            "usd": 0.0020239
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 18185,
+            "output": 1125,
+            "reasoning": 456,
+            "usd": 0.002381
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5436,
+            "output": 5234,
+            "reasoning": 468,
+            "usd": 0.0031606
+          }
+        ]
+      },
+      "reviewed": {
+        "words": 734,
+        "title": "Marie Curie's Little Curies: X-Ray Cars at the Front",
+        "thumbnail_copy": "LIMBS AT RISK SHE ACTED",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 29529,
+            "output": 598,
+            "reasoning": 0,
+            "usd": 0.065038
+          }
+        ],
+        "reused_generation": {
+          "commit": "276da761e8c1994f9758a431f3fd7206ddd331c5",
+          "usage": [
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "repair",
+              "calls": 1,
+              "input": 29285,
+              "output": 708,
+              "reasoning": 0,
+              "usd": 0.06565
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "story_pick",
+              "calls": 2,
+              "input": 30579,
+              "output": 2292,
+              "reasoning": 0,
+              "usd": 0.084078
+            },
+            {
+              "model": "claude-sonnet-5-5",
+              "stage": "writer",
+              "calls": 2,
+              "input": 48158,
+              "output": 2561,
+              "reasoning": 0,
+              "usd": 0.121926
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "metadata",
+              "calls": 1,
+              "input": 18104,
+              "output": 427,
+              "reasoning": 113,
+              "usd": 0.0020239
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "poster",
+              "calls": 1,
+              "input": 18185,
+              "output": 1125,
+              "reasoning": 456,
+              "usd": 0.002381
+            },
+            {
+              "model": "gpt-6-luna",
+              "stage": "screenplay",
+              "calls": 1,
+              "input": 5436,
+              "output": 5234,
+              "reasoning": 468,
+              "usd": 0.0031606
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
