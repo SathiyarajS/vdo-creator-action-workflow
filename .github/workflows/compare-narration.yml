@@ -1,0 +1,123 @@
+name: Compare narration
+
+# Explicit requests only. Ordinary pipeline pushes and the weekly schedule do
+# not start paid comparisons. Each request pins both revisions and one subject.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['comparisons/request.json']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: narration-comparison
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: request
+
+      - name: Read the pinned comparison request
+        id: request
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          request = json.loads(Path('request/comparisons/request.json').read_text())
+          for key in ('baseline', 'candidate'):
+              if not re.fullmatch(r'[0-9a-f]{40}', request[key]):
+                  raise ValueError(f'{key} must be a full commit SHA')
+          for key in ('name', 'about'):
+              if not isinstance(request.get(key), str) or not request[key].strip():
+                  raise ValueError(f'{key} must be nonempty text')
+              if len(request[key]) > 250 or any(c in request[key] for c in '\r\n'):
+                  raise ValueError(f'{key} must be one short line')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              for key in ('baseline', 'candidate', 'name', 'about'):
+                  out.write(f'{key}={request[key]}\n')
+          PY
+
+      - name: Check out baseline code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: ${{ steps.request.outputs.baseline }}
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+          path: baseline
+
+      - name: Check out candidate code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: ${{ steps.request.outputs.candidate }}
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+          path: candidate
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: candidate/code/requirements.txt
+
+      - name: Install text pipeline dependencies
+        run: pip install -r candidate/code/requirements.txt
+
+      - name: Offline regression gate
+        working-directory: candidate
+        env:
+          TARGET_FOLDER: /tmp/narration-tests
+        run: |
+          python -m compileall -q code
+          python -m unittest discover -s tests -p 'test_engagement_revision.py'
+          python -m unittest discover -s tests -p 'test_pipeline_v2_text.py'
+          python -m unittest discover -s tests -p 'test_scene_writer.py'
+
+      - name: Generate the two text samples
+        timeout-minutes: 30
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          STORY_MODEL: ${{ vars.STORY_MODEL }}
+          WRITER_MODEL: ${{ vars.WRITER_MODEL }}
+          SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}
+          UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
+          LEDGER_MODEL: ${{ vars.LEDGER_MODEL }}
+          ARC_MODEL: ${{ vars.ARC_MODEL }}
+          NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
+          TARGET_FOLDER: /tmp/narration-output
+          PYTHONUNBUFFERED: '1'
+          SUBJECT_NAME: ${{ steps.request.outputs.name }}
+          SUBJECT_ABOUT: ${{ steps.request.outputs.about }}
+        run: |
+          mkdir -p comparison-output
+          python candidate/code/engagement_compare.py generate \
+            --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
+            --out comparison-output/before.json
+          python candidate/code/engagement_compare.py generate \
+            --repo candidate --baseline comparison-output/before.json \
+            --out comparison-output/after.json
+
+      - name: Write the comparison to the run summary and log
+        run: |
+          python candidate/code/engagement_compare.py report \
+            --baseline comparison-output/before.json \
+            --candidate comparison-output/after.json \
+            --out comparison-output/comparison.md
+
+      - name: Save completed text outputs for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: narration-comparison
+          path: comparison-output/
+          if-no-files-found: ignore
+          retention-days: 14

@@ -65,3 +65,21 @@ retries. `ANIMATION_LIMIT` defaults to 3, including quote typography.
 `ANIMATION_QUANTITY_ICONS` defaults to off to avoid extra image requests.
 No model upgrades are imposed by these changes. The private code repository also
 runs its full offline suite on pushes and pull requests without generation secrets.
+
+### Compare narration without generating media
+
+**Compare narration** runs one before/after text sample. Update
+`comparisons/request.json` with the subject, a short identity description and full
+`baseline` / `candidate` commit SHAs from `video-creator`, then commit the request.
+Only a change to that request on `main` triggers the comparison; editing ordinary
+workflow or pipeline files does not. It can also be run manually with the current
+request. Each request incurs two text generations and one shared research pass.
+
+Both samples use the same frozen source, evidence ledger, model variables and word
+budget, while generating independent outlines. The run summary and the
+`narration-comparison` artifact include full scripts, titles, thumbnail text,
+remaining review notes and per-stage token usage. Artifacts are retained for 14 days.
+Estimates use the pipeline's rate table; the baseline includes research costs that
+the candidate reuses. No images, TTS, video rendering, uploads, subject-state writes
+or Telegram/email notifications run. This comparison evaluates writing; viewer
+engagement still needs to be measured after publication.
