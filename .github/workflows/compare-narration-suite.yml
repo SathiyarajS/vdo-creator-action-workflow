@@ -110,6 +110,7 @@ jobs:
         run: |
           python -m compileall -q code
           python -m unittest discover -s tests -p 'test_narration_polish.py'
+          python -m unittest discover -s tests -p 'test_narration_focus.py'
           python -m unittest discover -s tests -p 'test_pipeline_review.py'
           python -m unittest discover -s tests -p 'test_engagement_revision.py'
           python -m unittest discover -s tests -p 'test_pipeline_v2_text.py'
