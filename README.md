@@ -89,3 +89,8 @@ comparison's `before.json`. The action checks its subject, baseline commit and
 source/evidence hashes before generating only the new candidate. The earlier run's
 artifact must still be available. This keeps the baseline fixed and avoids paying
 for its research and narration again.
+
+Set `candidate_mode` to `review` together with `baseline_run_id` to reuse that run's
+candidate narration as well and rerun only the final editorial review. The report
+labels this mode, records the original generation commit and separates the extra
+review cost. Omit the field (or use `generate`) for a fresh candidate screenplay.

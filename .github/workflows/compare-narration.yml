@@ -48,6 +48,10 @@ jobs:
                   if type(run_id) is not int or run_id < 1:
                       raise ValueError('baseline_run_id must be a positive run ID')
                   out.write(f'baseline_run_id={run_id}\n')
+              mode = request.get('candidate_mode', 'generate')
+              if mode not in ('generate', 'review') or (mode == 'review' and not run_id):
+                  raise ValueError('review mode requires a saved comparison run')
+              out.write(f'candidate_mode={mode}\n')
           PY
 
       - name: Reuse a completed baseline when requested
@@ -114,7 +118,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_pipeline_v2_text.py'
           python -m unittest discover -s tests -p 'test_scene_writer.py'
 
-      - name: Generate the two text samples
+      - name: Generate or review the text samples
         timeout-minutes: 30
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -133,6 +137,7 @@ jobs:
           SUBJECT_NAME: ${{ steps.request.outputs.name }}
           SUBJECT_ABOUT: ${{ steps.request.outputs.about }}
           BASELINE_RUN_ID: ${{ steps.request.outputs.baseline_run_id }}
+          CANDIDATE_MODE: ${{ steps.request.outputs.candidate_mode }}
         run: |
           mkdir -p comparison-output
           if [ -z "$BASELINE_RUN_ID" ]; then
@@ -140,9 +145,15 @@ jobs:
               --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
               --out comparison-output/before.json
           fi
-          python candidate/code/engagement_compare.py generate \
-            --repo candidate --baseline comparison-output/before.json \
-            --out comparison-output/after.json
+          if [ "$CANDIDATE_MODE" = review ]; then
+            python candidate/code/engagement_compare.py generate \
+              --repo candidate --review-from prior-comparison/after.json \
+              --out comparison-output/after.json
+          else
+            python candidate/code/engagement_compare.py generate \
+              --repo candidate --baseline comparison-output/before.json \
+              --out comparison-output/after.json
+          fi
 
       - name: Write the comparison to the run summary and log
         run: |
