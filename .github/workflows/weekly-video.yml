@@ -12,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       build_teaser_short:
-        description: 'Build the Short with the main video'
+        description: 'Build the Grip Short with the main video'
         required: true
         type: boolean
         default: true
@@ -21,6 +21,12 @@ on:
         required: false
         type: boolean
         default: false
+      package_only:
+        description: 'Revise a saved film package only (requires subject and saved kit)'
+        required: false
+        type: choice
+        options: ['', metadata, thumbnail]
+        default: ''
       person_override:
         description: 'Optional subject name (blank = next subject from the roster)'
         required: false
@@ -104,6 +110,13 @@ jobs:
           done
           echo "::notice title=Model settings::$line"
 
+      - name: Offline regression gate before paid work
+        env:
+          TARGET_FOLDER: /tmp/video-tests
+        run: |
+          python -m compileall -q code
+          python -m unittest discover -s tests -p 'test_story_contracts.py'
+
       - name: Run the test suite
         # Only on a tests-only run: a video or script run goes straight to the
         # pipeline (the suite is run before code is pushed to main).
@@ -121,6 +134,7 @@ jobs:
           TARGET_FOLDER: /tmp/video-output
           BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
+          PACKAGE_ONLY: ${{ inputs.package_only }}
           SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
           # Secrets: credentials and personal details.
@@ -150,6 +164,9 @@ jobs:
           # Each stays at its code default when the variable is unset; set
           # ANIMATIONS=off to keep animations out of the weekly video.
           ANIMATIONS: ${{ vars.ANIMATIONS }}
+          ANIMATION_LIMIT: ${{ vars.ANIMATION_LIMIT || '3' }}
+          ANIMATION_TEMPLATES: ${{ vars.ANIMATION_TEMPLATES }}
+          ANIMATION_QUANTITY_ICONS: ${{ vars.ANIMATION_QUANTITY_ICONS || 'off' }}
           ARCHIVE_PULSE: ${{ vars.ARCHIVE_PULSE }}
           ARCHIVE_MEANING: ${{ vars.ARCHIVE_MEANING }}
           AZURE_TTS_REGION: ${{ vars.AZURE_TTS_REGION }}
@@ -168,6 +185,7 @@ jobs:
           POLLINATIONS_MODEL: ${{ vars.POLLINATIONS_MODEL }}
           POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
           IMAGE_WORKERS: ${{ vars.IMAGE_WORKERS }}
+          IMAGE_LIMIT: ${{ vars.IMAGE_LIMIT || '80' }}
           AMAZON_AFFILIATE_TAG: ${{ vars.AMAZON_AFFILIATE_TAG }}
           VOICE_BASS: ${{ vars.VOICE_BASS }}
           VOICE_GRAVEL: ${{ vars.VOICE_GRAVEL }}
@@ -175,6 +193,10 @@ jobs:
         # narration, words per scene against target, every re-ask reason and the
         # cost per stage -- with no images, voice, upload or Used-table write.
         run: |
+          if [ -n "${{ inputs.package_only }}" ] && { [ "${{ inputs.shorts_only }}" = "true" ] || [ "${{ inputs.script_only }}" = "true" ]; }; then
+            echo 'Package-only mode cannot be combined with shorts_only or script_only.'
+            exit 1
+          fi
           mkdir -p /tmp/video-output
           if [ "${{ inputs.script_only }}" = "true" ]; then
             set +e

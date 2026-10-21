@@ -8,7 +8,8 @@ in `video-creator`.
 ## What a run does
 
 1. Checks out `video-creator` (`main` by default) with a read-only deploy key.
-2. Runs its test suite. A failing test stops the run before any paid call.
+2. Runs compilation and the offline story/visual/Grip regression gate before paid work.
+   A **tests only** run executes the full test suite.
 3. Runs the pipeline: script, narration, images, render, Short.
 4. Uploads the YouTube-ready files to Azure Blob storage and sends the links by
    Telegram and email.
@@ -49,3 +50,18 @@ and `VOICE_GRAVEL` (rasp, default 0); the defaults give the plain voice chain.
 Delete the `vdo-creator-action-workflow (read-only)` deploy key on `video-creator`,
 add a new read-only key there, and store its private half as `VIDEO_CREATOR_DEPLOY_KEY`
 here.
+
+## Grip and package-only runs
+
+Grip is the sole Short path; `build_teaser_short` remains the compatible checkbox.
+`shorts_only` builds from a saved film kit when available. Use `package_only=metadata`
+or `thumbnail` with `person_override` to revise only that saved film package; this
+requires an existing kit and cannot be combined with `shorts_only` or `script_only`.
+These modes update Azure review files, not the published YouTube upload.
+
+`IMAGE_LIMIT` defaults to 80 request attempts shared across roles, providers and
+retries. `ANIMATION_LIMIT` defaults to 3, including quote typography.
+`ANIMATIONS=off` disables animations. `ANIMATION_TEMPLATES` restricts templates;
+`ANIMATION_QUANTITY_ICONS` defaults to off to avoid extra image requests.
+No model upgrades are imposed by these changes. The private code repository also
+runs its full offline suite on pushes and pull requests without generation secrets.
