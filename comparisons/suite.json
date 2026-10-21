@@ -1,13 +1,13 @@
 {
-  "baseline": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
-  "candidate": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+  "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+  "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
   "candidate_mode": "generate",
   "cases": [
     {
       "id": "bert-trautmann",
       "name": "Bert Trautmann",
       "about": "German footballer and coach (1923–2013)",
-      "baseline_run_id": 39640816462,
+      "baseline_run_id": 39677762437,
       "baseline_file": "after.json",
       "baseline_artifact": "narration-comparison-bert-trautmann"
     },
@@ -15,7 +15,7 @@
       "id": "marie-curie",
       "name": "Marie Curie",
       "about": "Polish-French physicist and chemist (1867–1934)",
-      "baseline_run_id": 39640816462,
+      "baseline_run_id": 39677762437,
       "baseline_file": "after.json",
       "baseline_artifact": "narration-comparison-marie-curie"
     },
@@ -23,7 +23,7 @@
       "id": "frida-kahlo",
       "name": "Frida Kahlo",
       "about": "Mexican painter (1907–1954)",
-      "baseline_run_id": 39639861274,
+      "baseline_run_id": 39677762437,
       "baseline_file": "after.json",
       "baseline_artifact": "narration-comparison-frida-kahlo"
     },
@@ -31,7 +31,7 @@
       "id": "eugene-debs",
       "name": "Eugene V. Debs",
       "about": "American labor and political leader (1855–1926)",
-      "baseline_run_id": 39639861274,
+      "baseline_run_id": 39677762437,
       "baseline_file": "after.json",
       "baseline_artifact": "narration-comparison-eugene-debs"
     }
