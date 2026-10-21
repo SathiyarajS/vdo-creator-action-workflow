@@ -76,6 +76,9 @@ word budget with its candidate. Optional per-case `baseline_run_id`,
 `baseline_artifact` and `baseline_file` (`before.json` or `after.json`) reuse an
 existing sample after verifying its subject, code revision and evidence hashes.
 Each case produces a separate `narration-comparison-<id>` artifact and run summary.
+With root `candidate_mode: "review"`, every case must reference a saved run; the
+candidate reuses that artifact's `after.json` and runs only its final review.
+Reports preserve the original generation commit/usage and label the extra review.
 Only a suite-request change or manual dispatch starts it; there is no schedule,
 media generation, publishing, state-table write or notification. Passing tests and
 editorial improvements are not evidence of measured audience engagement.

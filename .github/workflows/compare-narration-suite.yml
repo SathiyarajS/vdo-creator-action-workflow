@@ -22,6 +22,7 @@ jobs:
       baseline: ${{ steps.request.outputs.baseline }}
       candidate: ${{ steps.request.outputs.candidate }}
       cases: ${{ steps.request.outputs.cases }}
+      candidate_mode: ${{ steps.request.outputs.candidate_mode }}
     steps:
       - uses: actions/checkout@v4
       - name: Validate the bounded comparison request
@@ -35,6 +36,9 @@ jobs:
               if not re.fullmatch(r'[0-9a-f]{40}', request[key]):
                   raise ValueError(f'{key} must be a full commit SHA')
           cases = request['cases']
+          mode = request.get('candidate_mode', 'generate')
+          if mode not in ('generate', 'review'):
+              raise ValueError('Invalid candidate_mode')
           if not isinstance(cases, list) or not 1 <= len(cases) <= 4:
               raise ValueError('Request one to four cases, without automatic repeats')
           seen = set()
@@ -50,6 +54,8 @@ jobs:
               run_id = case.get('baseline_run_id')
               if run_id is not None and (type(run_id) is not int or run_id < 1):
                   raise ValueError('baseline_run_id must be a positive integer')
+              if mode == 'review' and run_id is None:
+                  raise ValueError('Review mode requires a saved candidate for every case')
               if case.get('baseline_file', 'before.json') not in ('before.json', 'after.json'):
                   raise ValueError('Invalid saved baseline file')
               artifact = case.get('baseline_artifact', 'narration-comparison')
@@ -59,6 +65,7 @@ jobs:
               for key in ('baseline', 'candidate'):
                   out.write(f'{key}={request[key]}\n')
               out.write('cases=' + json.dumps(cases) + '\n')
+              out.write('candidate_mode=' + mode + '\n')
           PY
 
   compare:
@@ -150,6 +157,7 @@ jobs:
           SUBJECT_NAME: ${{ matrix.case.name }}
           SUBJECT_ABOUT: ${{ matrix.case.about }}
           BASELINE_RUN_ID: ${{ matrix.case.baseline_run_id }}
+          CANDIDATE_MODE: ${{ needs.request.outputs.candidate_mode }}
         run: |
           mkdir -p comparison-output
           if [ -z "$BASELINE_RUN_ID" ]; then
@@ -157,9 +165,15 @@ jobs:
               --repo baseline --name "$SUBJECT_NAME" --about "$SUBJECT_ABOUT" \
               --out comparison-output/before.json
           fi
-          python candidate/code/engagement_compare.py generate \
-            --repo candidate --baseline comparison-output/before.json \
-            --out comparison-output/after.json
+          if [ "$CANDIDATE_MODE" = review ]; then
+            python candidate/code/engagement_compare.py generate \
+              --repo candidate --review-from saved-baseline/after.json \
+              --out comparison-output/after.json
+          else
+            python candidate/code/engagement_compare.py generate \
+              --repo candidate --baseline comparison-output/before.json \
+              --out comparison-output/after.json
+          fi
       - name: Write full scripts and comparison to the run summary
         run: |
           python candidate/code/engagement_compare.py report \
