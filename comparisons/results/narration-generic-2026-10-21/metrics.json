@@ -1,0 +1,862 @@
+{
+  "comparison_run_id": 39677762437,
+  "comparison_run_url": "https://github.com/SathiyarajS/vdo-creator-action-workflow/actions/runs/39677762437",
+  "request_commit": "a8201b446d3840d400669dc479b7898487052762",
+  "generation_date_utc": "2026-10-21",
+  "method": "Four fresh candidate generations, saved main baselines reused, frozen source and evidence and target budgets, one normal final review, no model changes. One sample per subject/revision; no engagement measurement.",
+  "cost_scope": "Pipeline rate-table estimates for recorded text stages, not invoices or full-video costs. Only latest_pr was freshly generated in this run.",
+  "cases": [
+    {
+      "case": "bert-trautmann",
+      "subject": {
+        "name": "Bert Trautmann",
+        "about": "German footballer and coach (1923–2013)"
+      },
+      "source_sha256": "7963520178a2e4dfaff9a0f9feb08137b21e93dd74bbd30b8ec52954f709e78a",
+      "facts_sha256": "90efece8ad30c5ad7fa7ee0c204e94fa59e2ad05afbe9fba8d32b3d7502f3356",
+      "same_source_evidence_budget": true,
+      "baseline_unchanged": true,
+      "same_stage_model_calls": true,
+      "main": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 777,
+        "target_words": 960,
+        "estimated_usd": 0.4500206,
+        "elapsed_seconds": 134.6,
+        "calls": 8,
+        "review_status": null,
+        "title": "Bert Trautmann: The Broken Neck He Played Through at Wembley",
+        "thumbnail_text": "HE STAYED IN GOAL",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 44767,
+            "output": 1280,
+            "reasoning": 0,
+            "usd": 0.10233400000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 62422,
+            "output": 3235,
+            "reasoning": 0,
+            "usd": 0.157194
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 75022,
+            "output": 3291,
+            "reasoning": 0,
+            "usd": 0.182954
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 18395,
+            "output": 294,
+            "reasoning": 0,
+            "usd": 0.0019865
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17985,
+            "output": 1533,
+            "reasoning": 219,
+            "usd": 0.002565
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5226,
+            "output": 4929,
+            "reasoning": 473,
+            "usd": 0.0029871000000000003
+          }
+        ]
+      },
+      "previous_pr": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 709,
+        "target_words": 960,
+        "estimated_usd": 0.4422208,
+        "elapsed_seconds": 207.4,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "How Did Bert Trautmann Play On With a Broken Neck?",
+        "thumbnail_text": "HE STAYED IN GOAL",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 41684,
+            "output": 1127,
+            "reasoning": 0,
+            "usd": 0.094638
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 63631,
+            "output": 3671,
+            "reasoning": 0,
+            "usd": 0.16397199999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 72431,
+            "output": 3180,
+            "reasoning": 0,
+            "usd": 0.17666199999999999
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15979,
+            "output": 480,
+            "reasoning": 174,
+            "usd": 0.0018379000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15603,
+            "output": 1355,
+            "reasoning": 110,
+            "usd": 0.0022378000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5311,
+            "output": 4684,
+            "reasoning": 377,
+            "usd": 0.0028731
+          }
+        ]
+      },
+      "latest_pr": {
+        "commit": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+        "words": 752,
+        "target_words": 960,
+        "estimated_usd": 0.4371476,
+        "elapsed_seconds": 242.5,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "Bert Trautmann Played the FA Cup Final With a Broken Neck",
+        "thumbnail_text": "PLAYED ON BROKEN NECK",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 41629,
+            "output": 1217,
+            "reasoning": 0,
+            "usd": 0.095428
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 63879,
+            "output": 3629,
+            "reasoning": 0,
+            "usd": 0.16404800000000003
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 71262,
+            "output": 2824,
+            "reasoning": 0,
+            "usd": 0.17076400000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15668,
+            "output": 363,
+            "reasoning": 89,
+            "usd": 0.0017483000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15258,
+            "output": 1454,
+            "reasoning": 105,
+            "usd": 0.0022528
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5335,
+            "output": 4746,
+            "reasoning": 362,
+            "usd": 0.0029065000000000002
+          }
+        ]
+      }
+    },
+    {
+      "case": "eugene-debs",
+      "subject": {
+        "name": "Eugene V. Debs",
+        "about": "American labor and political leader (1855–1926)"
+      },
+      "source_sha256": "e0727f6cb8d932e50d26c860bfc788c35282fc2f912c62782926ff13127e28b4",
+      "facts_sha256": "66c6070eabf4e61e85548e4be8ec224b5819e32ffb0799e0335390c8cf9994fb",
+      "same_source_evidence_budget": true,
+      "baseline_unchanged": true,
+      "same_stage_model_calls": true,
+      "main": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 948,
+        "target_words": 1170,
+        "estimated_usd": 0.453885,
+        "elapsed_seconds": 176.5,
+        "calls": 8,
+        "review_status": null,
+        "title": "Eugene V. Debs Warned the Pullman Boycott Was Too Risky",
+        "thumbnail_text": "TOO RISKY HE WARNED",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 40897,
+            "output": 1083,
+            "reasoning": 0,
+            "usd": 0.09262400000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 58734,
+            "output": 4759,
+            "reasoning": 1595,
+            "usd": 0.165058
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 76280,
+            "output": 3604,
+            "reasoning": 0,
+            "usd": 0.1886
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 17591,
+            "output": 321,
+            "reasoning": 0,
+            "usd": 0.0019196000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17064,
+            "output": 1658,
+            "reasoning": 286,
+            "usd": 0.0025354
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5460,
+            "output": 5204,
+            "reasoning": 333,
+            "usd": 0.003148
+          }
+        ]
+      },
+      "previous_pr": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 914,
+        "target_words": 1170,
+        "estimated_usd": 0.4373433,
+        "elapsed_seconds": 224.7,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "Eugene V. Debs: The Pullman Boycott He Tried to Stop",
+        "thumbnail_text": "HE OPPOSED THE STRIKE",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 37900,
+            "output": 1099,
+            "reasoning": 0,
+            "usd": 0.08679
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 60116,
+            "output": 3984,
+            "reasoning": 0,
+            "usd": 0.160072
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 73761,
+            "output": 3575,
+            "reasoning": 0,
+            "usd": 0.183272
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15220,
+            "output": 381,
+            "reasoning": 108,
+            "usd": 0.0017124999999999998
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 14730,
+            "output": 1505,
+            "reasoning": 164,
+            "usd": 0.0022255
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5648,
+            "output": 5413,
+            "reasoning": 389,
+            "usd": 0.0032713000000000004
+          }
+        ]
+      },
+      "latest_pr": {
+        "commit": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+        "words": 865,
+        "target_words": 1170,
+        "estimated_usd": 0.4423707,
+        "elapsed_seconds": 262.8,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "Eugene V. Debs: The Pullman Boycott He Warned Against",
+        "thumbnail_text": "WARNED AGAINST THE STRIKE",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 39180,
+            "output": 1194,
+            "reasoning": 0,
+            "usd": 0.09029999999999999
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 60310,
+            "output": 3922,
+            "reasoning": 0,
+            "usd": 0.15984
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 74619,
+            "output": 3577,
+            "reasoning": 0,
+            "usd": 0.185008
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15563,
+            "output": 308,
+            "reasoning": 0,
+            "usd": 0.0017103000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15144,
+            "output": 1583,
+            "reasoning": 250,
+            "usd": 0.0023059
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5825,
+            "output": 5248,
+            "reasoning": 383,
+            "usd": 0.0032065
+          }
+        ]
+      }
+    },
+    {
+      "case": "frida-kahlo",
+      "subject": {
+        "name": "Frida Kahlo",
+        "about": "Mexican painter (1907–1954)"
+      },
+      "source_sha256": "e1b66fac5ff647aecda8494fd178f878fe125033cd497b195b75db3c3a89fb9d",
+      "facts_sha256": "9b6ab7627b89c2ebfc93a711aeb4f843fb3657399161e725c0249acc09f7475b",
+      "same_source_evidence_budget": true,
+      "baseline_unchanged": true,
+      "same_stage_model_calls": true,
+      "main": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 774,
+        "target_words": 1020,
+        "estimated_usd": 0.4159323,
+        "elapsed_seconds": 139.2,
+        "calls": 8,
+        "review_status": null,
+        "title": "How Did Frida Kahlo Turn a Bedside Mirror Into a Studio?",
+        "thumbnail_text": "THE MIRROR ABOVE THE BED",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 39023,
+            "output": 1202,
+            "reasoning": 0,
+            "usd": 0.09006600000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 59816,
+            "output": 2765,
+            "reasoning": 0,
+            "usd": 0.147282
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 71630,
+            "output": 2856,
+            "reasoning": 0,
+            "usd": 0.17182
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15358,
+            "output": 283,
+            "reasoning": 0,
+            "usd": 0.0016773
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 14972,
+            "output": 1371,
+            "reasoning": 132,
+            "usd": 0.0021827
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5113,
+            "output": 4786,
+            "reasoning": 398,
+            "usd": 0.0029043000000000003
+          }
+        ]
+      },
+      "previous_pr": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 681,
+        "target_words": 1020,
+        "estimated_usd": 0.4155337,
+        "elapsed_seconds": 180.9,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "Frida Kahlo: The Mirror Above Her Bed",
+        "thumbnail_text": "PAINTING FROM BED MIRROR ABOVE",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 37015,
+            "output": 1343,
+            "reasoning": 0,
+            "usd": 0.08746
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 61052,
+            "output": 3745,
+            "reasoning": 505,
+            "usd": 0.159554
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 67349,
+            "output": 2762,
+            "reasoning": 0,
+            "usd": 0.16231800000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 13629,
+            "output": 269,
+            "reasoning": 0,
+            "usd": 0.0014974
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 13293,
+            "output": 1572,
+            "reasoning": 262,
+            "usd": 0.0021153000000000005
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5095,
+            "output": 4159,
+            "reasoning": 264,
+            "usd": 0.002589
+          }
+        ]
+      },
+      "latest_pr": {
+        "commit": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+        "words": 788,
+        "target_words": 1020,
+        "estimated_usd": 0.4421456,
+        "elapsed_seconds": 240.3,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "How Did Frida Kahlo Begin Painting from Bed?",
+        "thumbnail_text": "MIRROR ABOVE THE BED",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 41647,
+            "output": 1012,
+            "reasoning": 0,
+            "usd": 0.09341400000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 61721,
+            "output": 3962,
+            "reasoning": 0,
+            "usd": 0.16306199999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 73338,
+            "output": 3146,
+            "reasoning": 0,
+            "usd": 0.17813600000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 16267,
+            "output": 410,
+            "reasoning": 121,
+            "usd": 0.0018317
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15875,
+            "output": 1548,
+            "reasoning": 211,
+            "usd": 0.0023615
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5709,
+            "output": 5539,
+            "reasoning": 579,
+            "usd": 0.0033404
+          }
+        ]
+      }
+    },
+    {
+      "case": "marie-curie",
+      "subject": {
+        "name": "Marie Curie",
+        "about": "Polish-French physicist and chemist (1867–1934)"
+      },
+      "source_sha256": "910ba896b700ea57f07fb817ced092669f19d57e96c2d398240453e52eb3834e",
+      "facts_sha256": "eda99f993ac29c1c15a9fd21e7dd932f32fb51637d2e820402e12c4b3e210246",
+      "same_source_evidence_budget": true,
+      "baseline_unchanged": true,
+      "same_stage_model_calls": true,
+      "main": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 726,
+        "target_words": 900,
+        "estimated_usd": 0.4483567,
+        "elapsed_seconds": 144.2,
+        "calls": 8,
+        "review_status": null,
+        "title": "Marie Curie: The X-Ray Vans She Sent to the Front",
+        "thumbnail_text": "X-RAYS TO THE FRONT",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 43543,
+            "output": 1572,
+            "reasoning": 0,
+            "usd": 0.102806
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 60992,
+            "output": 3284,
+            "reasoning": 0,
+            "usd": 0.154824
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 79081,
+            "output": 2493,
+            "reasoning": 0,
+            "usd": 0.183092
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 17693,
+            "output": 439,
+            "reasoning": 129,
+            "usd": 0.0019888
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17239,
+            "output": 1595,
+            "reasoning": 257,
+            "usd": 0.0025214
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5295,
+            "output": 5190,
+            "reasoning": 287,
+            "usd": 0.0031245
+          }
+        ]
+      },
+      "previous_pr": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 655,
+        "target_words": 900,
+        "estimated_usd": 0.3282145,
+        "elapsed_seconds": 175.9,
+        "calls": 7,
+        "review_status": "needs_attention",
+        "title": "Marie Curie and the Shed Where Radium Was Found",
+        "thumbnail_text": "THE LEAKY SHED BEHIND RADIUM",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 35615,
+            "output": 1152,
+            "reasoning": 0,
+            "usd": 0.08275
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 1,
+            "input": 30134,
+            "output": 1612,
+            "reasoning": 0,
+            "usd": 0.076388
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 70596,
+            "output": 2202,
+            "reasoning": 0,
+            "usd": 0.16321200000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 12140,
+            "output": 279,
+            "reasoning": 0,
+            "usd": 0.0013535
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 11856,
+            "output": 1587,
+            "reasoning": 319,
+            "usd": 0.0019791
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 4994,
+            "output": 4065,
+            "reasoning": 417,
+            "usd": 0.0025319
+          }
+        ]
+      },
+      "latest_pr": {
+        "commit": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+        "words": 676,
+        "target_words": 900,
+        "estimated_usd": 0.4293828,
+        "elapsed_seconds": 231.8,
+        "calls": 8,
+        "review_status": "needs_attention",
+        "title": "Marie Curie and the Shed Where Radiation Met the Atom",
+        "thumbnail_text": "AIR CONDUCTS NEAR URANIUM",
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 38132,
+            "output": 1395,
+            "reasoning": 0,
+            "usd": 0.090214
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 62477,
+            "output": 3663,
+            "reasoning": 0,
+            "usd": 0.161584
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 71708,
+            "output": 2806,
+            "reasoning": 0,
+            "usd": 0.171476
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 13057,
+            "output": 330,
+            "reasoning": 0,
+            "usd": 0.0014707000000000001
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 12659,
+            "output": 1400,
+            "reasoning": 118,
+            "usd": 0.0019659
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5212,
+            "output": 4302,
+            "reasoning": 260,
+            "usd": 0.0026722000000000004
+          }
+        ]
+      }
+    }
+  ]
+}
