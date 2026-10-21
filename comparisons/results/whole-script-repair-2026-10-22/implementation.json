@@ -1,0 +1,29 @@
+{
+  "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
+  "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+  "run_id": 39682082440,
+  "offline_focused_tests": 206,
+  "new_regressions": 17,
+  "changes": [
+    "evidence dependencies before narration",
+    "complete scene revisions in one whole-film review",
+    "atomic application of narration/opening/closing/package",
+    "assembled narration checks",
+    "preserve unresolved issues"
+  ],
+  "limitations": [
+    "No deterministic semantic fact checking",
+    "No guaranteed engagement improvement",
+    "Wider evidence and complete scenes may use more tokens"
+  ],
+  "implementation_head": "97b43557dfd2e720182cb3c7f0f2ad9547dd8470",
+  "followups": {
+    "d59c8ce": "Recognize retained hypothesis qualification; replay the recorded Curie edits offline.",
+    "97b4355": "Align evidence-review JSON schema with its prompt, retry missing assessment once, ignore verifiable unchanged no-op edits; replay Debs offline."
+  },
+  "generation_note": "All four after scripts were generated at 31dddd4. Later fixes were tested offline; no additional paid generation or model review was run.",
+  "comparison_run_conclusion": "success",
+  "full_ci_run_id": 39684216258,
+  "full_ci_status": "success",
+  "full_ci_test_summary": "Ran 1225 tests in 190.229s"
+}

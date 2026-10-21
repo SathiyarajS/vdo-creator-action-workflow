@@ -1,0 +1,638 @@
+{
+  "mode": "offline replay of recorded reviewer edits; no model generation",
+  "report": {
+    "reported": [],
+    "deleted": [],
+    "early_answers": [],
+    "unsupported": [],
+    "flow_fixed": [
+      {
+        "scene": 1,
+        "sentence": "Before any of that, Debs ran the journal of the Brotherhood of Locomotive Firemen, and he put his energy into its death-and-disability insurance. He held that labor and capital were friends. He opposed strikes as a way of settling differences. The brotherhood had never authorized one, from its founding in 1873 through 1887, and he was proud of that record. But railroads were powerful forces in the economy. Gradually, Debs became convinced that workers needed a more unified and confrontational approach. Then came a request for support that would test it.",
+        "replacement": "Years earlier, Debs ran the journal of the Brotherhood of Locomotive Firemen, and he put his energy into its death-and-disability insurance. He held that labor and capital were friends. He opposed strikes as a way of settling differences. The brotherhood had never authorized one, from its founding in 1873 through 1887, and he was proud of that record. But railroads were powerful forces in the economy. Gradually, Debs became convinced that workers needed a more unified and confrontational approach. Then, in 1894, came a request for support that would test it.",
+        "fact_ids": [
+          "f23",
+          "f25",
+          "f26",
+          "f29"
+        ],
+        "kind": "complete_scene",
+        "evidence_additions": [],
+        "reason": "Orients the flashback as earlier than the 1894 hall scene."
+      }
+    ],
+    "skipped": [],
+    "factual_review_status": "concerns_reported",
+    "review_status": "needs_attention",
+    "ignored_noops": [
+      {
+        "scene": 6,
+        "text": "When Debs was arrested for obstructing the mail, he was not yet a socialist."
+      }
+    ],
+    "changed_scenes": [
+      1
+    ],
+    "review_notes": [
+      {
+        "area": "chronology",
+        "scene": 4,
+        "quote": "Debs was arrested on federal charges.",
+        "fact_ids": [
+          "f126",
+          "f140"
+        ],
+        "issue": "Arrest date conflicts or is unclear; precise date omitted."
+      },
+      {
+        "area": "chronology",
+        "scene": 6,
+        "quote": "He served his six months in the jail at Woodstock, Illinois.",
+        "fact_ids": [
+          "f37"
+        ],
+        "issue": "Scene 5 mentions a Supreme Court sentence; the order of the conspiracy trial, Supreme Court and jail term is not verified."
+      },
+      {
+        "area": "evidence",
+        "issue": "The arrest date is given only in f140 (by July 7), while f126 gives no date.",
+        "fact_ids": [
+          "f126",
+          "f140"
+        ]
+      },
+      {
+        "area": "evidence",
+        "issue": "The arrest date is given only in f140 (by July 7), while f126 gives no date.",
+        "fact_ids": [
+          "f126",
+          "f140"
+        ]
+      }
+    ],
+    "superseded_notes": [],
+    "factual_concerns": [
+      {
+        "scene": 3,
+        "quote": "He believed they would help keep the peace, and let the boycott go on peacefully.",
+        "fact_ids": [
+          "f124"
+        ],
+        "issue": "Supported, but needs the later finding; scene 4 supplies it.",
+        "status": "unresolved"
+      },
+      {
+        "scene": 5,
+        "quote": "The press had already made up its mind.",
+        "fact_ids": [
+          "f35"
+        ],
+        "issue": "Generalizes one Times editorial to the whole press.",
+        "status": "unresolved"
+      }
+    ],
+    "changed_factual_concerns": [],
+    "evidence_issues": [
+      {
+        "fact_ids": [
+          "f126",
+          "f140"
+        ],
+        "issue": "The arrest date is given only in f140 (by July 7), while f126 gives no date.",
+        "instruction": "Omit the precise arrest date.",
+        "status": "unresolved"
+      }
+    ],
+    "pending_corrections": [],
+    "transaction_status": "committed"
+  },
+  "scenes": [
+    {
+      "scene_title": "Peace With Capital",
+      "fact_ids": [
+        "f23",
+        "f25",
+        "f26",
+        "f29"
+      ],
+      "connective": "before",
+      "stakes": "Debs's later decision to join a strike can only be understood against the views he held before it.",
+      "change": "His earlier opposition to strikes gave way to a growing belief in a more unified and confrontational approach.",
+      "open_question": "What would he do when workers sought the union's support for a boycott?",
+      "micro_payoff": "The contrast is established: Debs had opposed strikes, but was gradually reconsidering how workers could respond to powerful railroads.",
+      "story_reason": "The viewer needs what Debs believed before the strike. Without it his later change has nothing to be measured against.",
+      "narrative_job": "constraint",
+      "viewer_connection": "A person who has built a record around avoiding strikes now faces circumstances that challenge that position.",
+      "scene_ending": "question",
+      "scene_arc": "reconsideration",
+      "scene_stakes": "His established preference for cooperation is being tested by the growing power of the railroads.",
+      "scene_turn": "Debs's opposition to strikes begins to give way to the belief that workers need a more unified, confrontational approach.",
+      "emotional_intensity": 3,
+      "scene_visual_world": "Debs's work editing the Brotherhood of Locomotive Firemen's journal and the brotherhood's approach to labor relations.",
+      "scene_visual_thesis": "Work focused on insurance and a no-strike record sits alongside Debs's gradual reassessment of how workers might act together.",
+      "emotion": "wisdom",
+      "intensity": 3,
+      "story_beats": [
+        {
+          "fact_id": "f23",
+          "beat": "As editor of the Brotherhood of Locomotive Firemen's official journal, Debs focused on improving its death-and-disability insurance programs.",
+          "weight": "setup",
+          "feel": "practical"
+        },
+        {
+          "fact_id": "f25",
+          "beat": "Debs believed labor and capital were friends and opposed strikes as a way to settle differences.",
+          "weight": "build",
+          "feel": "settled"
+        },
+        {
+          "fact_id": "f26",
+          "beat": "The brotherhood had not authorized a strike from its founding in 1873 through 1887, a record Debs was proud of.",
+          "weight": "build",
+          "feel": "assured"
+        },
+        {
+          "fact_id": "f29",
+          "beat": "Debs gradually became convinced that workers needed a more unified and confrontational approach as railroads grew powerful in the economy.",
+          "weight": "build",
+          "feel": "reconsidering"
+        }
+      ],
+      "essential_fact_ids": [
+        "f25",
+        "f26",
+        "f29"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "Years earlier, Debs ran the journal of the Brotherhood of Locomotive Firemen, and he put his energy into its death-and-disability insurance. He held that labor and capital were friends. He opposed strikes as a way of settling differences. The brotherhood had never authorized one, from its founding in 1873 through 1887, and he was proud of that record. But railroads were powerful forces in the economy. Gradually, Debs became convinced that workers needed a more unified and confrontational approach. Then, in 1894, came a request for support that would test it.",
+          "fact_ids": [
+            "f23",
+            "f25",
+            "f26",
+            "f29"
+          ],
+          "emotion": "wisdom"
+        }
+      ]
+    },
+    {
+      "scene_title": "A Warning Ignored",
+      "fact_ids": [
+        "f31",
+        "f32",
+        "f33",
+        "f120",
+        "f34"
+      ],
+      "connective": "but",
+      "stakes": "The workers are asking for support, while Debs sees risks in the boycott and doubts the union can sustain it.",
+      "change": "The members reject his warning, and Debs relents and decides to take part in the strike.",
+      "open_question": "Once committed, what would Debs do as the boycott began?",
+      "micro_payoff": "Debs moves from warning against the boycott to joining it after members refuse to handle the cars.",
+      "story_reason": "This scene shows Debs arguing against the boycott and the members refusing to listen. Without it the viewer would not know the decision was reluctant.",
+      "narrative_job": "choice",
+      "viewer_connection": "The moment turns on the difference between advising caution and deciding what to do after the group has chosen another course.",
+      "scene_ending": "pressure",
+      "scene_arc": "struggle",
+      "scene_stakes": "The union's choice could expose its members to hostile railroads and federal action, while its own strength and unity were uncertain.",
+      "scene_turn": "The membership refuses the boycott warning, and Debs decides to join the strike.",
+      "emotional_intensity": 6,
+      "scene_visual_world": "Workers appealing for support at the ARU convention in Chicago and the members' decision about which cars to handle.",
+      "scene_visual_thesis": "An appeal for support becomes a refusal to handle the Pullman cars, followed by Debs's decision to take part.",
+      "emotion": "struggle",
+      "intensity": 6,
+      "story_beats": [
+        {
+          "fact_id": "f31",
+          "beat": "Workers, many already ARU members, appealed to the union for support at its convention in Chicago.",
+          "weight": "setup",
+          "feel": "urgent",
+          "connect": true
+        },
+        {
+          "fact_id": "f32",
+          "beat": "Debs tried to persuade the railway workers that the boycott was too risky because of the railroads and federal government, the union's weakness, and the possibility other unions would break the strike.",
+          "weight": "build",
+          "feel": "cautious"
+        },
+        {
+          "fact_id": "f33",
+          "beat": "The membership ignored his warnings and refused to handle Pullman cars or other railroad cars attached to them.",
+          "weight": "build",
+          "feel": "defiant"
+        },
+        {
+          "fact_id": "f120",
+          "beat": "Debs had been hesitant to start the strike, because he worried that violence would undermine the progress of the strike as well as provide reason for military intervention.",
+          "weight": "build",
+          "feel": ""
+        },
+        {
+          "fact_id": "f34",
+          "beat": "As the strike gained broad support in the Chicago area and the union grew to eighty thousand workers, Debs relented and decided to take part.",
+          "weight": "punch",
+          "feel": "resolve"
+        }
+      ],
+      "essential_fact_ids": [
+        "f32",
+        "f33",
+        "f34",
+        "f120"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "The workers who struck Pullman were already, many of them, members of the American Railway Union, the ARU. They came to its convention in Chicago and asked for the union's support. Debs stood against it. He told the railway workers the boycott was too risky. The railroads were hostile. So was the federal government. The union was weak, and other unions might break the strike. He had also worried that violence would undermine the strike and give a reason for military intervention. The membership ignored his warnings. They refused to handle Pullman cars, or any other cars attached to them. The strike spread, and the union doubled in size to eighty thousand workers. Almost every ARU member around Chicago now endorsed it. So Debs relented. He decided to take part.",
+          "fact_ids": [
+            "f31",
+            "f32",
+            "f33",
+            "f120",
+            "f34"
+          ],
+          "emotion": "struggle",
+          "prose_notes": []
+        }
+      ]
+    },
+    {
+      "scene_title": "The Boycott Begins",
+      "fact_ids": [
+        "f116",
+        "f121",
+        "f124",
+        "f123"
+      ],
+      "connective": "then",
+      "stakes": "Debs has committed to the boycott, but the effort to extend it beyond the ARU faces opposition from established unions.",
+      "change": "He puts all his efforts into the strike, initially welcomes the military, and fails to secure a general strike in Chicago.",
+      "open_question": "What would happen when the government ordered the boycott leaders to stop interfering with mail trains?",
+      "micro_payoff": "The boycott begins, but Debs's attempt to broaden it into a general strike fails.",
+      "story_reason": "This scene shows Debs committing fully despite his worries. It also shows the first welcome of troops and the failure to widen the strike.",
+      "narrative_job": "capability",
+      "viewer_connection": "A campaign's reach depends not only on its leaders' resolve but also on whether other groups agree to join.",
+      "scene_ending": "question",
+      "scene_arc": "mixed_result",
+      "scene_stakes": "The boycott is underway, but its peaceful continuation and wider union support remain uncertain.",
+      "scene_turn": "Debs commits fully, but the proposed general strike in Chicago does not succeed.",
+      "emotional_intensity": 5,
+      "scene_visual_world": "The Pullman boycott beginning and Debs's efforts to widen the action and maintain peace.",
+      "scene_visual_thesis": "The boycott moves into action as Debs's effort to enlarge it meets resistance from other unions.",
+      "emotion": "resolve",
+      "intensity": 5,
+      "story_beats": [
+        {
+          "fact_id": "f116",
+          "beat": "Debs began the boycott on June 26, 1894.",
+          "weight": "setup",
+          "feel": "determined"
+        },
+        {
+          "fact_id": "f121",
+          "beat": "Despite his concerns, Debs decided to put all his efforts into the strike.",
+          "weight": "punch",
+          "feel": "resolved"
+        },
+        {
+          "fact_id": "f124",
+          "beat": "Debs initially welcomed the military, believing it would help keep the peace and allow the strike and boycott to continue peacefully.",
+          "weight": "build",
+          "feel": "hopeful"
+        },
+        {
+          "fact_id": "f123",
+          "beat": "Debs wanted a general strike of all union members in Chicago, but Samuel Gompers and other established unions opposed it, and the effort failed.",
+          "weight": "build",
+          "feel": "disappointed"
+        }
+      ],
+      "essential_fact_ids": [
+        "f121",
+        "f124",
+        "f123"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "Debs began the boycott on June 26, 1894. He still had his concerns. But he decided to put all of his efforts into the strike. When federal troops came, he welcomed them. He believed they would help keep the peace, and let the boycott go on peacefully. He also wanted more. He wanted a general strike of all union members in Chicago. Samuel Gompers, head of the American Federation of Labor, opposed it, and so did other established unions. The general strike failed. The boycott would have to stand on the ARU alone.",
+          "fact_ids": [
+            "f116",
+            "f121",
+            "f124",
+            "f123"
+          ],
+          "emotion": "resolve",
+          "prose_notes": []
+        }
+      ]
+    },
+    {
+      "scene_title": "Injunction and Arrest",
+      "fact_ids": [
+        "f113",
+        "f119",
+        "f125",
+        "f126"
+      ],
+      "connective": "but",
+      "stakes": "The federal government orders the leaders to stop interfering with trains carrying mail, while the military's actions weaken the boycott.",
+      "change": "Debs and other leaders disobey the injunction, and Debs is arrested on federal charges.",
+      "open_question": "What legal consequences would follow the arrest?",
+      "micro_payoff": "The injunction is disobeyed, and Debs is arrested on federal charges including conspiracy to obstruct the mail and disobeying a Supreme Court order.",
+      "story_reason": "This scene shows his defiance of the court order, how the troops weakened the boycott, and the arrest that follows.",
+      "narrative_job": "resistance",
+      "viewer_connection": "A dispute over a boycott becomes a direct confrontation with a court order, with the trains still running as the pressure changes.",
+      "scene_ending": "pressure",
+      "scene_arc": "confrontation",
+      "scene_stakes": "The order demands an end to interference with mail trains, while the military is there to ensure trains run and weakens the boycott.",
+      "scene_turn": "Debs and other ARU leaders disobey the injunction, and federal charges lead to his arrest.",
+      "emotional_intensity": 8,
+      "scene_visual_world": "The federal injunction, Debs's telegraph response to an ARU branch, the military ensuring trains run, and his arrest.",
+      "scene_visual_thesis": "The boycott's conflict shifts from the handling of railcars to an injunction, defiance, and arrest.",
+      "emotion": "struggle",
+      "intensity": 8,
+      "story_beats": [
+        {
+          "fact_id": "f113",
+          "beat": "The federal government obtained an injunction ordering the union, Debs, and other boycott leaders to stop interfering with trains carrying mail cars.",
+          "weight": "build",
+          "feel": "pressured",
+          "connect": true
+        },
+        {
+          "fact_id": "f119",
+          "beat": "Debs and other ARU leaders disobeyed the injunction; in a telegraph to the western ARU branch, Debs said it would take more than injunctions to move trains and urged everyone out.",
+          "weight": "build",
+          "feel": "defiant"
+        },
+        {
+          "fact_id": "f125",
+          "beat": "The military was not impartial: it was there to ensure trains ran, which would eventually weaken the boycott.",
+          "weight": "build",
+          "feel": "sobering"
+        },
+        {
+          "fact_id": "f126",
+          "beat": "Debs was arrested on federal charges, including conspiracy to obstruct the mail and disobeying an order to stop the obstruction of railways and dissolve the boycott.",
+          "weight": "punch",
+          "feel": "grave"
+        }
+      ],
+      "essential_fact_ids": [
+        "f113",
+        "f119",
+        "f125",
+        "f126"
+      ],
+      "evidence_issues": [
+        {
+          "fact_ids": [
+            "f126",
+            "f140"
+          ],
+          "issue": "The arrest date is given only in f140 (by July 7), while f126 gives no date.",
+          "instruction": "Omit the precise arrest date.",
+          "status": "unresolved"
+        }
+      ],
+      "frames": [
+        {
+          "narration": "Then the federal government went to court. It obtained an injunction, a court order, against the union, Debs and the other boycott leaders. They were to stop interfering with trains that carried mail cars. Debs and the other ARU leaders disobeyed. In a telegraph to the western branch of the ARU, Debs answered, \"It will take more than injunctions to move trains, get everybody out.\" The troops he had first welcomed were not impartial. They were there to make sure the trains ran, and that would eventually weaken the boycott. Debs was arrested on federal charges. One was conspiracy to obstruct the mail. The other was disobeying an order directed to him by the Supreme Court, to stop obstructing the railways and dissolve the boycott.",
+          "fact_ids": [
+            "f113",
+            "f119",
+            "f125",
+            "f126"
+          ],
+          "emotion": "struggle",
+          "prose_notes": []
+        }
+      ]
+    },
+    {
+      "scene_title": "Verdicts",
+      "fact_ids": [
+        "f35",
+        "f129",
+        "f130",
+        "f114"
+      ],
+      "connective": "afterward",
+      "stakes": "The arrest produces more than one legal outcome: a conspiracy charge is dropped, but the injunction case still results in a prison sentence.",
+      "change": "Debs is sentenced to six months in prison for violating the injunction, and the ARU dissolves.",
+      "open_question": "What would Debs encounter during his prison term?",
+      "micro_payoff": "The conspiracy charge is dropped, but Debs is sentenced for violating the injunction and the ARU dissolves.",
+      "story_reason": "The viewer needs the legal outcomes and the contemporary press judgment. The conspiracy charge was dropped, but he was sentenced for violating the injunction and the union dissolved.",
+      "narrative_job": "consequence",
+      "viewer_connection": "A dropped charge does not erase the sentence or the union's dissolution; the distinct outcomes matter to what happened next.",
+      "scene_ending": "pressure",
+      "scene_arc": "loss",
+      "scene_stakes": "The public condemnation and legal proceedings surround a case whose charges do not all end the same way.",
+      "scene_turn": "The conspiracy charge is dropped, but Debs is still sentenced to six months for violating the injunction, and the ARU dissolves.",
+      "emotional_intensity": 7,
+      "scene_visual_world": "The press reaction and the legal proceedings that result in a dropped conspiracy charge, a prison sentence, and the ARU's dissolution.",
+      "scene_visual_thesis": "A sharply hostile editorial sits beside the more specific outcomes of the legal proceedings.",
+      "emotion": "loss",
+      "intensity": 7,
+      "story_beats": [
+        {
+          "fact_id": "f35",
+          "beat": "A New York Times editorial called Debs 'a lawbreaker at large, an enemy of the human race.'",
+          "weight": "build",
+          "feel": "hostile"
+        },
+        {
+          "fact_id": "f129",
+          "beat": "The prosecution dropped the charge when a juror became ill, after sensing Debs would be acquitted.",
+          "weight": "build",
+          "feel": "uncertain",
+          "connect": true
+        },
+        {
+          "fact_id": "f130",
+          "beat": "Darrow also represented Debs at the Supreme Court for violating the federal injunction, and Debs was sentenced to six months in prison.",
+          "weight": "build",
+          "feel": "grave"
+        },
+        {
+          "fact_id": "f114",
+          "beat": "Debs was convicted of violating a court order and sentenced to prison; the ARU then dissolved.",
+          "weight": "punch",
+          "feel": "loss"
+        }
+      ],
+      "essential_fact_ids": [
+        "f129",
+        "f130",
+        "f114",
+        "f35"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "The press had already made up its mind. A New York Times editorial, on July 9, 1894, called Debs \"a lawbreaker at large, an enemy of the human race.\" That was one newspaper's judgment. The law gave two answers. On the conspiracy charge, the prosecution sensed Debs would be acquitted, and dropped it when a juror took ill. But the injunction case went the other way. Clarence Darrow, a lawyer, led the team defending him, and represented him at the United States Supreme Court. Debs was still convicted of violating the court order. He was sentenced to six months in prison. And the ARU, the union he had led, then dissolved.",
+          "fact_ids": [
+            "f35",
+            "f129",
+            "f130",
+            "f114"
+          ],
+          "emotion": "loss",
+          "prose_notes": []
+        }
+      ]
+    },
+    {
+      "scene_title": "Books at Woodstock",
+      "fact_ids": [
+        "f36",
+        "f37",
+        "f39",
+        "f43"
+      ],
+      "connective": "inside",
+      "stakes": "Debs enters prison not yet a socialist; the question is what he will make of the ideas and arguments reaching him there.",
+      "change": "He reads and thinks about how organized workers could be defeated, and recalls Berger bringing him his first impassioned message of socialism.",
+      "open_question": "What would Debs do with this changed understanding after his sentence?",
+      "micro_payoff": "Debs's own account links his reading and reflection, alongside Berger's visit, to a changed way of thinking about the system and organized workers.",
+      "story_reason": "This scene shows how the jail term changed his thinking, resting on his own words and Berger's visit.",
+      "narrative_job": "human_meaning",
+      "viewer_connection": "During a prison term, books and a visitor's political message gave Debs material to question why organized workers could be defeated so decisively.",
+      "scene_ending": "cut",
+      "scene_arc": "discovery",
+      "scene_stakes": "The strike has ended and the union has dissolved; Debs is confronting ideas about why workers could be shattered despite their organization.",
+      "scene_turn": "Debs's reading and reflection, together with Berger's visit, mark the thinking that precedes his changed outlook.",
+      "emotional_intensity": 6,
+      "scene_visual_world": "Debs serving his sentence at Woodstock, receiving letters, books, and pamphlets, reading, thinking, and meeting Berger.",
+      "scene_visual_thesis": "Reading and a visitor's message make the prison term a period of questioning rather than merely a sentence served.",
+      "emotion": "wisdom",
+      "intensity": 6,
+      "story_beats": [
+        {
+          "fact_id": "f36",
+          "beat": "When arrested for mail obstruction, Debs was not yet a socialist.",
+          "weight": "build",
+          "feel": "reflective"
+        },
+        {
+          "fact_id": "f37",
+          "beat": "During his six-month term at Woodstock, Debs and his ARU comrades received a steady stream of letters, books, and pamphlets from socialists around the country.",
+          "weight": "build",
+          "feel": "curious"
+        },
+        {
+          "fact_id": "f39",
+          "beat": "Debs recalled that he began to read, think, and examine how workingmen could be shattered and splintered at a single stroke.",
+          "weight": "punch",
+          "feel": "searching"
+        },
+        {
+          "fact_id": "f43",
+          "beat": "Debs recalled that Berger came to Woodstock and delivered the first impassioned message of socialism he had ever heard.",
+          "weight": "build",
+          "feel": "moved",
+          "linger": true
+        }
+      ],
+      "essential_fact_ids": [
+        "f36",
+        "f39",
+        "f43"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "When Debs was arrested for obstructing the mail, he was not yet a socialist. He served his six months in the jail at Woodstock, Illinois. There, he and his ARU comrades received a steady stream of letters, books and pamphlets from socialists around the country. Several years later, Debs recalled what that did to him.\n\n\"I began to read and think.\"\n\nHe wanted to understand how workingmen could be \"shattered and battered and splintered at a single stroke.\" A visitor added to it. Victor Berger was a Milwaukee socialist newspaper editor. In Debs's words, Berger \"came to Woodstock, as if a providential instrument, and delivered the first impassioned message of Socialism I had ever heard.\"",
+          "fact_ids": [
+            "f36",
+            "f37",
+            "f39",
+            "f43"
+          ],
+          "emotion": "wisdom",
+          "peak_line": "I began to read and think.",
+          "peak": {
+            "text": "I began to read and think.",
+            "char": 321
+          },
+          "prose_notes": []
+        }
+      ]
+    },
+    {
+      "scene_title": "Out of Jail",
+      "fact_ids": [
+        "f45",
+        "f131",
+        "f144",
+        "f47"
+      ],
+      "connective": "after",
+      "stakes": "Debs leaves jail changed, but the new organization he helps form faces disagreement over how socialism should be pursued.",
+      "change": "He helps form the Social Democracy of America from the remnants of the ARU, while its members differ over colonies or electoral politics.",
+      "open_question": "What would the new organization choose as its path?",
+      "micro_payoff": "Debs's post-prison change takes organizational form in the Social Democracy of America, whose members remain divided over its aims.",
+      "story_reason": "This scene closes the story with his release and the founding of the Social Democracy of America. The group was divided over colonies versus the ballot, so the result is not a tidy triumph.",
+      "narrative_job": "recognition",
+      "viewer_connection": "",
+      "scene_ending": "cut",
+      "scene_arc": "mixed_result",
+      "scene_stakes": "The new group has taken shape, but its members disagree about building socialism through colonies or pursuing a political party and the ballot box.",
+      "scene_turn": "Debs emerges from jail changed and helps form the Social Democracy of America, whose direction remains disputed.",
+      "emotional_intensity": 5,
+      "scene_visual_world": "Debs's release from jail and the formation of the Social Democracy of America from the remnants of the ARU.",
+      "scene_visual_thesis": "The prison term ends in a new political organization, but its members are divided over how to pursue their aims.",
+      "emotion": "growth",
+      "intensity": 5,
+      "story_beats": [
+        {
+          "fact_id": "f45",
+          "beat": "Debs emerged from jail at the end of his sentence a changed man.",
+          "weight": "build",
+          "feel": "changed"
+        },
+        {
+          "fact_id": "f131",
+          "beat": "After his release in 1895, Debs became a committed advocate of socialism and helped launch the Social Democracy of America in 1897.",
+          "weight": "build",
+          "feel": "committed"
+        },
+        {
+          "fact_id": "f144",
+          "beat": "After leaving jail, Debs merged the ARU with the Brotherhood of the Co-operative Commonwealth to form the Social Democracy of America.",
+          "weight": "punch",
+          "feel": "constructive"
+        },
+        {
+          "fact_id": "f47",
+          "beat": "The group was divided between those who favored socialist colonies as practical examples and those who favored a European-style political party seeking government through the ballot box.",
+          "weight": "build",
+          "feel": "unresolved"
+        }
+      ],
+      "essential_fact_ids": [
+        "f45",
+        "f144",
+        "f47",
+        "f131"
+      ],
+      "evidence_issues": [],
+      "frames": [
+        {
+          "narration": "Debs emerged from jail at the end of his sentence a changed man. He was released in 1895, and he became a committed advocate of socialism. He still led what remained of the ARU. After getting out, he merged it with the Brotherhood of the Co-operative Commonwealth. Together they formed the Social Democracy of America. It was launched in 1897, and it became a forerunner of the Socialist Party of America. But the new group was deeply divided. Some wanted to launch colonies, to build socialism by practical example. Others wanted a European-style political party, to take the government through the ballot box.",
+          "fact_ids": [
+            "f45",
+            "f131",
+            "f144",
+            "f47"
+          ],
+          "emotion": "growth",
+          "prose_notes": []
+        }
+      ]
+    }
+  ]
+}

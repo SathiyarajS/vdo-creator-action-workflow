@@ -1,0 +1,122 @@
+{
+  "mode": "offline replay of recorded reviewer edits; no model generation",
+  "report": {
+    "reported": [],
+    "deleted": [],
+    "early_answers": [],
+    "unsupported": [],
+    "flow_fixed": [
+      {
+        "scene": 2,
+        "sentence": "The technique gave her a first result. The activity of the uranium compounds depended only on the quantity of uranium present. Nothing else changed it. So she looked at what that could mean. Radiation might come from some interaction between molecules. She hypothesized it did not. She hypothesized that the radiation must come from the atom itself. She hypothesized that the radiation was not the outcome of some interaction of molecules but must come from the atom itself. That hypothesis was an important step in disproving the assumption that atoms were indivisible. A measurement of air and electric charge had led her to a question about what an atom is.",
+        "replacement": "The technique gave her a first result. The activity of the uranium compounds depended only on the quantity of uranium present. So she looked at what that could mean. She hypothesized that the radiation was not the outcome of some interaction of molecules but must come from the atom itself. That hypothesis was an important step in disproving the assumption that atoms were indivisible. A measurement of air and electric charge had led her to a question about what an atom is.",
+        "fact_ids": [
+          "f46",
+          "f47",
+          "f48"
+        ],
+        "kind": "complete_scene",
+        "evidence_additions": [],
+        "reason": ""
+      },
+      {
+        "scene": 6,
+        "sentence": "Discovery and isolation were separate steps. In 1911 Marie won the Nobel Prize in Chemistry. It named the discovery of radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element. By then the work had left its mark on her daily habits. She had carried test tubes containing radioactive isotopes in her pocket. She stored them in her desk drawer. She remarked on the faint light the substances gave off in the dark. The damaging effects of ionising radiation were not known at the time of her work. And the contamination remains. Her papers from the 1890s are considered too dangerous to handle.",
+        "replacement": "Discovery and isolation were separate steps. In 1911 Marie won the Nobel Prize in Chemistry. It named the discovery of radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element. Her work habits were casual about the materials. She had carried test tubes containing radioactive isotopes in her pocket. She stored them in her desk drawer. She remarked on the faint light the substances gave off in the dark. The damaging effects of ionising radiation were not known at the time of her work. And the contamination remains. Her papers from the 1890s are considered too dangerous to handle.",
+        "fact_ids": [
+          "f3",
+          "f105",
+          "f114"
+        ],
+        "kind": "complete_scene",
+        "evidence_additions": [],
+        "reason": "Removes the unsupported implication about timing ('By then') and the 'mark on her habits' framing."
+      }
+    ],
+    "skipped": [],
+    "factual_review_status": "concerns_reported",
+    "review_status": "needs_attention",
+    "changed_scenes": [
+      2,
+      6
+    ],
+    "review_notes": [
+      {
+        "area": "evidence",
+        "issue": "The discovery of polonium and radium is given without a date, while the 1911 prize cites isolation of radium.",
+        "fact_ids": [
+          "f152",
+          "f3"
+        ]
+      },
+      {
+        "area": "evidence",
+        "issue": "The discovery of polonium and radium is given without a date, while the 1911 prize cites isolation of radium.",
+        "fact_ids": [
+          "f152",
+          "f3"
+        ]
+      }
+    ],
+    "superseded_notes": [],
+    "factual_concerns": [
+      {
+        "scene": 5,
+        "quote": "Pierre and Marie Curie followed that question into a period of intense research into radioactivity.",
+        "fact_ids": [
+          "f152",
+          "f56"
+        ],
+        "issue": "Sources do not directly link the pitchblende anomaly to the discovery of polonium and radium; the link is implied.",
+        "status": "unresolved"
+      },
+      {
+        "scene": 1,
+        "quote": "What would the measurements show about where that activity came from?",
+        "fact_ids": [
+          "f45"
+        ],
+        "issue": "Rhetorical framing; fine but the scene's thesis choice and uranium sample are sourced separately.",
+        "status": "unresolved"
+      }
+    ],
+    "changed_factual_concerns": [],
+    "evidence_issues": [
+      {
+        "fact_ids": [
+          "f152",
+          "f3"
+        ],
+        "issue": "The discovery of polonium and radium is given without a date, while the 1911 prize cites isolation of radium.",
+        "instruction": "Treat discovery and isolation as separate steps and give no date or interval for the discovery.",
+        "status": "unresolved"
+      }
+    ],
+    "pending_corrections": [],
+    "transaction_status": "committed"
+  },
+  "edits": [
+    {
+      "scene": 2,
+      "before": "The technique gave her a first result. The activity of the uranium compounds depended only on the quantity of uranium present. Nothing else changed it. So she looked at what that could mean. Radiation might come from some interaction between molecules. She hypothesized it did not. She hypothesized that the radiation must come from the atom itself. She hypothesized that the radiation was not the outcome of some interaction of molecules but must come from the atom itself. That hypothesis was an important step in disproving the assumption that atoms were indivisible. A measurement of air and electric charge had led her to a question about what an atom is.",
+      "after": "The technique gave her a first result. The activity of the uranium compounds depended only on the quantity of uranium present. So she looked at what that could mean. She hypothesized that the radiation was not the outcome of some interaction of molecules but must come from the atom itself. That hypothesis was an important step in disproving the assumption that atoms were indivisible. A measurement of air and electric charge had led her to a question about what an atom is.",
+      "fact_ids": [
+        "f46",
+        "f47",
+        "f48"
+      ]
+    },
+    {
+      "scene": 6,
+      "before": "Discovery and isolation were separate steps. In 1911 Marie won the Nobel Prize in Chemistry. It named the discovery of radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element. By then the work had left its mark on her daily habits. She had carried test tubes containing radioactive isotopes in her pocket. She stored them in her desk drawer. She remarked on the faint light the substances gave off in the dark. The damaging effects of ionising radiation were not known at the time of her work. And the contamination remains. Her papers from the 1890s are considered too dangerous to handle.",
+      "after": "Discovery and isolation were separate steps. In 1911 Marie won the Nobel Prize in Chemistry. It named the discovery of radium and polonium, by the isolation of radium and the study of the nature and compounds of this remarkable element. Her work habits were casual about the materials. She had carried test tubes containing radioactive isotopes in her pocket. She stored them in her desk drawer. She remarked on the faint light the substances gave off in the dark. The damaging effects of ionising radiation were not known at the time of her work. And the contamination remains. Her papers from the 1890s are considered too dangerous to handle.",
+      "fact_ids": [
+        "f3",
+        "f105",
+        "f114"
+      ],
+      "reason": "Removes the unsupported implication about timing ('By then') and the 'mark on her habits' framing."
+    }
+  ],
+  "scene_2_after": "The technique gave her a first result. The activity of the uranium compounds depended only on the quantity of uranium present. So she looked at what that could mean. She hypothesized that the radiation was not the outcome of some interaction of molecules but must come from the atom itself. That hypothesis was an important step in disproving the assumption that atoms were indivisible. A measurement of air and electric charge had led her to a question about what an atom is."
+}

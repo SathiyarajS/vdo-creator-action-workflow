@@ -1,0 +1,134 @@
+[
+  {
+    "case": "bert-trautmann",
+    "name": "Bert Trautmann",
+    "same_evidence_source_budget": true,
+    "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+    "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
+    "before": {
+      "words": 752,
+      "calls": 8,
+      "cost_usd": 0.4371476,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.095428,
+      "review_status": "needs_attention",
+      "transaction_status": null
+    },
+    "after": {
+      "words": 750,
+      "calls": 8,
+      "cost_usd": 0.4844978,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.11621400000000001,
+      "review_status": "needs_attention",
+      "transaction_status": "committed"
+    }
+  },
+  {
+    "case": "marie-curie",
+    "name": "Marie Curie",
+    "same_evidence_source_budget": true,
+    "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+    "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
+    "before": {
+      "words": 676,
+      "calls": 8,
+      "cost_usd": 0.4293828,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.090214,
+      "review_status": "needs_attention",
+      "transaction_status": null
+    },
+    "after": {
+      "words": 748,
+      "calls": 8,
+      "cost_usd": 0.4669428,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.108008,
+      "review_status": "needs_attention",
+      "transaction_status": "rejected_original_retained"
+    }
+  },
+  {
+    "case": "frida-kahlo",
+    "name": "Frida Kahlo",
+    "same_evidence_source_budget": true,
+    "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+    "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
+    "before": {
+      "words": 788,
+      "calls": 8,
+      "cost_usd": 0.4421456,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.09341400000000001,
+      "review_status": "needs_attention",
+      "transaction_status": null
+    },
+    "after": {
+      "words": 715,
+      "calls": 7,
+      "cost_usd": 0.3571432,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.10778,
+      "review_status": "needs_attention",
+      "transaction_status": "rejected_original_retained"
+    }
+  },
+  {
+    "case": "eugene-debs",
+    "name": "Eugene V. Debs",
+    "same_evidence_source_budget": true,
+    "baseline": "0587f1236339bb8eeb471c0d734ff73a9398d54e",
+    "candidate": "31dddd4c13c4e0d1438eec2d72782d43901348a4",
+    "before": {
+      "words": 865,
+      "calls": 8,
+      "cost_usd": 0.4423707,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.09029999999999999,
+      "review_status": "needs_attention",
+      "transaction_status": null
+    },
+    "after": {
+      "words": 841,
+      "calls": 8,
+      "cost_usd": 0.4979999,
+      "review_calls": 1,
+      "models": [
+        "claude-sonnet-5-5",
+        "gpt-6-luna"
+      ],
+      "review_cost_usd": 0.108176,
+      "review_status": "needs_attention",
+      "transaction_status": "rejected_original_retained"
+    }
+  }
+]
