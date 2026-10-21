@@ -68,6 +68,18 @@ runs its full offline suite on pushes and pull requests without generation secre
 
 ### Compare narration without generating media
 
+For a small cross-field comparison, update `comparisons/suite.json` with pinned
+baseline/candidate code commits and one to four `cases` (`id`, `name`, `about`).
+**Compare narration across fields** runs at most two cases concurrently, with one
+sample per revision. It shares each baseline's source, evidence ledger and target
+word budget with its candidate. Optional per-case `baseline_run_id`,
+`baseline_artifact` and `baseline_file` (`before.json` or `after.json`) reuse an
+existing sample after verifying its subject, code revision and evidence hashes.
+Each case produces a separate `narration-comparison-<id>` artifact and run summary.
+Only a suite-request change or manual dispatch starts it; there is no schedule,
+media generation, publishing, state-table write or notification. Passing tests and
+editorial improvements are not evidence of measured audience engagement.
+
 **Compare narration** runs one before/after text sample. Update
 `comparisons/request.json` with the subject, a short identity description and full
 `baseline` / `candidate` commit SHAs from `video-creator`, then commit the request.
