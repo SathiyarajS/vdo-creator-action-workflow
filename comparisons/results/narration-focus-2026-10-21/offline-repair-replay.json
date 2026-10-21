@@ -1,0 +1,37 @@
+{
+  "generation_commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+  "tested_code_commit": "bd016b657846c506afa3cfb8f5794b444500b608",
+  "scope": "Only the two recorded scene-5 passage proposals; not a new model review or full regenerated script.",
+  "original_scene": "Now the fight moved into court. At the conspiracy trial, Clarence Darrow led Debs's defense. He argued that it was the railways, not Debs and his union, that had met in secret and conspired against their opponents. Then the prosecution sensed Debs would be acquitted. When a juror took ill, it dropped the charge. But the injunction case was separate. Darrow also represented Debs at the United States Supreme Court for violating the federal injunction. Debs was still sentenced to six months in prison. He was convicted of violating a court order, and the ARU then dissolved. His arrest came to mark the Pullman Strike as a turning point in labor history. It showed the federal government's preference for corporate interests over workers' rights. The union was gone, and Debs was headed for jail. What would he find there?",
+  "result_scene": "Now the fight moved into court. At the conspiracy trial, Clarence Darrow led Debs's defense. He argued that it was the railways, not Debs and his union, that had met in secret and conspired against their opponents. Then the prosecution sensed Debs would be acquitted. When a juror took ill, it dropped the charge. But the injunction case was separate. Darrow also represented Debs at the United States Supreme Court for violating the federal injunction. Debs was still sentenced to six months in prison. He was convicted of violating a court order, and the ARU then dissolved. His arrest came to mark the Pullman Strike as a turning point in labor history. It showed the federal government's preference for corporate interests over workers' rights. The union was gone, and Debs was headed for jail. What would he find there?",
+  "report": {
+    "skipped": [
+      "passage scene 1 refused: replacement repeats neighbouring narration",
+      "passage scene 1 refused: replacement repeats neighbouring narration"
+    ],
+    "flow_fixed": [],
+    "rejected_edits": [
+      {
+        "scene": 1,
+        "before": "Then the prosecution sensed Debs would be acquitted.",
+        "after": "The prosecution, sensing that Debs would be acquitted, dropped the charge when a juror took ill.",
+        "fact_ids": [
+          "f129"
+        ],
+        "area": "narration",
+        "reason": "replacement repeats neighbouring narration"
+      },
+      {
+        "scene": 1,
+        "before": "When a juror took ill, it dropped the charge.",
+        "after": "The injunction case was a separate matter.",
+        "fact_ids": [
+          "f129",
+          "f130"
+        ],
+        "area": "narration",
+        "reason": "replacement repeats neighbouring narration"
+      }
+    ]
+  }
+}

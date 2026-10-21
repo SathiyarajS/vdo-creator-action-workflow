@@ -1,0 +1,561 @@
+{
+  "workflow_run": 39650902606,
+  "candidate_generation_commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+  "final_pr_commit": "bd016b657846c506afa3cfb8f5794b444500b608",
+  "cases": [
+    {
+      "subject": "Bert Trautmann",
+      "file": "bert-trautmann.md",
+      "source_sha256": "7963520178a2e4dfaff9a0f9feb08137b21e93dd74bbd30b8ec52954f709e78a",
+      "facts_sha256": "90efece8ad30c5ad7fa7ee0c204e94fa59e2ad05afbe9fba8d32b3d7502f3356",
+      "target_words": 960,
+      "before": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 777,
+        "scenes": 7,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": null,
+        "pending_corrections": null,
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 44767,
+            "output": 1280,
+            "reasoning": 0,
+            "usd": 0.10233400000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 62422,
+            "output": 3235,
+            "reasoning": 0,
+            "usd": 0.157194
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 75022,
+            "output": 3291,
+            "reasoning": 0,
+            "usd": 0.182954
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 18395,
+            "output": 294,
+            "reasoning": 0,
+            "usd": 0.0019865
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17985,
+            "output": 1533,
+            "reasoning": 219,
+            "usd": 0.002565
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5226,
+            "output": 4929,
+            "reasoning": 473,
+            "usd": 0.0029871000000000003
+          }
+        ]
+      },
+      "after": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 709,
+        "scenes": 6,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": "needs_attention",
+        "pending_corrections": [],
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 41684,
+            "output": 1127,
+            "reasoning": 0,
+            "usd": 0.094638
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 63631,
+            "output": 3671,
+            "reasoning": 0,
+            "usd": 0.16397199999999998
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 72431,
+            "output": 3180,
+            "reasoning": 0,
+            "usd": 0.17666199999999999
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15979,
+            "output": 480,
+            "reasoning": 174,
+            "usd": 0.0018379000000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 15603,
+            "output": 1355,
+            "reasoning": 110,
+            "usd": 0.0022378000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5311,
+            "output": 4684,
+            "reasoning": 377,
+            "usd": 0.0028731
+          }
+        ]
+      }
+    },
+    {
+      "subject": "Marie Curie",
+      "file": "marie-curie.md",
+      "source_sha256": "910ba896b700ea57f07fb817ced092669f19d57e96c2d398240453e52eb3834e",
+      "facts_sha256": "eda99f993ac29c1c15a9fd21e7dd932f32fb51637d2e820402e12c4b3e210246",
+      "target_words": 900,
+      "before": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 726,
+        "scenes": 8,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": null,
+        "pending_corrections": null,
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 43543,
+            "output": 1572,
+            "reasoning": 0,
+            "usd": 0.102806
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 60992,
+            "output": 3284,
+            "reasoning": 0,
+            "usd": 0.154824
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 79081,
+            "output": 2493,
+            "reasoning": 0,
+            "usd": 0.183092
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 17693,
+            "output": 439,
+            "reasoning": 129,
+            "usd": 0.0019888
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17239,
+            "output": 1595,
+            "reasoning": 257,
+            "usd": 0.0025214
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5295,
+            "output": 5190,
+            "reasoning": 287,
+            "usd": 0.0031245
+          }
+        ]
+      },
+      "after": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 655,
+        "scenes": 6,
+        "calls": 7,
+        "repair_calls": 1,
+        "review_status": "needs_attention",
+        "pending_corrections": [
+          "opening choice refused: Hook exceeds hard limit of 15 spoken words (16 words)"
+        ],
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 35615,
+            "output": 1152,
+            "reasoning": 0,
+            "usd": 0.08275
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 1,
+            "input": 30134,
+            "output": 1612,
+            "reasoning": 0,
+            "usd": 0.076388
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 70596,
+            "output": 2202,
+            "reasoning": 0,
+            "usd": 0.16321200000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 12140,
+            "output": 279,
+            "reasoning": 0,
+            "usd": 0.0013535
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 11856,
+            "output": 1587,
+            "reasoning": 319,
+            "usd": 0.0019791
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 4994,
+            "output": 4065,
+            "reasoning": 417,
+            "usd": 0.0025319
+          }
+        ]
+      }
+    },
+    {
+      "subject": "Frida Kahlo",
+      "file": "frida-kahlo.md",
+      "source_sha256": "e1b66fac5ff647aecda8494fd178f878fe125033cd497b195b75db3c3a89fb9d",
+      "facts_sha256": "9b6ab7627b89c2ebfc93a711aeb4f843fb3657399161e725c0249acc09f7475b",
+      "target_words": 1020,
+      "before": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 774,
+        "scenes": 7,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": null,
+        "pending_corrections": null,
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 39023,
+            "output": 1202,
+            "reasoning": 0,
+            "usd": 0.09006600000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 59816,
+            "output": 2765,
+            "reasoning": 0,
+            "usd": 0.147282
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 71630,
+            "output": 2856,
+            "reasoning": 0,
+            "usd": 0.17182
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15358,
+            "output": 283,
+            "reasoning": 0,
+            "usd": 0.0016773
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 14972,
+            "output": 1371,
+            "reasoning": 132,
+            "usd": 0.0021827
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5113,
+            "output": 4786,
+            "reasoning": 398,
+            "usd": 0.0029043000000000003
+          }
+        ]
+      },
+      "after": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 681,
+        "scenes": 6,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": "needs_attention",
+        "pending_corrections": [],
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 37015,
+            "output": 1343,
+            "reasoning": 0,
+            "usd": 0.08746
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 61052,
+            "output": 3745,
+            "reasoning": 505,
+            "usd": 0.159554
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 67349,
+            "output": 2762,
+            "reasoning": 0,
+            "usd": 0.16231800000000002
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 13629,
+            "output": 269,
+            "reasoning": 0,
+            "usd": 0.0014974
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 13293,
+            "output": 1572,
+            "reasoning": 262,
+            "usd": 0.0021153000000000005
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5095,
+            "output": 4159,
+            "reasoning": 264,
+            "usd": 0.002589
+          }
+        ]
+      }
+    },
+    {
+      "subject": "Eugene V. Debs",
+      "file": "eugene-debs.md",
+      "source_sha256": "e0727f6cb8d932e50d26c860bfc788c35282fc2f912c62782926ff13127e28b4",
+      "facts_sha256": "66c6070eabf4e61e85548e4be8ec224b5819e32ffb0799e0335390c8cf9994fb",
+      "target_words": 1170,
+      "before": {
+        "commit": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
+        "words": 948,
+        "scenes": 8,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": null,
+        "pending_corrections": null,
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 40897,
+            "output": 1083,
+            "reasoning": 0,
+            "usd": 0.09262400000000001
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 58734,
+            "output": 4759,
+            "reasoning": 1595,
+            "usd": 0.165058
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 76280,
+            "output": 3604,
+            "reasoning": 0,
+            "usd": 0.1886
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 17591,
+            "output": 321,
+            "reasoning": 0,
+            "usd": 0.0019196000000000003
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 17064,
+            "output": 1658,
+            "reasoning": 286,
+            "usd": 0.0025354
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5460,
+            "output": 5204,
+            "reasoning": 333,
+            "usd": 0.003148
+          }
+        ]
+      },
+      "after": {
+        "commit": "56cb532b6c3444ec9f7968914811d4d6b4c3dbfa",
+        "words": 914,
+        "scenes": 7,
+        "calls": 8,
+        "repair_calls": 1,
+        "review_status": "needs_attention",
+        "pending_corrections": [
+          "passage scene 5 refused: replacement repeats neighbouring narration",
+          "passage scene 6 refused: missing or out-of-scene evidence",
+          "passage scene 1 refused: missing or out-of-scene evidence"
+        ],
+        "usage": [
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "repair",
+            "calls": 1,
+            "input": 37900,
+            "output": 1099,
+            "reasoning": 0,
+            "usd": 0.08679
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "story_pick",
+            "calls": 2,
+            "input": 60116,
+            "output": 3984,
+            "reasoning": 0,
+            "usd": 0.160072
+          },
+          {
+            "model": "claude-sonnet-5-5",
+            "stage": "writer",
+            "calls": 2,
+            "input": 73761,
+            "output": 3575,
+            "reasoning": 0,
+            "usd": 0.183272
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "metadata",
+            "calls": 1,
+            "input": 15220,
+            "output": 381,
+            "reasoning": 108,
+            "usd": 0.0017124999999999998
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "poster",
+            "calls": 1,
+            "input": 14730,
+            "output": 1505,
+            "reasoning": 164,
+            "usd": 0.0022255
+          },
+          {
+            "model": "gpt-6-luna",
+            "stage": "screenplay",
+            "calls": 1,
+            "input": 5648,
+            "output": 5413,
+            "reasoning": 389,
+            "usd": 0.0032713000000000004
+          }
+        ]
+      }
+    }
+  ]
+}
