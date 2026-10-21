@@ -1,42 +1,38 @@
 {
   "baseline": "b3b6098d329f98b888abc20909ebd972f842754f",
-  "candidate": "e61d279124fff914e4578b2eaf79411b9bc1515d",
+  "candidate": "44477190d86b7db8b3d30975e532c73a1bdaaeeb",
   "cases": [
     {
       "id": "bert-trautmann",
       "name": "Bert Trautmann",
       "about": "German goalkeeper who played for Manchester City and won the 1956 FA Cup final",
-      "baseline_run_id": 39613945538,
+      "baseline_run_id": 39638456907,
       "baseline_file": "before.json",
-      "baseline_artifact": "narration-comparison-bert-trautmann",
-      "fresh_baseline": true
+      "baseline_artifact": "narration-comparison-bert-trautmann"
     },
     {
       "id": "marie-curie",
       "name": "Marie Curie",
       "about": "Polish and French physicist and chemist who researched radioactivity",
-      "baseline_run_id": 39613945538,
+      "baseline_run_id": 39638456907,
       "baseline_artifact": "narration-comparison-marie-curie",
-      "baseline_file": "before.json",
-      "fresh_baseline": true
+      "baseline_file": "before.json"
     },
     {
       "id": "frida-kahlo",
       "name": "Frida Kahlo",
       "about": "Mexican painter known for self-portraits and work reflecting her life and experiences",
-      "baseline_run_id": 39613945538,
+      "baseline_run_id": 39638456907,
       "baseline_artifact": "narration-comparison-frida-kahlo",
-      "baseline_file": "before.json",
-      "fresh_baseline": true
+      "baseline_file": "before.json"
     },
     {
       "id": "eugene-debs",
       "name": "Eugene V. Debs",
       "about": "American labor organizer and socialist politician imprisoned for his opposition to World War One",
-      "baseline_run_id": 39613945538,
+      "baseline_run_id": 39638456907,
       "baseline_artifact": "narration-comparison-eugene-debs",
-      "baseline_file": "before.json",
-      "fresh_baseline": true
+      "baseline_file": "before.json"
     }
   ],
   "candidate_mode": "generate"
