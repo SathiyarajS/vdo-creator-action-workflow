@@ -1,0 +1,115 @@
+name: Compare Luna and Sonnet on one screenplay
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['comparisons/writer-suite.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: same-screenplay-writers
+  cancel-in-progress: false
+jobs:
+  request:
+    runs-on: ubuntu-latest
+    outputs:
+      candidate: ${{ steps.request.outputs.candidate }}
+      cases: ${{ steps.request.outputs.cases }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate bounded request
+        id: request
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          req = json.loads(Path('comparisons/writer-suite.json').read_text())
+          assert re.fullmatch('[0-9a-f]{40}', req['candidate'])
+          assert 1 <= len(req['cases']) <= 4
+          seen = set()
+          for case in req['cases']:
+              assert re.fullmatch('[a-z0-9-]{1,40}', case['id'])
+              assert case['id'] not in seen
+              seen.add(case['id'])
+              assert type(case['run_id']) is int and case['run_id'] > 0
+              assert re.fullmatch('[a-z0-9-]{1,80}', case['artifact'])
+              assert case['file'] in ('before.json', 'after.json')
+              assert isinstance(case['name'], str) and 0 < len(case['name']) <= 120
+              assert '\n' not in case['name'] and '\r' not in case['name']
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              out.write('candidate=' + req['candidate'] + '\n')
+              out.write('cases=' + json.dumps(req['cases']) + '\n')
+          PY
+  compare:
+    needs: request
+    name: Writers - ${{ matrix.case.name }}
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        case: ${{ fromJSON(needs.request.outputs.cases) }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: ${{ needs.request.outputs.candidate }}
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+          path: candidate
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: candidate/code/requirements.txt
+      - name: Install dependencies
+        run: pip install -r candidate/code/requirements.txt
+      - name: Offline contract gate before paid calls
+        working-directory: candidate
+        env:
+          TARGET_FOLDER: /tmp/contract-tests
+        run: |
+          python -m compileall -q code
+          python -m unittest discover -s tests -p test_authoritative_story.py
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ matrix.case.artifact }}
+          path: saved
+          run-id: ${{ matrix.case.run_id }}
+          github-token: ${{ github.token }}
+      - name: Verify subject before generation
+        env:
+          SUBJECT_NAME: ${{ matrix.case.name }}
+          EVIDENCE_FILE: ${{ matrix.case.file }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          row = json.loads((Path('saved') / os.environ['EVIDENCE_FILE']).read_text())
+          assert row['subject']['name'] == os.environ['SUBJECT_NAME']
+          PY
+      - name: One screenplay, two writers, fixed reviewers
+        working-directory: candidate
+        timeout-minutes: 35
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TARGET_FOLDER: /tmp/writer-comparison
+          EVIDENCE_FILE: ${{ matrix.case.file }}
+          PYTHONUNBUFFERED: '1'
+        run: python -m code.writer_compare --evidence "../saved/$EVIDENCE_FILE" --out ../comparison-output
+      - name: Publish completed comparison to run summary
+        if: always()
+        run: |
+          if [ -f comparison-output/comparison.md ]; then
+            cat comparison-output/comparison.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Preserve completed stages even on deferral
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: writer-comparison-${{ matrix.case.id }}
+          path: comparison-output/
+          if-no-files-found: warn
+          retention-days: 90

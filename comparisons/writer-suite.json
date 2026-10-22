@@ -1,0 +1,33 @@
+{
+  "candidate": "f5168af8d0924a64025f0cc633663db768981411",
+  "cases": [
+    {
+      "id": "bert-trautmann",
+      "name": "Bert Trautmann",
+      "run_id": 39682082440,
+      "artifact": "narration-comparison-bert-trautmann",
+      "file": "after.json"
+    },
+    {
+      "id": "marie-curie",
+      "name": "Marie Curie",
+      "run_id": 39682082440,
+      "artifact": "narration-comparison-marie-curie",
+      "file": "after.json"
+    },
+    {
+      "id": "frida-kahlo",
+      "name": "Frida Kahlo",
+      "run_id": 39682082440,
+      "artifact": "narration-comparison-frida-kahlo",
+      "file": "after.json"
+    },
+    {
+      "id": "eugene-debs",
+      "name": "Eugene V. Debs",
+      "run_id": 39682082440,
+      "artifact": "narration-comparison-eugene-debs",
+      "file": "after.json"
+    }
+  ]
+}
