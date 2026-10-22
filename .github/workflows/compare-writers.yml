@@ -35,6 +35,7 @@ jobs:
               assert type(case['run_id']) is int and case['run_id'] > 0
               assert re.fullmatch('[a-z0-9-]{1,80}', case['artifact'])
               assert case['file'] in ('before.json', 'after.json')
+              assert type(case.get('resume_proposal', False)) is bool
               assert isinstance(case['name'], str) and 0 < len(case['name']) <= 120
               assert '\n' not in case['name'] and '\r' not in case['name']
           with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
@@ -52,6 +53,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - name: Check out comparison request and saved proposals
+        uses: actions/checkout@v4
+        with:
+          path: request
       - uses: actions/checkout@v4
         with:
           repository: SathiyarajS/video-creator
@@ -97,8 +102,16 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TARGET_FOLDER: /tmp/writer-comparison
           EVIDENCE_FILE: ${{ matrix.case.file }}
+          RESUME_PROPOSAL: ${{ matrix.case.resume_proposal || false }}
+          CASE_ID: ${{ matrix.case.id }}
           PYTHONUNBUFFERED: '1'
-        run: python -m code.writer_compare --evidence "../saved/$EVIDENCE_FILE" --out ../comparison-output
+        run: |
+          if [ "$RESUME_PROPOSAL" = true ]; then
+            python -m code.writer_compare --evidence "../saved/$EVIDENCE_FILE" --out ../comparison-output \
+              --planning-from "../request/comparisons/proposals/$CASE_ID.json"
+          else
+            python -m code.writer_compare --evidence "../saved/$EVIDENCE_FILE" --out ../comparison-output
+          fi
       - name: Publish completed comparison to run summary
         if: always()
         run: |

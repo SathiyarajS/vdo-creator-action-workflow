@@ -1,0 +1,524 @@
+{
+  "error": "Screenplay did not pass after one automatic correction",
+  "report": {
+    "shortlist": {
+      "candidate_ids": [
+        "f1",
+        "f7",
+        "f17",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24",
+        "f25",
+        "f26",
+        "f28",
+        "f29",
+        "f30",
+        "f31",
+        "f33",
+        "f34",
+        "f35",
+        "f36",
+        "f37",
+        "f38",
+        "f39",
+        "f41",
+        "f43",
+        "f44",
+        "f45",
+        "f46",
+        "f47",
+        "f48",
+        "f49",
+        "f50",
+        "f51",
+        "f52",
+        "f53",
+        "f54",
+        "f55",
+        "f56",
+        "f57",
+        "f59",
+        "f60",
+        "f61",
+        "f62",
+        "f63",
+        "f64",
+        "f66",
+        "f67",
+        "f68",
+        "f69",
+        "f70",
+        "f71",
+        "f72",
+        "f73",
+        "f74",
+        "f75",
+        "f76",
+        "f77",
+        "f78",
+        "f79",
+        "f80",
+        "f81",
+        "f88",
+        "f89",
+        "f90",
+        "f91",
+        "f92",
+        "f95",
+        "f100",
+        "f101",
+        "f103",
+        "f104",
+        "f106",
+        "f107",
+        "f108",
+        "f82",
+        "f138",
+        "f140"
+      ],
+      "rationale": "This pool follows Curie\u2019s education, research methods and discoveries, recognition and setbacks, wartime radiology, and the later qualification of claims about the cause of her illness."
+    },
+    "proposed_plan": {
+      "focus": "How Marie Curie, during World War I, developed mobile X-ray units and radium-needle treatment for wounded soldiers, and what that work achieved and cost",
+      "audience_promise": "How did Marie Curie build mobile X-ray units for the front in World War I, how far did they reach, and what did the work cost her and what recognition did it bring?",
+      "opening_fact_ids": [
+        "f70"
+      ],
+      "ending_fact_ids": [
+        "f80"
+      ],
+      "peak_moment_id": "m5",
+      "physical_description": "",
+      "scenes": [
+        {
+          "title": "A need at the front",
+          "purpose": "State the problem Curie saw and the solution she proposed, opening the promise at once.",
+          "handoff": "Having identified the need, she moved to learn what the work required and to gather equipment.",
+          "emotion": "curiosity",
+          "intensity": 4,
+          "moments": [
+            {
+              "id": "m1",
+              "fact_ids": [
+                "f70",
+                "f71"
+              ],
+              "meaning": "During World War I, Curie recognised that wounded soldiers were best served if operated on as soon as possible; the source attributes this recognition to her. She saw a need for field radiological centres near the front lines to help battlefield surgeons, including to avoid amputations when limbs could in fact be saved.",
+              "hint": "Open directly on the problem. Attribute the recognition to Curie. Add no battlefield scenes."
+            }
+          ]
+        },
+        {
+          "title": "Learning and building",
+          "purpose": "Show the concrete method by which she built and deployed the units.",
+          "handoff": "With the units developed, she put them into the field, then extended the work to another treatment.",
+          "emotion": "determination",
+          "intensity": 5,
+          "moments": [
+            {
+              "id": "m2",
+              "fact_ids": [
+                "f72"
+              ],
+              "meaning": "After a quick study of radiology, anatomy and automotive mechanics, she procured X-ray equipment, vehicles and auxiliary generators. She developed mobile radiography units, popularly known as petites Curies (Little Curies).",
+              "hint": "Stress the practical assembly of knowledge and equipment. Include the nickname. Do not claim what she knew beforehand."
+            },
+            {
+              "id": "m3",
+              "fact_ids": [
+                "f73",
+                "f74",
+                "f75"
+              ],
+              "meaning": "She became director of the Red Cross Radiology Service and set up France's first military radiology centre, operational by late 1914. Assisted at first by a military doctor and her 17-year-old daughter Ir\u00e8ne, she directed the installation of 20 mobile radiological vehicles and another 200 radiological units at field hospitals in the first year of the war. Later she began training other women as aides.",
+              "hint": "Let the numbers show scale. Mention Ir\u00e8ne briefly. Treat the training of women as a later step."
+            }
+          ]
+        },
+        {
+          "title": "Radium needles and the result",
+          "purpose": "Show an additional wartime contribution and the estimated outcome.",
+          "handoff": "The scale of the work leads to its personal costs and the question of recognition.",
+          "emotion": "pride",
+          "intensity": 6,
+          "moments": [
+            {
+              "id": "m4",
+              "fact_ids": [
+                "f76",
+                "f77"
+              ],
+              "meaning": "In 1915 she produced hollow needles containing radium emanation, a colourless radioactive gas given off by radium and later identified as radon, to be used for sterilising infected tissue. She provided the radium from her own one-gram supply.",
+              "hint": "Explain radium emanation in plain words as the source does. Do not claim clinical results."
+            },
+            {
+              "id": "m5",
+              "fact_ids": [
+                "f78"
+              ],
+              "meaning": "It is estimated that over a million wounded soldiers were treated with her X-ray units. This is an estimate, not a precise count.",
+              "hint": "Deliver the estimate plainly, keeping the qualifier."
+            }
+          ]
+        },
+        {
+          "title": "Costs and recognition",
+          "purpose": "Give the limits of the outcome: cost to her research, exposure, her own contributions of money, and the lack of formal recognition.",
+          "handoff": "End on the recognition question without adding later honours.",
+          "emotion": "reflection",
+          "intensity": 5,
+          "moments": [
+            {
+              "id": "m6",
+              "fact_ids": [
+                "f79",
+                "f106"
+              ],
+              "meaning": "Busy with this work, she carried out very little scientific research during that period. She was also exposed to X-rays from unshielded equipment while serving as a radiologist in field hospitals.",
+              "hint": "State both costs briefly. Do not claim they caused her later illness."
+            },
+            {
+              "id": "m7",
+              "fact_ids": [
+                "f81",
+                "f82"
+              ],
+              "meaning": "Promptly after the war started, she tried to donate her gold Nobel medals to the war effort, but the French National Bank refused to accept them. She did buy war bonds using her Nobel Prize money.",
+              "hint": "Present the refused donation and the war-bond purchase together as two parts of one effort. Do not quote any saying."
+            },
+            {
+              "id": "m8",
+              "fact_ids": [
+                "f80"
+              ],
+              "meaning": "Despite all her humanitarian contributions to the French war effort, Curie never received any formal recognition of it from the French government.",
+              "hint": "Close plainly on this fact, with no narrator verdict and no later honours."
+            }
+          ]
+        }
+      ],
+      "declined": [
+        {
+          "fact_id": "f1",
+          "reason": "biographical overview; outside the wartime story"
+        },
+        {
+          "fact_id": "f7",
+          "reason": "early-life background not needed"
+        },
+        {
+          "fact_id": "f17",
+          "reason": "birth background not needed"
+        },
+        {
+          "fact_id": "f20",
+          "reason": "family background not needed"
+        },
+        {
+          "fact_id": "f21",
+          "reason": "family background not needed"
+        },
+        {
+          "fact_id": "f22",
+          "reason": "childhood background not needed"
+        },
+        {
+          "fact_id": "f23",
+          "reason": "family background not needed"
+        },
+        {
+          "fact_id": "f24",
+          "reason": "childhood loss outside this story"
+        },
+        {
+          "fact_id": "f25",
+          "reason": "childhood loss outside this story"
+        },
+        {
+          "fact_id": "f26",
+          "reason": "religion outside this story"
+        },
+        {
+          "fact_id": "f28",
+          "reason": "schooling outside this story"
+        },
+        {
+          "fact_id": "f29",
+          "reason": "earlier life stage"
+        },
+        {
+          "fact_id": "f30",
+          "reason": "earlier life stage"
+        },
+        {
+          "fact_id": "f31",
+          "reason": "earlier life stage"
+        },
+        {
+          "fact_id": "f33",
+          "reason": "earlier life stage"
+        },
+        {
+          "fact_id": "f34",
+          "reason": "earlier career"
+        },
+        {
+          "fact_id": "f35",
+          "reason": "earlier career"
+        },
+        {
+          "fact_id": "f36",
+          "reason": "earlier career"
+        },
+        {
+          "fact_id": "f37",
+          "reason": "earlier relationship"
+        },
+        {
+          "fact_id": "f38",
+          "reason": "earlier relationship"
+        },
+        {
+          "fact_id": "f39",
+          "reason": "earlier relationship"
+        },
+        {
+          "fact_id": "f41",
+          "reason": "earlier relationship"
+        },
+        {
+          "fact_id": "f43",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f44",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f45",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f46",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f47",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f48",
+          "reason": "separate radioactivity thread"
+        },
+        {
+          "fact_id": "f49",
+          "reason": "family detail"
+        },
+        {
+          "fact_id": "f50",
+          "reason": "outside this story"
+        },
+        {
+          "fact_id": "f51",
+          "reason": "earlier lab conditions"
+        },
+        {
+          "fact_id": "f52",
+          "reason": "earlier lab conditions"
+        },
+        {
+          "fact_id": "f53",
+          "reason": "separate radiation-risk thread"
+        },
+        {
+          "fact_id": "f54",
+          "reason": "funding background"
+        },
+        {
+          "fact_id": "f55",
+          "reason": "separate discovery thread"
+        },
+        {
+          "fact_id": "f56",
+          "reason": "separate discovery thread"
+        },
+        {
+          "fact_id": "f57",
+          "reason": "Nobel story outside focus"
+        },
+        {
+          "fact_id": "f59",
+          "reason": "Nobel story outside focus"
+        },
+        {
+          "fact_id": "f60",
+          "reason": "Nobel story outside focus"
+        },
+        {
+          "fact_id": "f61",
+          "reason": "outside focus"
+        },
+        {
+          "fact_id": "f62",
+          "reason": "outside focus"
+        },
+        {
+          "fact_id": "f63",
+          "reason": "outside focus"
+        },
+        {
+          "fact_id": "f64",
+          "reason": "family detail"
+        },
+        {
+          "fact_id": "f66",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f67",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f68",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f69",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f88",
+          "reason": "postwar honour"
+        },
+        {
+          "fact_id": "f89",
+          "reason": "postwar thread"
+        },
+        {
+          "fact_id": "f90",
+          "reason": "postwar thread"
+        },
+        {
+          "fact_id": "f91",
+          "reason": "postwar thread"
+        },
+        {
+          "fact_id": "f92",
+          "reason": "postwar honour"
+        },
+        {
+          "fact_id": "f95",
+          "reason": "later institute story"
+        },
+        {
+          "fact_id": "f100",
+          "reason": "later life"
+        },
+        {
+          "fact_id": "f101",
+          "reason": "later life"
+        },
+        {
+          "fact_id": "f103",
+          "reason": "later illness outside focus"
+        },
+        {
+          "fact_id": "f104",
+          "reason": "later illness outside focus"
+        },
+        {
+          "fact_id": "f107",
+          "reason": "later illness outside focus"
+        },
+        {
+          "fact_id": "f108",
+          "reason": "later illness outside focus"
+        }
+      ]
+    },
+    "history": [
+      {
+        "checks": {
+          "evidence": "fail",
+          "missing_context": "fail",
+          "chronology": "pass",
+          "story_flow": "pass",
+          "ending": "fail"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The audience promise asserts that Curie had no medical or mechanical training, but the ledger only says she quickly studied radiology, anatomy and automotive mechanics; it does not establish her prior training.",
+            "fact_ids": [
+              "f72"
+            ]
+          },
+          {
+            "severity": "blocking",
+            "issue": "The ending highlights her unsuccessful attempt to donate her Nobel medals but omits that she did buy war bonds using her Nobel Prize money. This is a material wartime contribution that changes the context of the medal-refusal contrast.",
+            "fact_ids": [
+              "f81",
+              "f82",
+              "f80"
+            ]
+          }
+        ]
+      },
+      {
+        "checks": {
+          "evidence": "pass",
+          "missing_context": "fail",
+          "chronology": "pass",
+          "story_flow": "pass",
+          "ending": "pass"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The wartime training account omits a distinct method: Curie also used the Curie laboratory to teach nurses radiology. Mentioning only her later training of women as aides leaves out relevant context about how radiology knowledge was extended during the war.",
+            "fact_ids": [
+              "f138",
+              "f140",
+              "f75"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "story_screenplay",
+      "calls": 2,
+      "input": 17409,
+      "output": 5833,
+      "reasoning": 0,
+      "usd": 0.09314800000000001
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_candidates",
+      "calls": 2,
+      "input": 15027,
+      "output": 1244,
+      "reasoning": 656,
+      "usd": 0.0021247
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_plan_check",
+      "calls": 2,
+      "input": 18676,
+      "output": 4512,
+      "reasoning": 4199,
+      "usd": 0.0041236
+    }
+  ],
+  "person": "Marie Curie",
+  "facts_sha256": "eda99f993ac29c1c15a9fd21e7dd932f32fb51637d2e820402e12c4b3e210246",
+  "proposal_source_run": 39748048160
+}

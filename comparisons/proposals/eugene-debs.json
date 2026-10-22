@@ -1,0 +1,373 @@
+{
+  "error": "Screenplay did not pass after one automatic correction",
+  "report": {
+    "shortlist": {
+      "candidate_ids": [
+        "f1",
+        "f3",
+        "f15",
+        "f16",
+        "f18",
+        "f20",
+        "f21",
+        "f25",
+        "f26",
+        "f29",
+        "f5",
+        "f6",
+        "f7",
+        "f8",
+        "f9",
+        "f30",
+        "f31",
+        "f32",
+        "f33",
+        "f34",
+        "f35",
+        "f36",
+        "f37",
+        "f41",
+        "f43",
+        "f45",
+        "f126",
+        "f127",
+        "f129",
+        "f130",
+        "f46",
+        "f47",
+        "f50",
+        "f51",
+        "f52",
+        "f53",
+        "f58",
+        "f59",
+        "f60",
+        "f61",
+        "f68",
+        "f69",
+        "f70",
+        "f72",
+        "f73",
+        "f74",
+        "f75",
+        "f76",
+        "f79",
+        "f80",
+        "f81",
+        "f82",
+        "f83",
+        "f84",
+        "f87",
+        "f89",
+        "f90",
+        "f93",
+        "f94",
+        "f95"
+      ],
+      "rationale": "This pool traces Debs\u2019s shift from union leadership to socialism, the Pullman conflict and distinct legal outcomes, his political and labor work, wartime prosecution, imprisonment, release, and later recognition and costs."
+    },
+    "proposed_plan": {
+      "focus": "How Eugene Debs, a railroad union man who opposed strikes and was not yet a socialist when arrested in 1894, came to be a socialist and later a presidential candidate who ran from prison",
+      "audience_promise": "How did a railroad union man who believed labor and capital were friends end up running for president as Convict No. 9653?",
+      "opening_fact_ids": [
+        "f25"
+      ],
+      "ending_fact_ids": [
+        "f82"
+      ],
+      "peak_moment_id": "m7",
+      "physical_description": "",
+      "scenes": [
+        {
+          "title": "A union man who opposed strikes",
+          "purpose": "Establish Debs's starting belief so the later change is meaningful",
+          "handoff": "Move from his early views to the 1894 dispute that tested them",
+          "emotion": "curiosity",
+          "intensity": 3,
+          "moments": [
+            {
+              "id": "m1",
+              "fact_ids": [
+                "f25",
+                "f26"
+              ],
+              "meaning": "Debs held that labor and capital were friends and opposed strikes as a means of settling differences. The Brotherhood of Locomotive Firemen had never authorized a strike from 1873 to 1887, a record Debs was proud of.",
+              "hint": "Open on the paradox: the future symbol of radical politics began as a skeptic of strikes."
+            },
+            {
+              "id": "m2",
+              "fact_ids": [
+                "f29",
+                "f6"
+              ],
+              "meaning": "Debs gradually became convinced that powerful railroads required a more unified and confrontational approach. He was instrumental in founding the American Railway Union, one of the nation's first industrial unions.",
+              "hint": "Treat this as a gradual shift, not a sudden conversion, and link it to the new union."
+            }
+          ]
+        },
+        {
+          "title": "Pullman",
+          "purpose": "Show the 1894 boycott and Debs's reluctant role in it",
+          "handoff": "From the strike's escalation to the legal consequences Debs faced",
+          "emotion": "tension",
+          "intensity": 6,
+          "moments": [
+            {
+              "id": "m3",
+              "fact_ids": [
+                "f30",
+                "f31"
+              ],
+              "meaning": "Pullman cut factory wages by twenty-eight percent, citing falling revenue after the Panic of 1893. Workers, many already ARU members, appealed to the union's Chicago convention.",
+              "hint": "Keep the dispute concrete: the wage cut and the appeal for support."
+            },
+            {
+              "id": "m4",
+              "fact_ids": [
+                "f32",
+                "f33",
+                "f34"
+              ],
+              "meaning": "Debs warned that the boycott was too risky because of hostile railways and federal government, a weak union, and the chance other unions would break the strike. Members ignored him and refused to handle Pullman cars. After the strike was extended to St. Louis and doubled to eighty thousand workers, Debs relented and took part.",
+              "hint": "Stress his caution and the membership's refusal to follow it."
+            },
+            {
+              "id": "m5",
+              "fact_ids": [
+                "f8",
+                "f9"
+              ],
+              "meaning": "Debs led the ARU boycott against handling Pullman cars. It became the nationwide Pullman Strike, affecting most lines west of Detroit and more than 250,000 workers in 27 states. President Cleveland used the Army to break it, purportedly to keep the mail running.",
+              "hint": "Convey the scale, then the Army's intervention with the 'purportedly' qualifier intact."
+            }
+          ]
+        },
+        {
+          "title": "Jail and a new conviction",
+          "purpose": "Show how prison in 1894-95 coincided with Debs's turn toward socialism",
+          "handoff": "From his changed outlook to his later campaigns; the next scene jumps forward from the 1890s",
+          "emotion": "reflection",
+          "intensity": 5,
+          "moments": [
+            {
+              "id": "m6",
+              "fact_ids": [
+                "f126",
+                "f127",
+                "f129",
+                "f130"
+              ],
+              "meaning": "Debs was arrested on federal charges including conspiracy to obstruct the mail and disobeying an order to end the boycott. Clarence Darrow defended him. The conspiracy charge was dropped when a juror took ill, the prosecution sensing acquittal. He was nonetheless sentenced to six months for violating the injunction.",
+              "hint": "Keep the two outcomes distinct: the dropped charge and the injunction sentence."
+            },
+            {
+              "id": "m7",
+              "fact_ids": [
+                "f36",
+                "f37",
+                "f43",
+                "f41",
+                "f45"
+              ],
+              "meaning": "Debs was not yet a socialist at the time of his arrest. In Woodstock jail he received letters, books and pamphlets from socialists. By his own later account, Victor Berger delivered the first impassioned message of Socialism he had heard, and Kautsky's writings were clear and conclusive to him. He emerged from jail a changed man.",
+              "hint": "Slow down and attribute the quotes to Debs; this is the quiet turning point of reading and visits."
+            }
+          ]
+        },
+        {
+          "title": "Candidate and prisoner",
+          "purpose": "Show the consequences of that turn: presidential campaigns, a second imprisonment, and a final campaign from prison",
+          "handoff": "From early campaigns to the 1918 speech and sentence, then to the 1920 race",
+          "emotion": "resolve",
+          "intensity": 7,
+          "moments": [
+            {
+              "id": "m8",
+              "fact_ids": [
+                "f50",
+                "f51",
+                "f52",
+                "f53"
+              ],
+              "meaning": "Debs ran for president in 1900 and lost, receiving 87,945 votes (0.6 percent). He ran again in 1904, 1908, 1912 and 1920. His vote totals rose in each later election, but he never won any Electoral College votes.",
+              "hint": "Present it as steady, unglamorous progress with a clear limit."
+            },
+            {
+              "id": "m9",
+              "fact_ids": [
+                "f68",
+                "f69"
+              ],
+              "meaning": "On June 16, 1918, Debs spoke in Canton, Ohio, urging resistance to the military draft. His speeches had earned the enmity of Wilson, who later called him a traitor. Debs was arrested June 30 and charged with ten counts of sedition.",
+              "hint": "Mark this as a jump forward from the 1890s."
+            },
+            {
+              "id": "m10",
+              "fact_ids": [
+                "f70",
+                "f72",
+                "f73",
+                "f74",
+                "f75"
+              ],
+              "meaning": "Seymour Stedman led the defense, which called no witnesses and asked that Debs be allowed to address the court. The request was granted and Debs spoke for two hours. He was found guilty on September 12 and addressed the court again at sentencing on September 14.",
+              "hint": "Emphasize the unusual defense strategy."
+            },
+            {
+              "id": "m11",
+              "fact_ids": [
+                "f79",
+                "f76"
+              ],
+              "meaning": "In his sentencing speech Debs said he opposed the present form of government and social system and believed in changing both by peaceable and orderly means. Heywood Broun, not a Debs partisan, called the passage one of the most beautiful and moving in English.",
+              "hint": "Quote Debs with attribution, then Broun's judgment as his own."
+            },
+            {
+              "id": "m12",
+              "fact_ids": [
+                "f80",
+                "f81",
+                "f82"
+              ],
+              "meaning": "Debs ran in 1920 from the Atlanta Federal Penitentiary, with pins reading 'For President: Convict No. 9653'. He received 914,191 votes (3.4 percent), a smaller share than the 6 percent he won in 1912.",
+              "hint": "End on the result and its limitation, with no later honors."
+            }
+          ]
+        }
+      ],
+      "declined": [
+        {
+          "fact_id": "f1",
+          "reason": "Biographical summary, not needed"
+        },
+        {
+          "fact_id": "f3",
+          "reason": "Early Democratic career is outside this thread"
+        },
+        {
+          "fact_id": "f5",
+          "reason": "Earlier strike detail not needed"
+        },
+        {
+          "fact_id": "f7",
+          "reason": "Covered sufficiently by other Pullman facts"
+        },
+        {
+          "fact_id": "f15",
+          "reason": "Early life detail"
+        },
+        {
+          "fact_id": "f16",
+          "reason": "Early life detail"
+        },
+        {
+          "fact_id": "f18",
+          "reason": "Early life detail"
+        },
+        {
+          "fact_id": "f20",
+          "reason": "Early life detail"
+        },
+        {
+          "fact_id": "f21",
+          "reason": "Early life detail"
+        },
+        {
+          "fact_id": "f35",
+          "reason": "Not needed"
+        },
+        {
+          "fact_id": "f46",
+          "reason": "Outside this story"
+        },
+        {
+          "fact_id": "f47",
+          "reason": "Outside this story"
+        },
+        {
+          "fact_id": "f58",
+          "reason": "IWW is a separate thread"
+        },
+        {
+          "fact_id": "f59",
+          "reason": "IWW is a separate thread"
+        },
+        {
+          "fact_id": "f60",
+          "reason": "IWW is a separate thread"
+        },
+        {
+          "fact_id": "f61",
+          "reason": "IWW is a separate thread"
+        },
+        {
+          "fact_id": "f83",
+          "reason": "Prison writing is a separate thread"
+        },
+        {
+          "fact_id": "f84",
+          "reason": "Prison writing is a separate thread"
+        },
+        {
+          "fact_id": "f87",
+          "reason": "Clemency debate is a separate thread"
+        },
+        {
+          "fact_id": "f89",
+          "reason": "Clemency debate is a separate thread"
+        },
+        {
+          "fact_id": "f90",
+          "reason": "Later release and aftermath are beyond the ending"
+        },
+        {
+          "fact_id": "f93",
+          "reason": "Later honour"
+        },
+        {
+          "fact_id": "f94",
+          "reason": "Later honour"
+        },
+        {
+          "fact_id": "f95",
+          "reason": "Later life"
+        }
+      ]
+    },
+    "history": [
+      {
+        "structure_errors": [
+          "Every scene requires 1-4 complete moments."
+        ]
+      },
+      {
+        "structure_errors": [
+          "Every scene requires 1-4 complete moments."
+        ]
+      }
+    ]
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "story_screenplay",
+      "calls": 2,
+      "input": 16459,
+      "output": 5798,
+      "reasoning": 0,
+      "usd": 0.090898
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_candidates",
+      "calls": 1,
+      "input": 8272,
+      "output": 2543,
+      "reasoning": 2276,
+      "usd": 0.0020987000000000002
+    }
+  ],
+  "person": "Eugene V. Debs",
+  "facts_sha256": "66c6070eabf4e61e85548e4be8ec224b5819e32ffb0799e0335390c8cf9994fb",
+  "proposal_source_run": 39747179292
+}

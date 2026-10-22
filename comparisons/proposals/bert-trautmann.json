@@ -1,0 +1,471 @@
+{
+  "error": "Screenplay did not pass after one automatic correction",
+  "report": {
+    "shortlist": {
+      "candidate_ids": [
+        "f2",
+        "f21",
+        "f23",
+        "f25",
+        "f26",
+        "f28",
+        "f31",
+        "f32",
+        "f33",
+        "f39",
+        "f40",
+        "f41",
+        "f43",
+        "f44",
+        "f46",
+        "f47",
+        "f52",
+        "f53",
+        "f55",
+        "f56",
+        "f57",
+        "f58",
+        "f59",
+        "f61",
+        "f66",
+        "f67",
+        "f68",
+        "f72",
+        "f73",
+        "f75",
+        "f78",
+        "f80",
+        "f81",
+        "f82",
+        "f85",
+        "f87",
+        "f89",
+        "f90",
+        "f91",
+        "f92",
+        "f94",
+        "f96",
+        "f97",
+        "f98",
+        "f100",
+        "f103",
+        "f104",
+        "f117",
+        "f119",
+        "f120",
+        "f121",
+        "f123",
+        "f124",
+        "f125",
+        "f135",
+        "f136",
+        "f140",
+        "f145",
+        "f146",
+        "f148",
+        "f173",
+        "f174",
+        "f175",
+        "f11",
+        "f3",
+        "f176",
+        "f177"
+      ],
+      "rationale": "This pool connects Trautmann\u2019s wartime and prisoner-of-war experiences to his changing football role, contested City career, contrasting cup finals, injury and recovery, later work, recognition, and personal loss."
+    },
+    "proposed_plan": {
+      "focus": "How Bert Trautmann, a former German paratrooper and prisoner of war, won acceptance at Manchester City and played on through the 1956 FA Cup final with an injury that was not yet diagnosed",
+      "audience_promise": "How did a former German soldier become Manchester City's goalkeeper, face mass protest, and finish the 1956 FA Cup final with an injury nobody had yet diagnosed?",
+      "opening_fact_ids": [
+        "f89"
+      ],
+      "ending_fact_ids": [
+        "f98"
+      ],
+      "peak_moment_id": "m6",
+      "physical_description": "",
+      "scenes": [
+        {
+          "title": "Seventy-fifth minute",
+          "purpose": "Open on the collision in the 1956 final and the decision to continue, so the viewer wants to know how he got there and what the injury was.",
+          "handoff": "Flash back explicitly to the years before this match: how a former German soldier came to be in an English goal.",
+          "emotion": "tension",
+          "intensity": 7,
+          "moments": [
+            {
+              "id": "m1",
+              "fact_ids": [
+                "f89"
+              ],
+              "meaning": "In the 75th minute of the final, Trautmann dived at an incoming ball and was knocked out in a collision with Birmingham's Peter Murphy, whose right knee hit him in the neck.",
+              "hint": "Start in the moment, then say that to understand it we must go back."
+            },
+            {
+              "id": "m1b",
+              "fact_ids": [
+                "f173",
+                "f174",
+                "f175",
+                "f90"
+              ],
+              "meaning": "No substitutes were permitted, so City would have had ten men if he could not continue. Captain Roy Paul felt certain he was not fit to finish and wanted Roy Little in goal. Trautmann, dazed and unsteady, insisted on keeping his goal and carried on. The decision to stay was his, not forced by the rule alone.",
+              "hint": "Keep the captain's judgment and Trautmann's insistence in direct contrast; the no-substitutes rule is context, not the reason."
+            }
+          ]
+        },
+        {
+          "title": "From soldier to prisoner to goalkeeper",
+          "purpose": "Show briefly the route that put him in England and in goal, with only the background needed.",
+          "handoff": "Return from the flashback to the post-war years and his signing, which brought protest at Manchester.",
+          "emotion": "curiosity",
+          "intensity": 4,
+          "moments": [
+            {
+              "id": "m2",
+              "fact_ids": [
+                "f25",
+                "f39",
+                "f40"
+              ],
+              "meaning": "He joined the Luftwaffe as a radio operator in 1941. As a volunteer soldier subject to indoctrination from a young age, he was classed a category C prisoner, regarded as a Nazi by the authorities, and was held at a camp in Cheshire. He was one of only 90 of his original regiment to survive the war.",
+              "hint": "Keep it compact and factual; do not add a verdict."
+            },
+            {
+              "id": "m3",
+              "fact_ids": [
+                "f41",
+                "f43",
+                "f44",
+                "f46"
+              ],
+              "meaning": "He was soon downgraded to B status and held at a camp in Ashton-in-Makerfield until 1948. He played outfield there until he was injured in a match against Haydock Park, then swapped with the goalkeeper and played in goal from that day. With the camp closing, he declined repatriation and stayed in England.",
+              "hint": "Emphasise the swap as an accidental turning point."
+            },
+            {
+              "id": "m4",
+              "fact_ids": [
+                "f47",
+                "f52",
+                "f53"
+              ],
+              "meaning": "In August 1948 he began playing for St Helens Town. Manchester City, then in the First Division, were the first to offer him a contract. He signed on 7 October 1949, first as an amateur, then professionally shortly after.",
+              "hint": "Move briskly toward Manchester."
+            }
+          ]
+        },
+        {
+          "title": "Winning over the crowds",
+          "purpose": "Show the scale of hostility he faced and how acceptance came through play, with setbacks included.",
+          "handoff": "With his place secure, jump forward to the 1956 final.",
+          "emotion": "tension",
+          "intensity": 6,
+          "moments": [
+            {
+              "id": "m5",
+              "fact_ids": [
+                "f55",
+                "f56",
+                "f11",
+                "f57",
+                "f58"
+              ],
+              "meaning": "Some City fans were unhappy about signing a former German soldier. Season ticket holders threatened a boycott, groups bombarded the club with protest letters, and 20,000 people attended a demonstration. He was also replacing the retired Frank Swift. Captain Eric Westwood, a Normandy veteran who privately had doubts, publicly said there was no war in the dressing room.",
+              "hint": "State the 20,000 figure plainly; keep the captain's private doubts with his public welcome."
+            },
+            {
+              "id": "m5b",
+              "fact_ids": [
+                "f59",
+                "f61",
+                "f66"
+              ],
+              "meaning": "After his debut on 19 November and a competent first home match, protests shrank as fans saw his talent. Abuse at away matches still affected his concentration, and he conceded seven at Derby in December 1949. In January 1950 City lost 1\u20130 at Fulham after a string of his saves, and he received a standing ovation.",
+              "hint": "Show progress with setbacks, not a clean triumph."
+            },
+            {
+              "id": "m5c",
+              "fact_ids": [
+                "f68",
+                "f82"
+              ],
+              "meaning": "City returned to the top flight at the first attempt after relegation. He established himself as one of the league's best keepers, playing in all but five of the next 250 league matches. Shortly before the 1956 final he became the first goalkeeper to win the FWA Footballer of the Year Award.",
+              "hint": "Use this as the bridge back to Wembley."
+            }
+          ]
+        },
+        {
+          "title": "Finishing the match",
+          "purpose": "Return to the final and show what he did after the collision.",
+          "handoff": "After the whistle, the injury was still undiscovered; follow the days that followed.",
+          "emotion": "suspense",
+          "intensity": 9,
+          "moments": [
+            {
+              "id": "m6",
+              "fact_ids": [
+                "f91",
+                "f92"
+              ],
+              "meaning": "Returning to the 75th minute: for the last 15 minutes he defended his goal and made a crucial interception to deny Murphy again. City held on and he was the hero for his late saves. He later admitted he spent the end of the match in a kind of fog.",
+              "hint": "Return explicitly to the 75th minute and keep it concrete."
+            }
+          ]
+        },
+        {
+          "title": "The diagnosis",
+          "purpose": "Resolve the opening question by showing what the injury actually was.",
+          "handoff": "End on the X-ray finding.",
+          "emotion": "revelation",
+          "intensity": 8,
+          "moments": [
+            {
+              "id": "m7",
+              "fact_ids": [
+                "f94",
+                "f96",
+                "f97"
+              ],
+              "meaning": "Prince Philip remarked on the crooked state of his neck as he gave him the winner's medal. Trautmann attended the banquet unable to move his head. The next day a hospital told him it was a crick in the neck that would go away. Three days later he got a second opinion at Manchester Royal Infirmary.",
+              "hint": "Let the misreading build to the second opinion."
+            },
+            {
+              "id": "m8",
+              "fact_ids": [
+                "f98"
+              ],
+              "meaning": "An X-ray showed five dislocated vertebrae, the second cracked in two. The third vertebra had wedged against the second, preventing further damage that could have cost him his life.",
+              "hint": "End on this finding; add nothing later."
+            }
+          ]
+        }
+      ],
+      "declined": [
+        {
+          "fact_id": "f2",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f21",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f23",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f26",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f28",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f31",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f32",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f33",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f67",
+          "reason": "outside this question"
+        },
+        {
+          "fact_id": "f72",
+          "reason": "tactical detail beyond budget"
+        },
+        {
+          "fact_id": "f73",
+          "reason": "tactical detail beyond budget"
+        },
+        {
+          "fact_id": "f75",
+          "reason": "earlier final beyond budget"
+        },
+        {
+          "fact_id": "f78",
+          "reason": "earlier final beyond budget"
+        },
+        {
+          "fact_id": "f80",
+          "reason": "earlier final beyond budget"
+        },
+        {
+          "fact_id": "f81",
+          "reason": "beyond budget"
+        },
+        {
+          "fact_id": "f85",
+          "reason": "match detail beyond budget"
+        },
+        {
+          "fact_id": "f87",
+          "reason": "match detail beyond budget"
+        },
+        {
+          "fact_id": "f100",
+          "reason": "aftermath beyond endpoint"
+        },
+        {
+          "fact_id": "f103",
+          "reason": "aftermath beyond endpoint"
+        },
+        {
+          "fact_id": "f104",
+          "reason": "aftermath beyond endpoint"
+        },
+        {
+          "fact_id": "f117",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f119",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f120",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f121",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f123",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f124",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f125",
+          "reason": "later career"
+        },
+        {
+          "fact_id": "f135",
+          "reason": "later honours"
+        },
+        {
+          "fact_id": "f136",
+          "reason": "later honours"
+        },
+        {
+          "fact_id": "f140",
+          "reason": "later honours"
+        },
+        {
+          "fact_id": "f145",
+          "reason": "separate life story"
+        },
+        {
+          "fact_id": "f146",
+          "reason": "separate life story"
+        },
+        {
+          "fact_id": "f148",
+          "reason": "separate life story"
+        }
+      ]
+    },
+    "history": [
+      {
+        "checks": {
+          "evidence": "fail",
+          "missing_context": "fail",
+          "chronology": "pass",
+          "story_flow": "pass",
+          "ending": "pass"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The opening says no substitutes were allowed, \u201cso he carried on,\u201d making the rule sound like the reason he stayed in goal. The fuller account says Captain Roy Paul thought Trautmann was unfit and wanted Roy Little in goal, but Trautmann insisted on keeping his place. Omitting that decision changes the cause and agency of his continuation.",
+            "fact_ids": [
+              "f90",
+              "f173",
+              "f174",
+              "f175"
+            ]
+          },
+          {
+            "severity": "blocking",
+            "issue": "The protest is materially understated: the scene mentions threatened boycotts and letters but omits the demonstration attended by 20,000 people, which conveys the scale of the opposition central to this episode.",
+            "fact_ids": [
+              "f11",
+              "f55",
+              "f56"
+            ]
+          }
+        ]
+      },
+      {
+        "checks": {
+          "evidence": "pass",
+          "missing_context": "fail",
+          "chronology": "pass",
+          "story_flow": "pass",
+          "ending": "pass"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The background identifies Trautmann as a Luftwaffe radio operator but never says he became a paratrooper. That omission matters to the stated focus and to the protest episode: the ledger identifies the signing of a former Axis paratrooper as what sparked the protests, not just the signing of a former German soldier.",
+            "fact_ids": [
+              "f3",
+              "f11",
+              "f25",
+              "f55"
+            ]
+          },
+          {
+            "severity": "blocking",
+            "issue": "The account of the final omits a material qualification to how Trautmann played on: City defenders tried to clear the ball whenever it came near him, and his further saves included a collision that left the trainer having to revive him. Without this, the scene presents his remaining minutes mainly as sustained individual goalkeeping, rather than showing the protection and further physical crisis described in the ledger.",
+            "fact_ids": [
+              "f176",
+              "f177"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "story_screenplay",
+      "calls": 2,
+      "input": 17746,
+      "output": 5801,
+      "reasoning": 0,
+      "usd": 0.093502
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_candidates",
+      "calls": 1,
+      "input": 7779,
+      "output": 1213,
+      "reasoning": 965,
+      "usd": 0.0013844
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_plan_check",
+      "calls": 2,
+      "input": 19367,
+      "output": 8895,
+      "reasoning": 8386,
+      "usd": 0.0063842
+    }
+  ],
+  "person": "Bert Trautmann",
+  "facts_sha256": "90efece8ad30c5ad7fa7ee0c204e94fa59e2ad05afbe9fba8d32b3d7502f3356",
+  "proposal_source_run": 39748048160
+}

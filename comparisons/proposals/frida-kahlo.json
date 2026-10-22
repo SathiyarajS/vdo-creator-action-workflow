@@ -1,0 +1,426 @@
+{
+  "error": "Screenplay did not pass after one automatic correction",
+  "report": {
+    "shortlist": {
+      "candidate_ids": [
+        "f1",
+        "f2",
+        "f3",
+        "f4",
+        "f5",
+        "f7",
+        "f8",
+        "f9",
+        "f10",
+        "f11",
+        "f12",
+        "f13",
+        "f14",
+        "f15",
+        "f16",
+        "f17",
+        "f18",
+        "f19",
+        "f20",
+        "f21",
+        "f22",
+        "f23",
+        "f24",
+        "f25",
+        "f26",
+        "f27",
+        "f28",
+        "f29",
+        "f30",
+        "f31",
+        "f32",
+        "f33",
+        "f34",
+        "f35",
+        "f36",
+        "f37",
+        "f38",
+        "f41",
+        "f42",
+        "f43",
+        "f44",
+        "f46",
+        "f47",
+        "f48",
+        "f49",
+        "f50",
+        "f51",
+        "f94",
+        "f95",
+        "f96",
+        "f99",
+        "f100",
+        "f108",
+        "f109",
+        "f111",
+        "f160"
+      ],
+      "rationale": "This pool follows Kahlo\u2019s changing artistic identity through illness, support, work, recognition, critical labels and her own response, alongside later reception."
+    },
+    "proposed_plan": {
+      "focus": "How Kahlo began painting in bed after a bus accident at 18, how her style developed, and how she answered the Surrealist label Andr\u00e9 Breton gave her work",
+      "audience_promise": "How did a teenager confined to bed begin to paint, what style did she develop, and what did she say when the Surrealist Andr\u00e9 Breton claimed her as a surrealist?",
+      "opening_fact_ids": [
+        "f12",
+        "f13"
+      ],
+      "ending_fact_ids": [
+        "f160"
+      ],
+      "peak_moment_id": "m6",
+      "physical_description": "",
+      "scenes": [
+        {
+          "title": "Three months in bed",
+          "purpose": "Show how painting began after the accident and how it was set up",
+          "handoff": "With painting under way, the story turns to what shaped her style over the following years.",
+          "emotion": "curiosity",
+          "intensity": 3,
+          "moments": [
+            {
+              "id": "m1",
+              "fact_ids": [
+                "f12",
+                "f13"
+              ],
+              "meaning": "A severe bus accident at 18 left Kahlo in lifelong pain. Confined to bed for three months afterward, she began to paint.",
+              "hint": "Open directly on the accident and the bed. Keep it brief and factual."
+            },
+            {
+              "id": "m2",
+              "fact_ids": [
+                "f15",
+                "f16"
+              ],
+              "meaning": "Her mother provided a specially made easel so she could paint in bed, and her father lent her some oil paints. She had a mirror placed above the easel so she could see herself.",
+              "hint": "Focus on the practical setup and the mirror. Add no details about the room."
+            },
+            {
+              "id": "m3",
+              "fact_ids": [
+                "f17"
+              ],
+              "meaning": "Painting became a way for Kahlo to explore questions of identity and existence.",
+              "hint": "Use as a short bridge. Do not claim more than what is stated."
+            }
+          ]
+        },
+        {
+          "title": "Finding a style",
+          "purpose": "Trace how her style developed and how she presented her own training",
+          "handoff": "Once the style had taken shape, a visiting Surrealist responded to it in April 1938, a jump forward from the 1920s.",
+          "emotion": "curiosity",
+          "intensity": 4,
+          "moments": [
+            {
+              "id": "m4",
+              "fact_ids": [
+                "f41",
+                "f42",
+                "f43"
+              ],
+              "meaning": "Her earliest paintings of the mid-1920s showed influence from Renaissance masters and European avant-garde artists such as Modigliani. Towards the end of the decade she drew more on Mexican folk art, which she was drawn to for its 'fantasy, naivety, and fascination with violence and death'. The style she developed mixed reality with surrealistic elements and often depicted pain and death.",
+              "hint": "Tell this as a sequence from European influences to folk art. Do not state a cause for the shift beyond what is given."
+            },
+            {
+              "id": "m5",
+              "fact_ids": [
+                "f50",
+                "f51"
+              ],
+              "meaning": "She preferred to conceal the art education she had received from her father and Fern\u00e1ndez and at preparatory school, and cultivated an image of herself as a 'self-taught and naive artist'.",
+              "hint": "Present as documented conduct with no verdict. Do not add a motive."
+            }
+          ]
+        },
+        {
+          "title": "Breton arrives",
+          "purpose": "Present Breton's claim on her work, the contrasting views, and her reply as the endpoint",
+          "handoff": "End on her own statement from 1953, a return to her voice after the 1938 episode.",
+          "emotion": "tension",
+          "intensity": 5,
+          "moments": [
+            {
+              "id": "m6",
+              "fact_ids": [
+                "f30",
+                "f31"
+              ],
+              "meaning": "In April 1938 the French Surrealist Andr\u00e9 Breton visited Rivera. He was impressed by Kahlo, immediately claimed her as a surrealist, and described her work as 'a ribbon around a bomb'.",
+              "hint": "Treat as a turning point in how she was received. Attribute the phrase to Breton."
+            },
+            {
+              "id": "m7",
+              "fact_ids": [
+                "f44",
+                "f46"
+              ],
+              "meaning": "Breton claimed she had developed her style 'in total ignorance of the ideas that motivated the activities of my friends and myself'. Bertram Wolfe wrote that hers was a 'na\u00efve' Surrealism she invented for herself. Although Breton regarded her as mostly a feminine force within Surrealism, she brought postcolonial questions and themes to the forefront of her brand of Surrealism.",
+              "hint": "Attribute each judgment to the person who made it. Keep Breton's view separate from the contrast with it."
+            },
+            {
+              "id": "m8",
+              "fact_ids": [
+                "f160"
+              ],
+              "meaning": "Kahlo, quoted in Time on 27 April 1953, said: 'They thought I was a Surrealist, but I wasn't. I never painted dreams. I painted my own reality.'",
+              "hint": "End on her quote with no added commentary."
+            }
+          ]
+        }
+      ],
+      "declined": [
+        {
+          "fact_id": "f1",
+          "reason": "general biography"
+        },
+        {
+          "fact_id": "f2",
+          "reason": "not needed for this question"
+        },
+        {
+          "fact_id": "f3",
+          "reason": "not needed for this question"
+        },
+        {
+          "fact_id": "f4",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f5",
+          "reason": "auction record is a later honour"
+        },
+        {
+          "fact_id": "f7",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f8",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f9",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f10",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f11",
+          "reason": "background not needed"
+        },
+        {
+          "fact_id": "f14",
+          "reason": "side thread"
+        },
+        {
+          "fact_id": "f18",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f19",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f20",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f21",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f22",
+          "reason": "health detail outside this question"
+        },
+        {
+          "fact_id": "f23",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f24",
+          "reason": "separate episode"
+        },
+        {
+          "fact_id": "f25",
+          "reason": "health detail outside this question"
+        },
+        {
+          "fact_id": "f26",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f27",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f28",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f29",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f32",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f33",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f34",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f35",
+          "reason": "later period"
+        },
+        {
+          "fact_id": "f36",
+          "reason": "later period"
+        },
+        {
+          "fact_id": "f37",
+          "reason": "later period"
+        },
+        {
+          "fact_id": "f38",
+          "reason": "separate exhibition story"
+        },
+        {
+          "fact_id": "f47",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f48",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f49",
+          "reason": "not needed"
+        },
+        {
+          "fact_id": "f94",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f95",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f96",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f99",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f100",
+          "reason": "later illness"
+        },
+        {
+          "fact_id": "f108",
+          "reason": "posthumous reputation"
+        },
+        {
+          "fact_id": "f109",
+          "reason": "posthumous reputation"
+        },
+        {
+          "fact_id": "f111",
+          "reason": "posthumous reputation"
+        }
+      ]
+    },
+    "history": [
+      {
+        "checks": {
+          "evidence": "fail",
+          "missing_context": "pass",
+          "chronology": "pass",
+          "story_flow": "pass",
+          "ending": "pass"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The audience promise says Breton claimed Kahlo\u2019s style \u201cas his own,\u201d which implies he took ownership of it. The ledger says he claimed Kahlo as a Surrealist; it does not support the promise\u2019s ownership implication.",
+            "fact_ids": [
+              "f30",
+              "f31"
+            ]
+          }
+        ]
+      },
+      {
+        "checks": {
+          "evidence": "fail",
+          "missing_context": "fail",
+          "chronology": "fail",
+          "story_flow": "pass",
+          "ending": "fail"
+        },
+        "issues": [
+          {
+            "severity": "blocking",
+            "issue": "The plan frames the 1953 Time quote as Kahlo\u2019s reply to Breton\u2019s 1938 claim, but the ledger only establishes that she made the statement in 1953; it does not connect it to Breton or establish it as a direct response. The audience promise and scene purpose therefore imply an unsupported relationship.",
+            "fact_ids": [
+              "f30",
+              "f31",
+              "f160"
+            ]
+          },
+          {
+            "severity": "blocking",
+            "issue": "The plan omits the source-supported reason for concealing her art education: f50 says she did so to enforce the image of herself as self-taught. This causal link is material to the selected scene about how she presented her training, and the hint explicitly rules out including it.",
+            "fact_ids": [
+              "f50",
+              "f51"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "usage": [
+    {
+      "model": "claude-sonnet-5-5",
+      "stage": "story_screenplay",
+      "calls": 2,
+      "input": 14264,
+      "output": 4694,
+      "reasoning": 0,
+      "usd": 0.07546800000000001
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_candidates",
+      "calls": 2,
+      "input": 15379,
+      "output": 1184,
+      "reasoning": 604,
+      "usd": 0.0021299
+    },
+    {
+      "model": "gpt-6-luna",
+      "stage": "story_plan_check",
+      "calls": 2,
+      "input": 18418,
+      "output": 6608,
+      "reasoning": 6236,
+      "usd": 0.005145800000000001
+    }
+  ],
+  "person": "Frida Kahlo",
+  "facts_sha256": "9b6ab7627b89c2ebfc93a711aeb4f843fb3657399161e725c0249acc09f7475b",
+  "proposal_source_run": 39748048160
+}
