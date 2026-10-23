@@ -9,6 +9,13 @@ on:
   schedule:
     # Saturday 09:00 IST (03:30 UTC).
     - cron: '30 3 * * 6'
+  # A narration idea: an issue labelled "idea" whose body is the idea document.
+  # The pipeline makes that film, adds the subject to the NamesBank if it is new,
+  # marks it completed, and comments the links back on the issue.
+  # Only "labeled": an issue created with the label fires "opened" and "labeled",
+  # and both would start the same film.
+  issues:
+    types: [labeled]
   workflow_dispatch:
     inputs:
       build_teaser_short:
@@ -47,9 +54,15 @@ on:
         required: false
         type: boolean
         default: false
+      idea_issue:
+        description: 'Make the film from the idea in this issue number (re-runs a submitted idea)'
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: read
+  issues: write
 
 concurrency:
   group: weekly-video-run
@@ -57,6 +70,12 @@ concurrency:
 
 jobs:
   generate:
+    # An issue starts a paid run only when it is labelled "idea" and was opened by
+    # the owner or a collaborator: this repository is public.
+    if: >-
+      github.event_name != 'issues' ||
+      (github.event.label.name == 'idea' &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association))
     runs-on: ubuntu-latest
     # A full run (script, ~50 images, TTS, render, Short) takes ~30-40 minutes.
     timeout-minutes: 120
@@ -125,6 +144,25 @@ jobs:
           TARGET_FOLDER: /tmp/video-tests
         run: python -m unittest discover -s tests
 
+      - name: Read the submitted idea
+        id: idea
+        if: ${{ github.event_name == 'issues' || inputs.idea_issue != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Issue text arrives through the environment, never inside a command.
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.idea_issue }}
+        run: |
+          mkdir -p /tmp/video-output
+          if [ -n "$ISSUE_BODY" ]; then
+            printf '%s\n' "$ISSUE_BODY" > /tmp/video-output/idea.md
+          else
+            gh issue view "$ISSUE_NUMBER" --repo "${{ github.repository }}" --json body --jq .body > /tmp/video-output/idea.md
+          fi
+          test -s /tmp/video-output/idea.md || { echo 'The idea issue is empty.'; exit 1; }
+          echo "issue=$ISSUE_NUMBER" >> "$GITHUB_OUTPUT"
+          echo "::notice title=Idea::Making the film from issue #$ISSUE_NUMBER"
+
       - name: Run the video pipeline and upload to Azure
         if: ${{ !inputs.tests_only }}
         # Below the job limit, so the alert step still runs after a timeout.
@@ -134,6 +172,7 @@ jobs:
           TARGET_FOLDER: /tmp/video-output
           BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
+          IDEA_FILE: ${{ steps.idea.outputs.issue && '/tmp/video-output/idea.md' || '' }}
           PACKAGE_ONLY: ${{ inputs.package_only }}
           SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
@@ -224,6 +263,33 @@ jobs:
             exit $status
           else
             python3 -m code.main
+          fi
+
+      - name: Report the idea's result on its issue
+        if: ${{ always() && steps.idea.outputs.issue }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ steps.idea.outputs.issue }}
+          OUTCOME: ${{ job.status }}
+          LOG: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          done_file=$(ls -t /tmp/video-output/runs/*/DONE 2>/dev/null | head -1)
+          if [ "$OUTCOME" = "success" ] && [ -n "$done_file" ]; then
+            folder=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['storage_folder'])" "$done_file")
+            links=$(python3 -c "import json,sys; d=json.load(open(sys.argv[1]))['links']; print('\n'.join(f'- {k}: {v}' for k, v in d.items()))" "$done_file")
+            details=$(dirname "$done_file")/youtube-details.txt
+            body="Made and uploaded to \`$folder\`; the subject is marked completed.\n\n$links\n\nRun: $LOG"
+            printf '%b' "$body" > /tmp/idea-comment.md
+            if [ -f "$details" ]; then
+              printf '\n\n<details><summary>YouTube details</summary>\n\n```\n' >> /tmp/idea-comment.md
+              cat "$details" >> /tmp/idea-comment.md
+              printf '\n```\n</details>\n' >> /tmp/idea-comment.md
+            fi
+            gh issue comment "$ISSUE" --repo "${{ github.repository }}" --body-file /tmp/idea-comment.md
+            gh issue close "$ISSUE" --repo "${{ github.repository }}"
+          else
+            gh issue comment "$ISSUE" --repo "${{ github.repository }}" \
+              --body "The run did not finish ($OUTCOME). The issue stays open; fix the idea or re-run with idea_issue=$ISSUE. Log: $LOG"
           fi
 
       # Only a real video run alerts; a tests-only check reports in GitHub alone.
