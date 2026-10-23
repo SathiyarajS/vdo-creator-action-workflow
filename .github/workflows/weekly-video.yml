@@ -224,7 +224,7 @@ jobs:
           POLLINATIONS_MODEL: ${{ vars.POLLINATIONS_MODEL }}
           POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
           IMAGE_WORKERS: ${{ vars.IMAGE_WORKERS }}
-          IMAGE_LIMIT: ${{ vars.IMAGE_LIMIT || '80' }}
+          IMAGE_LIMIT: ${{ vars.IMAGE_LIMIT || '150' }}
           AMAZON_AFFILIATE_TAG: ${{ vars.AMAZON_AFFILIATE_TAG }}
           VOICE_BASS: ${{ vars.VOICE_BASS }}
           VOICE_GRAVEL: ${{ vars.VOICE_GRAVEL }}
