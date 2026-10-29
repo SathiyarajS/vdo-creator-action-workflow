@@ -203,7 +203,10 @@ jobs:
           # Each stays at its code default when the variable is unset; set
           # ANIMATIONS=off to keep animations out of the weekly video.
           ANIMATIONS: ${{ vars.ANIMATIONS }}
-          ANIMATION_LIMIT: ${{ vars.ANIMATION_LIMIT || '3' }}
+          # No cap on how many animations a film gets: each must still earn its
+          # moment, and two never sit on neighbouring shots. Set the variable to
+          # a number only to cap them again.
+          ANIMATION_LIMIT: ${{ vars.ANIMATION_LIMIT }}
           ANIMATION_TEMPLATES: ${{ vars.ANIMATION_TEMPLATES }}
           ANIMATION_QUANTITY_ICONS: ${{ vars.ANIMATION_QUANTITY_ICONS || 'off' }}
           ARCHIVE_PULSE: ${{ vars.ARCHIVE_PULSE }}
