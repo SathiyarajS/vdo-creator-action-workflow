@@ -1,7 +1,7 @@
-# Run status at 2026-10-31 21:07:21 UTC
+# Run status at 2026-10-31 21:12:26 UTC
 
-- Job running for 50m48s
-- Director deadline in 1h54m
+- Job running for 55m53s
+- Director deadline in 1h49m
 - Film run: running
 - Director: running, 9 asks answered
 - Waiting asks: none
@@ -79,27 +79,6 @@
 
 ## End of the run log
 ```
-2026-10-31 21:00:11,156 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:12,567 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:15,432 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:18,358 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:22,998 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:25,976 INFO Face detected at (1193,269) 127x127
-2026-10-31 21:00:27,505 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:29,048 INFO Face detected at (1223,542) 147x147
-2026-10-31 21:00:30,574 INFO Face detected at (676,197) 228x228
-2026-10-31 21:00:32,093 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:39,513 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:42,501 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:45,320 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:00:46,547 INFO Face detected at (804,121) 251x251
-2026-10-31 21:00:52,500 INFO Director: ask 007-final_cut written (1398 chars, 2 attachments); waiting
-2026-10-31 21:01:38,504 INFO Director: ask 007-final_cut answered after 46s; notes: ["Retakes kept to the four plainest faults: a white man's hand for Smalls, a ship from the wrong era, a white flag the words name but the picture lacks, and a straw hat the words name but the picture lacks.", "4.7 (a Confederate watcher on the shore) is kept: it shows 'the watchers' and still reads as 1862."]
-2026-10-31 21:02:26,165 INFO Rendering 74 shots over 331.6 seconds
-2026-10-31 21:02:26,165 INFO Rendering segment 1/10: intro (9.50s)
-2026-10-31 21:02:26,177 INFO Short episode: scene 5 (Fort Sumter), beats 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10, 5.11
-2026-10-31 21:02:26,387 INFO No face detected; falling back to upper-third framing
-2026-10-31 21:02:28,197 INFO Face detected at (729,127) 186x186
 2026-10-31 21:02:31,226 INFO Face detected at (602,216) 136x136
 2026-10-31 21:02:32,644 INFO Estimated timings for 3 untimed word(s): his family aboard
 2026-10-31 21:02:36,525 INFO Completed segment 1/10
@@ -139,4 +118,25 @@
 2026-10-31 21:07:08,967 INFO Completed segment 5/10
 2026-10-31 21:07:08,967 INFO Rendering segment 6/10: scene-5-1 (46.20s)
 2026-10-31 21:07:10,003 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:07:24,757 INFO Face detected at (1548,399) 178x178
+2026-10-31 21:07:31,924 INFO Short edit: 0 callouts, 0 sound cues, payoff punch False
+2026-10-31 21:07:33,869 INFO Short screens: none
+2026-10-31 21:08:01,663 INFO Face detected at (1576,214) 251x251
+2026-10-31 21:08:03,045 INFO Short music bed at -21.5 dB (24.0 LU under the narration)
+2026-10-31 21:08:25,381 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:08:57,674 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:09:09,246 INFO Face detected at (130,269) 124x124
+2026-10-31 21:09:20,743 INFO Face detected at (130,269) 124x124
+2026-10-31 21:09:36,921 INFO Completed segment 6/10
+2026-10-31 21:09:36,927 INFO Rendering segment 7/10: scene-6-1 (37.30s)
+2026-10-31 21:09:53,172 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:10:05,511 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:10:24,279 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:10:57,071 INFO Face detected at (824,233) 258x258
+2026-10-31 21:11:14,184 INFO Completed segment 7/10
+2026-10-31 21:11:14,185 INFO Rendering segment 8/10: scene-7-1 (27.70s)
+2026-10-31 21:11:16,244 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:11:34,954 INFO Face detected at (1193,268) 127x127
+2026-10-31 21:11:50,881 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:12:07,300 INFO No face detected; falling back to upper-third framing
 ```

@@ -84,23 +84,29 @@
      2076193  explainers/scene-5-1_1.png
      2831725  explainers/scene-5-1_10.png
      4147328  explainers/scene-5-1_10_depth.npy
+     2831725  explainers/scene-5-1_10_work.png
      4147328  explainers/scene-5-1_1_depth.npy
      2234077  explainers/scene-5-1_2.png
      4147328  explainers/scene-5-1_2_depth.npy
+     2234077  explainers/scene-5-1_2_work.png
      1682228  explainers/scene-5-1_3.png
      4147328  explainers/scene-5-1_3_depth.npy
      1283739  explainers/scene-5-1_4.png
      4147328  explainers/scene-5-1_4_depth.npy
+     1283739  explainers/scene-5-1_4_work.png
      2455548  explainers/scene-5-1_5.png
      4147328  explainers/scene-5-1_5_depth.npy
      2546444  explainers/scene-5-1_6.png
      4147328  explainers/scene-5-1_6_depth.npy
+     2546444  explainers/scene-5-1_6_work.png
      3020924  explainers/scene-5-1_7.png
      4147328  explainers/scene-5-1_7_depth.npy
      3020924  explainers/scene-5-1_8.png
      4147328  explainers/scene-5-1_8_depth.npy
+     3020924  explainers/scene-5-1_8_work.png
      2831725  explainers/scene-5-1_9.png
      4147328  explainers/scene-5-1_9_depth.npy
+     2831725  explainers/scene-5-1_9_work.png
      1935548  explainers/scene-6-1_0.png
      4147328  explainers/scene-6-1_0_depth.npy
      2114223  explainers/scene-6-1_1.png
@@ -111,24 +117,31 @@
      4147328  explainers/scene-6-1_3_depth.npy
      2197759  explainers/scene-6-1_4.png
      4147328  explainers/scene-6-1_4_depth.npy
+     2197759  explainers/scene-6-1_4_work.png
      2316470  explainers/scene-6-1_5.png
      4147328  explainers/scene-6-1_5_depth.npy
      2712113  explainers/scene-6-1_6.png
      4147328  explainers/scene-6-1_6_depth.npy
+     2712113  explainers/scene-6-1_6_work.png
      2712472  explainers/scene-6-1_7.png
      4147328  explainers/scene-6-1_7_depth.npy
      2794432  explainers/scene-6-1_9.png
      4147328  explainers/scene-6-1_9_depth.npy
+     2794432  explainers/scene-6-1_9_work.png
      2570647  explainers/scene-7-1_0.png
      4147328  explainers/scene-7-1_0_depth.npy
+     2570647  explainers/scene-7-1_0_work.png
      2756501  explainers/scene-7-1_1.png
      4147328  explainers/scene-7-1_1_depth.npy
      2174430  explainers/scene-7-1_2.png
      4147328  explainers/scene-7-1_2_depth.npy
+     2174430  explainers/scene-7-1_2_work.png
      3960689  explainers/scene-7-1_3.png
      4147328  explainers/scene-7-1_3_depth.npy
+     3960689  explainers/scene-7-1_3_work.png
      4183615  explainers/scene-7-1_4.png
      4147328  explainers/scene-7-1_4_depth.npy
+     4183615  explainers/scene-7-1_4_work.png
      1770905  explainers/scene-7-1_5.png
      4147328  explainers/scene-7-1_5_depth.npy
      3430593  explainers/scene-7-1_6.png
@@ -177,6 +190,7 @@
       314462  images/5581822f13e028d35a3eb636f7040444d6fe5ebd307c0e7ca7024cf62e746f2a.jpg
       426616  images/58fddadaa831559e7dd9f876f00c79d5c6567427a5f749ffa78c532adff8910f.jpg
       395011  images/595ea7c802a3346f6c4ce5cd533944ed4ac2602cd2a4b7851bfd957f40bd9956.jpg
+      413981  images/5a89af4d736228d65c5bc7b775fb2cc7a72f61bac7e90e5087330131aff02a67.jpg
       232993  images/5a9d779adb6f36c44804fbf998d055bf83c96a24806c33152ac26a96a9ac2161.jpg
       497298  images/5d0a1df76ea1fa4e8cfdde1c06765ec6ac8f8f2fd6470eb8d5d7092ebbc8a8b3.jpg
       496900  images/6030f1aa802fbaebfa907643e63973c3b7ed7b5fb2d84810462198865d1d8c49.jpg
@@ -231,7 +245,7 @@
       542894  images/f94003d809753c98e9e8df3cec6adfc19931500524e964fa38f3f5e4d0559a00.jpg
       415501  images/f95c6842501b9d27630e0e070ccc5dcb8e190024b6b1e106d1369fefe62106cf.jpg
       434728  images/fdc65e5bde8e580943d992c33c80c4a845e96cefcf45dac4de51e56c99879afb.jpg
-       30258  images/scene_image_metadata.json
+       30666  images/scene_image_metadata.json
         2142  media/archive-1.credit.json
      1232954  media/archive-1.jpg
         1209  media/archive-2.credit.json
@@ -258,7 +272,9 @@
     11154950  segments/scene-2-1.mkv
     19811736  segments/scene-3-1.mkv
     17220872  segments/scene-4-1.mkv
-     1310768  segments/scene-5-1.mp4
+    21212592  segments/scene-5-1.mkv
+    14520744  segments/scene-6-1.mkv
+     8912944  segments/scene-7-1.mp4
       179564  short-contact-sheet.jpg
         4435  short-cut-shots.json
      1720758  short-narration/short.wav
@@ -266,10 +282,12 @@
       590446  short-narration/voice-cache/075de5e29765fa78190618b64f47162108a72fd91eed0ff6c4d293ce33a0f3f5.wav
         7247  short-narration/voice-cache/dd8727afb19f61955e41f48453cd33673a1bbe5ad3b192968e070c592818c8bd.json
      1142446  short-narration/voice-cache/dd8727afb19f61955e41f48453cd33673a1bbe5ad3b192968e070c592818c8bd.wav
+       92395  short-plan.json
         4399  short-script.json
       386574  short-vertical/archive-1-framed-vertical.jpg
       392225  short-vertical/archive-2-framed-vertical.jpg
        29500  source.json
+     6815792  teaser_short.mp4
       201553  thumbnail.jpg
        10484  thumbnail_feedsize.jpg
          631  thumbnail_textbox.json

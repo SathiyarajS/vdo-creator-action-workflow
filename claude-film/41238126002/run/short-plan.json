@@ -1,0 +1,2157 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Robert Smalls",
+  "narration": "He dressed as the captain to steal the captain's ship. In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard. At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past. The fort flashed its challenge. He gave the signs. There was a long pause. Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.1",
+        "4.2",
+        "6.2"
+      ],
+      "narration": "He dressed as the captain to steal the captain's ship.",
+      "source_narration": "He dressed as the captain to steal the captain's ship.",
+      "audio_start": 0.0,
+      "audio_end": 3.2095,
+      "actual_seconds": 3.2095,
+      "estimated_seconds": 3.2095,
+      "short_role": "hook",
+      "emphasis_word": "captain's",
+      "beat": {
+        "n": 1,
+        "narration": "He dressed as the captain to steal the captain's ship.",
+        "fact_ids": [
+          "f40",
+          "f2"
+        ],
+        "source_beat_ids": [
+          "4.1",
+          "4.2",
+          "6.2"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "captain's",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 54
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "1.4",
+        "2.2",
+        "4.3",
+        "4.4"
+      ],
+      "narration": "In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard.",
+      "source_narration": "In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard.",
+      "audio_start": 3.7305,
+      "audio_end": 12.11111111111111,
+      "actual_seconds": 8.380611111111111,
+      "estimated_seconds": 8.380611111111111,
+      "short_role": "context",
+      "emphasis_word": "Smalls",
+      "beat": {
+        "n": 2,
+        "narration": "In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard.",
+        "fact_ids": [
+          "f16",
+          "f24",
+          "f41",
+          "f39"
+        ],
+        "source_beat_ids": [
+          "1.4",
+          "2.2",
+          "4.3",
+          "4.4"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "Smalls",
+        "caption_treatment": "standard",
+        "start_char": 55,
+        "end_char": 174
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "narration": "At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past.",
+      "source_narration": "At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past.",
+      "audio_start": 12.364541666666668,
+      "audio_end": 19.32454166666667,
+      "actual_seconds": 6.960000000000001,
+      "estimated_seconds": 6.960000000000001,
+      "short_role": "action",
+      "emphasis_word": "refused",
+      "beat": {
+        "n": 3,
+        "narration": "At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past.",
+        "fact_ids": [
+          "f45",
+          "f46",
+          "f47"
+        ],
+        "source_beat_ids": [
+          "5.4",
+          "5.5",
+          "5.6"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "refused",
+        "caption_treatment": "standard",
+        "start_char": 175,
+        "end_char": 260
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.7",
+        "5.8",
+        "5.9"
+      ],
+      "narration": "The fort flashed its challenge. He gave the signs. There was a long pause.",
+      "source_narration": "The fort flashed its challenge. He gave the signs. There was a long pause.",
+      "audio_start": 19.48454166666667,
+      "audio_end": 24.884541666666667,
+      "actual_seconds": 5.399999999999999,
+      "estimated_seconds": 5.399999999999999,
+      "short_role": "pressure",
+      "emphasis_word": "pause",
+      "beat": {
+        "n": 4,
+        "narration": "The fort flashed its challenge. He gave the signs. There was a long pause.",
+        "fact_ids": [
+          "f48",
+          "f49"
+        ],
+        "source_beat_ids": [
+          "5.7",
+          "5.8",
+          "5.9"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "pause",
+        "caption_treatment": "standard",
+        "start_char": 261,
+        "end_char": 335
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.11",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.9",
+        "6.10"
+      ],
+      "narration": "Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+      "source_narration": "Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+      "audio_start": 25.12454166666667,
+      "audio_end": 35.84820833333333,
+      "actual_seconds": 10.723666666666663,
+      "estimated_seconds": 10.723666666666663,
+      "short_role": "micro_payoff",
+      "emphasis_word": "guns",
+      "beat": {
+        "n": 5,
+        "narration": "Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+        "fact_ids": [
+          "f50",
+          "f51",
+          "f56",
+          "f57"
+        ],
+        "source_beat_ids": [
+          "5.11",
+          "6.2",
+          "6.3",
+          "6.4",
+          "6.9",
+          "6.10"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "guns",
+        "caption_treatment": "impact",
+        "start_char": 336,
+        "end_char": 501
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "6.2"
+      ],
+      "longform_beat_id": "4.1",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/368dac67ce67ef379374101714649166dfef24d8193d1aea44fee140f3ba7688.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Smalls settles a wide-brimmed straw hat like the captain's on his head, already in the captain's dark uniform coat",
+        "supported_setting": "a small wooden cabin aboard the Planter, Charleston, May 1862, lantern light before dawn",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a young Black man, in the captain's dark coat, putting on a straw hat"
+          }
+        ],
+        "must_show": [
+          "a young Black man in a dark captain's coat",
+          "a wide-brimmed straw hat in his hands, going onto his head",
+          "a lantern"
+        ],
+        "must_not_show": [
+          "white officers",
+          "modern uniform insignia",
+          "an older man"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f40"
+        ],
+        "event_fact_ids": [
+          "f40"
+        ]
+      },
+      "continuity_id": "c15",
+      "fact_ids": [
+        "f40"
+      ],
+      "narration_excerpt": "He dressed as the captain to steal the captain's ship.",
+      "start_char": 0,
+      "end_char": 54,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "a man stepping into another man's identity",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Close three-quarter view from behind of a young Black man of 23 in a dark 1860s ship captain's frock coat, lifting a wide-brimmed straw hat onto his head with both hands, inside a cramped wooden steamer cabin lit by one brass oil lantern before dawn. Warm lantern glow on his cheek and the coat's shoulder, deep shadows, plank walls and a peg rail behind. Tense stillness. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.2095,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.0,
+      "source_audio_end": 3.2095,
+      "emphasis_word": "captain's",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.1",
+        "place": "the Planter's captain's cabin, before dawn, May 13, 1862",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f39",
+          "f40"
+        ],
+        "event_fact_ids": [
+          "f40"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c15",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, seen from behind, pulling on the captain's dark uniform coat"
+          }
+        ],
+        "supported_action": "Smalls shrugs into the captain's dark uniform coat by lantern light",
+        "supported_setting": "the Planter's captain's cabin",
+        "must_show": [
+          "Smalls from behind pulling on a dark uniform coat",
+          "a lantern",
+          "a peg rail"
+        ],
+        "may_stage": [
+          "a narrow bunk"
+        ],
+        "must_not_show": [
+          "Smalls's face",
+          "Confederate officers present"
+        ],
+        "visual_tension": "a man stepping into another man's identity",
+        "visual_change": "a scene break to a tight, dark interior",
+        "composition_hook": "back and shoulders filling the frame, lantern glow at the edge",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "about 3 a.m., May 13, 1862",
+          "type": "date"
+        },
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, a young Black man, in the captain's dark coat, putting on a straw hat"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Robert Smalls, an African American man of about twenty-two to twenty-three, is seen from behind pulling on a dark captain’s uniform coat in the Planter’s small cabin. His back and shoulders fill the view; a lantern hangs beside the peg rail, with wooden panelling and a narrow bunk close around him. Medium view. View direction: back; same supported people and action. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/368dac67ce67ef379374101714649166dfef24d8193d1aea44fee140f3ba7688.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/5581822f13e028d35a3eb636f7040444d6fe5ebd307c0e7ca7024cf62e746f2a.jpg",
+      "vertical_prompt": "Close three-quarter view from behind of a young Black man of 23 in a dark 1860s ship captain's frock coat, lifting a wide-brimmed straw hat onto his head with both hands, inside a cramped wooden steamer cabin lit by one brass oil lantern before dawn. Warm lantern glow on his cheek and the coat's shoulder, deep shadows, plank walls and a peg rail behind. Tense stillness. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a young Black man in a dark captain's coat; a wide-brimmed straw hat in his hands, going onto his head; a lantern. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.4",
+        "2.2",
+        "4.3",
+        "4.4"
+      ],
+      "longform_beat_id": "4.3",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-1.jpg",
+      "source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-1.jpg",
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "beat_id": "4.3",
+        "place": "Charleston's inner harbor along the wharves, before dawn",
+        "camera_angle": "high",
+        "movement": "drift right",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f39",
+          "f41"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c16",
+        "visual_job": "show_capability",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "seven enslaved crewmen working the ship, small figures on deck"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a tiny figure in a straw hat at the pilothouse"
+          }
+        ],
+        "supported_action": "the Planter pulls away from the wharf, smoke and sparks from its stack, black water churning at the paddle wheel",
+        "supported_setting": "Charleston's inner harbor",
+        "must_show": [
+          "the Planter pulling out with smoke from the stack",
+          "small crew figures on deck",
+          "dark wharves receding"
+        ],
+        "may_stage": [
+          "a distant gas lamp"
+        ],
+        "must_not_show": [
+          "searchlights",
+          "pursuing ships",
+          "steel ships"
+        ],
+        "visual_tension": "a big ship moving in silence through a sleeping port",
+        "visual_change": "from a close object to a wide moving ship",
+        "composition_hook": "high angle: the ship's wake drawn diagonally across black water",
+        "subject_mode": "environment",
+        "subject_class": "process",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f39",
+          "f41"
+        ],
+        "view_direction": "front"
+      },
+      "continuity_id": "c16",
+      "fact_ids": [
+        "f16",
+        "f24",
+        "f41",
+        "f39"
+      ],
+      "narration_excerpt": "In 1862,",
+      "start_char": 55,
+      "end_char": 63,
+      "subject_class": "process",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a big ship moving in silence through a sleeping port",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Seen from a high angle, looking down. The Planter pulls away from Charleston’s inner wharf, its wake cutting diagonally across dark water as the plank wharves recede. Smoke rises from the smokestack, and seven small crew figures work on deck; a tiny figure in a straw hat stands at the pilothouse. A distant gas lamp marks the waterfront. Wide view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "vertical_strategy": "framed_archive",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "duration": 1.88,
+      "timeline_start": 3.2094999999999994,
+      "source_audio_start": 3.7305,
+      "source_audio_end": 5.6105,
+      "emphasis_word": "Smalls",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/short-vertical/archive-1-framed-vertical.jpg",
+      "image_review": "failed"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.4",
+        "2.2",
+        "4.3",
+        "4.4"
+      ],
+      "longform_beat_id": "4.4",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/595ea7c802a3346f6c4ce5cd533944ed4ac2602cd2a4b7851bfd957f40bd9956.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Smalls steers the Planter away from the Charleston wharves in the dark",
+        "supported_setting": "the Planter's wooden pilothouse, Charleston Harbor, about 3 a.m., May 13, 1862",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a Black man in the captain's dark coat and straw hat, at the wheel"
+          }
+        ],
+        "must_show": [
+          "a Black man's hands on a spoked wooden wheel",
+          "straw hat and dark coat",
+          "faint wharf lights of 1860s Charleston behind"
+        ],
+        "must_not_show": [
+          "white crew",
+          "steel or 20th-century ships",
+          "daylight"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1861,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f24",
+          "f39",
+          "f41"
+        ],
+        "event_fact_ids": [
+          "f24",
+          "f39",
+          "f41"
+        ]
+      },
+      "continuity_id": "c16",
+      "fact_ids": [
+        "f24",
+        "f39",
+        "f41"
+      ],
+      "narration_excerpt": "the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston,",
+      "start_char": 64,
+      "end_char": 155,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "hurried bodies over a narrow plank",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Inside the wooden pilothouse of a small 1860s sidewheel steamer before dawn, a young Black man in a dark captain's coat and wide straw hat grips the spoked wooden wheel, his profile lit faintly by a shaded lantern. Through the window behind him the few low lamps of 1860s Charleston wharves slip away across black water. Calm, focused, dangerous quiet. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 5.279999999999999,
+      "timeline_start": 5.0895,
+      "source_audio_start": 5.6105,
+      "source_audio_end": 10.8905,
+      "emphasis_word": "Smalls",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.4",
+        "place": "the other wharf where the families hid",
+        "camera_angle": "low",
+        "movement": "tilt up",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f41"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c16",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Hannah carrying a small child across the gangplank"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other women and children of the crew's families hurrying aboard"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "crewmen reaching to help them over the rail"
+          }
+        ],
+        "supported_action": "women and children hurry across a gangplank onto the steamer's deck, men pulling them aboard",
+        "supported_setting": "a dark Charleston wharf beside the Planter",
+        "must_show": [
+          "women carrying children across a gangplank",
+          "crewmen's hands reaching to help",
+          "the ship's rail"
+        ],
+        "may_stage": [
+          "bundles of belongings"
+        ],
+        "must_not_show": [
+          "Confederate soldiers",
+          "lights or crowds on the wharf"
+        ],
+        "visual_tension": "hurried bodies over a narrow plank",
+        "visual_change": "from the moving ship to the people boarding",
+        "composition_hook": "low angle from the deck: figures rising over the rail against the dark",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f41"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 21-22",
+          "life_stage": "adult",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, a Black man in the captain's dark coat and straw hat, at the wheel"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. From the Planter’s deck, Hannah Jones carries a small child across the narrow gangplank as other women and children hurry aboard. Crewmen reach out with hands to help them over the rail; the figures rise above the dark wharf against the ship’s wooden deck. Medium view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/595ea7c802a3346f6c4ce5cd533944ed4ac2602cd2a4b7851bfd957f40bd9956.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/a04798cf976de0fceb3f382e4268a0bb515156cadbdbd8f6fd2e4a978c4c852a.jpg",
+      "vertical_prompt": "Inside the wooden pilothouse of a small 1860s sidewheel steamer before dawn, a young Black man in a dark captain's coat and wide straw hat grips the spoked wooden wheel, his profile lit faintly by a shaded lantern. Through the window behind him the few low lamps of 1860s Charleston wharves slip away across black water. Calm, focused, dangerous quiet. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a Black man's hands on a spoked wooden wheel; straw hat and dark coat; faint wharf lights of 1860s Charleston behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.3",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.4",
+        "2.2",
+        "4.3",
+        "4.4"
+      ],
+      "longform_beat_id": "1.4",
+      "source_asset_id": "short.2.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Hannah holds their small children close on the dark deck of the Planter as it steams away",
+        "supported_setting": "the Planter's deck, Charleston Harbor, before dawn, May 1862",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Hannah Smalls, about 28, an enslaved Black woman, holding her small daughter and baby son"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other enslaved Black women and children of the crew's families, crouched close"
+          }
+        ],
+        "must_show": [
+          "a Black mother holding a small girl and a baby",
+          "other Black women and children huddled near",
+          "the wooden deck rail at night"
+        ],
+        "must_not_show": [
+          "white people",
+          "Confederate soldiers",
+          "daylight",
+          "a sailing ship's canvas"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f41"
+        ],
+        "event_fact_ids": [
+          "f41"
+        ]
+      },
+      "continuity_id": "c01",
+      "fact_ids": [
+        "f41"
+      ],
+      "narration_excerpt": "his family aboard.",
+      "start_char": 156,
+      "end_char": 174,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "a young body straining against heavy rope",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Night on the wooden deck of a small 1860s steamer. A young Black mother in a plain cotton dress and head wrap kneels against the rail, holding a small sleepy girl and a baby tight to her chest, her face lifted, alert and afraid. Behind her, other Black women and children crouch close together in the shadows. Faint lantern glow, black water beyond the rail. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 1.2206111111111113,
+      "timeline_start": 10.369499999999999,
+      "source_audio_start": 10.8905,
+      "source_audio_end": 12.11111111111111,
+      "emphasis_word": "Smalls",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "1.4",
+        "place": "Charleston's docks and wharves, mid-1850s",
+        "camera_angle": "low",
+        "movement": "tilt up",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f15",
+          "f16"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "c01",
+        "visual_job": "show_learning",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, about 15, working as a rigger, hauling on a rigging line"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other enslaved dockworkers and riggers at work"
+          }
+        ],
+        "supported_action": "a teenage worker hauls on a rigging line beside a moored vessel, ropes and canvas overhead",
+        "supported_setting": "the docks and wharves of Charleston",
+        "must_show": [
+          "a Black teenager hauling rope",
+          "rigging, canvas sails and pilings",
+          "wooden wharf planks"
+        ],
+        "may_stage": [
+          "sailmakers stitching canvas",
+          "a gangplank"
+        ],
+        "must_not_show": [
+          "Smalls as a grown man",
+          "any uniform",
+          "modern cranes or steel ships"
+        ],
+        "visual_tension": "a young body straining against heavy rope",
+        "visual_change": "from a close object to a working figure outdoors",
+        "composition_hook": "low angle: the young worker and the lines rising into the rigging above him",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f15",
+          "f16"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_003",
+          "name": "Hannah Jones",
+          "role_summary": "Smalls's wife, who supported his escape plan",
+          "role_in_beat": "Hannah Smalls, about 28, an enslaved Black woman, holding her small daughter and baby son"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "other enslaved Black women and children of the crew's families, crouched close"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Robert Smalls, an African American teenage boy, hauls a heavy hemp rigging line on the Charleston wharf, his body leaning into the pull. Lines rise through canvas sails overhead; plank wharf boards and palmetto-log pilings frame the moored vessel. Nearby workers handle rope and canvas among the rigging. Robert Smalls (a man). Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/9947af66b70dc352e7dc0815e08f9d97695cae90a1422e8a0c6abcd7dbdf028d.jpg",
+      "vertical_prompt": "Night on the wooden deck of a small 1860s steamer. A young Black mother in a plain cotton dress and head wrap kneels against the rail, holding a small sleepy girl and a baby tight to her chest, her face lifted, alert and afraid. Behind her, other Black women and children crouch close together in the shadows. Faint lantern glow, black water beyond the rail. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a Black mother holding a small girl and a baby; other Black women and children huddled near; the wooden deck rail at night. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 692894371,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "longform_beat_id": "5.4",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/1846ec212198c4cf7602c9bc1a487afa0c9564e4d052e7614428b13be0b79ebe.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Fort Sumter's massive brick walls loom ahead of the Planter's bow",
+        "supported_setting": "the channel at Fort Sumter, Charleston Harbor, about 4:30 a.m., May 13, 1862",
+        "subject_mode": "environment",
+        "supported_subjects": [],
+        "must_show": [
+          "Fort Sumter's tall brick walls with gun openings",
+          "the bow of a small wooden steamer",
+          "grey pre-dawn light"
+        ],
+        "must_not_show": [
+          "cannon firing",
+          "modern ships",
+          "bright daylight"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f47"
+        ]
+      },
+      "continuity_id": "c21",
+      "fact_ids": [
+        "f47"
+      ],
+      "narration_excerpt": "At Fort Sumter,",
+      "start_char": 175,
+      "end_char": 190,
+      "subject_class": "people",
+      "subject_mode": "environment",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "pleading hands against a steady wheel",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Low view from the wooden bow of a small 1860s steamer toward Fort Sumter, its massive dark brick walls and rows of gun openings rising out of still grey water in the first pale light before dawn, a Confederate flag hanging limp above. Mist on the water, the fort filling the upper frame, oppressive and close. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 1.2400000000000002,
+      "timeline_start": 11.590111111111113,
+      "source_audio_start": 12.364541666666668,
+      "source_audio_end": 13.604541666666668,
+      "emphasis_word": "refused",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.4",
+        "place": "the Planter's pilothouse",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f45"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c21",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, at the wheel, seen from behind"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "several crewmen crowding the pilothouse door, one gesturing away from the fort"
+          }
+        ],
+        "supported_action": "crewmen crowd the pilothouse, one pointing away from the fort, as Smalls holds the wheel",
+        "supported_setting": "the Planter's pilothouse",
+        "must_show": [
+          "crewmen crowding in, one pointing away",
+          "Smalls's back at the wheel",
+          "the fort's wall through the window"
+        ],
+        "may_stage": [],
+        "must_not_show": [
+          "a struggle for the wheel"
+        ],
+        "visual_tension": "pleading hands against a steady wheel",
+        "visual_change": "from the women below to the men above",
+        "composition_hook": "over Smalls's shoulder toward the crowding men",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f45"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "An over-the-shoulder view. Seen over Robert Smalls’s shoulder, an African American man of about twenty-two to twenty-three, he holds the wheel in the Planter’s pilothouse while several crewmen crowd the doorway. One man points away from Fort Sumter, visible through the window; the other men lean toward Smalls, whose back remains steady at the wheel. Medium view. Soft, diffused light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/1846ec212198c4cf7602c9bc1a487afa0c9564e4d052e7614428b13be0b79ebe.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/5a89af4d736228d65c5bc7b775fb2cc7a72f61bac7e90e5087330131aff02a67.jpg",
+      "vertical_prompt": "Low view from the wooden bow of a small 1860s steamer toward Fort Sumter, its massive dark brick walls and rows of gun openings rising out of still grey water in the first pale light before dawn, a Confederate flag hanging limp above. Mist on the water, the fort filling the upper frame, oppressive and close. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: Fort Sumter's tall brick walls with gun openings; the bow of a small wooden steamer; grey pre-dawn light. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "director_retake": "The bow is a small open rowboat; it must be the wooden foredeck and rail of a small 1860s sidewheel steamer, with a hint of its smoke, heading toward the fort."
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "longform_beat_id": "5.5",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/3782a6f049de397e14c9289469711b670d621400bb5fdc9f8503e6cc5f9230e2.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "frightened crewmen crowd the pilothouse, one pointing away from the fort, as Smalls holds the wheel",
+        "supported_setting": "the Planter's pilothouse, approaching Fort Sumter before dawn, May 1862",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "several enslaved Black crewmen urging a wide berth, one pointing away"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, at the wheel, seen from behind in the straw hat"
+          }
+        ],
+        "must_show": [
+          "Black crewmen crowding in, one pointing away",
+          "Smalls's back and straw hat at the wheel",
+          "the fort's wall through the window"
+        ],
+        "must_not_show": [
+          "white men",
+          "a struggle for the wheel",
+          "daylight"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f45"
+        ],
+        "event_fact_ids": [
+          "f45"
+        ]
+      },
+      "continuity_id": "c21",
+      "fact_ids": [
+        "f45"
+      ],
+      "narration_excerpt": "the men urged him to steer wide.",
+      "start_char": 191,
+      "end_char": 223,
+      "subject_class": "object",
+      "subject_mode": "other_person",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "stillness as a decision",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Inside a cramped wooden 1860s steamer pilothouse in grey pre-dawn light, three frightened Black crewmen in rough work shirts crowd close, one pointing urgently away, eyes wide. In the foreground a young Black man in a dark coat and straw hat, seen from behind, holds the spoked wheel steady. Through the window the dark brick wall of Fort Sumter looms. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 2.3599999999999994,
+      "timeline_start": 12.830111111111112,
+      "source_audio_start": 13.604541666666668,
+      "source_audio_end": 15.964541666666667,
+      "emphasis_word": "refused",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.5",
+        "place": "the Planter's wheel",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "fact_ids": [
+          "f46"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c21",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, only his hands steady on the spokes, in the captain's coat sleeves"
+          }
+        ],
+        "supported_action": "two hands hold the wheel steady, not turning",
+        "supported_setting": "the Planter's pilothouse",
+        "must_show": [
+          "two hands steady on the wooden spokes",
+          "dark coat sleeves"
+        ],
+        "may_stage": [],
+        "must_not_show": [
+          "the wheel spinning"
+        ],
+        "visual_tension": "stillness as a decision",
+        "visual_change": "from the crowd to the hands",
+        "composition_hook": "hands centred on the wheel, the window beyond",
+        "subject_mode": "main_person",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f46"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "several enslaved Black crewmen urging a wide berth, one pointing away"
+        },
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, at the wheel, seen from behind in the straw hat"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. Two hands in dark coat sleeves hold the Planter’s wooden wheel steady, fingers firm around the spokes. The wheel fills the close view, with a small pilothouse window beyond and a faint strip of harbor visible through it. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/3782a6f049de397e14c9289469711b670d621400bb5fdc9f8503e6cc5f9230e2.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/35d94c11963245e834d1f116af9867eb7bbe9c70e14302eb59607d6bd75c79c2.jpg",
+      "vertical_prompt": "Inside a cramped wooden 1860s steamer pilothouse in grey pre-dawn light, three frightened Black crewmen in rough work shirts crowd close, one pointing urgently away, eyes wide. In the foreground a young Black man in a dark coat and straw hat, seen from behind, holds the spoked wheel steady. Through the window the dark brick wall of Fort Sumter looms. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: Black crewmen crowding in, one pointing away; Smalls's back and straw hat at the wheel; the fort's wall through the window. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "longform_beat_id": "5.6",
+      "source_asset_id": "short.3.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the Planter glides slowly along its usual path beside the fort, a small calm figure in a straw hat on deck",
+        "supported_setting": "the channel beside Fort Sumter, early morning, May 13, 1862",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a small figure in a straw hat standing at ease on deck"
+          }
+        ],
+        "must_show": [
+          "a small wooden sidewheel steamer moving slowly past the fort",
+          "a calm small figure in a straw hat",
+          "a gentle wake"
+        ],
+        "must_not_show": [
+          "speed or a big bow wave",
+          "steel ships",
+          "cannon fire"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f46",
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f46",
+          "f47"
+        ]
+      },
+      "continuity_id": "c20",
+      "fact_ids": [
+        "f46",
+        "f47"
+      ],
+      "narration_excerpt": "He refused, and steamed slowly past.",
+      "start_char": 224,
+      "end_char": 260,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "extreme_wide",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "calm motion right under the guns",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "High view over still grey water at first light: a small wooden 1860s sidewheel steamer with one tall smokestack glides slowly past the towering brick walls of Fort Sumter, leaving only a gentle wake. On its upper deck a single small figure in a straw hat stands at ease, hands behind his back. Thin smoke, mist, hushed tension. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.360000000000001,
+      "timeline_start": 15.190111111111111,
+      "source_audio_start": 15.964541666666667,
+      "source_audio_end": 19.32454166666667,
+      "emphasis_word": "refused",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.6",
+        "place": "the channel beside Fort Sumter",
+        "camera_angle": "high",
+        "movement": "drift left",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f47"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c20",
+        "visual_job": "show_capability",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a small figure in a straw hat standing at ease on deck"
+          }
+        ],
+        "supported_action": "the Planter glides slowly past the fort along the channel, a small figure at ease on deck",
+        "supported_setting": "the channel beside Fort Sumter",
+        "must_show": [
+          "the steamer moving slowly beside the fort",
+          "a calm small figure in a straw hat",
+          "a gentle wake"
+        ],
+        "may_stage": [
+          "soft early light on the water"
+        ],
+        "must_not_show": [
+          "speed or a big bow wave",
+          "steel ships"
+        ],
+        "visual_tension": "calm motion right under the guns",
+        "visual_change": "from the hands to the whole ship",
+        "composition_hook": "the ship small in a wide frame, the fort's wall along one side",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "extreme_wide",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f47"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, a small figure in a straw hat standing at ease on deck"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. The Planter moves slowly beside Fort Sumter, small within a broad view of the channel and towering brick wall. A straw-hatted figure stands calmly on deck; the paddle wheels leave a gentle wake on the water beside the fort. Extreme-wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/5d0a1df76ea1fa4e8cfdde1c06765ec6ac8f8f2fd6470eb8d5d7092ebbc8a8b3.jpg",
+      "vertical_prompt": "High view over still grey water at first light: a small wooden 1860s sidewheel steamer with one tall smokestack glides slowly past the towering brick walls of Fort Sumter, leaving only a gentle wake. On its upper deck a single small figure in a straw hat stands at ease, hands behind his back. Thin smoke, mist, hushed tension. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a small wooden sidewheel steamer moving slowly past the fort; a calm small figure in a straw hat; a gentle wake. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "director_retake": "A United States flag flies over Fort Sumter, but the fort was Confederate-held in May 1862; it must fly a Confederate flag or none. The small figure in the straw hat on deck must read as a Black man in a dark captain's coat, alone, not a pale man in white trousers."
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.7",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "5.7",
+      "source_asset_id": "short.4.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a sentry on the fort's parapet raises a signal lamp toward the channel",
+        "supported_setting": "the brick parapet of Fort Sumter, before dawn, May 13, 1862",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a Confederate sentry signalling the challenge"
+          }
+        ],
+        "must_show": [
+          "a sentry in a grey 1860s uniform raising a lit lamp",
+          "the brick parapet edge",
+          "the dark channel below"
+        ],
+        "must_not_show": [
+          "cannon firing",
+          "modern searchlights"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f48"
+        ],
+        "event_fact_ids": [
+          "f48"
+        ]
+      },
+      "continuity_id": "c23",
+      "fact_ids": [
+        "f48"
+      ],
+      "narration_excerpt": "The fort flashed its challenge.",
+      "start_char": 261,
+      "end_char": 292,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a question that must be answered",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Low angle on the brick parapet of Fort Sumter in the blue darkness before dawn. A Confederate sentry in a grey 1860s uniform and kepi holds a lit oil signal lamp high toward the channel below, its warm glow flaring against the cold sky. Rough brick edge in the foreground, a small steamer's faint shape far below on dark water. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 2.0,
+      "timeline_start": 18.55011111111111,
+      "source_audio_start": 19.48454166666667,
+      "source_audio_end": 21.48454166666667,
+      "emphasis_word": "pause",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.7",
+        "place": "Fort Sumter's parapet",
+        "camera_angle": "low",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f48"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c23",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a Confederate soldier on the parapet signalling the challenge"
+          }
+        ],
+        "supported_action": "a soldier on the brick parapet signals out toward the channel",
+        "supported_setting": "Fort Sumter's parapet",
+        "must_show": [
+          "a soldier signalling from the brick parapet",
+          "the brick wall edge"
+        ],
+        "may_stage": [
+          "a flagstaff"
+        ],
+        "must_not_show": [
+          "cannon firing"
+        ],
+        "visual_tension": "a question that must be answered",
+        "visual_change": "from the ship's side to the fort's",
+        "composition_hook": "low angle up to the lone signaller",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f48"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a Confederate sentry signalling the challenge"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. A Confederate soldier stands on Fort Sumter’s brick parapet, signalling toward the channel with one arm raised. The wall edge and masonry fill the lower view, while the soldier’s figure stands against open harbor beyond. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/4fff1134767de306b57baec79a7a0e2542bc1c06441634ca958906338801670e.jpg",
+      "vertical_prompt": "Low angle on the brick parapet of Fort Sumter in the blue darkness before dawn. A Confederate sentry in a grey 1860s uniform and kepi holds a lit oil signal lamp high toward the channel below, its warm glow flaring against the cold sky. Rough brick edge in the foreground, a small steamer's faint shape far below on dark water. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a sentry in a grey 1860s uniform raising a lit lamp; the brick parapet edge; the dark channel below. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.7",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "5.8",
+      "source_asset_id": "short.4.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Smalls, from behind, raises a hand in signal toward the fort's wall and waits",
+        "supported_setting": "the Planter's deck beneath Fort Sumter, before dawn, May 13, 1862",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a Black man, from behind in the captain's coat and straw hat, raising a hand toward the fort"
+          }
+        ],
+        "must_show": [
+          "Smalls from behind with a raised hand",
+          "the straw hat",
+          "the fort's wall ahead"
+        ],
+        "must_not_show": [
+          "Smalls's face",
+          "cannon fire"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f48",
+          "f49"
+        ],
+        "event_fact_ids": [
+          "f48",
+          "f49"
+        ]
+      },
+      "continuity_id": "c21",
+      "fact_ids": [
+        "f48",
+        "f49"
+      ],
+      "narration_excerpt": "He gave the signs. There was a long pause.",
+      "start_char": 293,
+      "end_char": 335,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "one raised hand answering a fortress",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "From just behind his shoulder: a young Black man in a dark captain's coat and wide straw hat stands on the wooden deck of a small 1860s steamer, one hand raised in a signal toward the immense dark brick wall of Fort Sumter close ahead. A faint lamp glows on the parapet. Everything is utterly still, held breath, grey pre-dawn light. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 3.3999999999999986,
+      "timeline_start": 20.55011111111111,
+      "source_audio_start": 21.48454166666667,
+      "source_audio_end": 24.884541666666667,
+      "emphasis_word": "pause",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.8",
+        "place": "the Planter's deck below the fort",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f48"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c21",
+        "visual_job": "show_capability",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, from behind in the captain's coat and straw hat, raising a hand toward the fort"
+          }
+        ],
+        "supported_action": "Smalls raises a hand in signal toward the fort's wall",
+        "supported_setting": "the Planter's deck",
+        "must_show": [
+          "Smalls from behind with a raised hand",
+          "the straw hat",
+          "the fort's wall ahead"
+        ],
+        "may_stage": [],
+        "must_not_show": [
+          "Smalls's face"
+        ],
+        "visual_tension": "one raised hand answering a fortress",
+        "visual_change": "from the fort to the answer",
+        "composition_hook": "the figure lower left, the fort's wall filling the background",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f48"
+        ],
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, a Black man, from behind in the captain's coat and straw hat, raising a hand toward the fort"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Robert Smalls, an African American man of about twenty-two to twenty-three, stands with his back to the viewer on the Planter’s deck, straw hat on his head and one hand raised toward Fort Sumter. The brick wall fills the background beyond the ship’s rail. Medium view. View direction: back; same supported people and action. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/6a0e1c109d4fe31b5b8a0ca5851839705b3d40430d664076de7a20d91411113f.jpg",
+      "vertical_prompt": "From just behind his shoulder: a young Black man in a dark captain's coat and wide straw hat stands on the wooden deck of a small 1860s steamer, one hand raised in a signal toward the immense dark brick wall of Fort Sumter close ahead. A faint lamp glows on the parapet. Everything is utterly still, held breath, grey pre-dawn light. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: Smalls from behind with a raised hand; the straw hat; the fort's wall ahead. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed",
+      "transition": "cut",
+      "transition_seconds": 0
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.11",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.9",
+        "6.10"
+      ],
+      "longform_beat_id": "6.9",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-2.jpg",
+      "source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-2.jpg",
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "beat_id": "6.9",
+        "place": "the Planter's deck under the Onward's stern",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f56"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c28",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, stepping forward, straw hat in hand, calling out"
+          }
+        ],
+        "supported_action": "Smalls stands at the rail, hat raised in his hand, calling up to the Union ship",
+        "supported_setting": "the Planter's deck",
+        "must_show": [
+          "Smalls at the rail with the straw hat in hand",
+          "the captain's dark coat",
+          "the Onward's stern above"
+        ],
+        "may_stage": [],
+        "must_not_show": [
+          "a Union uniform"
+        ],
+        "visual_tension": "a man speaking for himself at last",
+        "visual_change": "from the crowd to the one man",
+        "composition_hook": "low angle: Smalls against the sky",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "travel",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f56"
+        ],
+        "view_direction": "front"
+      },
+      "continuity_id": "c28",
+      "fact_ids": [
+        "f50",
+        "f51",
+        "f56",
+        "f57"
+      ],
+      "narration_excerpt": "Then the fort signaled all was well.",
+      "start_char": 336,
+      "end_char": 372,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "travel",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "a man speaking for himself at last",
+      "focal_anchor": "center",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Seen from a low angle, looking up. Robert Smalls, an African American man of about twenty-two to twenty-three, stands at the Planter’s rail in a dark captain’s coat, raising his straw hat in one hand as he calls upward. The USS Onward’s stern rises above him, and the low view places his figure against the sky. Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "vertical_strategy": "framed_archive",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "duration": 2.7989999999999995,
+      "timeline_start": 23.950111111111116,
+      "source_audio_start": 25.12454166666667,
+      "source_audio_end": 27.92354166666667,
+      "emphasis_word": "guns",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/short-vertical/archive-2-framed-vertical.jpg",
+      "image_review": "failed"
+    },
+    {
+      "shot_id": "short.5.2",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.11",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.9",
+        "6.10"
+      ],
+      "longform_beat_id": "6.10",
+      "source_asset_id": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/26dbdf36a4a138e367a05990d54b20dc004696f75bda32f81feeb7ec125e51d7.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Smalls steps forward on deck, takes off his hat and calls out toward the Union ship",
+        "supported_setting": "the Planter's deck beside the USS Onward, sunrise, May 13, 1862",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a Black man in the captain's coat, hat lifted in his hand, calling out"
+          }
+        ],
+        "must_show": [
+          "a young Black man lifting his straw hat and calling out",
+          "the stern of a Union warship close by",
+          "a white bed sheet flying above"
+        ],
+        "must_not_show": [
+          "white crew on the Planter",
+          "firing",
+          "a Confederate flag on the Planter"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f51",
+          "f56"
+        ],
+        "event_fact_ids": [
+          "f51",
+          "f56"
+        ]
+      },
+      "continuity_id": "c28",
+      "fact_ids": [
+        "f51",
+        "f56"
+      ],
+      "narration_excerpt": "Smalls headed for the Union fleet and called out, \"Good morning, sir!",
+      "start_char": 373,
+      "end_char": 442,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "close",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the cargo he names, delivered",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Sunrise at sea. On the wooden deck of a small 1860s steamer, a young Black man in a dark coat has stepped forward to the rail, lifting his straw hat high in one hand, calling out with a broad, fearless smile. Above him a plain white bed sheet flies from the flagstaff. Close beyond the rail rises the dark wooden stern of a Union warship in golden light. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 4.640999999999995,
+      "timeline_start": 26.74911111111111,
+      "source_audio_start": 27.92354166666667,
+      "source_audio_end": 32.56454166666666,
+      "emphasis_word": "guns",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "film_visual_card": {
+        "beat_id": "6.10",
+        "place": "the Planter's deck guns",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "fact_ids": [
+          "f57"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c28",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "no people; the guns he names"
+          }
+        ],
+        "supported_action": "the Planter's deck gun on its carriage, the Union ship beyond",
+        "supported_setting": "the Planter's deck",
+        "must_show": [
+          "a cannon on the Planter's deck"
+        ],
+        "may_stage": [
+          "the Onward's hull beyond"
+        ],
+        "must_not_show": [
+          "firing"
+        ],
+        "visual_tension": "the cargo he names, delivered",
+        "visual_change": "from the man to the guns",
+        "composition_hook": "the gun centred",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "\"Good morning, sir! I've brought you some of the old United States guns, sir!\" — Robert Smalls",
+          "type": "quote"
+        },
+        "event_fact_ids": [
+          "f57"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Robert Smalls",
+          "role_summary": "documentary subject: Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "an African American man",
+          "role_in_beat": "Robert Smalls, 23, a Black man in the captain's coat, hat lifted in his hand, calling out"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. A cannon on a wooden carriage stands centred on the Planter’s deck, its barrel and iron fittings filling the close view. The USS Onward’s hull is visible beyond the deck gun, separated by the space of the water. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/26dbdf36a4a138e367a05990d54b20dc004696f75bda32f81feeb7ec125e51d7.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/4676af5595f99f89d84bf73ace399920cc0584fc3de459469904b9d8fd58197d.jpg",
+      "vertical_prompt": "Sunrise at sea. On the wooden deck of a small 1860s steamer, a young Black man in a dark coat has stepped forward to the rail, lifting his straw hat high in one hand, calling out with a broad, fearless smile. Above him a plain white bed sheet flies from the flagstaff. Close beyond the rail rises the dark wooden stern of a Union warship in golden light. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a young Black man lifting his straw hat and calling out; the stern of a Union warship close by; a white bed sheet flying above. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 390494131,
+      "image_review": "passed",
+      "transition": "zoom_through",
+      "transition_seconds": 0.4
+    },
+    {
+      "shot_id": "short.5.3",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.11",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.9",
+        "6.10"
+      ],
+      "longform_beat_id": "5.11",
+      "source_asset_id": "short.5.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the Planter's deck gun on its carriage, the Union ship close beyond, at sunrise",
+        "supported_setting": "the Planter's deck beside the Union fleet, sunrise, May 13, 1862",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "a cannon on the Planter's wooden deck",
+          "a Union warship beyond",
+          "morning light"
+        ],
+        "must_not_show": [
+          "firing",
+          "people",
+          "modern guns"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f57"
+        ],
+        "event_fact_ids": [
+          "f57"
+        ]
+      },
+      "continuity_id": "c21",
+      "fact_ids": [
+        "f57"
+      ],
+      "narration_excerpt": "I've brought you some of the old United States guns, sir!\"",
+      "start_char": 443,
+      "end_char": 501,
+      "subject_class": "people",
+      "subject_mode": "object",
+      "shot_scale": "wide",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "tension releasing",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Low close view along the wooden deck of a small 1860s steamer at sunrise: a dark iron cannon on a wooden carriage fills the frame, dew on its barrel, coiled rope beside it. Beyond the rail, a tall Union warship sits on calm golden water. Quiet, triumphant morning light, no people. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.2836666666666687,
+      "timeline_start": 31.390111111111107,
+      "source_audio_start": 32.56454166666666,
+      "source_audio_end": 35.84820833333333,
+      "emphasis_word": "guns",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "film_visual_card": {
+        "beat_id": "5.11",
+        "place": "the Planter's deck, Fort Sumter astern",
+        "camera_angle": "eye_level",
+        "movement": "pull back",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f50"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "c21",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "crewmen straightening up on deck"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Robert Smalls, 23, a small figure in the straw hat at the pilothouse, back to camera"
+          }
+        ],
+        "supported_action": "the steamer moves on as the fort falls behind, crewmen rising from their crouch",
+        "supported_setting": "the Planter's deck",
+        "must_show": [
+          "crewmen straightening up",
+          "the fort beginning to recede astern"
+        ],
+        "may_stage": [
+          "the wake"
+        ],
+        "must_not_show": [
+          "cheering yet",
+          "the Union fleet close by"
+        ],
+        "visual_tension": "tension releasing",
+        "visual_change": "from the guns back to the people",
+        "composition_hook": "the fort small in the background, the deck widening",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f50"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "On the Planter’s deck, crewmen straighten from their crouches as the vessel moves on. Fort Sumter has begun to recede in the background, small beyond the widening deck; the men stand beside the rail and a narrow wake trails behind. Wide view. Soft, diffused light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/f8480b8287fcdf7f6b2ba75442f6036b8d9b486fab383fde09721a4d80f2b5ee.jpg",
+      "vertical_prompt": "Low close view along the wooden deck of a small 1860s steamer at sunrise: a dark iron cannon on a wooden carriage fills the frame, dew on its barrel, coiled rope beside it. Beyond the rail, a tall Union warship sits on calm golden water. Quiet, triumphant morning light, no people. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a cannon on the Planter's wooden deck; a Union warship beyond; morning light. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1734911476,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 34.674,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "After passing Fort Sumter, Smalls steered the Planter to the Union fleet and announced what he had brought.",
+  "larger_curiosity": "",
+  "word_count": 88,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "One Dollar in Sixteen",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "2.1",
+      "2.2",
+      "2.3",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "5.10",
+      "5.11",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.9",
+      "6.10"
+    ],
+    "allowed_fact_ids": [
+      "f13",
+      "f15",
+      "f16",
+      "f17",
+      "f24",
+      "f39",
+      "f40",
+      "f41",
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f56",
+      "f57",
+      "f2",
+      "f193"
+    ],
+    "micro_payoff": "He has the harbor expertise that may matter later, but buying his family’s freedom could take decades.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 2,
+    "vertical_crops": 0,
+    "vertical_regenerations": 10
+  },
+  "image_review": {
+    "checked": 12,
+    "unchecked": [],
+    "failed": [
+      "short.2.1",
+      "short.5.1"
+    ],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 6,
+    "retakes": [
+      {
+        "shot_id": "short.3.3",
+        "note": "A United States flag flies over Fort Sumter, but the fort was Confederate-held in May 1862; it must fly a Confederate flag or none. The small figure in the straw hat on deck must read as a Black man in a dark captain's coat, alone, not a pale man in white trousers."
+      },
+      {
+        "shot_id": "short.3.1",
+        "note": "The bow is a small open rowboat; it must be the wooden foredeck and rail of a small 1860s sidewheel steamer, with a hint of its smoke, heading toward the fort."
+      }
+    ],
+    "applied": [
+      {
+        "shot_id": "short.4.2",
+        "transition": "cut",
+        "reason": "The line ends on 'There was a long pause'; a zoom_through breaks the held breath. A hard cut onto the fort's answer lands harder."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "grounded_digits": [
+    "16",
+    "1862",
+    "1863",
+    "5",
+    "5000"
+  ],
+  "story": {
+    "micro_payoff": "After passing Fort Sumter, Smalls steered the Planter to the Union fleet and announced what he had brought.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261031T203042Z-206209969d81_short_01",
+  "source_video_id": "20261031T203042Z-206209969d81",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
