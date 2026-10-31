@@ -280,7 +280,7 @@ jobs:
           github_token: ${{ github.token }}
           prompt: |
             Use the film-director skill: read .claude/skills/film-director/SKILL.md and follow
-            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals.
+            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals,short_cut.
             The director folder is work/director. Stop when `next` says other_stage or run_ended.
           claude_args: |
             --model claude-opus-5-5
@@ -311,7 +311,7 @@ jobs:
           github_token: ${{ github.token }}
           prompt: |
             Use the film-director skill: read .claude/skills/film-director/SKILL.md and follow
-            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals.
+            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals,short_cut.
             The director folder is work/director; earlier asks are already answered. Stop
             when `next` says other_stage or run_ended.
           claude_args: |
