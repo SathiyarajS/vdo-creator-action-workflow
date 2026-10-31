@@ -11,7 +11,8 @@ on:
     - cron: '30 3 * * 6'
   # A narration idea: an issue labelled "idea" whose body is the idea document.
   # The pipeline makes that film, adds the subject to the NamesBank if it is new,
-  # marks it completed, and comments the links back on the issue.
+  # marks it completed, and comments the links back on the issue. "idea:claude"
+  # starts the Claude-directed film instead (claude-film.yml); "idea:both" starts both.
   # Only "labeled": an issue created with the label fires "opened" and "labeled",
   # and both would start the same film.
   issues:
@@ -64,17 +65,22 @@ permissions:
   contents: read
   issues: write
 
-concurrency:
-  group: weekly-video-run
-  cancel-in-progress: false
 
 jobs:
   generate:
-    # An issue starts a paid run only when it is labelled "idea" and was opened by
-    # the owner or a collaborator: this repository is public.
+    # One film at a time across both workflows; at the job level, so a run whose job
+    # is skipped (the other workflow's label) never holds or displaces the queue.
+    concurrency:
+      group: weekly-video-run
+      cancel-in-progress: false
+    # An issue starts a paid run only when it is labelled "idea" (or "idea:both") and
+    # was opened by the owner or a collaborator. The Saturday schedule makes the
+    # regular film unless WEEKLY_DIRECTOR is "claude" (then claude-film.yml runs).
     if: >-
-      github.event_name != 'issues' ||
-      (github.event.label.name == 'idea' &&
+      (github.event_name == 'schedule' && vars.WEEKLY_DIRECTOR != 'claude') ||
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'issues' &&
+       (github.event.label.name == 'idea' || github.event.label.name == 'idea:both') &&
        contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association))
     runs-on: ubuntu-latest
     # A full run (script, ~50 images, TTS, render, Short) takes ~30-40 minutes.
@@ -308,30 +314,4 @@ jobs:
           if [ ! -f /tmp/video-output/FAILURE_ALERTED ]; then
             python3 -m code.notify "weekly workflow" \
               "The run failed or timed out before it could report. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          fi
-
-  # GitHub disables scheduled workflows in a public repository after 60 days
-  # without repository activity, and this repository rarely changes. A quiet
-  # 45 days earns one empty commit, which keeps the Saturday schedule alive.
-  # Commits made with GITHUB_TOKEN never trigger workflows, so this cannot loop.
-  keepalive:
-    if: github.event_name == 'schedule'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    permissions:
-      contents: write
-    steps:
-      - name: Check out this repository
-        uses: actions/checkout@v4
-
-      - name: Commit if the repository has been quiet for 45 days
-        run: |
-          last=$(git log -1 --format=%ct)
-          quiet_days=$(( ( $(date +%s) - last ) / 86400 ))
-          echo "Days since the last commit: $quiet_days"
-          if [ "$quiet_days" -ge 45 ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit --allow-empty -m "Keep the weekly schedule active"
-            git push
           fi
