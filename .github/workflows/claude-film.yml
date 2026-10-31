@@ -207,6 +207,7 @@ jobs:
           fi
 
       - name: Writer (Claude Opus) writes and checks the narration
+        id: writer
         uses: anthropics/claude-code-action@v1
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -222,9 +223,13 @@ jobs:
             fact-checked (clean, or settled after the last round) and work/writer-report.md written.
           claude_args: |
             --model claude-opus-5-5
-            --max-turns 60
+            --max-turns 150
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Bash(python -m code.stages:*)"
 
+
+      - name: Report the writer session
+        if: ${{ always() && steps.writer.outputs.execution_file != '' }}
+        run: python -m code.report_session "${{ steps.writer.outputs.execution_file }}" writer
       - name: Act on the writer's verdict
         id: verdict
         env:
@@ -267,10 +272,13 @@ jobs:
           idea = json.loads((work / 'idea.json').read_text())
           missing = [k for k in ('hook', 'scenes', 'closing', 'question') if not idea.get(k)]
           check = json.loads((work / 'factcheck.json').read_text()) if (work / 'factcheck.json').is_file() else None
+          def stop(why):
+              print(f'::error title=Narration not ready::{why}')
+              sys.exit(why)
           if missing or check is None:
-              sys.exit(f'The writer did not finish: missing {missing or "the fact check"}')
+              stop(f'The writer did not finish: missing {missing or "the fact check"}')
           if not check.get('clean') and not (work / 'settled.json').is_file():
-              sys.exit('Lines are still flagged and were not settled')
+              stop('Lines are still flagged and were not settled')
           print(f"{len(idea['scenes'])} scenes, fact check round {check['round']}, clean={check['clean']}")
           length = check.get('length') or {}
           print(f"Expected length: {length.get('words')} words, about {length.get('seconds')} s ({length.get('verdict')})")
@@ -352,6 +360,7 @@ jobs:
           echo "Film run started (pid $(cat work/run.pid))"
 
       - name: Director (Claude Opus) directs the film
+        id: director
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true      # an unanswered ask falls back to the regular model
         uses: anthropics/claude-code-action@v1
@@ -369,7 +378,12 @@ jobs:
             --max-turns 120
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
+
+      - name: Report the director session
+        if: ${{ always() && steps.director.outputs.execution_file != '' }}
+        run: python -m code.report_session "${{ steps.director.outputs.execution_file }}" director
       - name: Reviewer (Claude Sonnet) reviews the pictures
+        id: reviewer
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
@@ -384,7 +398,12 @@ jobs:
             --max-turns 60
             --allowedTools "Read,Glob,Grep,Write(work/**),Bash(python -m code.director:*)"
 
+
+      - name: Report the reviewer session
+        if: ${{ always() && steps.reviewer.outputs.execution_file != '' }}
+        run: python -m code.report_session "${{ steps.reviewer.outputs.execution_file }}" reviewer
       - name: Director (Claude Opus) finishes the cut
+        id: director_finish
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
@@ -403,6 +422,10 @@ jobs:
             --max-turns 120
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
+
+      - name: Report the director finish session
+        if: ${{ always() && steps.director_finish.outputs.execution_file != '' }}
+        run: python -m code.report_session "${{ steps.director_finish.outputs.execution_file }}" director_finish
       - name: Wait for the film run
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         timeout-minutes: 150
