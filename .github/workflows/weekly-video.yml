@@ -271,7 +271,13 @@ jobs:
           PY
             exit $status
           else
-            python3 -m code.main
+            # The log goes to the run page as usual; on a failure its end and the
+            # error are also published as annotations, which the GitHub API serves.
+            set +e
+            python3 -m code.main 2>&1 | tee /tmp/video-output/run.log
+            status=${PIPESTATUS[0]}
+            [ "$status" = "0" ] || python3 -m code.report_failure /tmp/video-output/run.log
+            exit $status
           fi
 
       - name: Report the idea's result on its issue

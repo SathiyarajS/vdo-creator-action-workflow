@@ -329,6 +329,7 @@ jobs:
             echo "The film is made and uploaded for review."
           else
             echo "The film run failed; see the log above."
+            python3 -m code.report_failure work/run.log
             exit 1
           fi
 
