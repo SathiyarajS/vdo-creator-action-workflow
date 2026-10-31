@@ -6,7 +6,7 @@ name: Claude film
 #
 #   research   the article, its fact ledger and a story dossier (GPT)
 #   writer     Claude (Opus) writes the narration and its Grip Short from the
-#              dossier, or repairs a submitted idea; every line is fact-checked;
+#              dossier (a submitted idea is a draft it rewrites); every line is fact-checked;
 #              at most two repairs
 #   film run   the regular pipeline, in the background, with DIRECTOR_DIR set: the
 #              decisions Claude owns are written as asks and wait for answers
