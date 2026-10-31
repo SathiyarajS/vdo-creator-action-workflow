@@ -33,3 +33,7 @@
 2026-10-31 18:15:43,906 INFO Face detected at (820,313) 238x238
 2026-10-31 18:15:43,997 INFO Face detected at (766,151) 298x298
 2026-10-31 18:15:56,986 INFO Director: ask 005-picture_review written (24016 chars, 25 attachments); waiting
+2026-10-31 18:19:25,004 INFO Director: ask 005-picture_review answered after 208s; notes: ["Smalls's age is from the source: he married at 17 in December 1856, so he was 23 in May 1862 and about 24 in 1863.", 'The dark flags (1.8, 1.9, 2.5, 2.6, 3.1, 4.1, 4.2, 4.3, 5.8) are night scenes, so the low exposure is right and I left them.', '1.7 is fine: Smalls looks his age (17) there.']
+2026-10-31 18:21:27,143 INFO Face detected at (656,152) 268x268
+2026-10-31 18:21:27,249 INFO Thumbnail written to /tmp/video-output/runs/20261031T175413Z-0f93a47e8f3e/thumbnail.jpg (left text)
+2026-10-31 18:21:27,772 INFO Director: ask 006-visual_editor written (32401 chars, 0 attachments); waiting

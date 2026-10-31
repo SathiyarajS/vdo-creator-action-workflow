@@ -1,0 +1,75 @@
+{
+  "enabled": true,
+  "planned": [
+    {
+      "beat_id": "3.1",
+      "segment": "scene-3-1",
+      "template": "quote_typography",
+      "fact_ids": [
+        "f29"
+      ],
+      "anchors": [],
+      "purpose": "spoken quotation",
+      "chosen_by": "code"
+    },
+    {
+      "beat_id": "1.2.1",
+      "segment": "scene-1-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f12"
+      ],
+      "anchors": [
+        "Charleston"
+      ],
+      "purpose": "The film's first place: show where on Earth Charleston is, before the whole story stays in its harbor."
+    },
+    {
+      "beat_id": "8.1.1",
+      "segment": "scene-8-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f119"
+      ],
+      "anchors": [
+        "Beaufort"
+      ],
+      "purpose": "The homecoming moves the story out of Charleston for the first time; place Beaufort for the viewer."
+    }
+  ],
+  "delegated": [],
+  "rejected": [],
+  "templates": [
+    "data_chart",
+    "journey_map",
+    "living_document",
+    "mechanism_reveal",
+    "photo_parallax",
+    "place_locator",
+    "progressive_annotation",
+    "quantity_change",
+    "quote_typography",
+    "relationship_map",
+    "time_passage",
+    "visual_callback"
+  ],
+  "resolved": [
+    {
+      "beat_id": "1.2.1",
+      "segment": "scene-1-1",
+      "template": "place_locator"
+    },
+    {
+      "beat_id": "3.1",
+      "segment": "scene-3-1",
+      "template": "quote_typography"
+    },
+    {
+      "beat_id": "8.1.1",
+      "segment": "scene-8-1",
+      "template": "place_locator"
+    }
+  ],
+  "resolved_count": 3,
+  "generated_icons": 0
+}
