@@ -289,7 +289,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Bash(python -m code.stages:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Bash(python -m code.stages:*)"
 
 
       - name: Report the writer session
@@ -446,7 +446,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
 
       - name: Report the director session
@@ -470,7 +470,7 @@ jobs:
           claude_args: |
             --model claude-sonnet-5-5
             --max-turns 60
-            --allowedTools "Read,Glob,Grep,Write(work/**),Bash(python -m code.director:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Bash(python -m code.director:*)"
 
 
       - name: Report the reviewer session
@@ -498,7 +498,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
 
       - name: Report the director finish session
@@ -552,7 +552,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
       - name: Report the last director session
         if: ${{ always() && steps.director_more.outputs.execution_file != '' }}
@@ -560,6 +560,73 @@ jobs:
         run: |
           cp "${{ steps.director_more.outputs.execution_file }}" work/logs/session-director_more.json || true
           python -m code.report_session "${{ steps.director_more.outputs.execution_file }}" director_more | tee work/logs/session-director_more.txt
+
+      # A session that hit the Claude plan's usage limit says when it resets ("resets
+      # 8:10pm (UTC)"). If an ask is still waiting and the reset comes before the
+      # director deadline, wait for it and start one more Opus session.
+      - name: Wait for Claude's usage to reset, if an ask is still waiting
+        id: reset_wait
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
+        run: |
+          pid=$(cat work/run.pid)
+          wait=$(python - <<'PY'
+          import json, os, pathlib, re, time
+          from datetime import datetime, timedelta, timezone
+          folder = pathlib.Path('work/director')
+          done = {p.stem for p in (folder / 'answers').glob('*.json')}
+          if not [p for p in (folder / 'asks').glob('*.json') if p.stem not in done]:
+              print(-1); raise SystemExit
+          now = datetime.now(timezone.utc)
+          reset = None
+          for path in sorted(pathlib.Path('work/logs').glob('session-*.txt')):
+              for h, m, ap in re.findall(r'resets (\d{1,2})(?::(\d{2}))?\s*([ap]m)\s*\(UTC\)', path.read_text(), re.I):
+                  hour = int(h) % 12 + (12 if ap.lower() == 'pm' else 0)
+                  at = now.replace(hour=hour, minute=int(m or 0), second=0, microsecond=0)
+                  if at < now - timedelta(minutes=5):
+                      at += timedelta(days=1)
+                  reset = at if reset is None or at > reset else reset
+          deadline = float(os.environ['DIRECTOR_DEADLINE'])
+          start = (reset + timedelta(seconds=90)).timestamp() if reset else time.time()
+          print(int(max(0, start - time.time())) if start < deadline - 600 else -1)
+          PY
+          )
+          echo "Seconds to wait before one more session: $wait (-1: none)"
+          go=false
+          if [ "$wait" -ge 0 ]; then
+            echo "::notice title=Director::An ask is waiting; one more Opus session in ${wait}s (after the usage reset)"
+            end=$(( $(date +%s) + wait ))
+            while [ "$(date +%s)" -lt "$end" ] && kill -0 "$pid" 2>/dev/null; do sleep 20; done
+            kill -0 "$pid" 2>/dev/null && go=true
+          fi
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+
+      - name: Director (Claude Opus) answers after the usage reset
+        id: director_reset
+        if: ${{ steps.reset_wait.outputs.go == 'true' }}
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        env:
+          CLAUDE_CODE_EFFORT_LEVEL: high
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ github.token }}
+          prompt: |
+            The film run in work/director has asks nobody answered. Answer every waiting ask,
+            of any stage: for picture_review follow .claude/skills/picture-reviewer/SKILL.md, for
+            every other stage follow .claude/skills/film-director/SKILL.md. Call
+            `python -m code.director next --dir work/director` without --only, and stop when it
+            says run_ended. Write answers with relative paths (work/director/...).
+          claude_args: |
+            --model claude-opus-5-5
+            --max-turns 150
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+
+      - name: Report the session after the reset
+        if: ${{ always() && steps.director_reset.outputs.execution_file != '' }}
+        continue-on-error: true
+        run: |
+          cp "${{ steps.director_reset.outputs.execution_file }}" work/logs/session-director_reset.json || true
+          python -m code.report_session "${{ steps.director_reset.outputs.execution_file }}" director_reset | tee work/logs/session-director_reset.txt
 
       - name: Wait for the film run
         if: ${{ steps.verdict.outputs.stop != 'true' }}
