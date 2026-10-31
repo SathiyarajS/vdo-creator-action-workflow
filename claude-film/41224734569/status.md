@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 18:11:36 UTC
+# Run status at 2026-10-31 18:16:39 UTC
 
-- Job running for 30m27s
-- Director deadline in 2h14m
+- Job running for 35m30s
+- Director deadline in 2h09m
 - Film run: running
 - Director: running, 4 asks answered
-- Waiting asks: none
+- Waiting asks: 005-picture_review (waiting 0m42s)
 
 ## Steps
 **film**: in_progress 
@@ -27,9 +27,9 @@
 - 17. Check the narration is ready: completed success (0s)
 - 18. Post the idea's changes on its issue: completed success (1s)
 - 19. Start the film run (waits on the director): completed success (0s)
-- 20. Director (Claude Opus) directs the film: in_progress 
-- 21. Report the director session: pending 
-- 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
+- 20. Director (Claude Opus) directs the film: completed success (1323s)
+- 21. Report the director session: completed success (0s)
+- 22. Reviewer (Claude Sonnet) reviews the pictures: in_progress 
 - 23. Report the reviewer session: pending 
 - 24. Director (Claude Opus) finishes the cut: pending 
 - 25. Report the director finish session: pending 
@@ -41,6 +41,7 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 61. Post Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 62. Post Director (Claude Opus) directs the film: pending 
 - 63. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 64. Post Restore the scene vision models: pending 
@@ -59,6 +60,7 @@
 2026-10-31 18:09:46Z ask 003-visual_director answered after 64s; notes: ["4.1 no longer names Southern Wharf. The facts say only that he sailed past Southern Wharf, so the picture shows the Planter leaving her own mooring in the dark, which the approved line ('the Planter pulled away') states.", "7.5 no longer stages the captain's flight. It shows the abandoned pilothouse (wheel unattended, door open, smoke outside), which f91 supports: Smalls had to enter the pilothouse to take command. The approved line names the flight; the picture shows only what it left behind.", "4.6 and 5.1 are now two different pictures: 4.6 is a crewman's back at the bow with Fort Sumter small and far off across the water; 5.1 moves onto the fort's parapet, the 'suspicious soldiers' at their guns, watching the water.", '5.2 is re-emitted unchanged. The note on it says itself that it is meaningfully distinct from 5.3 and is not a repetition.']
 2026-10-31 18:10:30Z ask 004-animation_plan written (23483 chars, 0 attachments); waiting
 2026-10-31 18:10:52Z ask 004-animation_plan answered after 22s; notes: ["Hannah's words (3.4.1) and the crewman's account (5.2.1) are left to the picture. They are love and courage, and typography would decorate them.", '$800 against $100 would make a good chart, but the two values are spoken in different shots, so no single candidate holds both.']
+2026-10-31 18:15:56Z ask 005-picture_review written (24016 chars, 25 attachments); waiting
 ```
 
 ## End of the run log
@@ -85,4 +87,17 @@
 2026-10-31 18:10:30,791 INFO Archive focus File:Robert Smalls, captain of the gun-boat "Planter" The gun-boat "Planter," run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg: plain (the detail found is not what the line names)
 2026-10-31 18:10:30,796 INFO Director: ask 004-animation_plan written (23483 chars, 0 attachments); waiting
 2026-10-31 18:10:52,798 INFO Director: ask 004-animation_plan answered after 22s; notes: ["Hannah's words (3.4.1) and the crewman's account (5.2.1) are left to the picture. They are love and courage, and typography would decorate them.", '$800 against $100 would make a good chart, but the two values are spoken in different shots, so no single candidate holds both.']
+2026-10-31 18:13:03,847 WARNING Image provider 1 refused beat 6.1.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_6b4154c49b1746fda68e10058936f1d8. safety_violations=[abuse
+2026-10-31 18:15:10,163 INFO Face detected at (890,129) 227x227
+2026-10-31 18:15:10,262 INFO Face detected at (636,89) 242x242
+2026-10-31 18:15:10,486 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:21,990 INFO Face detected at (781,138) 271x271
+2026-10-31 18:15:22,176 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:32,850 INFO Face detected at (653,186) 337x337
+2026-10-31 18:15:33,027 INFO Face detected at (849,155) 278x278
+2026-10-31 18:15:33,242 INFO Face detected at (770,472) 135x135
+2026-10-31 18:15:33,390 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:43,906 INFO Face detected at (820,313) 238x238
+2026-10-31 18:15:43,997 INFO Face detected at (766,151) 298x298
+2026-10-31 18:15:56,986 INFO Director: ask 005-picture_review written (24016 chars, 25 attachments); waiting
 ```

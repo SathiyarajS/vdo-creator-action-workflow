@@ -20,3 +20,16 @@
 2026-10-31 18:10:30,791 INFO Archive focus File:Robert Smalls, captain of the gun-boat "Planter" The gun-boat "Planter," run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg: plain (the detail found is not what the line names)
 2026-10-31 18:10:30,796 INFO Director: ask 004-animation_plan written (23483 chars, 0 attachments); waiting
 2026-10-31 18:10:52,798 INFO Director: ask 004-animation_plan answered after 22s; notes: ["Hannah's words (3.4.1) and the crewman's account (5.2.1) are left to the picture. They are love and courage, and typography would decorate them.", '$800 against $100 would make a good chart, but the two values are spoken in different shots, so no single candidate holds both.']
+2026-10-31 18:13:03,847 WARNING Image provider 1 refused beat 6.1.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_6b4154c49b1746fda68e10058936f1d8. safety_violations=[abuse
+2026-10-31 18:15:10,163 INFO Face detected at (890,129) 227x227
+2026-10-31 18:15:10,262 INFO Face detected at (636,89) 242x242
+2026-10-31 18:15:10,486 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:21,990 INFO Face detected at (781,138) 271x271
+2026-10-31 18:15:22,176 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:32,850 INFO Face detected at (653,186) 337x337
+2026-10-31 18:15:33,027 INFO Face detected at (849,155) 278x278
+2026-10-31 18:15:33,242 INFO Face detected at (770,472) 135x135
+2026-10-31 18:15:33,390 INFO No face detected; falling back to upper-third framing
+2026-10-31 18:15:43,906 INFO Face detected at (820,313) 238x238
+2026-10-31 18:15:43,997 INFO Face detected at (766,151) 298x298
+2026-10-31 18:15:56,986 INFO Director: ask 005-picture_review written (24016 chars, 25 attachments); waiting
