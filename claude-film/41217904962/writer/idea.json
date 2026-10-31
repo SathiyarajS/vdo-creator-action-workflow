@@ -5,6 +5,74 @@
   "about": "Robert Smalls (1839–1915), American Civil War maritime pilot, Union Navy captain, and Reconstruction-era United States Congressman."
  },
  "origin": "director",
+ "hook": "An enslaved pilot couldn't afford his family's freedom. He took the ship.",
+ "hook_fact_ids": ["f2", "f4", "f16", "f21", "f22", "f23"],
+ "reveal": "His name was Robert Smalls: born enslaved, later a United States congressman.",
+ "reveal_fact_ids": ["f1", "f6"],
+ "scenes": [
+  {
+   "title": "Eight hundred dollars",
+   "narration": "Eight hundred dollars. That was the price to buy his wife and children out of slavery. Smalls had saved one hundred. It might have taken him decades.\nHe had been hired out in Charleston from the age of twelve, keeping one dollar of every sixteen. He rose from the docks to steering ships.\nSo he knew Charleston Harbor. In the fall of 1861, he was put at the wheel of the Planter, a Confederate transport. From its deck, you could see the Union blockade. Seven miles away.",
+   "fact_ids": ["f13", "f16", "f17", "f18", "f21", "f22", "f23", "f24", "f26"],
+   "source_paragraphs": [4, 5, 6]
+  },
+  {
+   "title": "The night the officers went ashore",
+   "narration": "In April 1862, Smalls began to plan an escape. He told every enslaved man in the crew except one he did not trust.\nHe told his wife, Hannah. She was taken aback, then told him: \"It is a risk, dear, but you and I, and our little ones must be free. I will go, for where you die, I will die.\"\nOn the evening of May the twelfth, the Planter lay at its wharf, loaded with four big guns and ammunition. Its three white officers went ashore for the night, as was their custom. Smalls asked if the crew's families could visit. The captain said yes.",
+   "fact_ids": ["f27", "f28", "f29", "f31", "f32", "f33"],
+   "source_paragraphs": [6, 7, 8, 9]
+  },
+  {
+   "title": "The captain's straw hat",
+   "narration": "When the families came aboard, the men told them the plan. The other women cried and screamed. Three crewmen pretended to walk the families home, then hid them on another steamer.\nAt about three in the morning, Smalls put on the captain's uniform, and a straw hat like the captain's. The Planter left its wharf and stopped at another for the families.\nFive Confederate forts stood between them and the sea. At each checkpoint, Smalls blew the correct whistle signal, and on deck he copied the captain's manners. Then came Fort Sumter.",
+   "fact_ids": ["f30", "f34", "f35", "f37", "f38", "f39", "f40", "f41"],
+   "source_paragraphs": [10, 11]
+  },
+  {
+   "title": "The long pause",
+   "narration": "Sumter was the most heavily armed fort in the harbor. One of the men aboard later said, \"When we drew near the fort every man but Robert Smalls felt his knees giving way and the women began crying and praying again.\"\nSeveral men urged Smalls to steer wide of it. He refused. That, he said, would almost certainly arouse suspicion. So he held the normal path, slowly, as if enjoying the early morning air.\nThe fort flashed its challenge. Smalls gave the correct hand signs.\nThere was a long pause. He expected cannon fire to shred the ship at any moment.\nThen the fort signaled: all was well.",
+   "fact_ids": ["f42", "f43", "f44", "f45", "f46", "f47", "f48"],
+   "source_paragraphs": [12]
+  },
+  {
+   "title": "A white bed sheet",
+   "narration": "Smalls did not turn east toward Morris Island. He headed straight for the Union fleet. By the time the alarm was raised, the ship was out of range.\nDown came the rebel flags. Up went a white bed sheet that Hannah had brought.\nBut the Union ship Onward saw them coming, and was about to fire. In the dark, the sheet was hard to see. Then the sun came up. Just as a gun was being raised, a witness recalled, someone cried out, \"I see something that looks like a white flag.\"\nThe Onward held its fire. On the Planter's deck, people danced and sang. Some stood looking back at Fort Sumter, cursing it.\nThen one man stepped forward, took off his hat, and shouted, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"\nIt was Robert Smalls. He handed the ship to the United States Navy. He, his crew and their families were free.",
+   "fact_ids": ["f4", "f49", "f50", "f51", "f53", "f54", "f55", "f57", "f58", "f191"],
+   "source_paragraphs": [13, 15, 16]
+  },
+  {
+   "title": "What the ship carried",
+   "narration": "The Planter carried more than guns. On board were the captain's code book of Confederate signals, and a map of the mines laid in Charleston's harbor.\nAnd Smalls told Union commanders what they had not calculated: only a few thousand troops were left to defend the area, and Coles Island was being abandoned. A week later, Union forces took it without a fight.\nThat August, he and a minister went to Washington to urge Lincoln and his Secretary of War: let Black men fight for the Union. Soon after, the Secretary signed an order letting up to five thousand African Americans enlist at Port Royal.",
+   "fact_ids": ["f61", "f64", "f65", "f66", "f67", "f74", "f75"],
+   "source_paragraphs": [17, 18]
+  },
+  {
+   "title": "The house on Prince Street",
+   "narration": "After the war, Smalls went home to Beaufort. He had been born in a cabin behind a house at 511 Prince Street, the house of the man who had enslaved him. Union tax authorities had seized it. Smalls bought it.\nThe former owner sued to get it back. Smalls kept it. His mother, Lydia, lived with him for the rest of her life. And later, he let his former enslaver's wife, the elderly Jane McKee, move back into her old home before she died.\nIn 1868, he became the first Black member of the state House. By 1875, he was in Congress. But in 1877, Democrats took control of the state government.",
+   "fact_ids": ["f9", "f10", "f121", "f122", "f124", "f125", "f141", "f151", "f152"],
+   "source_paragraphs": [3, 28, 35, 38, 39]
+  }
+ ],
+ "payoff_scene": 5,
+ "closing": "In 1895, he and five other Black delegates opposed a new state constitution that took the vote from Black citizens. They were outnumbered, and it was adopted. His words from that year are carved on his monument in Beaufort: \"My race needs no special defense, for the past history of them in this country proves them to be the equal of any people anywhere. All they need is an equal chance in the battle of life.\"",
+ "closing_fact_ids": ["f171", "f172", "f174", "f189", "f190"],
+ "question": "Hannah Smalls answered the escape plan with \"where you die, I will die\" and came aboard. Would you have gone?",
+ "title": "Robert Smalls Couldn't Buy His Family's Freedom. So He Took a Ship",
+ "description": "In May 1862, Robert Smalls was enslaved and steering a Confederate transport in Charleston Harbor. The price of his wife and children's freedom was $800; he had saved $100. One night, after the white officers went ashore, he put on the captain's uniform and a straw hat like the captain's, picked up the crew's families, and steered the Planter past the Confederate forts and Fort Sumter toward the Union fleet, flying a white bed sheet.\n\nThis is the story of that escape, what the ship carried, the house in Beaufort he came home to, and his later years in Congress.",
+ "tags": ["Robert Smalls", "Planter", "Civil War", "Fort Sumter", "Charleston Harbor", "Black history", "Reconstruction", "Beaufort South Carolina", "escape from slavery", "documentary", "history"],
+ "thumbnail_text": "HE TOOK THE CONFEDERATE SHIP",
+ "short": {
+  "title": "He Sailed His Family Past Fort Sumter",
+  "description": "May 1862: an enslaved pilot, the captain's straw hat, and the most heavily armed fort in Charleston Harbor. The true story of Robert Smalls and the Planter.",
+  "pinned_comment": "His crew begged him to steer wide of the fort. Would you have held the normal path?",
+  "beats": [
+   {"label": "hook", "narration": "An enslaved pilot sailed his family past the guns of Fort Sumter.", "fact_ids": ["f37", "f39", "f48"]},
+   {"label": "action", "narration": "With the white officers ashore, Robert Smalls put on the captain's uniform and a straw hat like his, and steered the Planter out, families aboard.", "fact_ids": ["f29", "f38", "f39"]},
+   {"label": "pressure", "narration": "At Fort Sumter, he gave the correct signal. There was a long pause. Then the fort signaled: all was well.", "fact_ids": ["f46", "f47", "f48"]},
+   {"label": "action", "narration": "A Union ship nearly fired on them, until someone spotted the white bed sheet his wife had brought.", "fact_ids": ["f49", "f50"]},
+   {"label": "micro_payoff", "narration": "Smalls took off his hat: \"Good morning, sir! I've brought you some of the old United States guns, sir!\"", "fact_ids": ["f54", "f55", "f191"]}
+  ]
+ },
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Robert_Smalls",
   "facts": [
