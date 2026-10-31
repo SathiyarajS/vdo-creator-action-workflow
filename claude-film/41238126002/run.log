@@ -84,3 +84,47 @@
 2026-10-31 21:00:46,547 INFO Face detected at (804,121) 251x251
 2026-10-31 21:00:52,500 INFO Director: ask 007-final_cut written (1398 chars, 2 attachments); waiting
 2026-10-31 21:01:38,504 INFO Director: ask 007-final_cut answered after 46s; notes: ["Retakes kept to the four plainest faults: a white man's hand for Smalls, a ship from the wrong era, a white flag the words name but the picture lacks, and a straw hat the words name but the picture lacks.", "4.7 (a Confederate watcher on the shore) is kept: it shows 'the watchers' and still reads as 1862."]
+2026-10-31 21:02:26,165 INFO Rendering 74 shots over 331.6 seconds
+2026-10-31 21:02:26,165 INFO Rendering segment 1/10: intro (9.50s)
+2026-10-31 21:02:26,177 INFO Short episode: scene 5 (Fort Sumter), beats 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10, 5.11
+2026-10-31 21:02:26,387 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:02:28,197 INFO Face detected at (729,127) 186x186
+2026-10-31 21:02:31,226 INFO Face detected at (602,216) 136x136
+2026-10-31 21:02:32,644 INFO Estimated timings for 3 untimed word(s): his family aboard
+2026-10-31 21:02:36,525 INFO Completed segment 1/10
+2026-10-31 21:02:36,525 INFO Rendering segment 2/10: scene-1-1 (38.07s)
+2026-10-31 21:02:37,566 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:02:37,924 INFO Estimated timings for 4 untimed word(s): United States guns sir
+2026-10-31 21:02:38,847 INFO Director: ask 008-short_visuals written (78332 chars, 0 attachments); waiting
+2026-10-31 21:03:05,797 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:03:15,375 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:03:49,550 INFO Completed segment 2/10
+2026-10-31 21:03:49,550 INFO Rendering segment 3/10: scene-2-1 (30.57s)
+2026-10-31 21:03:49,775 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:03:55,843 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:03:58,886 INFO Director: ask 008-short_visuals answered after 80s; notes: ["Several inherited cards did not match their lines (2.3 showed a teenage rigger for 'his family aboard'; 5.3's card showed crewmen at the fort). Each card was rewritten for its own line.", 'Hannah is about 28 in 1862 (five years older than Smalls, born 1839).']
+2026-10-31 21:04:07,535 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:04:15,937 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:04:26,295 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:04:40,507 INFO Completed segment 3/10
+2026-10-31 21:04:40,507 INFO Rendering segment 4/10: scene-3-1 (49.30s)
+2026-10-31 21:04:41,561 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:04:47,107 WARNING Image provider 1 refused beat short:short.3.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_48a537c3909d42639f1d1e46227a5fd5. safety_violations=[abuse
+2026-10-31 21:04:55,895 INFO Face detected at (1275,153) 158x158
+2026-10-31 21:05:09,302 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:05:21,129 INFO Face detected at (938,528) 136x136
+2026-10-31 21:05:33,179 INFO Face detected at (1082,282) 305x305
+2026-10-31 21:05:47,348 INFO Face detected at (1057,201) 304x304
+2026-10-31 21:06:05,523 INFO Face detected at (228,505) 127x127
+2026-10-31 21:06:11,182 INFO Face detected at (258,110) 229x229
+2026-10-31 21:06:17,237 INFO Completed segment 4/10
+2026-10-31 21:06:17,238 INFO Rendering segment 5/10: scene-4-1 (30.50s)
+2026-10-31 21:06:17,514 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:06:33,889 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:06:37,059 INFO Director: ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-10-31 21:06:54,296 INFO Face detected at (451,43) 413x413
+2026-10-31 21:07:00,292 INFO No face detected; falling back to upper-third framing
+2026-10-31 21:07:05,065 INFO Director: ask 009-short_cut answered after 28s; notes: ['No animations offered; the hook (1.1) and the loop shot (5.3) are clean and kept as they are.']
+2026-10-31 21:07:08,967 INFO Completed segment 5/10
+2026-10-31 21:07:08,967 INFO Rendering segment 6/10: scene-5-1 (46.20s)
+2026-10-31 21:07:10,003 INFO No face detected; falling back to upper-third framing

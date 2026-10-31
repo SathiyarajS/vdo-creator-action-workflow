@@ -1,0 +1,180 @@
+{
+  "short_title": "Past Fort Sumter in the Captain's Hat",
+  "story_warnings": [
+    "Grip images failed: short.2.1, short.5.1"
+  ],
+  "mode": "hybrid_loop",
+  "person_name": "Robert Smalls",
+  "narration": "He dressed as the captain to steal the captain's ship. In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard. At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past. The fort flashed its challenge. He gave the signs. There was a long pause. Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "He dressed as the captain to steal the captain's ship.",
+      "fact_ids": [
+        "f40",
+        "f2"
+      ],
+      "source_beat_ids": [
+        "4.1",
+        "4.2",
+        "6.2"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "captain's",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 54
+    },
+    {
+      "n": 2,
+      "narration": "In 1862, the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston, his family aboard.",
+      "fact_ids": [
+        "f16",
+        "f24",
+        "f41",
+        "f39"
+      ],
+      "source_beat_ids": [
+        "1.4",
+        "2.2",
+        "4.3",
+        "4.4"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "Smalls",
+      "caption_treatment": "standard",
+      "start_char": 55,
+      "end_char": 174
+    },
+    {
+      "n": 3,
+      "narration": "At Fort Sumter, the men urged him to steer wide. He refused, and steamed slowly past.",
+      "fact_ids": [
+        "f45",
+        "f46",
+        "f47"
+      ],
+      "source_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.6"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "refused",
+      "caption_treatment": "standard",
+      "start_char": 175,
+      "end_char": 260
+    },
+    {
+      "n": 4,
+      "narration": "The fort flashed its challenge. He gave the signs. There was a long pause.",
+      "fact_ids": [
+        "f48",
+        "f49"
+      ],
+      "source_beat_ids": [
+        "5.7",
+        "5.8",
+        "5.9"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "pause",
+      "caption_treatment": "standard",
+      "start_char": 261,
+      "end_char": 335
+    },
+    {
+      "n": 5,
+      "narration": "Then the fort signaled all was well. Smalls headed for the Union fleet and called out, \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+      "fact_ids": [
+        "f50",
+        "f51",
+        "f56",
+        "f57"
+      ],
+      "source_beat_ids": [
+        "5.11",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.9",
+        "6.10"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "guns",
+      "caption_treatment": "impact",
+      "start_char": 336,
+      "end_char": 501
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "After passing Fort Sumter, Smalls steered the Planter to the Union fleet and announced what he had brought.",
+  "larger_curiosity": "",
+  "word_count": 88,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "One Dollar in Sixteen",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "2.1",
+      "2.2",
+      "2.3",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "5.10",
+      "5.11",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.9",
+      "6.10"
+    ],
+    "allowed_fact_ids": [
+      "f13",
+      "f15",
+      "f16",
+      "f17",
+      "f24",
+      "f39",
+      "f40",
+      "f41",
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f56",
+      "f57",
+      "f2",
+      "f193"
+    ],
+    "micro_payoff": "He has the harbor expertise that may matter later, but buying his family’s freedom could take decades.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": false,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}

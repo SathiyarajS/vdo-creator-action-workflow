@@ -1,0 +1,159 @@
+{
+  "enabled": true,
+  "editor": "v2",
+  "source": "model",
+  "notes": [],
+  "moves": [
+    {
+      "shot": "scene-3-1#8",
+      "move": "drift_left"
+    },
+    {
+      "shot": "scene-5-1#6",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-8-1#5",
+      "move": "push_in"
+    }
+  ],
+  "splits": [
+    {
+      "boundary": "scene-1-1|5",
+      "type": "j",
+      "seconds": 0.3
+    },
+    {
+      "boundary": "scene-2-1|5",
+      "type": "j",
+      "seconds": 0.2
+    },
+    {
+      "boundary": "scene-6-1|6",
+      "type": "l",
+      "seconds": 0.3
+    },
+    {
+      "boundary": "scene-7-1|4",
+      "type": "j",
+      "seconds": 0.3
+    }
+  ],
+  "punch_aim": [
+    {
+      "segment": "scene-6-1",
+      "at": 34.594,
+      "target": "a cannon on the Planter's deck",
+      "how": "vision",
+      "box": [
+        0.23,
+        0.13,
+        0.76,
+        0.99
+      ],
+      "zoom": 1.12
+    },
+    {
+      "segment": "scene-8-1",
+      "at": 17.43,
+      "target": "Black crewmen crouching on deck",
+      "how": "vision",
+      "box": [
+        0.03,
+        0.23,
+        0.88,
+        0.9
+      ],
+      "zoom": 1.12
+    }
+  ],
+  "plan": {
+    "callouts": [
+      "c2",
+      "c3",
+      "c6",
+      "c10",
+      "c11",
+      "c12"
+    ],
+    "punches": [
+      {
+        "shot": "scene-6-1#9",
+        "target": "a cannon on the Planter's deck",
+        "at": 36.55
+      },
+      {
+        "shot": "scene-8-1#3",
+        "target": "Black crewmen crouching on deck",
+        "at": 17.43
+      }
+    ],
+    "cut_sounds": [
+      {
+        "shot": "scene-4-1#2",
+        "sound": "whoosh_soft"
+      },
+      {
+        "shot": "scene-6-1#1",
+        "sound": "whoosh_fast"
+      }
+    ],
+    "accents": []
+  },
+  "candidate_counts": {
+    "callouts": 12,
+    "shots": 70,
+    "questions": 0
+  },
+  "held_pictures_merged": 0,
+  "framing_cuts": 11,
+  "archive_pulses": 0,
+  "animation_sounds": 0,
+  "animations": 3,
+  "repeated_images_carried": 2,
+  "shots_given_motion": 25,
+  "map_style": "night",
+  "moving_cuts": 23,
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-3-1#6",
+        "transition": "dissolve",
+        "reason": "Into Hannah's answer, the film's tenderest moment: a dissolve, not a whip."
+      },
+      {
+        "shot": "scene-5-1#4",
+        "transition": "cut",
+        "reason": "The next words are 'he kept to the normal path, slowly'; a whip contradicts the slowness. A plain cut keeps the tension."
+      },
+      {
+        "shot": "scene-5-1#8",
+        "transition": "cut",
+        "reason": "After 'There was a long pause', a zoom_through breaks the held breath. A hard cut onto 'He expected cannon fire' lands harder."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-4-1#5",
+        "note": "The hand on the whistle cord is still a white man's hand, and it is daylight. It must be Robert Smalls, 23, a Black man with dark brown skin, in the captain's dark coat, pulling the steam-whistle cord in the pre-dawn dark (about 3-4 a.m.), harbor lights faint outside.",
+        "image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/af47fe4a3913764c51fa8348ae378c1a5638d6468c1c5218c470821d9ea2338d.jpg"
+      },
+      {
+        "shot": "scene-3-1#11",
+        "note": "The steamer looks like a large later iron ship with many funnels and lifeboats. Make it a small wooden 1860s Charleston harbor steamer at a wharf at night, and make the crewmen and families boarding it clearly enslaved Black men, women and children. No top hats, no white onlookers.",
+        "image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/e5e4a3e64345061b7ca40c0f1ac6cd6e73167f6fd2f5ddbeb5779984d33859a7.jpg"
+      },
+      {
+        "shot": "scene-6-1#2",
+        "note": "The words are about the white bed sheet raised as a flag of truce, but no sheet can be seen. Show the Planter, a wooden 1860s sidewheel steamer, from close enough that a plain white bed sheet hoisted on its mast or flagstaff is visible, faint against the pre-dawn dark sea.",
+        "image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/05073df8a79b48cdebd5b592c47bbba3b103f2ba3ad0766c507dd0ad5ce19775.jpg"
+      },
+      {
+        "shot": "scene-4-1#0",
+        "note": "The words say he put on the captain's uniform and a straw hat like the captain's; there is no straw hat. Show Robert Smalls, 23, a Black man, in the dark captain's coat, putting on a wide-brimmed straw hat, by lantern light in the small cabin at about 3 a.m.",
+        "image": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/368dac67ce67ef379374101714649166dfef24d8193d1aea44fee140f3ba7688.jpg"
+      }
+    ]
+  }
+}

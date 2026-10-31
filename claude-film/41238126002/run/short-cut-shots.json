@@ -1,0 +1,125 @@
+{
+ "shots": [
+  {
+   "shot_id": "short.1.1",
+   "seconds": 3.21,
+   "role": "hook",
+   "words": "He dressed as the captain to steal the captain's ship",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/5581822f13e028d35a3eb636f7040444d6fe5ebd307c0e7ca7024cf62e746f2a.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.2.1",
+   "seconds": 1.88,
+   "role": "context",
+   "words": "In 1862",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/short-vertical/archive-1-framed-vertical.jpg",
+   "how_made": "framed_archive",
+   "transition_out": "cut",
+   "image_review": "failed"
+  },
+  {
+   "shot_id": "short.2.2",
+   "seconds": 5.28,
+   "role": "context",
+   "words": "the enslaved wheelman Robert Smalls steered the Confederate ship Planter out of Charleston,",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/a04798cf976de0fceb3f382e4268a0bb515156cadbdbd8f6fd2e4a978c4c852a.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.2.3",
+   "seconds": 1.22,
+   "role": "context",
+   "words": "his family aboard.",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/9947af66b70dc352e7dc0815e08f9d97695cae90a1422e8a0c6abcd7dbdf028d.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.1",
+   "seconds": 1.24,
+   "role": "action",
+   "words": "At Fort Sumter",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/a22313c0f546fd8a558781897825c0722791316665558c97dbc9b96ddb2c58b9.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.2",
+   "seconds": 2.36,
+   "role": "action",
+   "words": "the men urged him to steer wide",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/35d94c11963245e834d1f116af9867eb7bbe9c70e14302eb59607d6bd75c79c2.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.3",
+   "seconds": 3.36,
+   "role": "action",
+   "words": "He refused and steamed slowly past",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/c4098b2244a8120956fea2e57a14a1a03f8d3fabb0707d1dba51154c14effdfa.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.4.1",
+   "seconds": 2.0,
+   "role": "pressure",
+   "words": "The fort flashed its challenge",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/4fff1134767de306b57baec79a7a0e2542bc1c06441634ca958906338801670e.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.4.2",
+   "seconds": 3.4,
+   "role": "pressure",
+   "words": "He gave the signs There was a long pause",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/6a0e1c109d4fe31b5b8a0ca5851839705b3d40430d664076de7a20d91411113f.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "zoom_through",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.5.1",
+   "seconds": 2.8,
+   "role": "micro_payoff",
+   "words": "Then the fort signaled all was well",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/short-vertical/archive-2-framed-vertical.jpg",
+   "how_made": "framed_archive",
+   "transition_out": "cut",
+   "image_review": "failed"
+  },
+  {
+   "shot_id": "short.5.2",
+   "seconds": 4.64,
+   "role": "micro_payoff",
+   "words": "Smalls headed for the Union fleet and called out Good morning sir",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/4676af5595f99f89d84bf73ace399920cc0584fc3de459469904b9d8fd58197d.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "zoom_through",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.5.3",
+   "seconds": 3.28,
+   "role": "micro_payoff",
+   "words": "I've brought you some of the old United States guns, sir!",
+   "picture": "/tmp/video-output/runs/20261031T203042Z-206209969d81/images/f8480b8287fcdf7f6b2ba75442f6036b8d9b486fab383fde09721a4d80f2b5ee.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  }
+ ],
+ "animations_offered": []
+}
