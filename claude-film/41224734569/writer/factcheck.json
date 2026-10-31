@@ -1,0 +1,46 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 7",
+   "sentence": "In the North, newspapers made him a hero.",
+   "kind": "overstated",
+   "issue": "The source says he became known as a hero and that newspapers reported his actions; it does not say newspapers made him one.",
+   "evidence": "“Smalls, having just turned 23, quickly became known in the North as a hero for his daring exploit. Newspapers and magazines reported his actions.”"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Her white captain fled the pilothouse for the coal bunker.",
+   "kind": "unsupported",
+   "issue": "The source says the captain fled to the coal bunker but does not identify his race.",
+   "evidence": "“Nickerson fled the pilot house for the coal-bunker.”"
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 866,
+  "seconds": 358,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "verdict": "fits"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 89,
+  "seconds": 36,
+  "target_seconds": [
+   25.0,
+   38.0
+  ],
+  "verdict": "fits"
+ },
+ "next": "run settle: the last round is used"
+}
