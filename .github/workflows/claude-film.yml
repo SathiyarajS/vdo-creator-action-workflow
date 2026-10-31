@@ -190,10 +190,15 @@ jobs:
           if not check.get('clean') and not (work / 'settled.json').is_file():
               sys.exit('Lines are still flagged and were not settled')
           print(f"{len(idea['scenes'])} scenes, fact check round {check['round']}, clean={check['clean']}")
+          length = check.get('length') or {}
+          print(f"Expected length: {length.get('words')} words, about {length.get('seconds')} s ({length.get('verdict')})")
+          if length and length.get('verdict') != 'fits':
+              print(f"::warning title=Film length::{length['verdict']} (about {length['seconds']} s; the voiced length decides)")
           PY
           {
             echo '## Writer'
             cat work/writer-report.md 2>/dev/null || echo '(no report)'
+            python -c "import json; l=json.load(open('work/factcheck.json')).get('length') or {}; print(f\"\n**Length:** {l.get('words')} words, about {l.get('seconds')} s ({l.get('verdict')})\")" || true
             [ -f work/settled.json ] && { echo; echo '### Settled lines'; echo '```json'; cat work/settled.json; echo '```'; }
           } >> "$GITHUB_STEP_SUMMARY"
 
