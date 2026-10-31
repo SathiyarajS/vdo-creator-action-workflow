@@ -1,0 +1,71 @@
+{
+  "enabled": true,
+  "candidates": 23,
+  "proposed": [
+    {
+      "beat": "4.3",
+      "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+      "why": "The 1862 engraving depicts the Planter run out of Charleston by Robert Smalls, matching the beat about steaming the ship out with the crew."
+    },
+    {
+      "beat": "6.9",
+      "title": "File:NH 58870 Robert Smalls.jpg",
+      "why": "This 1862 image is a portrait of Robert Smalls, from about the time of the escape being narrated."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "4.3",
+      "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+      "path": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-1.jpg",
+      "shows": "A two-panel historical engraving shows a portrait of Robert Smalls beside a steam-powered gunboat on the water near a wharf.",
+      "narration": "With seven of the eight enslaved crewmen, he steamed out and stopped at another wharf.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Smalls,_captain_of_the_gun-boat_%22Planter%22_The_gun-boat_%22Planter,%22_run_out_of_Charleston,_S.C.,_by_Robert_Smalls,_May_1862._LCCN97512451.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.9",
+      "title": "File:NH 58870 Robert Smalls.jpg",
+      "path": "/tmp/video-output/runs/20261031T203042Z-206209969d81/media/archive-2.jpg",
+      "shows": "A black-and-white engraved portrait of Robert Smalls wearing a suit, with a caption identifying him as captain of the gunboat Planter.",
+      "narration": "Smalls stepped forward, took off his hat, and shouted,",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NH_58870_Robert_Smalls.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "focus": {
+    "enabled": true,
+    "shots": [
+      {
+        "segment": "scene-4-1",
+        "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+        "kind": "engraving",
+        "narration": "With seven of the eight enslaved crewmen, he steamed out and stopped at another wharf.",
+        "box": [
+          0.6,
+          0.66,
+          0.95,
+          0.79
+        ],
+        "confidence": 0.78,
+        "text_seen": "Wharf beside the gunboat",
+        "treatment": "focus",
+        "reason": "detail matches the narration",
+        "zoom": 2.2,
+        "highlight_at": null
+      },
+      {
+        "segment": "scene-6-1",
+        "title": "File:NH 58870 Robert Smalls.jpg",
+        "kind": "engraving",
+        "narration": "Smalls stepped forward, took off his hat, and shouted, \"",
+        "treatment": "plain",
+        "reason": "no usable box",
+        "confidence": 0.99,
+        "text_seen": "Portrait of Robert Smalls"
+      }
+    ]
+  }
+}

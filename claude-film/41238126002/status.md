@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 20:47:06 UTC
+# Run status at 2026-10-31 20:52:09 UTC
 
-- Job running for 30m33s
-- Director deadline in 2h14m
+- Job running for 35m36s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 2 asks answered
-- Waiting asks: 003-visual_director (waiting 0m35s)
+- Director: running, 4 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -59,6 +59,9 @@
 2026-10-31 20:45:04Z ask 002-visual_director written (24068 chars, 0 attachments); waiting
 2026-10-31 20:45:22Z ask 002-visual_director answered after 18s; notes: ["6.5 now looks from the Onward's rail: a lookout's back in the foreground, the Planter dim and far off. It brings a person back into view and sets up the Onward shots that follow."]
 2026-10-31 20:46:30Z ask 003-visual_director written (37934 chars, 0 attachments); waiting
+2026-10-31 20:47:20Z ask 003-visual_director answered after 50s; notes: ['2.1 no longer stages the attack: Fort Sumter stands garrisoned in 1861, the place where the line says the war began.', "7.1 shows the Planter arrived among the fleet instead of a code-book handover; 7.2 is Smalls's own hand tracing the channels he had helped mine (f81).", "8.3 shows the empty pilothouse, what the captain's flight left behind, not the flight itself."]
+2026-10-31 20:48:00Z ask 004-animation_plan written (18425 chars, 0 attachments); waiting
+2026-10-31 20:48:32Z ask 004-animation_plan answered after 32s; notes: ["Hannah's vow (3.6-3.7) stays with the picture and its caption, with no motion: it is love and courage, not information."]
 ```
 
 ## End of the run log
@@ -77,4 +80,15 @@
 2026-10-31 20:45:04,820 INFO Director: ask 002-visual_director written (24068 chars, 0 attachments); waiting
 2026-10-31 20:45:22,821 INFO Director: ask 002-visual_director answered after 18s; notes: ["6.5 now looks from the Onward's rail: a lookout's back in the foreground, the Planter dim and far off. It brings a person back into view and sets up the Onward shots that follow."]
 2026-10-31 20:46:30,813 INFO Director: ask 003-visual_director written (37934 chars, 0 attachments); waiting
+2026-10-31 20:47:20,817 INFO Director: ask 003-visual_director answered after 50s; notes: ['2.1 no longer stages the attack: Fort Sumter stands garrisoned in 1861, the place where the line says the war began.', "7.1 shows the Planter arrived among the fleet instead of a code-book handover; 7.2 is Smalls's own hand tracing the channels he had helped mine (f81).", "8.3 shows the empty pilothouse, what the captain's flight left behind, not the flight itself."]
+2026-10-31 20:47:39,714 WARNING Hook narration runs 7.70s, past the 5.3s planned name reveal
+2026-10-31 20:47:39,718 WARNING Beat 8.5 runs 8.0s and has no usable split point; holding the frame
+2026-10-31 20:47:58,090 INFO Archive focus File:Robert Smalls, captain of the gun-boat "Planter" The gun-boat "Planter," run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg: focus (detail matches the narration)
+2026-10-31 20:48:00,560 INFO Archive focus File:NH 58870 Robert Smalls.jpg: plain (no usable box)
+2026-10-31 20:48:00,566 INFO Director: ask 004-animation_plan written (18425 chars, 0 attachments); waiting
+2026-10-31 20:48:32,569 INFO Director: ask 004-animation_plan answered after 32s; notes: ["Hannah's vow (3.6-3.7) stays with the picture and its caption, with no motion: it is love and courage, not information."]
+2026-10-31 20:50:04,291 WARNING Image provider 1 refused beat 3.9; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_0d2582df96b84feca80b51c6772823f0. safety_violations=[sexua
+2026-10-31 20:51:50,522 INFO No face detected; falling back to upper-third framing
+2026-10-31 20:52:02,667 INFO Face detected at (761,144) 327x327
+2026-10-31 20:52:02,789 INFO Face detected at (804,121) 251x251
 ```
