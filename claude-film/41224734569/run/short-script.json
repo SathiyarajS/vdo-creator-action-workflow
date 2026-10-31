@@ -1,0 +1,167 @@
+{
+  "short_title": "The Captain's Hat at Fort Sumter",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "Robert Smalls",
+  "narration": "His family was aboard a stolen Confederate ship. Robert Smalls, enslaved, wore the captain's straw hat and gave the right whistle signals, fort after fort. At Fort Sumter, his crew urged him to steer wide. He refused. That would arouse suspicion. The fort flashed its challenge. He gave the correct signs. Then, a long pause. Finally, all was well. Out of range, he raised a white bed sheet for the Union fleet, and called out: \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "His family was aboard a stolen Confederate ship.",
+      "fact_ids": [
+        "f2",
+        "f40"
+      ],
+      "source_beat_ids": [
+        "2.1",
+        "4.3"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "aboard",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 48
+    },
+    {
+      "n": 2,
+      "narration": "Robert Smalls, enslaved, wore the captain's straw hat and gave the right whistle signals, fort after fort.",
+      "fact_ids": [
+        "f2",
+        "f39",
+        "f41",
+        "f42"
+      ],
+      "source_beat_ids": [
+        "2.1",
+        "4.2",
+        "4.5"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "signals",
+      "caption_treatment": "standard",
+      "start_char": 49,
+      "end_char": 155
+    },
+    {
+      "n": 3,
+      "narration": "At Fort Sumter, his crew urged him to steer wide. He refused. That would arouse suspicion.",
+      "fact_ids": [
+        "f45",
+        "f46"
+      ],
+      "source_beat_ids": [
+        "5.4"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "refused",
+      "caption_treatment": "standard",
+      "start_char": 156,
+      "end_char": 246
+    },
+    {
+      "n": 4,
+      "narration": "The fort flashed its challenge. He gave the correct signs. Then, a long pause.",
+      "fact_ids": [
+        "f48",
+        "f49"
+      ],
+      "source_beat_ids": [
+        "5.6",
+        "5.7",
+        "5.8",
+        "5.9"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "pause",
+      "caption_treatment": "standard",
+      "start_char": 247,
+      "end_char": 325
+    },
+    {
+      "n": 5,
+      "narration": "Finally, all was well. Out of range, he raised a white bed sheet for the Union fleet, and called out: \"Good morning, sir! I've brought you some of the old United States guns, sir!\"",
+      "fact_ids": [
+        "f50",
+        "f51",
+        "f56",
+        "f192",
+        "f57"
+      ],
+      "source_beat_ids": [
+        "5.11",
+        "6.1",
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.6",
+        "6.7"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "guns",
+      "caption_treatment": "impact",
+      "start_char": 326,
+      "end_char": 506
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Smalls reaches the Union fleet with the Planter and its guns.",
+  "larger_curiosity": "",
+  "word_count": 89,
+  "episode": {
+    "source_scene_index": 2,
+    "scene_title": "Seven Miles Away",
+    "source_beat_ids": [
+      "2.1",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "5.10",
+      "5.11",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7"
+    ],
+    "allowed_fact_ids": [
+      "f2",
+      "f40",
+      "f39",
+      "f42",
+      "f41",
+      "f44",
+      "f45",
+      "f46",
+      "f48",
+      "f49",
+      "f50",
+      "f51",
+      "f52",
+      "f56",
+      "f192",
+      "f57"
+    ],
+    "micro_payoff": "The escape plan is no longer his alone; the trusted crewmen know about it.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": false,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}
