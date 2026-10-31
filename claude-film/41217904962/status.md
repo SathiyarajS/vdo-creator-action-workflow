@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 16:45:28 UTC
+# Run status at 2026-10-31 16:50:31 UTC
 
-- Job running for 40m34s
-- Director deadline in 2h04m
+- Job running for 45m37s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 7 asks answered
-- Waiting asks: 008-short_visuals (waiting 1m19s)
+- Director: running, 8 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -69,68 +69,69 @@
 2026-10-31 16:42:57Z ask 007-final_cut written (963 chars, 2 attachments); waiting
 2026-10-31 16:43:57Z ask 007-final_cut answered after 60s; notes: ["Moving cuts are cut back where the words are quiet or tense: Hannah's vow, the long pause at Sumter and the moment of freedom. They stay at the real jolts: the blockade reveal, the alarm and 'Good morning, sir'.", "Problems I could not fix in this ask because these shots are owned and keep their pictures. scene-2-1#4 (2.4) still shows children who read as East Asian, because the retake only replaced its second picture. scene-5-1#2 (5.2.2) shows a white crew raising the sheet, but the Planter's crew were enslaved Black men. scene-5-1#7 (5.9) still has a woman and boy aboard and a 20th-century twin-funnel liner. These should be flagged for the owner."]
 2026-10-31 16:44:09Z ask 008-short_visuals written (82367 chars, 0 attachments); waiting
+2026-10-31 16:45:31Z ask 008-short_visuals answered after 82s; notes: ['Several inherited cards were one line out of step with their words: 2.3, 2.4, 3.1, 3.3 and 5.1. Each picture is now planned for its own spoken line.', 'Smalls is drawn at 23, his age in May 1862, not as the older congressman.', "Shot 4.1 explicitly excludes women, children and modern funnels. The film's own 5.9 picture went wrong on exactly those points."]
 ```
 
 ## End of the run log
 ```
-2026-10-31 16:41:36,950 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:38,195 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:39,344 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:44,305 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:45,670 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:46,797 INFO Face detected at (985,98) 218x218
-2026-10-31 16:41:49,655 INFO Face detected at (794,75) 346x346
-2026-10-31 16:41:50,671 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:52,074 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:53,408 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:41:54,738 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:09,541 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:10,951 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:12,385 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:13,804 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:16,335 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:17,742 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:19,141 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:20,586 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:22,091 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:23,516 INFO Face detected at (1016,343) 314x314
-2026-10-31 16:42:24,813 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:26,173 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:27,595 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:28,927 INFO Face detected at (501,177) 164x164
-2026-10-31 16:42:30,303 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:35,820 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:37,510 INFO Face detected at (923,245) 210x210
-2026-10-31 16:42:38,699 INFO Face detected at (494,88) 189x189
-2026-10-31 16:42:43,716 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:45,088 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:46,575 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:49,638 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:53,904 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:42:57,693 INFO Director: ask 007-final_cut written (963 chars, 2 attachments); waiting
-2026-10-31 16:43:57,699 INFO Director: ask 007-final_cut answered after 60s; notes: ["Moving cuts are cut back where the words are quiet or tense: Hannah's vow, the long pause at Sumter and the moment of freedom. They stay at the real jolts: the blockade reveal, the alarm and 'Good morning, sir'.", "Problems I could not fix in this ask because these shots are owned and keep their pictures. scene-2-1#4 (2.4) still shows children who read as East Asian, because the retake only replaced its second picture. scene-5-1#2 (5.2.2) shows a white crew raising the sheet, but the Planter's crew were enslaved Black men. scene-5-1#7 (5.9) still has a woman and boy aboard and a 20th-century twin-funnel liner. These should be flagged for the owner."]
-2026-10-31 16:43:57,729 INFO Rendering 77 shots over 328.7 seconds
-2026-10-31 16:43:57,730 INFO Rendering segment 1/9: intro (8.40s)
-2026-10-31 16:43:57,738 INFO Short episode: scene 5 (A white bed sheet), beats 5.9, 5.10, 5.11, 5.12, 5.13, 5.14, 5.15, 5.16, 5.17
-2026-10-31 16:43:57,830 INFO Face detected at (461,124) 146x146
-2026-10-31 16:43:58,539 INFO Face detected at (623,74) 188x188
-2026-10-31 16:44:01,271 INFO Face detected at (1075,179) 226x226
-2026-10-31 16:44:07,456 INFO Completed segment 1/9
-2026-10-31 16:44:07,457 INFO Rendering segment 2/9: scene-1-1 (34.00s)
-2026-10-31 16:44:08,421 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:44:09,485 INFO Director: ask 008-short_visuals written (82367 chars, 0 attachments); waiting
-2026-10-31 16:44:18,271 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:44:29,057 INFO Face detected at (726,189) 235x235
-2026-10-31 16:44:34,575 INFO Face detected at (726,189) 235x235
-2026-10-31 16:44:38,823 INFO Face detected at (749,148) 329x329
-2026-10-31 16:44:46,878 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:44:52,468 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:44:56,803 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:45:05,690 INFO Completed segment 2/9
-2026-10-31 16:45:05,690 INFO Rendering segment 3/9: scene-2-1 (36.90s)
-2026-10-31 16:45:06,473 INFO No face detected; falling back to upper-third framing
-2026-10-31 16:45:11,714 INFO Face detected at (410,237) 126x126
-2026-10-31 16:45:17,216 INFO Face detected at (410,237) 126x126
-2026-10-31 16:45:21,555 INFO Face detected at (967,153) 187x187
-2026-10-31 16:45:25,702 INFO Face detected at (1447,536) 136x136
+2026-10-31 16:45:31,513 INFO Director: ask 008-short_visuals answered after 82s; notes: ['Several inherited cards were one line out of step with their words: 2.3, 2.4, 3.1, 3.3 and 5.1. Each picture is now planned for its own spoken line.', 'Smalls is drawn at 23, his age in May 1862, not as the older congressman.', "Shot 4.1 explicitly excludes women, children and modern funnels. The film's own 5.9 picture went wrong on exactly those points."]
+2026-10-31 16:45:33,917 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:41,933 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:50,204 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:58,305 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:03,565 INFO Completed segment 3/9
+2026-10-31 16:46:03,565 INFO Rendering segment 4/9: scene-3-1 (37.10s)
+2026-10-31 16:46:04,100 INFO Face detected at (1181,234) 129x129
+2026-10-31 16:46:09,275 INFO Face detected at (1181,234) 129x129
+2026-10-31 16:46:14,489 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:19,990 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:33,504 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:41,078 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:48,825 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:53,647 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:59,866 INFO Completed segment 4/9
+2026-10-31 16:46:59,867 INFO Rendering segment 5/9: scene-4-1 (44.40s)
+2026-10-31 16:47:00,625 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:04,763 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:12,131 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:16,793 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:21,148 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:27,511 INFO Face detected at (794,73) 348x348
+2026-10-31 16:47:33,127 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:38,087 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:46,674 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:54,007 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:01,366 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:06,472 INFO Completed segment 5/9
+2026-10-31 16:48:06,472 INFO Rendering segment 6/9: scene-5-1 (62.87s)
+2026-10-31 16:48:15,285 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:20,640 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:26,543 WARNING Short cut skipped: caption/audio slice does not exactly cover approved beat short.2
+2026-10-31 16:48:26,554 ERROR Derived Short failed: caption/audio slice does not exactly cover approved beat short.2
+Traceback (most recent call last):
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/derived_short.py", line 693, in build_derived_short
+    _, timings = _word_timings(plan, audio)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/derived_short.py", line 273, in _word_timings
+    raise ValueError(
+ValueError: caption/audio slice does not exactly cover approved beat short.2
+2026-10-31 16:48:29,766 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:36,702 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:42,817 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:46,734 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:53,316 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:05,416 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:10,046 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:17,041 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:21,205 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:29,269 INFO Face detected at (1010,325) 344x344
+2026-10-31 16:49:36,083 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:43,277 INFO Completed segment 6/9
+2026-10-31 16:49:43,277 INFO Rendering segment 7/9: scene-6-1 (38.10s)
+2026-10-31 16:49:44,125 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:51,527 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:59,764 INFO Face detected at (502,179) 161x161
+2026-10-31 16:50:04,469 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:50:17,668 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:50:23,475 INFO Face detected at (70,182) 332x332
 ```

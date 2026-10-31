@@ -107,3 +107,63 @@
 2026-10-31 16:45:17,216 INFO Face detected at (410,237) 126x126
 2026-10-31 16:45:21,555 INFO Face detected at (967,153) 187x187
 2026-10-31 16:45:25,702 INFO Face detected at (1447,536) 136x136
+2026-10-31 16:45:31,513 INFO Director: ask 008-short_visuals answered after 82s; notes: ['Several inherited cards were one line out of step with their words: 2.3, 2.4, 3.1, 3.3 and 5.1. Each picture is now planned for its own spoken line.', 'Smalls is drawn at 23, his age in May 1862, not as the older congressman.', "Shot 4.1 explicitly excludes women, children and modern funnels. The film's own 5.9 picture went wrong on exactly those points."]
+2026-10-31 16:45:33,917 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:41,933 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:50,204 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:45:58,305 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:03,565 INFO Completed segment 3/9
+2026-10-31 16:46:03,565 INFO Rendering segment 4/9: scene-3-1 (37.10s)
+2026-10-31 16:46:04,100 INFO Face detected at (1181,234) 129x129
+2026-10-31 16:46:09,275 INFO Face detected at (1181,234) 129x129
+2026-10-31 16:46:14,489 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:19,990 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:33,504 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:41,078 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:48,825 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:53,647 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:46:59,866 INFO Completed segment 4/9
+2026-10-31 16:46:59,867 INFO Rendering segment 5/9: scene-4-1 (44.40s)
+2026-10-31 16:47:00,625 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:04,763 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:12,131 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:16,793 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:21,148 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:27,511 INFO Face detected at (794,73) 348x348
+2026-10-31 16:47:33,127 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:38,087 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:46,674 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:47:54,007 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:01,366 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:06,472 INFO Completed segment 5/9
+2026-10-31 16:48:06,472 INFO Rendering segment 6/9: scene-5-1 (62.87s)
+2026-10-31 16:48:15,285 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:20,640 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:26,543 WARNING Short cut skipped: caption/audio slice does not exactly cover approved beat short.2
+2026-10-31 16:48:26,554 ERROR Derived Short failed: caption/audio slice does not exactly cover approved beat short.2
+Traceback (most recent call last):
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/derived_short.py", line 693, in build_derived_short
+    _, timings = _word_timings(plan, audio)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/derived_short.py", line 273, in _word_timings
+    raise ValueError(
+ValueError: caption/audio slice does not exactly cover approved beat short.2
+2026-10-31 16:48:29,766 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:36,702 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:42,817 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:46,734 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:48:53,316 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:05,416 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:10,046 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:17,041 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:21,205 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:29,269 INFO Face detected at (1010,325) 344x344
+2026-10-31 16:49:36,083 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:43,277 INFO Completed segment 6/9
+2026-10-31 16:49:43,277 INFO Rendering segment 7/9: scene-6-1 (38.10s)
+2026-10-31 16:49:44,125 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:51,527 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:49:59,764 INFO Face detected at (502,179) 161x161
+2026-10-31 16:50:04,469 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:50:17,668 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:50:23,475 INFO Face detected at (70,182) 332x332
