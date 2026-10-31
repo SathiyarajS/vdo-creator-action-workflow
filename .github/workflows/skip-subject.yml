@@ -1,0 +1,57 @@
+name: Skip subject
+
+# Mark a subject in the NamesBank as skipped, so the weekly pick passes over it, or
+# offer a skipped subject again. Nothing is made, uploaded or published; the only
+# change is one row in the Azure Used table, with the reason you give.
+
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: 'Subject name, exactly as in the NamesBank'
+        required: true
+        type: string
+      reason:
+        description: 'Why it is skipped (kept with the record)'
+        required: false
+        type: string
+        default: 'skipped by hand'
+      undo:
+        description: 'Undo: offer a skipped subject again'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  skip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out the pipeline code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: main
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the storage packages
+        run: pip install azure-data-tables==12.6.0 azure-storage-blob==12.25.1 python-dotenv==1.2.2
+
+      - name: Skip the subject (or offer it again)
+        env:
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          # Inputs arrive through the environment, never inside the command.
+          NAME: ${{ inputs.name }}
+          REASON: ${{ inputs.reason }}
+          UNDO: ${{ inputs.undo && '--undo' || '' }}
+        run: |
+          python -m code.skip_subject --name "$NAME" --reason "$REASON" $UNDO | tee /tmp/skip.txt
+          echo "::notice title=Skip subject::$(tail -1 /tmp/skip.txt)"
