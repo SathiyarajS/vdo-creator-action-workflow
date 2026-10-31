@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 18:52:04 UTC
+# Run status at 2026-10-31 18:57:08 UTC
 
-- Job running for 1h10m
-- Director deadline in 1h34m
+- Job running for 1h15m
+- Director deadline in 1h29m
 - Film run: running
 - Director: running, 8 asks answered
-- Waiting asks: 009-short_cut (waiting 21m39s)
+- Waiting asks: 009-short_cut (waiting 26m42s)
 
 ## Steps
 **film**: in_progress 
