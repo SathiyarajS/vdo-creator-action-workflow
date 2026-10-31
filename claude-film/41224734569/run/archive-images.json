@@ -1,0 +1,63 @@
+{
+  "enabled": true,
+  "candidates": 23,
+  "proposed": [
+    {
+      "beat": "2.2",
+      "title": "File:NH 58870 Robert Smalls.jpg",
+      "why": "The 1862 photograph shows Robert Smalls during the period he was assigned to steer the Planter."
+    },
+    {
+      "beat": "6.7",
+      "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+      "why": "The 1862 engraving depicts Smalls and the Planter, the ship he brought to Union forces."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "2.2",
+      "title": "File:NH 58870 Robert Smalls.jpg",
+      "path": "/tmp/video-output/runs/20261031T175413Z-0f93a47e8f3e/media/archive-1.jpg",
+      "shows": "A black-and-white engraved portrait of Robert Smalls in a suit, with a caption identifying him as captain of the gunboat Planter.",
+      "narration": "That fall, Smalls was put at the wheel of the Planter, a lightly armed Confederate transport.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:NH_58870_Robert_Smalls.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.7",
+      "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+      "path": "/tmp/video-output/runs/20261031T175413Z-0f93a47e8f3e/media/archive-2.jpg",
+      "shows": "A wood engraving shows a portrait of Robert Smalls beside an image of the steam gunboat Planter, with printed text below.",
+      "narration": "I've brought you some of the old United States guns, sir!\"",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Robert_Smalls,_captain_of_the_gun-boat_%22Planter%22_The_gun-boat_%22Planter,%22_run_out_of_Charleston,_S.C.,_by_Robert_Smalls,_May_1862._LCCN97512451.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "focus": {
+    "enabled": true,
+    "shots": [
+      {
+        "segment": "scene-2-1",
+        "title": "File:NH 58870 Robert Smalls.jpg",
+        "kind": "engraving",
+        "narration": ". That fall, Smalls was put at the wheel of the Planter, a lightly armed Confederate transport.",
+        "treatment": "plain",
+        "reason": "no usable box",
+        "confidence": 0.99,
+        "text_seen": "Robert Smalls"
+      },
+      {
+        "segment": "scene-6-1",
+        "title": "File:Robert Smalls, captain of the gun-boat \"Planter\" The gun-boat \"Planter,\" run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg",
+        "kind": "engraving",
+        "narration": "I've brought you some of the old United States guns, sir!\"",
+        "treatment": "plain",
+        "reason": "the detail found is not what the line names",
+        "confidence": 0.79,
+        "text_seen": "Cannons on the gunboat deck"
+      }
+    ]
+  }
+}
