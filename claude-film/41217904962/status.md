@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 16:25:17 UTC
+# Run status at 2026-10-31 16:30:19 UTC
 
-- Job running for 20m23s
-- Director deadline in 2h24m
+- Job running for 25m25s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 0 asks answered
-- Waiting asks: 001-shot_cards (waiting 6m43s)
+- Director: running, 3 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -52,6 +52,11 @@
 ```
 2026-10-31 16:16:00Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-10-31 18:49:54Z
 2026-10-31 16:18:33Z ask 001-shot_cards written (51444 chars, 0 attachments); waiting
+2026-10-31 16:27:26Z ask 001-shot_cards answered after 532s; notes: ["2.4 is an insert of the sleeping children ('our little ones') under Hannah's spoken words; her face is never asked to carry the quote.", "4.2/4.3 split the witness quote at 'and' so the men and the women each get their own picture.", "4.11, 5.15 and 5.17 are the only intensity-5 beats: the fort's release, the first clear look at Smalls, and freedom.", '6.7 shows Lincoln alone, not a meeting: the facts say they went to persuade him, not that a meeting is pictured.', "7.4 keeps 'seized' and 'bought' in one shot because 'Smalls bought it.' is under the 4-word minimum; the picture stages only the purchase (Smalls at the gate), not the seizure.", '7.9 calls back to 6.6: the unfinished dome of 1862 is complete when Smalls arrives in Congress.']
+2026-10-31 16:27:26Z ask 002-visual_director written (25552 chars, 0 attachments); waiting
+2026-10-31 16:27:44Z ask 002-visual_director answered after 18s; notes: ["2.4 now cites only f33 (Hannah's words); the children are described by role, not the scene-1 birth fact.", '7.8 shows Smalls at work at his desk; no rostrum or occasion. New profile continuity_25 drops the rostrum from the place.']
+2026-10-31 16:28:50Z ask 003-visual_director written (36126 chars, 0 attachments); waiting
+2026-10-31 16:29:26Z ask 003-visual_director answered after 36s; notes: ['4.1 now holds the 3.7 image of Sumter across the scene break instead of a near-duplicate closer view.', '2.5 and 5.7 now stage only what their facts establish: the moored ship, and the steamer with the pale cloth seen in fuller light.']
 ```
 
 ## End of the run log
@@ -63,4 +68,14 @@
 2026-10-31 16:17:55,588 INFO Length plan: 192 ledger facts -> 868 words, 300-360s
 2026-10-31 16:18:20,386 INFO Name reveal ran 6.00s; using 'Robert Smalls was a United States congressman.'
 2026-10-31 16:18:33,975 INFO Director: ask 001-shot_cards written (51444 chars, 0 attachments); waiting
+2026-10-31 16:27:26,020 INFO Director: ask 001-shot_cards answered after 532s; notes: ["2.4 is an insert of the sleeping children ('our little ones') under Hannah's spoken words; her face is never asked to carry the quote.", "4.2/4.3 split the witness quote at 'and' so the men and the women each get their own picture.", "4.11, 5.15 and 5.17 are the only intensity-5 beats: the fort's release, the first clear look at Smalls, and freedom.", '6.7 shows Lincoln alone, not a meeting: the facts say they went to persuade him, not that a meeting is pictured.', "7.4 keeps 'seized' and 'bought' in one shot because 'Smalls bought it.' is under the 4-word minimum; the picture stages only the purchase (Smalls at the gate), not the seizure.", '7.9 calls back to 6.6: the unfinished dome of 1862 is complete when Smalls arrives in Congress.']
+2026-10-31 16:27:26,062 WARNING Visual direction validation found 2 issue(s); running one bounded Director repair
+2026-10-31 16:27:26,063 INFO Director: ask 002-visual_director written (25552 chars, 0 attachments); waiting
+2026-10-31 16:27:44,065 INFO Director: ask 002-visual_director answered after 18s; notes: ["2.4 now cites only f33 (Hannah's words); the children are described by role, not the scene-1 birth fact.", '7.8 shows Smalls at work at his desk; no rostrum or occasion. New profile continuity_25 drops the rostrum from the place.']
+2026-10-31 16:28:50,297 INFO Director: ask 003-visual_director written (36126 chars, 0 attachments); waiting
+2026-10-31 16:29:26,300 INFO Director: ask 003-visual_director answered after 36s; notes: ['4.1 now holds the 3.7 image of Sumter across the scene break instead of a near-duplicate closer view.', '2.5 and 5.7 now stage only what their facts establish: the moored ship, and the steamer with the pale cloth seen in fuller light.']
+2026-10-31 16:30:02,356 WARNING Hook narration runs 5.60s, past the 5.3s planned name reveal
+2026-10-31 16:30:02,357 WARNING Beat 2.4 runs 7.6s and has no usable split point; holding the frame
+2026-10-31 16:30:02,358 WARNING Beat 4.10 runs 7.7s and has no usable split point; holding the frame
+2026-10-31 16:30:03,298 INFO Archive search (name 'Robert Smalls') failed: Commons API query failed
 ```
