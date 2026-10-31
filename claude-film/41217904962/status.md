@@ -1,7 +1,7 @@
-# Run status at 2026-10-31 16:05:07 UTC
+# Run status at 2026-10-31 16:10:09 UTC
 
-- Job running for 0m13s
-- Director deadline in 2h44m
+- Job running for 5m15s
+- Director deadline in 2h39m
 - Waiting asks: none
 
 ## Steps
@@ -9,17 +9,17 @@
 - 1. Set up job: completed success (2s)
 - 2. Set the time limits: completed success (0s)
 - 3. Check out the pipeline code: completed success (9s)
-- 4. Set up Python 3.11: in_progress 
-- 5. Ship the logs every 5 minutes (to the run-logs branch): pending 
-- 6. Install system dependencies and fonts: pending 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Offline regression gate before paid work: pending 
-- 12. Read the submitted idea: pending 
-- 13. Research the subject: pending 
-- 14. Writer (Claude Opus) writes and checks the narration: pending 
+- 4. Set up Python 3.11: completed success (3s)
+- 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
+- 6. Install system dependencies and fonts: completed success (30s)
+- 7. Install Python dependencies: completed success (29s)
+- 8. Restore the scene vision models: completed success (0s)
+- 9. Download the scene vision models: completed success (1s)
+- 10. Check the scene vision models: completed success (0s)
+- 11. Offline regression gate before paid work: completed success (7s)
+- 12. Read the submitted idea: completed success (1s)
+- 13. Research the subject: completed success (121s)
+- 14. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 15. Report the writer session: pending 
 - 16. Act on the writer's verdict: pending 
 - 17. Check the narration is ready: pending 
@@ -39,6 +39,8 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 63. Post Writer (Claude Opus) writes and checks the narration: pending 
+- 64. Post Restore the scene vision models: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **route**: completed skipped
