@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 20:31:54 UTC
+# Run status at 2026-10-31 20:36:58 UTC
 
-- Job running for 15m21s
-- Director deadline in 2h29m
+- Job running for 20m25s
+- Director deadline in 2h24m
 - Film run: running
 - Director: running, 0 asks answered
-- Waiting asks: none
+- Waiting asks: 001-shot_cards (waiting 4m19s)
 
 ## Steps
 **film**: in_progress 
@@ -54,6 +54,7 @@
 ## Last director events
 ```
 2026-10-31 20:30:42Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-10-31 23:01:33Z
+2026-10-31 20:32:38Z ask 001-shot_cards written (48772 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -63,4 +64,8 @@
 2026-10-31 20:30:46,607 INFO Verified Robert Smalls -> Robert Smalls via wikidata Q471892
 2026-10-31 20:30:47,671 INFO Verified source and portrait; generating grounded script
 2026-10-31 20:31:51,168 INFO Length plan: 194 ledger facts -> 869 words, 300-360s
+2026-10-31 20:32:17,477 INFO Estimated timings for 3 untimed word(s): terms in Congress
+2026-10-31 20:32:20,318 INFO Name reveal ran 3.90s; using 'This is Robert Smalls.'
+2026-10-31 20:32:28,648 INFO Hook ran 7.35s; shortened to 'An enslaved crewman steered a Confederate ship past five forts. His wife and children were aboard.' (6.80s)
+2026-10-31 20:32:38,708 INFO Director: ask 001-shot_cards written (48772 chars, 0 attachments); waiting
 ```
