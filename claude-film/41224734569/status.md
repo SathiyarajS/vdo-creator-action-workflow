@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 18:31:50 UTC
+# Run status at 2026-10-31 18:36:54 UTC
 
-- Job running for 50m41s
-- Director deadline in 1h54m
+- Job running for 55m45s
+- Director deadline in 1h49m
 - Film run: running
 - Director: running, 8 asks answered
-- Waiting asks: 009-short_cut (waiting 1m24s)
+- Waiting asks: 009-short_cut (waiting 6m29s)
 
 ## Steps
 **film**: in_progress 
@@ -75,8 +75,6 @@
 
 ## End of the run log
 ```
-2026-10-31 18:25:50,869 INFO No face detected; falling back to upper-third framing
-2026-10-31 18:25:55,892 INFO Completed segment 1/10
 2026-10-31 18:25:55,892 INFO Rendering segment 2/10: scene-1-1 (36.87s)
 2026-10-31 18:25:56,721 INFO No face detected; falling back to upper-third framing
 2026-10-31 18:26:02,918 INFO No face detected; falling back to upper-third framing
@@ -135,4 +133,6 @@
 2026-10-31 18:31:34,269 INFO Face detected at (1524,224) 134x134
 2026-10-31 18:31:43,777 INFO Completed segment 9/10
 2026-10-31 18:31:43,777 INFO Rendering segment 10/10: outro (29.90s)
+2026-10-31 18:32:03,906 INFO Completed segment 10/10
+::notice title=Film edit::Edit (v2, from model): 7 of 11 spoken years/numbers shown, 2 punch-ins, 2 cut sounds, 22 moving cuts, 5 cut-ins, map style night%0AAnimations: 3 planned, 3 made (place_locator, place_locator, quote_typography), 0 rejected%0AExplainer graphics: ['scene-1-1#5: name_tag MARRIED HANNAH JONES'] graphics, [] timelines/walls, ['scene-1-1#0: depth', 'scene-1-1#2: depth', 'scene-1-1#4: depth', 'scene-1-1#6: depth', 'scene-1-1#6: annotate', 'scene-2-1#0: depth', 'scene-2-1#2: depth', 'scene-2-1#4: depth', 'scene-2-1#5: annotate', 'scene-3-1#1: depth', 'scene-3-1#3: depth', 'scene-3-1#5: depth', 'scene-4-1#0: depth', 'scene-4-1#2: depth', 'scene-4-1#4: depth', 'scene-5-1#0: depth', 'scene-5-1#2: depth', 'scene-5-1#4: depth', 'scene-5-1#6: depth', 'scene-5-1#8: depth', 'scene-5-1#10: depth', 'scene-5-1#12: depth', 'scene-6-1#0: depth', 'scene-6-1#4: depth', 'scene-6-1#6: depth', 'scene-7-1#0: depth', 'scene-7-1#2: depth', 'scene-7-1#4: depth', 'scene-7-1#6: depth', 'scene-7-1#8: depth', 'scene-8-1#1: depth', 'scene-8-1#3: depth', 'scene-8-1#5: depth', 'scene-8-1#5: annotate'] effects; dropped ["scene-1-1#0: 'one' not clearly visible", 'scene-1-1#4: annotation has no time to be read', 'scene-2-1#0: annotation has no time to be read', "scene-3-1#1: 'captain' not clearly visible", "scene-3-1#3: 'Hannah' not clearly visible", "scene-3-1#6: 'three crewmen' not clearly visible", "scene-4-1#2: 'wharf' not clearly visible", "scene-4-1#4: 'whistle' not clearly visible", 'scene-4-1#0: name_tag has no time to be read', 'scene-4-1#1: annotation has no time to be read', "scene-5-1#2: 'One' not clearly visible", 'scene-5-1#1: annotation has no time to be read', 'scene-5-1#8: annotation has no time to be read', "scene-7-1#1: 'Black' not clearly visible", "scene-7-1#3: 'Planter' not clearly visible", "scene-7-1#5: 'Black crewmen' not clearly visible", "scene-8-1#1: 'house' not clearly visible", "scene-8-1#3: 'elderly' not clearly visible", "scene-8-1#4: 'man' not clearly visible"]%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
 ```
