@@ -4,6 +4,11 @@ the change, and never in a film run.
 For every `run:` step: the shell script must parse (bash -n), and every embedded
 Python snippet (python - <<'PY' ... PY) must compile. ${{ ... }} expressions are
 replaced by a placeholder first, as GitHub would fill them in.
+
+It also refuses a line that is only `[ test ] && command`: under GitHub's `bash -e`
+a false test there can end the step as failed when it is the last command of the
+step or of a { } group (a clean fact check once failed a Claude film this way).
+Write `if [ test ]; then command; fi`, or end the line with `|| true`.
 """
 import re
 import subprocess
@@ -13,6 +18,7 @@ from pathlib import Path
 
 import yaml
 
+TEST_AND = re.compile(r'^\s*\[\[? .*\]\]? && (?!.*\|\| true\s*$)', re.M)
 HEREDOC = re.compile(r"python3?\s+-\s*<<-?\s*'?(\w+)'?[^\n]*\n(.*?)\n\s*\1\s*$", re.S | re.M)
 
 
@@ -32,6 +38,9 @@ def check(label, script):
     shell = subprocess.run(['bash', '-n', f.name], capture_output=True, text=True)
     if shell.returncode:
         problems.append(f'{label}: shell does not parse: {shell.stderr.strip()}')
+    for line in TEST_AND.findall(text):
+        problems.append(f'{label}: a bare "[ test ] && command" line can fail the step; '
+                        f'use if/then or add "|| true": {line.strip()}')
     for match in HEREDOC.finditer(text):
         try:
             compile(match.group(2), label, 'exec')

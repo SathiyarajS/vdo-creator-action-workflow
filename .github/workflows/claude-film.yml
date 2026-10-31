@@ -358,7 +358,7 @@ jobs:
             echo '## Writer'
             cat work/writer-report.md 2>/dev/null || echo '(no report)'
             python -c "import json; l=json.load(open('work/factcheck.json')).get('length') or {}; print(f\"\n**Length:** {l.get('words')} words, about {l.get('seconds')} s ({l.get('verdict')})\")" || true
-            [ -f work/settled.json ] && { echo; echo '### Settled lines'; echo '```json'; cat work/settled.json; echo '```'; }
+            if [ -f work/settled.json ]; then echo; echo '### Settled lines'; echo '```json'; cat work/settled.json; echo '```'; fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post the idea's changes on its issue
