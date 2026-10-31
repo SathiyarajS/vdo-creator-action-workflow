@@ -1,0 +1,29 @@
+name: Check workflows
+
+# Every change to the workflows is checked before it can break a film: each run
+# step's shell script must parse and each embedded Python snippet must compile.
+# No secrets, no paid calls.
+
+on:
+  push:
+    paths: ['.github/**']
+  pull_request:
+    paths: ['.github/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check every script in the workflows
+        run: |
+          pip install pyyaml==6.0.2
+          python .github/checks/check_workflows.py .github/workflows
