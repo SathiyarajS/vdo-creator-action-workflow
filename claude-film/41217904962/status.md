@@ -1,10 +1,10 @@
-# Run status at 2026-10-31 16:30:19 UTC
+# Run status at 2026-10-31 16:35:22 UTC
 
-- Job running for 25m25s
-- Director deadline in 2h19m
+- Job running for 30m28s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 3 asks answered
-- Waiting asks: none
+- Director: running, 4 asks answered
+- Waiting asks: 005-picture_review (waiting 0m48s)
 
 ## Steps
 **film**: in_progress 
@@ -27,11 +27,11 @@
 - 17. Check the narration is ready: completed success (0s)
 - 18. Post the idea's changes on its issue: completed success (1s)
 - 19. Start the film run (waits on the director): completed success (0s)
-- 20. Director (Claude Opus) directs the film: in_progress 
-- 21. Report the director session: pending 
-- 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
-- 23. Report the reviewer session: pending 
-- 24. Director (Claude Opus) finishes the cut: pending 
+- 20. Director (Claude Opus) directs the film: completed success (1128s)
+- 21. Report the director session: completed success (0s)
+- 22. Reviewer (Claude Sonnet) reviews the pictures: completed success (36s)
+- 23. Report the reviewer session: completed success (0s)
+- 24. Director (Claude Opus) finishes the cut: in_progress 
 - 25. Report the director finish session: pending 
 - 26. Check whether an ask is left unanswered: pending 
 - 27. Director (Claude Opus) answers what is still waiting: pending 
@@ -41,6 +41,8 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 60. Post Director (Claude Opus) finishes the cut: pending 
+- 61. Post Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 62. Post Director (Claude Opus) directs the film: pending 
 - 63. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 64. Post Restore the scene vision models: pending 
@@ -57,6 +59,9 @@
 2026-10-31 16:27:44Z ask 002-visual_director answered after 18s; notes: ["2.4 now cites only f33 (Hannah's words); the children are described by role, not the scene-1 birth fact.", '7.8 shows Smalls at work at his desk; no rostrum or occasion. New profile continuity_25 drops the rostrum from the place.']
 2026-10-31 16:28:50Z ask 003-visual_director written (36126 chars, 0 attachments); waiting
 2026-10-31 16:29:26Z ask 003-visual_director answered after 36s; notes: ['4.1 now holds the 3.7 image of Sumter across the scene break instead of a near-duplicate closer view.', '2.5 and 5.7 now stage only what their facts establish: the moored ship, and the steamer with the pale cloth seen in fuller light.']
+2026-10-31 16:30:26Z ask 004-animation_plan written (18668 chars, 0 attachments); waiting
+2026-10-31 16:30:46Z ask 004-animation_plan answered after 20s; notes: ["2.4 (Hannah's words) gets no quote typography on purpose: it is the film's love-and-courage moment and belongs to the picture.", 'No chart for $800 against $100: the two numbers sit in separate shots and the callouts already carry them.']
+2026-10-31 16:34:34Z ask 005-picture_review written (20620 chars, 17 attachments); waiting
 ```
 
 ## End of the run log
@@ -78,4 +83,13 @@
 2026-10-31 16:30:02,357 WARNING Beat 2.4 runs 7.6s and has no usable split point; holding the frame
 2026-10-31 16:30:02,358 WARNING Beat 4.10 runs 7.7s and has no usable split point; holding the frame
 2026-10-31 16:30:03,298 INFO Archive search (name 'Robert Smalls') failed: Commons API query failed
+2026-10-31 16:30:23,348 INFO Archive focus File:NH 58870 Robert Smalls.jpg: plain (no usable box)
+2026-10-31 16:30:25,043 INFO Archive focus File:Robert Smalls, captain of the gun-boat "Planter" The gun-boat "Planter," run out of Charleston, S.C., by Robert Smalls, May 1862. LCCN97512451.jpg: plain (nothing found that matches the narration)
+2026-10-31 16:30:26,919 INFO Archive focus File:Robert Smalls - Brady-Handy.jpg: plain (nothing found that matches the narration)
+2026-10-31 16:30:26,924 INFO Director: ask 004-animation_plan written (18668 chars, 0 attachments); waiting
+2026-10-31 16:30:46,926 INFO Director: ask 004-animation_plan answered after 20s; notes: ["2.4 (Hannah's words) gets no quote typography on purpose: it is the film's love-and-courage moment and belongs to the picture.", 'No chart for $800 against $100: the two numbers sit in separate shots and the callouts already carry them.']
+2026-10-31 16:34:03,584 INFO No face detected; falling back to upper-third framing
+2026-10-31 16:34:15,299 INFO Face detected at (750,149) 328x328
+2026-10-31 16:34:15,396 INFO Face detected at (725,188) 241x241
+2026-10-31 16:34:34,268 INFO Director: ask 005-picture_review written (20620 chars, 17 attachments); waiting
 ```
