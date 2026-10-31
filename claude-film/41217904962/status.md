@@ -1,8 +1,10 @@
-# Run status at 2026-10-31 16:15:12 UTC
+# Run status at 2026-10-31 16:20:14 UTC
 
-- Job running for 10m18s
-- Director deadline in 2h34m
-- Waiting asks: none
+- Job running for 15m20s
+- Director deadline in 2h29m
+- Film run: running
+- Director: running, 0 asks answered
+- Waiting asks: 001-shot_cards (waiting 1m40s)
 
 ## Steps
 **film**: in_progress 
@@ -19,13 +21,13 @@
 - 11. Offline regression gate before paid work: completed success (7s)
 - 12. Read the submitted idea: completed success (1s)
 - 13. Research the subject: completed success (121s)
-- 14. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 15. Report the writer session: pending 
-- 16. Act on the writer's verdict: pending 
-- 17. Check the narration is ready: pending 
-- 18. Post the idea's changes on its issue: pending 
-- 19. Start the film run (waits on the director): pending 
-- 20. Director (Claude Opus) directs the film: pending 
+- 14. Writer (Claude Opus) writes and checks the narration: completed success (462s)
+- 15. Report the writer session: completed success (0s)
+- 16. Act on the writer's verdict: completed success (0s)
+- 17. Check the narration is ready: completed success (0s)
+- 18. Post the idea's changes on its issue: completed success (1s)
+- 19. Start the film run (waits on the director): completed success (0s)
+- 20. Director (Claude Opus) directs the film: in_progress 
 - 21. Report the director session: pending 
 - 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 23. Report the reviewer session: pending 
@@ -39,8 +41,26 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 62. Post Director (Claude Opus) directs the film: pending 
 - 63. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 64. Post Restore the scene vision models: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **route**: completed skipped
+
+## Last director events
+```
+2026-10-31 16:16:00Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-10-31 18:49:54Z
+2026-10-31 16:18:33Z ask 001-shot_cards written (51444 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-10-31 16:16:00,441 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-10-31 18:49:54Z
+2026-10-31 16:16:02,760 INFO Run 20261031T161600Z-490602a3e72b: selected Robert Smalls
+2026-10-31 16:16:03,704 INFO Verified Robert Smalls -> Robert Smalls via wikidata Q471892
+2026-10-31 16:16:04,508 INFO Verified source and portrait; generating grounded script
+2026-10-31 16:17:55,588 INFO Length plan: 192 ledger facts -> 868 words, 300-360s
+2026-10-31 16:18:20,386 INFO Name reveal ran 6.00s; using 'Robert Smalls was a United States congressman.'
+2026-10-31 16:18:33,975 INFO Director: ask 001-shot_cards written (51444 chars, 0 attachments); waiting
+```

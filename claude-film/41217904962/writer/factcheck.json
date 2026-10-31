@@ -1,17 +1,9 @@
 {
- "round": 2,
+ "round": 3,
  "max_rounds": 3,
- "flagged": [
-  {
-   "part": "scene 6",
-   "sentence": "That August, he took one request to Washington, for Lincoln and his Secretary of War: let Black men fight for the Union.",
-   "kind": "overstated",
-   "issue": "The source says Smalls and the minister went together to persuade Lincoln and Stanton; it does not present this as Smalls's solo request.",
-   "evidence": "They wanted to persuade Lincoln and Secretary of War Edwin Stanton to permit African-American men to fight for the Union."
-  }
- ],
+ "flagged": [],
  "sentence_check": "done",
- "clean": false,
+ "clean": true,
  "length": {
   "words": 870,
   "seconds": 360,
@@ -35,5 +27,5 @@
   ],
   "verdict": "fits"
  },
- "next": "repair only the flagged lines, then run factcheck again"
+ "next": "clean: go on"
 }
