@@ -1,6 +1,6 @@
 ---
-name: Narration idea
-about: Paste an idea document; the weekly pipeline makes the film from it
+name: Narration idea (regular film)
+about: Paste an idea document; the regular pipeline makes the film from your narration
 title: "Idea: <subject name>"
 labels: idea
 ---
