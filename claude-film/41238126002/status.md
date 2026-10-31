@@ -1,9 +1,9 @@
-# Run status at 2026-10-31 20:52:09 UTC
+# Run status at 2026-10-31 20:57:13 UTC
 
-- Job running for 35m36s
-- Director deadline in 2h09m
+- Job running for 40m40s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 4 asks answered
+- Director: running, 5 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -27,14 +27,14 @@
 - 17. Check the narration is ready: completed success (0s)
 - 18. Post the idea's changes on its issue: completed success (1s)
 - 19. Start the film run (waits on the director): completed success (0s)
-- 20. Director (Claude Opus) directs the film: in_progress 
-- 21. Report the director session: pending 
-- 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
-- 23. Report the reviewer session: pending 
-- 24. Director (Claude Opus) finishes the cut: pending 
-- 25. Report the director finish session: pending 
-- 26. Check whether an ask is left unanswered: pending 
-- 27. Director (Claude Opus) answers what is still waiting: pending 
+- 20. Director (Claude Opus) directs the film: completed success (1315s)
+- 21. Report the director session: completed success (0s)
+- 22. Reviewer (Claude Sonnet) reviews the pictures: completed success (35s)
+- 23. Report the reviewer session: completed success (0s)
+- 24. Director (Claude Opus) finishes the cut: completed success (12s)
+- 25. Report the director finish session: completed success (0s)
+- 26. Check whether an ask is left unanswered: completed success (60s)
+- 27. Director (Claude Opus) answers what is still waiting: in_progress 
 - 28. Report the last director session: pending 
 - 29. Wait for Claude's usage to reset, if an ask is still waiting: pending 
 - 30. Director (Claude Opus) answers after the usage reset: pending 
@@ -44,6 +44,9 @@
 - 34. Report the idea's result on its issue: pending 
 - 35. Ship the logs one last time: pending 
 - 36. Alert on a failure the run could not report itself: pending 
+- 65. Post Director (Claude Opus) answers what is still waiting: pending 
+- 66. Post Director (Claude Opus) finishes the cut: pending 
+- 67. Post Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 68. Post Director (Claude Opus) directs the film: pending 
 - 69. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 70. Post Restore the scene vision models: pending 
@@ -62,6 +65,8 @@
 2026-10-31 20:47:20Z ask 003-visual_director answered after 50s; notes: ['2.1 no longer stages the attack: Fort Sumter stands garrisoned in 1861, the place where the line says the war began.', "7.1 shows the Planter arrived among the fleet instead of a code-book handover; 7.2 is Smalls's own hand tracing the channels he had helped mine (f81).", "8.3 shows the empty pilothouse, what the captain's flight left behind, not the flight itself."]
 2026-10-31 20:48:00Z ask 004-animation_plan written (18425 chars, 0 attachments); waiting
 2026-10-31 20:48:32Z ask 004-animation_plan answered after 32s; notes: ["Hannah's vow (3.6-3.7) stays with the picture and its caption, with no motion: it is love and courage, not information."]
+2026-10-31 20:52:19Z ask 005-picture_review written (20180 chars, 15 attachments); waiting
+2026-10-31 20:55:29Z ask 005-picture_review answered after 190s; notes: ['6.1.3 (the white sheet is not visible) is left for the final cut, to stay within 8 retakes; race errors came first.']
 ```
 
 ## End of the run log
@@ -91,4 +96,6 @@
 2026-10-31 20:51:50,522 INFO No face detected; falling back to upper-third framing
 2026-10-31 20:52:02,667 INFO Face detected at (761,144) 327x327
 2026-10-31 20:52:02,789 INFO Face detected at (804,121) 251x251
+2026-10-31 20:52:19,141 INFO Director: ask 005-picture_review written (20180 chars, 15 attachments); waiting
+2026-10-31 20:55:29,160 INFO Director: ask 005-picture_review answered after 190s; notes: ['6.1.3 (the white sheet is not visible) is left for the final cut, to stay within 8 retakes; race errors came first.']
 ```
