@@ -229,6 +229,7 @@ jobs:
 
       - name: Report the writer session
         if: ${{ always() && steps.writer.outputs.execution_file != '' }}
+        continue-on-error: true
         run: python -m code.report_session "${{ steps.writer.outputs.execution_file }}" writer
       - name: Act on the writer's verdict
         id: verdict
@@ -381,6 +382,7 @@ jobs:
 
       - name: Report the director session
         if: ${{ always() && steps.director.outputs.execution_file != '' }}
+        continue-on-error: true
         run: python -m code.report_session "${{ steps.director.outputs.execution_file }}" director
       - name: Reviewer (Claude Sonnet) reviews the pictures
         id: reviewer
@@ -401,6 +403,7 @@ jobs:
 
       - name: Report the reviewer session
         if: ${{ always() && steps.reviewer.outputs.execution_file != '' }}
+        continue-on-error: true
         run: python -m code.report_session "${{ steps.reviewer.outputs.execution_file }}" reviewer
       - name: Director (Claude Opus) finishes the cut
         id: director_finish
@@ -425,6 +428,7 @@ jobs:
 
       - name: Report the director finish session
         if: ${{ always() && steps.director_finish.outputs.execution_file != '' }}
+        continue-on-error: true
         run: python -m code.report_session "${{ steps.director_finish.outputs.execution_file }}" director_finish
       - name: Wait for the film run
         if: ${{ steps.verdict.outputs.stop != 'true' }}
