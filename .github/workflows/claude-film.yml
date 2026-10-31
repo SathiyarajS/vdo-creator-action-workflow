@@ -148,6 +148,26 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r code/requirements.txt
 
+      # The explainer graphics (photo walls, dated cards, annotations, spotlight,
+      # depth) need three small vision models; without them the stage switches off.
+      - name: Restore the scene vision models
+        id: scene_models
+        uses: actions/cache@v4
+        with:
+          path: assets/models
+          key: scene-models-${{ hashFiles('deploy/fetch_scene_models.py') }}
+
+      - name: Download the scene vision models
+        if: steps.scene_models.outputs.cache-hit != 'true'
+        continue-on-error: true      # a film without them only loses those graphics
+        run: python deploy/fetch_scene_models.py assets/models
+
+      - name: Check the scene vision models
+        run: |
+          for m in yunet.onnx yolox.onnx midas_small.onnx; do
+            [ -s "assets/models/$m" ] || echo "::warning title=Scene models::$m missing: explainer graphics are skipped in this film"
+          done
+
       - name: Offline regression gate before paid work
         env:
           TARGET_FOLDER: /tmp/video-tests
