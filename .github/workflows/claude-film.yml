@@ -49,10 +49,18 @@ on:
         required: true
         type: boolean
         default: true
+      attempt:
+        description: 'Which subject of this Saturday this is (set by the workflow itself)'
+        required: false
+        type: string
+        default: '1'
 
 permissions:
   contents: read
   issues: write
+  # A roster pick the writer finds unsuitable is skipped and the workflow starts
+  # itself again for the next subject.
+  actions: write
 
 
 env:
@@ -143,6 +151,7 @@ jobs:
           AZURE_STORAGE_CONTAINER_NAME: ${{ secrets.AZURE_STORAGE_CONTAINER_NAME }}
           AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
           CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          SUITABILITY_CHECK: ${{ vars.SUITABILITY_CHECK }}
           SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}
           UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
           LEDGER_MODEL: ${{ vars.LEDGER_MODEL }}
@@ -154,7 +163,9 @@ jobs:
           elif [ -n "$PERSON_OVERRIDE" ]; then
             python -m code.stages research --work "$WORK" --name "$PERSON_OVERRIDE"
           else
-            python -m code.stages pick --work "$WORK"
+            # The roster's pick is screened first (one GPT call): an unsuitable one is
+            # skipped with its reason before any Claude session starts.
+            python -m code.stages pick --work "$WORK" --judge
             name=$(python -c "import json; print(json.load(open('$WORK/subject.json'))['name'])")
             about=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('about',''))")
             qid=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('wikidata_id',''))")
@@ -172,14 +183,49 @@ jobs:
           github_token: ${{ github.token }}
           prompt: |
             Use the film-writer skill: read .claude/skills/film-writer/SKILL.md and follow it
-            exactly. The research is in work/. Finish with work/idea.json fact-checked (clean,
-            or settled after the last round) and work/writer-report.md written.
+            exactly. The research is in work/. First write work/verdict.json. Then, unless you
+            stopped because a roster pick is not a good subject, finish with work/idea.json
+            fact-checked (clean, or settled after the last round) and work/writer-report.md written.
           claude_args: |
             --model claude-opus-5-5
             --max-turns 60
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Bash(python -m code.stages:*)"
 
+      - name: Act on the writer's verdict
+        id: verdict
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          ATTEMPT: ${{ inputs.attempt || '1' }}
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+          SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
+        run: |
+          read -r decision name reason < <(python - <<'PY'
+          import json, pathlib
+          read = lambda p: json.loads(pathlib.Path(p).read_text()) if pathlib.Path(p).is_file() else {}
+          v, s = read('work/verdict.json'), read('work/subject.json')
+          skip = v.get('suitable') is False and s.get('picked')
+          reason = f"Not a good subject ({v.get('category')}): {v.get('reason')}".replace('\t', ' ')
+          print('skip' if skip else 'go', s.get('name', '-').replace(' ', '_'), reason, sep='\t')
+          PY
+          )
+          { echo '## Subject verdict'; echo '```json'; cat work/verdict.json 2>/dev/null || echo '{}'; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$decision" = "skip" ]; then
+            name="${name//_/ }"
+            python -m code.skip_subject --name "$name" --reason "$reason"
+            echo "::notice title=Skipped::$name -- $reason"
+            echo "stop=true" >> "$GITHUB_OUTPUT"
+            if [ "$ATTEMPT" -lt 3 ]; then
+              gh workflow run claude-film.yml --repo "${{ github.repository }}" --ref main \
+                -f attempt=$((ATTEMPT + 1)) -f code_ref="$CODE_REF" -f build_teaser_short="$SHORT"
+              echo "::notice title=Next subject::Started again for the next subject (attempt $((ATTEMPT + 1)) of 3)"
+            else
+              echo "::warning title=No subject::Three subjects in a row were not good; none was made"
+            fi
+          fi
+
       - name: Check the narration is ready
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         run: |
           python - <<'PY'
           import json, pathlib, sys
@@ -205,7 +251,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Post the idea's changes on its issue
-        if: ${{ steps.idea.outputs.issue }}
+        if: ${{ steps.idea.outputs.issue && steps.verdict.outputs.stop != 'true' }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -215,6 +261,7 @@ jobs:
           fi
 
       - name: Start the film run (waits on the director)
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         env:
           DIRECTOR_DIR: ${{ github.workspace }}/work/director
           IDEA_JSON: ${{ github.workspace }}/work/idea.json
@@ -271,6 +318,7 @@ jobs:
           echo "Film run started (pid $(cat work/run.pid))"
 
       - name: Director (Claude Opus) directs the film
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true      # an unanswered ask falls back to the regular model
         uses: anthropics/claude-code-action@v1
         env:
@@ -288,6 +336,7 @@ jobs:
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
       - name: Reviewer (Claude Sonnet) reviews the pictures
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         with:
@@ -302,6 +351,7 @@ jobs:
             --allowedTools "Read,Glob,Grep,Write(work/**),Bash(python -m code.director:*)"
 
       - name: Director (Claude Opus) finishes the cut
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         continue-on-error: true
         uses: anthropics/claude-code-action@v1
         env:
@@ -320,6 +370,7 @@ jobs:
             --allowedTools "Read,Glob,Grep,Write(work/**),Edit(work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
 
       - name: Wait for the film run
+        if: ${{ steps.verdict.outputs.stop != 'true' }}
         timeout-minutes: 150
         run: |
           pid=$(cat work/run.pid)

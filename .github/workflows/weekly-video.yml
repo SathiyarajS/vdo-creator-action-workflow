@@ -201,6 +201,9 @@ jobs:
           # Variables: settings that are not secret. An unset one falls back
           # to the code default.
           AZURE_STORAGE_ALLOW_PUBLIC: ${{ vars.AZURE_STORAGE_ALLOW_PUBLIC }}
+          # Is the roster's pick a good subject? Judged before writing; an unsuitable
+          # pick is skipped with its reason. Set SUITABILITY_CHECK=off to turn it off.
+          SUITABILITY_CHECK: ${{ vars.SUITABILITY_CHECK }}
           # Narration pipeline: v2 with Sonnet for the story pick and the narration.
           PIPELINE: ${{ vars.PIPELINE }}
           STORY_MODEL: ${{ vars.STORY_MODEL }}
