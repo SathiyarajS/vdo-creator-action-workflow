@@ -76,6 +76,8 @@ permissions:
 
 
 env:
+  # One branch makes both films: this is the Claude film (code/claude_film/).
+  FILM: claude
   PYTHONUNBUFFERED: '1'
   TARGET_FOLDER: /tmp/video-output
   WORK: work
@@ -177,7 +179,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           mkdir -p work/logs
-          nohup python -m code.ship_logs --work work --prefix "claude-film/${{ github.run_id }}" \
+          nohup python -m code.claude_film.ship_logs --work work --prefix "claude-film/${{ github.run_id }}" \
             --every 300 > work/logs/shipper.txt 2>&1 &
           echo $! > /tmp/shipper.pid
           echo "::notice title=Logs::Followed live on branch run-logs, folder claude-film/${{ github.run_id }}"
@@ -446,7 +448,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
 
 
       - name: Report the director session
@@ -470,7 +472,7 @@ jobs:
           claude_args: |
             --model claude-sonnet-5-5
             --max-turns 60
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Bash(python -m code.director:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Bash(python -m code.claude_film.director:*)"
 
 
       - name: Report the reviewer session
@@ -498,7 +500,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
 
 
       - name: Report the director finish session
@@ -547,12 +549,12 @@ jobs:
             The film run in work/director has asks nobody answered. Answer every waiting ask,
             of any stage: for picture_review follow .claude/skills/picture-reviewer/SKILL.md, for
             every other stage follow .claude/skills/film-director/SKILL.md. Call
-            `python -m code.director next --dir work/director` without --only, and stop when it
+            `python -m code.claude_film.director next --dir work/director` without --only, and stop when it
             says run_ended.
           claude_args: |
             --model claude-opus-5-5
             --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
 
       - name: Report the last director session
         if: ${{ always() && steps.director_more.outputs.execution_file != '' }}
@@ -614,12 +616,12 @@ jobs:
             The film run in work/director has asks nobody answered. Answer every waiting ask,
             of any stage: for picture_review follow .claude/skills/picture-reviewer/SKILL.md, for
             every other stage follow .claude/skills/film-director/SKILL.md. Call
-            `python -m code.director next --dir work/director` without --only, and stop when it
+            `python -m code.claude_film.director next --dir work/director` without --only, and stop when it
             says run_ended. Write answers with relative paths (work/director/...).
           claude_args: |
             --model claude-opus-5-5
             --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.director:*),Bash(python -m code.effects_library:*)"
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
 
       - name: Report the session after the reset
         if: ${{ always() && steps.director_reset.outputs.execution_file != '' }}
@@ -722,7 +724,7 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           kill "$(cat /tmp/shipper.pid 2>/dev/null)" 2>/dev/null || true
-          python -m code.ship_logs --work work --prefix "claude-film/${{ github.run_id }}"
+          python -m code.claude_film.ship_logs --work work --prefix "claude-film/${{ github.run_id }}"
 
       - name: Alert on a failure the run could not report itself
         if: failure() || cancelled()
