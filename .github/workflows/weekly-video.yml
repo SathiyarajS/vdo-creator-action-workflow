@@ -232,6 +232,55 @@ jobs:
           echo "issue=$ISSUE_NUMBER" >> "$GITHUB_OUTPUT"
           echo "::notice title=Idea::Making the film from issue #$ISSUE_NUMBER"
 
+      # A submitted idea is a draft, refined as in the Claude film but by this film's own
+      # writer model: research, a rewrite in the channel's voice, today's table read and
+      # review, the line-by-line fact check with repairs, and the changes posted on the
+      # issue (code/regular_film/idea_writer.py). Roster picks never come here. If it
+      # cannot finish, the film is still made from the idea as before.
+      - name: Refine the submitted idea (research, writer, fact check)
+        id: refine
+        if: ${{ steps.idea.outputs.issue && !inputs.tests_only && !inputs.package_only && inputs.shorts_only != true && inputs.script_only != true }}
+        continue-on-error: true
+        timeout-minutes: 30
+        env:
+          PYTHONUNBUFFERED: '1'
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
+          AZURE_STORAGE_ACCOUNT_KEY: ${{ secrets.AZURE_STORAGE_ACCOUNT_KEY }}
+          AZURE_STORAGE_CONTAINER_NAME: ${{ secrets.AZURE_STORAGE_CONTAINER_NAME }}
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          PIPELINE: ${{ vars.PIPELINE }}
+          STORY_MODEL: ${{ vars.STORY_MODEL }}
+          WRITER_MODEL: ${{ vars.WRITER_MODEL }}
+          SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}
+          UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
+          LEDGER_MODEL: ${{ vars.LEDGER_MODEL }}
+          ARC_MODEL: ${{ vars.ARC_MODEL }}
+          NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
+        run: |
+          mkdir -p work
+          python -m code.stages research --work work --idea-file /tmp/video-output/idea.md
+          python -m code.regular_film.idea_writer --work work
+          echo "ready=true" >> "$GITHUB_OUTPUT"
+          {
+            echo '## Writer'
+            cat work/writer-report.md 2>/dev/null || echo '(no report)'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Post the idea's changes on its issue
+        if: ${{ steps.refine.outputs.ready == 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s work/changes.md ]; then
+            gh issue comment "${{ steps.idea.outputs.issue }}" --repo "${{ github.repository }}" \
+              --body-file work/changes.md
+          fi
+
       - name: Run the video pipeline and upload to Azure
         if: ${{ !inputs.tests_only }}
         # Below the job limit, so the alert step still runs after a timeout.
@@ -241,7 +290,9 @@ jobs:
           TARGET_FOLDER: /tmp/video-output
           BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
-          IDEA_FILE: ${{ steps.idea.outputs.issue && '/tmp/video-output/idea.md' || '' }}
+          # The refined idea when the refinement finished; else the idea as submitted.
+          IDEA_JSON: ${{ steps.refine.outputs.ready == 'true' && format('{0}/work/idea.json', github.workspace) || '' }}
+          IDEA_FILE: ${{ steps.idea.outputs.issue && steps.refine.outputs.ready != 'true' && '/tmp/video-output/idea.md' || '' }}
           PACKAGE_ONLY: ${{ inputs.package_only }}
           SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
