@@ -67,7 +67,7 @@ permissions:
 
 env:
   # One branch makes both films: FILM picks the regular film's behaviour where the two
-  # differ (its GPT final cut, its thumbnail wording). claude-film.yml sets "claude".
+  # differ (its GPT final cut). claude-film.yml sets "claude".
   FILM: regular
 
 
