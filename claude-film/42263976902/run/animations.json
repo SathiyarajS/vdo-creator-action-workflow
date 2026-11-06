@@ -1,0 +1,81 @@
+{
+  "enabled": true,
+  "planned": [
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f33"
+      ],
+      "anchors": [
+        "Warsaw"
+      ],
+      "purpose": "Open the film by placing Warsaw on the map before the story leaves it."
+    },
+    {
+      "beat_id": "1.7",
+      "segment": "scene-1-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f46",
+        "f47"
+      ],
+      "anchors": [
+        "Paris"
+      ],
+      "purpose": "Mark the arrival in Paris, the second place of her life, against the opening Warsaw locator."
+    },
+    {
+      "beat_id": "6.5",
+      "segment": "scene-6-1",
+      "template": "data_chart",
+      "fact_ids": [
+        "f165"
+      ],
+      "anchors": [],
+      "purpose": "Two spoken counts of her first war year; bars make the tenfold jump legible."
+    }
+  ],
+  "delegated": [],
+  "rejected": [
+    {
+      "beat_id": "3.9",
+      "template": "quantity_change",
+      "reason": "quantity change needs one compatible A-to-B numeric phrase"
+    },
+    {
+      "beat_id": "6.5",
+      "template": "data_chart",
+      "reason": "chart values have no exact Azure timings"
+    }
+  ],
+  "templates": [
+    "data_chart",
+    "journey_map",
+    "living_document",
+    "mechanism_reveal",
+    "photo_parallax",
+    "place_locator",
+    "progressive_annotation",
+    "quantity_change",
+    "quote_typography",
+    "relationship_map",
+    "time_passage",
+    "visual_callback"
+  ],
+  "resolved": [
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator"
+    },
+    {
+      "beat_id": "1.7",
+      "segment": "scene-1-1",
+      "template": "place_locator"
+    }
+  ],
+  "resolved_count": 2,
+  "generated_icons": 0
+}
