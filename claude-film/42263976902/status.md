@@ -1,10 +1,10 @@
-# Run status at 2026-11-06 18:07:23 UTC
+# Run status at 2026-11-06 18:12:27 UTC
 
-- Job running for 25m28s
-- Director deadline in 2h19m
+- Job running for 30m32s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 0 asks answered
-- Waiting asks: 001-shot_cards (waiting 6m08s)
+- Director: running, 1 asks answered
+- Waiting asks: 002-visual_director (waiting 0m49s)
 
 ## Steps
 **film**: in_progress 
@@ -55,6 +55,8 @@
 ```
 2026-11-06 17:59:12Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-06 20:26:55Z
 2026-11-06 18:01:15Z ask 001-shot_cards written (57132 chars, 0 attachments); waiting
+2026-11-06 18:11:37Z ask 001-shot_cards answered after 622s; notes: ["Beat 4.8 'Marie was devastated.' is three words, below the four-word floor. Broken on purpose: grief gets its own still picture and a dissolve, and merging it with the street death or with the university offer would put two moments in one frame.", 'Beat 2.2 and 5.7 run a little over 20 words; the words stay on one picture and the edit keeps it alive with a slow push.', "The quote in 6.10 ('I have no illusions...') is not in the fact pool, so it gets no quote card or overlay; the picture shows her, the words stay voice only.", "Reid (2.9) and Paul Langevin (5.2) are not shown as faces: Reid's line is about her idea, so it shows her owning it; the Langevin line is about the press scandal, so it shows the press.", 'Callbacks: 5.8 returns to the mob (5.4), 5.10 returns to the radium chloride (3.9), 7.8 returns to the wartime X-ray work (6.5). Each earlier picture is returned to once.']
+2026-11-06 18:11:37Z ask 002-visual_director written (108825 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -68,4 +70,7 @@
 2026-11-06 18:00:51,341 INFO Name reveal ran 4.00s; using 'Marie Curie was Maria Skłodowska.'
 2026-11-06 18:01:00,297 INFO Hook ran 6.70s; shortened to 'A former governess won two Nobel Prizes. The chair tried to keep her away the second time.' (5.70s)
 2026-11-06 18:01:15,290 INFO Director: ask 001-shot_cards written (57132 chars, 0 attachments); waiting
+2026-11-06 18:11:37,346 INFO Director: ask 001-shot_cards answered after 622s; notes: ["Beat 4.8 'Marie was devastated.' is three words, below the four-word floor. Broken on purpose: grief gets its own still picture and a dissolve, and merging it with the street death or with the university offer would put two moments in one frame.", 'Beat 2.2 and 5.7 run a little over 20 words; the words stay on one picture and the edit keeps it alive with a slow push.', "The quote in 6.10 ('I have no illusions...') is not in the fact pool, so it gets no quote card or overlay; the picture shows her, the words stay voice only.", "Reid (2.9) and Paul Langevin (5.2) are not shown as faces: Reid's line is about her idea, so it shows her owning it; the Langevin line is about the press scandal, so it shows the press.", 'Callbacks: 5.8 returns to the mob (5.4), 5.10 returns to the radium chloride (3.9), 7.8 returns to the wartime X-ray work (6.5). Each earlier picture is returned to once.']
+2026-11-06 18:11:37,385 WARNING Visual direction validation found 15 issue(s); running one bounded Director repair
+2026-11-06 18:11:37,388 INFO Director: ask 002-visual_director written (108825 chars, 0 attachments); waiting
 ```
