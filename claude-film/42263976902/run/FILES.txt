@@ -1,4 +1,5 @@
 20261106T175912Z-613d222ab69d
+        1466  DONE
         1775  animations.json
         9413  archive-images.json
       748438  contact-sheet.jpg
@@ -98,10 +99,12 @@
      2356963  explainers/scene-6-1_1.png
      2303617  explainers/scene-6-1_10.png
      4147328  explainers/scene-6-1_10_depth.npy
+     2303617  explainers/scene-6-1_10_work.png
      2940563  explainers/scene-6-1_11.png
      4147328  explainers/scene-6-1_11_depth.npy
      2363775  explainers/scene-6-1_12.png
      4147328  explainers/scene-6-1_12_depth.npy
+     2363775  explainers/scene-6-1_12_work.png
      2254680  explainers/scene-6-1_13.png
      4147328  explainers/scene-6-1_13_depth.npy
      4147328  explainers/scene-6-1_1_depth.npy
@@ -122,30 +125,38 @@
      4147328  explainers/scene-6-1_7_depth.npy
      2603537  explainers/scene-6-1_8.png
      4147328  explainers/scene-6-1_8_depth.npy
+     2603537  explainers/scene-6-1_8_work.png
      2552221  explainers/scene-6-1_9.png
      4147328  explainers/scene-6-1_9_depth.npy
      2290198  explainers/scene-7-1_0.png
      4147328  explainers/scene-7-1_0_depth.npy
+     2290198  explainers/scene-7-1_0_work.png
      1508959  explainers/scene-7-1_1.png
      4147328  explainers/scene-7-1_1_depth.npy
+     1508959  explainers/scene-7-1_1_work.png
      1508959  explainers/scene-7-1_2.png
      4147328  explainers/scene-7-1_2_depth.npy
+     1508959  explainers/scene-7-1_2_work.png
      1635900  explainers/scene-7-1_3.png
      4147328  explainers/scene-7-1_3_depth.npy
      2756251  explainers/scene-7-1_4.png
      4147328  explainers/scene-7-1_4_depth.npy
+     2756251  explainers/scene-7-1_4_work.png
      2158866  explainers/scene-7-1_5.png
      4147328  explainers/scene-7-1_5_depth.npy
      3642331  explainers/scene-7-1_6.png
      4147328  explainers/scene-7-1_6_depth.npy
+     3642331  explainers/scene-7-1_6_work.png
      2199211  explainers/scene-7-1_7.png
      4147328  explainers/scene-7-1_7_depth.npy
      2090156  explainers/scene-7-1_8.png
      4147328  explainers/scene-7-1_8_depth.npy
+     2090156  explainers/scene-7-1_8_work.png
         1865  explainers.json
       616640  fact-ledger.json
        28645  final-cut-shots.json
        61187  image-credits.json
+       32036  image-generation-ledger.json
       410197  images/01d2d6b175b9ac00d62798a7c748c299deb8079f40aeac0124465777a366e995.jpg
       313206  images/08d2d8b71dc2f80d305d5486cf9faec3307e9a5a93a7169933c4d523d2a9ea7b.jpg
       343166  images/1700779e7ef1900be3b985dc4f75c8daff353e7479185b1c9c7bbd7998ae26f1.jpg
@@ -215,7 +226,7 @@
       341560  images/f3a6bd6b6129598dd7c1b7470639b52e783efe7e175208303722a81ef9abc694.jpg
       380841  images/f51582a07ff1ad781f72b2d4a274d637cc4f02920599bcb45d6f1545407f0553.jpg
       947598  images/ff9b42ec4a8cbe4d5c6b81edb2e070def1a307620cafb220305a9487c8439ec1.jpg
-       25811  images/scene_image_metadata.json
+           2  images/scene_image_metadata.json
         1463  media/archive-1.credit.json
        79790  media/archive-1.jpg
         1173  media/archive-2.credit.json
@@ -234,6 +245,8 @@
       641214  media/archive-8.jpg
          869  media/portrait.credit.json
        41703  media/portrait.jpg
+       28740  metadata.json
+    83068867  motivational_video.mp4
       321644  narration-0/hook.wav
       172425  narration-0/narration.json
       900044  narration-0/outro.wav
@@ -247,16 +260,21 @@
      1749644  narration-0/scene-7-1.wav
       273644  narration-0-fit0/hook.wav
         3975  picture-review.json
+       24596  review-report.json
      1456017  script.json
+         739  segments/concat.txt
      3048582  segments/intro.mkv
+     6612622  segments/outro.mkv
     12494636  segments/scene-1-1.mkv
     16720475  segments/scene-2-1.mkv
     16864346  segments/scene-3-1.mkv
     16792600  segments/scene-4-1.mkv
     28071859  segments/scene-5-1.mkv
-     4980784  segments/scene-6-1.mp4
+    20690949  segments/scene-6-1.mkv
+    15095238  segments/scene-7-1.mkv
       134148  short-contact-sheet.jpg
         3204  short-cut-shots.json
+   265589735  short-kit.zip
      1698688  short-narration/short.wav
         3242  short-narration/voice-cache/68cecb16edcd00445f5df69b2131d9fb6a8646743b0b941192fc207b94c32298.json
       556846  short-narration/voice-cache/68cecb16edcd00445f5df69b2131d9fb6a8646743b0b941192fc207b94c32298.wav
@@ -264,8 +282,9 @@
      1140046  short-narration/voice-cache/f84eceaf4768edee50f69caf60d2ccf601af4f517f6887903da6d09264015b01.wav
        67349  short-plan.json
         5351  short-script.json
+      322209  short_thumbnail.jpg
        41737  source.json
-     4194352  teaser_short.mp4
+     8985547  teaser_short.mp4
       180506  thumbnail.jpg
       174259  thumbnail_de.jpg
          607  thumbnail_de_textbox.json
@@ -280,3 +299,4 @@
          601  thumbnail_pt_textbox.json
          600  thumbnail_textbox.json
       455679  timeline.json
+       27466  youtube-details.txt

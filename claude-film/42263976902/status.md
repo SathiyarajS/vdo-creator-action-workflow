@@ -1,9 +1,9 @@
-# Run status at 2026-11-06 18:37:49 UTC
+# Run status at 2026-11-06 18:42:12 UTC
 
-- Job running for 55m54s
-- Director deadline in 1h49m
-- Film run: running
-- Director: running, 9 asks answered
+- Job running for 1h00m
+- Director deadline in 1h44m
+- Film run: not running
+- Director: ended, 9 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -34,13 +34,13 @@
 - 24. Director (Claude Opus) finishes the cut: completed success (17s)
 - 25. Report the director finish session: completed success (0s)
 - 26. Check whether an ask is left unanswered: completed success (60s)
-- 27. Director (Claude Opus) answers what is still waiting: in_progress 
-- 28. Report the last director session: pending 
-- 29. Wait for Claude's usage to reset, if an ask is still waiting: pending 
-- 30. Director (Claude Opus) answers after the usage reset: pending 
-- 31. Report the session after the reset: pending 
-- 32. Wait for the film run: pending 
-- 33. Keep new effects in the library: pending 
+- 27. Director (Claude Opus) answers what is still waiting: completed success (1156s)
+- 28. Report the last director session: completed success (0s)
+- 29. Wait for Claude's usage to reset, if an ask is still waiting: completed success (0s)
+- 30. Director (Claude Opus) answers after the usage reset: completed skipped (0s)
+- 31. Report the session after the reset: completed skipped (0s)
+- 32. Wait for the film run: completed success (0s)
+- 33. Keep new effects in the library: in_progress 
 - 34. Report the idea's result on its issue: pending 
 - 35. Ship the logs one last time: pending 
 - 36. Alert on a failure the run could not report itself: pending 
@@ -79,42 +79,6 @@
 
 ## End of the run log
 ```
-2026-11-06 18:29:54,625 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:56,877 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:58,149 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:59,605 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:30:01,094 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:30:02,488 INFO Face detected at (523,198) 203x203
-2026-11-06 18:30:03,811 INFO Face detected at (982,163) 202x202
-2026-11-06 18:30:12,684 INFO Director: ask 007-final_cut written (1398 chars, 2 attachments); waiting
-2026-11-06 18:31:06,689 INFO Director: ask 007-final_cut answered after 54s; notes: ["I checked the picture_review retakes (1.2.2 sisters' pact, 5.1 ballot urn and session hall, 7.2 woman's hand with glowing tube, 7.5 old hands on a sheet): all fit their words, ages and era. No further retakes.", 'No custom shot: the library and the existing cards cover this film.']
-2026-11-06 18:31:06,723 INFO Rendering 76 shots over 324.1 seconds
-2026-11-06 18:31:06,723 INFO Rendering segment 1/9: intro (8.93s)
-2026-11-06 18:31:06,732 INFO Short episode: scene 3 (A tonne of rock), beats 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9, 3.10
-2026-11-06 18:31:06,835 INFO Face detected at (847,138) 204x204
-2026-11-06 18:31:08,028 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:31:10,354 INFO Face detected at (855,98) 167x167
-2026-11-06 18:31:15,894 INFO Completed segment 1/9
-2026-11-06 18:31:15,894 INFO Rendering segment 2/9: scene-1-1 (37.90s)
-2026-11-06 18:31:16,302 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:31:20,686 INFO Face detected at (525,441) 122x122
-2026-11-06 18:31:22,068 INFO Director: ask 008-short_visuals written (47378 chars, 0 attachments); waiting
-2026-11-06 18:31:41,430 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:31:53,615 INFO Face detected at (861,235) 198x198
-2026-11-06 18:32:05,335 INFO Completed segment 2/9
-2026-11-06 18:32:05,335 INFO Rendering segment 3/9: scene-2-1 (36.50s)
-2026-11-06 18:32:06,395 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:32:15,467 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:32:24,090 INFO Director: ask 008-short_visuals answered after 62s; notes: ['short.3.1: the inherited card showed the refuge on the sofa, but this line is the mob, so the picture shows the angry crowd outside the house (Marie absent, as she was away).', 'short.3.2: the same sofa card was reused here. Instead, the line about Arrhenius gets her reading a letter, which keeps the two lines from repeating one picture.', "short.5.1: the inherited card was the 1903 committee room, a different moment. The 'two Nobel Prizes' loop line gets her two medals: one bold object, readable on a phone."]
-2026-11-06 18:32:30,410 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:32:48,674 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:33:00,976 INFO Completed segment 3/9
-2026-11-06 18:33:00,977 INFO Rendering segment 4/9: scene-3-1 (41.97s)
-2026-11-06 18:33:01,976 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:33:10,553 INFO Face detected at (1264,58) 264x264
-2026-11-06 18:33:17,307 INFO Face detected at (1046,298) 139x139
-2026-11-06 18:33:33,788 INFO Face detected at (240,365) 150x150
-2026-11-06 18:33:44,611 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:34:06,275 INFO Completed segment 4/9
 2026-11-06 18:34:06,275 INFO Rendering segment 5/9: scene-4-1 (33.00s)
 2026-11-06 18:34:23,833 INFO No face detected; falling back to upper-third framing
@@ -139,4 +103,40 @@
 2026-11-06 18:37:05,888 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:37:20,877 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:37:34,970 INFO Face detected at (926,138) 135x135
+2026-11-06 18:37:54,877 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:38:12,393 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:38:35,458 INFO Face detected at (967,138) 153x153
+2026-11-06 18:38:52,332 INFO Completed segment 7/9
+2026-11-06 18:38:52,332 INFO Rendering segment 8/9: scene-7-1 (36.47s)
+2026-11-06 18:38:54,132 INFO Face detected at (1434,386) 178x178
+2026-11-06 18:39:09,728 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:18,111 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:31,203 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:55,811 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:55,956 INFO Short mastered to -14.0 LUFS
+2026-11-06 18:39:55,957 INFO Derived mini-story Short written to /tmp/video-output/runs/20261106T175912Z-613d222ab69d/teaser_short.mp4 (34.7s, 8 shots)
+2026-11-06 18:39:56,184 INFO Grip Short built: /tmp/video-output/runs/20261106T175912Z-613d222ab69d/teaser_short.mp4
+2026-11-06 18:39:56,484 INFO Face detected at (376,451) 373x373
+2026-11-06 18:40:09,340 INFO Face detected at (978,157) 214x214
+2026-11-06 18:40:16,431 INFO Completed segment 8/9
+2026-11-06 18:40:16,431 INFO Rendering segment 9/9: outro (22.77s)
+2026-11-06 18:40:34,488 INFO Completed segment 9/9
+::notice title=Film edit::Edit (v2, from model): 10 of 16 spoken years/numbers shown, 2 punch-ins, 2 cut sounds, 18 moving cuts, 17 cut-ins, map style night%0AAnimations: 3 planned, 2 made (place_locator, place_locator), 2 rejected: 1x quantity change needs one compatible A-to-B numeric phrase | 1x chart values have no exact Azure timings%0AExplainer graphics: ['scene-1-1#1: name_tag FLYING UNIVERSITY'] graphics, [] timelines/walls, ['scene-1-1#1: depth', 'scene-1-1#4: depth', 'scene-1-1#4: annotate', 'scene-2-1#0: depth', 'scene-2-1#2: depth', 'scene-2-1#4: depth', 'scene-2-1#7: depth', 'scene-3-1#0: depth', 'scene-3-1#1: annotate', 'scene-3-1#2: depth', 'scene-3-1#4: depth', 'scene-3-1#6: depth', 'scene-4-1#4: depth', 'scene-4-1#6: depth', 'scene-5-1#0: depth', 'scene-5-1#2: depth', 'scene-5-1#4: depth', 'scene-5-1#6: depth', 'scene-5-1#10: depth', 'scene-5-1#14: depth', 'scene-6-1#0: depth', 'scene-6-1#2: depth', 'scene-6-1#4: depth', 'scene-6-1#6: depth', 'scene-6-1#8: depth', 'scene-6-1#10: depth', 'scene-6-1#12: depth', 'scene-7-1#0: depth', 'scene-7-1#1: annotate', 'scene-7-1#2: depth', 'scene-7-1#4: drain', 'scene-7-1#4: depth', 'scene-7-1#6: depth', 'scene-7-1#8: depth'] effects; dropped ["scene-2-1#0: 'Paris' not clearly visible, or its words mean something else there", "scene-2-1#2: 'dissecting' not clearly visible, or its words mean something else there", "scene-3-1#0: 'ground' not clearly visible, or its words mean something else there", 'scene-3-1#0: annotation has no time to be read', "scene-3-1#5: 'ore' not clearly visible, or its words mean something else there", "scene-7-1#0: 'work' not clearly visible, or its words mean something else there", 'scene-7-1#1: annotation has no time to be read']%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-06 18:40:55,051 INFO Short kit packed: 136 files
+2026-11-06 18:40:55,142 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-06 18:40:55,143 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-06 18:40:55,144 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-06 18:40:55,148 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-11-06 18:40:55,148 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-11-06 18:41:49,410 INFO Ready for YouTube: youtube/2026-11-06-marie-curie
+::warning title=Review note::Idea correction in closing: 'Once, no university in Warsaw would let her in, because she was a woman.' -> 'Once, regular higher education in Warsaw was closed to her because she was a woman.'
+::warning title=Review note::Idea note (scene 3): tells a claim the source records as doubted (f103, f105, f106, f99) with no attribution
+::warning title=Review note::Idea hook still has 18 words for a 12-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 2.2: continuity profile 'continuity_08' joins separate places ('the exterior of the converted shed in the courtyard next to the ESPCI school, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.3: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.4: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.7: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.8: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.9: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 3.1: continuity profile 'continuity_11' joins separate places ('the interior of the converted shed next to ESPCI, Paris, 1898-1902, now crowded with chemical work'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
 ```

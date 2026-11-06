@@ -157,3 +157,39 @@
 2026-11-06 18:37:05,888 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:37:20,877 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:37:34,970 INFO Face detected at (926,138) 135x135
+2026-11-06 18:37:54,877 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:38:12,393 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:38:35,458 INFO Face detected at (967,138) 153x153
+2026-11-06 18:38:52,332 INFO Completed segment 7/9
+2026-11-06 18:38:52,332 INFO Rendering segment 8/9: scene-7-1 (36.47s)
+2026-11-06 18:38:54,132 INFO Face detected at (1434,386) 178x178
+2026-11-06 18:39:09,728 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:18,111 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:31,203 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:55,811 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:39:55,956 INFO Short mastered to -14.0 LUFS
+2026-11-06 18:39:55,957 INFO Derived mini-story Short written to /tmp/video-output/runs/20261106T175912Z-613d222ab69d/teaser_short.mp4 (34.7s, 8 shots)
+2026-11-06 18:39:56,184 INFO Grip Short built: /tmp/video-output/runs/20261106T175912Z-613d222ab69d/teaser_short.mp4
+2026-11-06 18:39:56,484 INFO Face detected at (376,451) 373x373
+2026-11-06 18:40:09,340 INFO Face detected at (978,157) 214x214
+2026-11-06 18:40:16,431 INFO Completed segment 8/9
+2026-11-06 18:40:16,431 INFO Rendering segment 9/9: outro (22.77s)
+2026-11-06 18:40:34,488 INFO Completed segment 9/9
+::notice title=Film edit::Edit (v2, from model): 10 of 16 spoken years/numbers shown, 2 punch-ins, 2 cut sounds, 18 moving cuts, 17 cut-ins, map style night%0AAnimations: 3 planned, 2 made (place_locator, place_locator), 2 rejected: 1x quantity change needs one compatible A-to-B numeric phrase | 1x chart values have no exact Azure timings%0AExplainer graphics: ['scene-1-1#1: name_tag FLYING UNIVERSITY'] graphics, [] timelines/walls, ['scene-1-1#1: depth', 'scene-1-1#4: depth', 'scene-1-1#4: annotate', 'scene-2-1#0: depth', 'scene-2-1#2: depth', 'scene-2-1#4: depth', 'scene-2-1#7: depth', 'scene-3-1#0: depth', 'scene-3-1#1: annotate', 'scene-3-1#2: depth', 'scene-3-1#4: depth', 'scene-3-1#6: depth', 'scene-4-1#4: depth', 'scene-4-1#6: depth', 'scene-5-1#0: depth', 'scene-5-1#2: depth', 'scene-5-1#4: depth', 'scene-5-1#6: depth', 'scene-5-1#10: depth', 'scene-5-1#14: depth', 'scene-6-1#0: depth', 'scene-6-1#2: depth', 'scene-6-1#4: depth', 'scene-6-1#6: depth', 'scene-6-1#8: depth', 'scene-6-1#10: depth', 'scene-6-1#12: depth', 'scene-7-1#0: depth', 'scene-7-1#1: annotate', 'scene-7-1#2: depth', 'scene-7-1#4: drain', 'scene-7-1#4: depth', 'scene-7-1#6: depth', 'scene-7-1#8: depth'] effects; dropped ["scene-2-1#0: 'Paris' not clearly visible, or its words mean something else there", "scene-2-1#2: 'dissecting' not clearly visible, or its words mean something else there", "scene-3-1#0: 'ground' not clearly visible, or its words mean something else there", 'scene-3-1#0: annotation has no time to be read', "scene-3-1#5: 'ore' not clearly visible, or its words mean something else there", "scene-7-1#0: 'work' not clearly visible, or its words mean something else there", 'scene-7-1#1: annotation has no time to be read']%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-06 18:40:55,051 INFO Short kit packed: 136 files
+2026-11-06 18:40:55,142 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-06 18:40:55,143 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-06 18:40:55,144 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-06 18:40:55,148 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-11-06 18:40:55,148 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-11-06 18:41:49,410 INFO Ready for YouTube: youtube/2026-11-06-marie-curie
+::warning title=Review note::Idea correction in closing: 'Once, no university in Warsaw would let her in, because she was a woman.' -> 'Once, regular higher education in Warsaw was closed to her because she was a woman.'
+::warning title=Review note::Idea note (scene 3): tells a claim the source records as doubted (f103, f105, f106, f99) with no attribution
+::warning title=Review note::Idea hook still has 18 words for a 12-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 2.2: continuity profile 'continuity_08' joins separate places ('the exterior of the converted shed in the courtyard next to the ESPCI school, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.3: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.4: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.7: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.8: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.9: continuity profile 'continuity_09' joins separate places ('the interior of the converted shed next to ESPCI, a former dissecting room, Paris, 1897-1898'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 3.1: continuity profile 'continuity_11' joins separate places ('the interior of the converted shed next to ESPCI, Paris, 1898-1902, now crowded with chemical work'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
