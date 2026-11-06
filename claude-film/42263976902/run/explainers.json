@@ -1,0 +1,64 @@
+{
+  "enabled": true,
+  "shots": 32,
+  "graphics": [
+    "scene-1-1#1: name_tag FLYING UNIVERSITY"
+  ],
+  "effects": [
+    "scene-1-1#1: depth",
+    "scene-1-1#4: depth",
+    "scene-1-1#4: annotate",
+    "scene-2-1#0: depth",
+    "scene-2-1#2: depth",
+    "scene-2-1#4: depth",
+    "scene-2-1#7: depth",
+    "scene-3-1#0: depth",
+    "scene-3-1#1: annotate",
+    "scene-3-1#2: depth",
+    "scene-3-1#4: depth",
+    "scene-3-1#6: depth",
+    "scene-4-1#4: depth",
+    "scene-4-1#6: depth",
+    "scene-5-1#0: depth",
+    "scene-5-1#2: depth",
+    "scene-5-1#4: depth",
+    "scene-5-1#6: depth",
+    "scene-5-1#10: depth",
+    "scene-5-1#14: depth",
+    "scene-6-1#0: depth",
+    "scene-6-1#2: depth",
+    "scene-6-1#4: depth",
+    "scene-6-1#6: depth",
+    "scene-6-1#8: depth",
+    "scene-6-1#10: depth",
+    "scene-6-1#12: depth",
+    "scene-7-1#0: depth",
+    "scene-7-1#1: annotate",
+    "scene-7-1#2: depth",
+    "scene-7-1#4: drain",
+    "scene-7-1#4: depth",
+    "scene-7-1#6: depth",
+    "scene-7-1#8: depth"
+  ],
+  "timelines": [],
+  "walls": [
+    [
+      "1902 RADIUM CHLORIDE WAS SEPARATED",
+      "1902 RADIUM CHLORIDE WAS SEPARATED",
+      "1903 AWARDED THE NOBEL PRIZE",
+      "1903 AWARDED THE NOBEL PRIZE"
+    ]
+  ],
+  "dropped": [
+    "scene-2-1#0: 'Paris' not clearly visible, or its words mean something else there",
+    "scene-2-1#2: 'dissecting' not clearly visible, or its words mean something else there",
+    "scene-3-1#0: 'ground' not clearly visible, or its words mean something else there",
+    "scene-3-1#0: annotation has no time to be read",
+    "scene-3-1#5: 'ore' not clearly visible, or its words mean something else there",
+    "scene-7-1#0: 'work' not clearly visible, or its words mean something else there",
+    "scene-7-1#1: annotation has no time to be read"
+  ],
+  "notes": [],
+  "wording": 27,
+  "edit_plan_items_removed": 4
+}

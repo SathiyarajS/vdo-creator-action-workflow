@@ -1,0 +1,1003 @@
+{
+ "hard_rules": [
+  "On-screen text and numbers come only from the spoken words or the verified facts.",
+  "Doubt stays visible: a disputed or attributed claim is never shown as settled.",
+  "Archive pictures and quotations are shown only when verified.",
+  "Every effect has a technical fallback to the plain shot; a graphic never stops a render.",
+  "Nothing is published by the director; a person publishes."
+ ],
+ "effects": [
+  {
+   "name": "static",
+   "family": "camera",
+   "what": "the picture holds still",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "static"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "push_in",
+   "family": "camera",
+   "what": "a slow move towards the subject",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "push_in"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "pull_out",
+   "family": "camera",
+   "what": "a slow move away, revealing the place",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "pull_out"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "drift_left",
+   "family": "camera",
+   "what": "a sideways drift",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "drift_left"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "drift_right",
+   "family": "camera",
+   "what": "a sideways drift",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "drift_right"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "tilt_up",
+   "family": "camera",
+   "what": "a slow tilt upwards",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "tilt_up"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "tilt_down",
+   "family": "camera",
+   "what": "a slow tilt downwards",
+   "when": "any picture; vary moves between neighbours",
+   "request": {
+    "move": "tilt_down"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "cut",
+   "family": "transition",
+   "what": "a plain cut",
+   "when": "the default; most boundaries",
+   "request": {
+    "transition": "cut"
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "dissolve",
+   "family": "transition",
+   "what": "a soft cross-dissolve",
+   "when": "quiet and emotional moments (loss, love, awe)",
+   "request": {
+    "transition": "dissolve",
+    "transition_seconds": 0.8
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "paint_reveal",
+   "family": "transition",
+   "what": "a painterly diagonal wipe",
+   "when": "a deliberate change of world",
+   "request": {
+    "transition": "paint_reveal",
+    "transition_seconds": 0.9
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "match_cut",
+   "family": "transition",
+   "what": "a cut on a matching shape",
+   "when": "two pictures that share a shape or line",
+   "request": {
+    "transition": "match_cut"
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "fade",
+   "family": "transition",
+   "what": "a fade through black",
+   "when": "a new chapter or a long jump in time",
+   "request": {
+    "transition": "fade"
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "push",
+   "family": "transition",
+   "what": "the next picture slides in with the camera",
+   "when": "a reaction or a new beat in the same place",
+   "request": {
+    "transition": "push",
+    "transition_seconds": 0.5
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "whip",
+   "family": "transition",
+   "what": "a fast blurred pan",
+   "when": "a jump in place or time",
+   "request": {
+    "transition": "whip",
+    "transition_seconds": 0.4
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "zoom_through",
+   "family": "transition",
+   "what": "the camera rushes in and lands on the next picture",
+   "when": "a close detail of what the words name (an insert)",
+   "request": {
+    "transition": "zoom_through",
+    "transition_seconds": 0.6
+   },
+   "source": "code/transitions.py, code/render_main.py frame_at",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "data_chart",
+   "family": "animation",
+   "what": "a line, bar or pie chart of spoken values",
+   "when": "data_chart: only where the narration states two to six values of one measure that a chart shows better than words -- values over time (\"line\"), values compared across named things (\"bar\"), or shares of one whole (\"pie\"). Give \"chart\": {\"kind\": \"line|bar|pie\", \"points\": [{\"label\": \"exact spoken label\", \"value\": \"exact spoken number with its unit\"}]}, every label and value copied exactly from the narration, in spoken order; anchors may be empty.",
+   "request": {
+    "animation": {
+     "template": "data_chart",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "journey_map",
+   "family": "animation",
+   "what": "a route drawn across a styled map (paper, atlas or night)",
+   "when": "journey_map: 2-4 exact PLACE anchors in the order the narrator says them, for a real movement between those places.",
+   "request": {
+    "animation": {
+     "template": "journey_map",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "living_document",
+   "family": "animation",
+   "what": "a verified document that the camera reads",
+   "when": "living_document: only for a candidate whose archive_focus is true; it lets the verified document treatment own the moment.",
+   "request": {
+    "animation": {
+     "template": "living_document",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "mechanism_reveal",
+   "family": "animation",
+   "what": "the parts of a real drawing, revealed",
+   "when": "mechanism_reveal: only on a candidate whose archival_kind is drawing, engraving or document; 1-4 exact component anchors that a selected fact names.",
+   "request": {
+    "animation": {
+     "template": "mechanism_reveal",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "photo_parallax",
+   "family": "animation",
+   "what": "a real photograph lifting off its backdrop",
+   "when": "photo_parallax: only for a candidate whose archival_kind is photograph; the real photo lifts gently off its backdrop.",
+   "request": {
+    "animation": {
+     "template": "photo_parallax",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "place_locator",
+   "family": "animation",
+   "what": "a map that finds one place on Earth",
+   "when": "place_locator: exactly one exact PLACE anchor, where knowing where on Earth this happened helps the viewer.",
+   "request": {
+    "animation": {
+     "template": "place_locator",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "progressive_annotation",
+   "family": "animation",
+   "what": "labels drawn onto a real diagram",
+   "when": "progressive_annotation: same conditions as mechanism_reveal, for labelling parts of a real diagram.",
+   "request": {
+    "animation": {
+     "template": "progressive_annotation",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "quantity_change",
+   "family": "animation",
+   "what": "one measure changing from one number to another",
+   "when": "quantity_change (rare): one exact anchor where the SAME measure changes from one spoken number to another.",
+   "request": {
+    "animation": {
+     "template": "quantity_change",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "quote_typography",
+   "family": "animation",
+   "what": "a spoken quotation set in type as it is said",
+   "when": "quote_typography: only when a selected fact holds a verbatim quotation that the narrator speaks word for word.",
+   "request": {
+    "animation": {
+     "template": "quote_typography",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "relationship_map",
+   "family": "animation",
+   "what": "the people of the story and how they connect",
+   "when": "relationship_map: 2-4 exact PERSON NAME anchors; no labels.",
+   "request": {
+    "animation": {
+     "template": "relationship_map",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "time_passage",
+   "family": "animation",
+   "what": "time passing through a long confinement",
+   "when": "time_passage: only for a long confinement -- imprisonment, exile, captivity -- with one exact anchor that is its spoken length (a number with years or months). Never an age. Plain numbers and years need no animation: on-screen callouts already show them.",
+   "request": {
+    "animation": {
+     "template": "time_passage",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "visual_callback",
+   "family": "animation",
+   "what": "a return to an earlier picture",
+   "when": "visual_callback (rare): source_beat_id is an EARLIER candidate in an earlier scene whose picture this moment deliberately returns to.",
+   "request": {
+    "animation": {
+     "template": "visual_callback",
+     "anchors": [
+      "exact spoken words"
+     ],
+     "fact_ids": [
+      "f1"
+     ]
+    }
+   },
+   "source": "code/animations.py AnimationRenderer",
+   "hard": [
+    "anchors are copied exactly from the narration; values are read by code"
+   ],
+   "params": {}
+  },
+  {
+   "name": "depth",
+   "family": "picture",
+   "what": "a depth camera: the subject parts from the background",
+   "when": "a picture with clear depth",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "depth"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "spotlight",
+   "family": "picture",
+   "what": "the light gathers on the person who matters",
+   "when": "one person in a group",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "spotlight"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "drain",
+   "family": "picture",
+   "what": "the colour drains out of the picture",
+   "when": "a loss or an ending, used rarely",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "drain"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "marks",
+   "family": "picture",
+   "what": "the people who are named are marked",
+   "when": "naming people in a group photograph",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "marks"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [
+    "labels are spoken words only"
+   ],
+   "params": {}
+  },
+  {
+   "name": "rings",
+   "family": "picture",
+   "what": "a ring settles on a named detail",
+   "when": "a small named detail",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "rings"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "evidence",
+   "family": "picture",
+   "what": "a verified archive print dropped into the scene",
+   "when": "a verified photo or document",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "evidence"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "annotate",
+   "family": "picture",
+   "what": "points at a named thing on its word: a hand-drawn circle (a person, a face, an area) or a pin -- a dot, a leader line and a typed label (an object, a detail, a small thing)",
+   "when": "a thing the narrator names that the viewer could miss",
+   "request": {
+    "explainer": {
+     "effects": [
+      {
+       "kind": "annotate"
+      }
+     ]
+    }
+   },
+   "source": "code/scene_effects.py StoryShot",
+   "hard": [
+    "labels are spoken words only"
+   ],
+   "params": {}
+  },
+  {
+   "name": "photo_wall",
+   "family": "explainer",
+   "what": "prints hang on a wall in story order; the camera travels between them",
+   "when": "a run of three or more dated moments; at most 4 prints, 2 walls a film",
+   "request": {
+    "explainer_wall": true
+   },
+   "source": "code/cards.py PhotoWall, code/explainers.py",
+   "hard": [
+    "years and labels come from the facts"
+   ],
+   "params": {}
+  },
+  {
+   "name": "card_timeline",
+   "family": "explainer",
+   "what": "dated cards laid out on a line",
+   "when": "several dated events told quickly",
+   "request": {
+    "explainer_timeline": true
+   },
+   "source": "code/cards.py, code/scene_effects.py TimelineShotRenderer",
+   "hard": [
+    "years and labels come from the facts"
+   ],
+   "params": {}
+  },
+  {
+   "name": "callout",
+   "family": "edit",
+   "what": "a spoken year or number stamped on screen (Bebas Neue, vermilion rule)",
+   "when": "a year or number worth seeing",
+   "request": {
+    "callouts": [
+     "candidate id"
+    ]
+   },
+   "source": "code/edit_overlay.py",
+   "hard": [
+    "only spoken numbers and years"
+   ],
+   "params": {}
+  },
+  {
+   "name": "figures",
+   "family": "edit",
+   "what": "a count of people as a row of small figures on a parchment strip: one by one, one red figure leading (one_of_many), or all but some fading (remain)",
+   "when": "a count of people that matters to the story",
+   "request": {
+    "figures": [
+     {
+      "callout": "number candidate id",
+      "style": "count|one_of_many|remain",
+      "remain": 0,
+      "label": "spoken words"
+     }
+    ]
+   },
+   "source": "code/edit_overlay.py",
+   "hard": [
+    "a whole count of 2-200 people",
+    "label words spoken in its sentence",
+    "at most two per film"
+   ],
+   "params": {}
+  },
+  {
+   "name": "stamp",
+   "family": "edit",
+   "what": "a place-and-date stamp, lower left, typed in the pin style",
+   "when": "a scene that moves to a new place or time",
+   "request": {
+    "automatic": "planned from each scene's words and facts; nothing to ask"
+   },
+   "source": "code/stamps.py",
+   "hard": [
+    "only a place and date the scene says or its facts state"
+   ],
+   "params": {}
+  },
+  {
+   "name": "source_card",
+   "family": "edit",
+   "what": "the source's own sentence on a parchment card, its words marked as they are said",
+   "when": "a surprising claim a viewer might doubt",
+   "request": {
+    "automatic": "planned from the fact ledger; nothing to ask"
+   },
+   "source": "code/source_cards.py",
+   "hard": [
+    "the sentence word for word from the ledger; at most two"
+   ],
+   "params": {}
+  },
+  {
+   "name": "archive_label",
+   "family": "edit",
+   "what": "a real photograph's own caption, beside the print when it leaves room (\"Marie Sk\u0142odowska as a student\"), else a tag on it; never a year",
+   "when": "every archive image, on its first appearance",
+   "request": {
+    "automatic": "written from the file's own title and date; nothing to ask"
+   },
+   "source": "code/archive_labels.py",
+   "hard": [
+    "only what the file's title and description state; no year"
+   ],
+   "params": {}
+  },
+  {
+   "name": "verdict",
+   "family": "edit",
+   "what": "a red rubber stamp (\"REJECTED\", \"BANNED\") slams onto the picture with a thud as the word is said",
+   "when": "the hard setback the story turns on",
+   "request": {
+    "automatic": "planned from the narration and the scene's facts; nothing to ask"
+   },
+   "source": "code/verdicts.py",
+   "hard": [
+    "the word stated in the narration and the facts; at most two"
+   ],
+   "params": {}
+  },
+  {
+   "name": "punch",
+   "family": "edit",
+   "what": "a quick punch-in on a word",
+   "when": "one strong word in a shot",
+   "request": {
+    "punches": [
+     {
+      "shot": "id",
+      "word": "spoken word"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "accent",
+   "family": "edit",
+   "what": "a low hit or a riser under a turn",
+   "when": "a real turn in the story",
+   "request": {
+    "accents": [
+     {
+      "moment": "id",
+      "sound": "hit_low"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:whoosh_soft",
+   "family": "edit",
+   "what": "the whoosh_soft sound (edit/whoosh_soft.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "whoosh_soft"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:whoosh_fast",
+   "family": "edit",
+   "what": "the whoosh_fast sound (edit/whoosh_fast.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "whoosh_fast"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:hit_low",
+   "family": "edit",
+   "what": "the hit_low sound (edit/hit_low.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "hit_low"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:tick",
+   "family": "edit",
+   "what": "the tick sound (edit/tick.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "tick"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:riser",
+   "family": "edit",
+   "what": "the riser sound (edit/riser.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "riser"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:pulse",
+   "family": "edit",
+   "what": "the pulse sound (edit/pulse.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "pulse"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:chart",
+   "family": "edit",
+   "what": "the chart sound (edit/chart.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "chart"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:stamp",
+   "family": "edit",
+   "what": "the stamp sound (edit/stamp.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "stamp"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "sound:montage_hit",
+   "family": "edit",
+   "what": "the montage_hit sound (edit/montage_hit.wav)",
+   "when": "with its matching effect",
+   "request": {
+    "edit_sounds": [
+     {
+      "at": 0.0,
+      "sound": "montage_hit"
+     }
+    ]
+   },
+   "source": "code/edit_planner.py EDIT_SOUNDS",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "framed_archive",
+   "family": "treatment",
+   "what": "a real archive image shown whole inside a frame",
+   "when": "any verified archive image",
+   "request": {
+    "layout": "framed"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "archive_focus",
+   "family": "treatment",
+   "what": "the camera moves in to a verified line or detail",
+   "when": "a verified document line",
+   "request": {
+    "layout": "framed",
+    "archive_focus": true
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "cut_in",
+   "family": "treatment",
+   "what": "a tighter framing of the same picture, on a word",
+   "when": "a hold of 6-8 seconds",
+   "request": {
+    "framing_cut": true,
+    "crop_zoom": 1.3,
+    "crop_anchor": "subject"
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "split_frame",
+   "family": "treatment",
+   "what": "a tall picture beside a panel",
+   "when": "a portrait or tall archive image",
+   "request": {
+    "split_frame": true
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "peak_hold",
+   "family": "treatment",
+   "what": "the picture holds on the peak line",
+   "when": "the peak of the film",
+   "request": {
+    "peak_hold": true
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "silence_beat",
+   "family": "treatment",
+   "what": "the music drops away for a beat",
+   "when": "after the hardest line",
+   "request": {
+    "effects": [
+     "silence_beat"
+    ]
+   },
+   "source": "code/cinematic.py ShotRenderer",
+   "hard": [],
+   "params": {}
+  },
+  {
+   "name": "ink_bleed",
+   "family": "custom",
+   "what": "the picture blooms out of parchment like ink soaking into paper, then holds with a slow push; an optional spoken word settles as a callout",
+   "when": "the first picture of a letter, a diary or a written order; a memory surfacing",
+   "request": {
+    "custom": {
+     "name": "ink_bleed",
+     "params": {
+      "bloom_seconds": 1.6,
+      "label_at": 1.2
+     },
+     "text": []
+    }
+   },
+   "source": "code/custom_shots/ink_bleed.py",
+   "hard": [
+    "text only through ctx.label, from spoken words or facts"
+   ],
+   "params": {
+    "bloom_seconds": 1.6,
+    "label_at": 1.2
+   },
+   "film": "reference",
+   "author": "video-creator"
+  }
+ ]
+}
