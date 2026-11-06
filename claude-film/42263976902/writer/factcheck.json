@@ -1,31 +1,12 @@
 {
- "round": 1,
+ "round": 4,
  "max_rounds": 3,
- "flagged": [
-  {
-   "part": "scene 3",
-   "sentence": "Think of that.",
-   "kind": "code",
-   "issue": "the name 'Think' is not in the article"
-  },
-  {
-   "part": "scene 4",
-   "sentence": "Within a month, the University of Paris offered her the chair created for him.",
-   "kind": "code",
-   "issue": "the name 'Within' is not in the article"
-  },
-  {
-   "part": "scene 6",
-   "sentence": "People called them \"Little Curies\".",
-   "kind": "code",
-   "issue": "the name 'People' is not in the article"
-  }
- ],
+ "flagged": [],
  "sentence_check": "done",
- "clean": false,
+ "clean": true,
  "length": {
-  "words": 891,
-  "seconds": 368,
+  "words": 868,
+  "seconds": 359,
   "target_words": [
    720,
    870
@@ -34,7 +15,7 @@
    300.0,
    360.0
   ],
-  "verdict": "too long: cut about 21 words"
+  "verdict": "fits"
  },
  "short_length": {
   "beats": 5,
@@ -46,5 +27,5 @@
   ],
   "verdict": "fits"
  },
- "next": "repair only the flagged lines, then run factcheck again; length: too long: cut about 21 words"
+ "next": "clean: go on"
 }
