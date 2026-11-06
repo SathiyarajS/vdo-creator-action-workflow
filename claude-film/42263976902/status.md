@@ -1,9 +1,9 @@
-# Run status at 2026-11-06 18:32:45 UTC
+# Run status at 2026-11-06 18:37:49 UTC
 
-- Job running for 50m50s
-- Director deadline in 1h54m
+- Job running for 55m54s
+- Director deadline in 1h49m
 - Film run: running
-- Director: running, 8 asks answered
+- Director: running, 9 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -73,42 +73,12 @@
 2026-11-06 18:31:06Z ask 007-final_cut answered after 54s; notes: ["I checked the picture_review retakes (1.2.2 sisters' pact, 5.1 ballot urn and session hall, 7.2 woman's hand with glowing tube, 7.5 old hands on a sheet): all fit their words, ages and era. No further retakes.", 'No custom shot: the library and the existing cards cover this film.']
 2026-11-06 18:31:22Z ask 008-short_visuals written (47378 chars, 0 attachments); waiting
 2026-11-06 18:32:24Z ask 008-short_visuals answered after 62s; notes: ['short.3.1: the inherited card showed the refuge on the sofa, but this line is the mob, so the picture shows the angry crowd outside the house (Marie absent, as she was away).', 'short.3.2: the same sofa card was reused here. Instead, the line about Arrhenius gets her reading a letter, which keeps the two lines from repeating one picture.', "short.5.1: the inherited card was the 1903 committee room, a different moment. The 'two Nobel Prizes' loop line gets her two medals: one bold object, readable on a phone."]
+2026-11-06 18:34:36Z ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-06 18:34:56Z ask 009-short_cut answered after 20s; notes: ['The hook (Arrhenius writing, close and bold) and the cut rhythm (push and cut alternating, one zoom_through into the loop) stay as planned. No animations were offered.']
 ```
 
 ## End of the run log
 ```
-2026-11-06 18:28:45,223 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:28:46,659 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:28:48,026 INFO Face detected at (150,61) 125x125
-2026-11-06 18:28:49,578 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:28:50,965 INFO Face detected at (1302,344) 128x128
-2026-11-06 18:28:58,747 INFO Face detected at (239,369) 145x145
-2026-11-06 18:29:00,082 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:01,533 INFO Face detected at (1464,32) 426x426
-2026-11-06 18:29:02,906 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:07,089 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:08,688 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:09,578 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:11,099 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:12,586 INFO Face detected at (935,234) 190x190
-2026-11-06 18:29:14,070 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:16,797 INFO Face detected at (1331,395) 142x142
-2026-11-06 18:29:19,620 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:22,359 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:25,142 INFO Face detected at (1380,312) 385x385
-2026-11-06 18:29:26,619 INFO Face detected at (1377,155) 402x402
-2026-11-06 18:29:28,120 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:29,540 INFO Face detected at (787,201) 357x357
-2026-11-06 18:29:31,026 INFO Face detected at (1354,149) 339x339
-2026-11-06 18:29:32,437 INFO Face detected at (1001,391) 123x123
-2026-11-06 18:29:35,443 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:38,310 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:41,349 INFO Face detected at (925,137) 136x136
-2026-11-06 18:29:44,345 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:47,380 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:48,811 INFO No face detected; falling back to upper-third framing
-2026-11-06 18:29:50,143 INFO Face detected at (970,141) 147x147
-2026-11-06 18:29:53,132 INFO Face detected at (1433,385) 178x178
 2026-11-06 18:29:54,625 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:29:56,877 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:29:58,149 INFO No face detected; falling back to upper-third framing
@@ -137,4 +107,36 @@
 2026-11-06 18:32:15,467 INFO No face detected; falling back to upper-third framing
 2026-11-06 18:32:24,090 INFO Director: ask 008-short_visuals answered after 62s; notes: ['short.3.1: the inherited card showed the refuge on the sofa, but this line is the mob, so the picture shows the angry crowd outside the house (Marie absent, as she was away).', 'short.3.2: the same sofa card was reused here. Instead, the line about Arrhenius gets her reading a letter, which keeps the two lines from repeating one picture.', "short.5.1: the inherited card was the 1903 committee room, a different moment. The 'two Nobel Prizes' loop line gets her two medals: one bold object, readable on a phone."]
 2026-11-06 18:32:30,410 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:32:48,674 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:33:00,976 INFO Completed segment 3/9
+2026-11-06 18:33:00,977 INFO Rendering segment 4/9: scene-3-1 (41.97s)
+2026-11-06 18:33:01,976 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:33:10,553 INFO Face detected at (1264,58) 264x264
+2026-11-06 18:33:17,307 INFO Face detected at (1046,298) 139x139
+2026-11-06 18:33:33,788 INFO Face detected at (240,365) 150x150
+2026-11-06 18:33:44,611 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:34:06,275 INFO Completed segment 4/9
+2026-11-06 18:34:06,275 INFO Rendering segment 5/9: scene-4-1 (33.00s)
+2026-11-06 18:34:23,833 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:34:36,780 INFO Director: ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-06 18:34:38,591 INFO Face detected at (933,234) 191x191
+2026-11-06 18:34:52,778 INFO Completed segment 5/9
+2026-11-06 18:34:52,778 INFO Rendering segment 6/9: scene-5-1 (55.47s)
+2026-11-06 18:34:53,658 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:34:56,786 INFO Director: ask 009-short_cut answered after 20s; notes: ['The hook (Arrhenius writing, close and bold) and the cut rhythm (push and cut alternating, one zoom_through into the loop) stay as planned. No animations were offered.']
+2026-11-06 18:35:04,620 INFO Face detected at (1335,396) 140x140
+2026-11-06 18:35:07,923 WARNING Short average shot 4.3s may feel static
+2026-11-06 18:35:07,930 INFO Short edit: 0 callouts, 0 sound cues, payoff punch True
+2026-11-06 18:35:09,542 INFO Short screens: none
+2026-11-06 18:35:16,278 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:35:26,825 INFO Short music bed at -21.5 dB (24.0 LU under the narration)
+2026-11-06 18:35:36,813 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:35:58,362 INFO Face detected at (1371,154) 406x406
+2026-11-06 18:36:29,093 INFO Face detected at (889,435) 166x166
+2026-11-06 18:36:46,437 INFO Completed segment 6/9
+2026-11-06 18:36:46,443 INFO Rendering segment 7/9: scene-6-1 (51.10s)
+2026-11-06 18:36:48,610 INFO Face detected at (1002,391) 124x124
+2026-11-06 18:37:05,888 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:37:20,877 INFO No face detected; falling back to upper-third framing
+2026-11-06 18:37:34,970 INFO Face detected at (926,138) 135x135
 ```

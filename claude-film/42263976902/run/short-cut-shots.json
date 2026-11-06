@@ -1,0 +1,85 @@
+{
+ "shots": [
+  {
+   "shot_id": "short.1.1",
+   "seconds": 3.88,
+   "role": "hook",
+   "words": "A scientist was told to stay away from her own Nobel Prize",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/1700779e7ef1900be3b985dc4f75c8daff353e7479185b1c9c7bbd7998ae26f1.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.2.1",
+   "seconds": 7.52,
+   "role": "context",
+   "words": "In 1911 Marie Curie's affair with a physicist married but estranged from his wife became a press scandal.",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/e79bd7b19cbb12777d355485e4d150df9eb13fabf7f2464fc2c6e18fa7a6efa8.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.1",
+   "seconds": 3.48,
+   "role": "pressure",
+   "words": "An angry mob gathered outside her house",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/1cc65a39ceb0446171415c7ef5f3b200db64e2be5967ffb901043b2419a26d88.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.2",
+   "seconds": 3.96,
+   "role": "pressure",
+   "words": "Then the Nobel committee's chair tried to keep her from the ceremony",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/6c90fad163e29d276cc6e0e2208726ae998d150747982d6811f864144cddfcff.jpg",
+   "how_made": "coverage_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.4.1",
+   "seconds": 2.64,
+   "role": "action",
+   "words": "She replied she would be present",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/d0c24ae9c31ab24713765e148f84b8af23a748eb19b1952c2ffcd8d20473f34b.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.4.2",
+   "seconds": 3.72,
+   "role": "action",
+   "words": "The prize was for discovering polonium and radium",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/b5c6bb5ade92a92f3d0b8188b469556d6a56e17e66b5f221b811ac961ae241db.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed_after_repair"
+  },
+  {
+   "shot_id": "short.4.3",
+   "seconds": 5.24,
+   "role": "action",
+   "words": "and there is no relation between her scientific work and the facts of her private life",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/01d2d6b175b9ac00d62798a7c748c299deb8079f40aeac0124465777a366e995.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "zoom_through",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.5.1",
+   "seconds": 4.23,
+   "role": "micro_payoff",
+   "words": "That prize made her the first person ever to win two Nobel Prizes",
+   "picture": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/4895d808f2f1a554f81cac588a951c607bbf58b3cf114af795158811b0fa470d.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  }
+ ],
+ "animations_offered": []
+}

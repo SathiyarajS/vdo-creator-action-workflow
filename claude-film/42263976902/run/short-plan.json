@@ -1,0 +1,1665 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Marie Curie",
+  "narration": "A scientist was told to stay away from her own Nobel Prize. In 1911, Marie Curie's affair with a physicist, married but estranged from his wife, became a press scandal. An angry mob gathered outside her house. Then the Nobel committee's chair tried to keep her from the ceremony. She replied she would be present. The prize was for discovering polonium and radium, and \"there is no relation between her scientific work and the facts of her private life\". That prize made her the first person ever to win two Nobel Prizes.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.7"
+      ],
+      "narration": "A scientist was told to stay away from her own Nobel Prize.",
+      "source_narration": "A scientist was told to stay away from her own Nobel Prize.",
+      "audio_start": 0.07,
+      "audio_end": 3.949,
+      "actual_seconds": 3.879,
+      "estimated_seconds": 3.879,
+      "short_role": "hook",
+      "emphasis_word": "Nobel",
+      "beat": {
+        "n": 1,
+        "narration": "A scientist was told to stay away from her own Nobel Prize.",
+        "fact_ids": [
+          "f149"
+        ],
+        "source_beat_ids": [
+          "5.7"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "Nobel",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 59
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.2"
+      ],
+      "narration": "In 1911, Marie Curie's affair with a physicist, married but estranged from his wife, became a press scandal.",
+      "source_narration": "In 1911, Marie Curie's affair with a physicist, married but estranged from his wife, became a press scandal.",
+      "audio_start": 4.31,
+      "audio_end": 11.83,
+      "actual_seconds": 7.5200000000000005,
+      "estimated_seconds": 7.5200000000000005,
+      "short_role": "context",
+      "emphasis_word": "scandal",
+      "beat": {
+        "n": 2,
+        "narration": "In 1911, Marie Curie's affair with a physicist, married but estranged from his wife, became a press scandal.",
+        "fact_ids": [
+          "f143",
+          "f144"
+        ],
+        "source_beat_ids": [
+          "5.2"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "scandal",
+        "caption_treatment": "standard",
+        "start_char": 60,
+        "end_char": 168
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.7"
+      ],
+      "narration": "An angry mob gathered outside her house. Then the Nobel committee's chair tried to keep her from the ceremony.",
+      "source_narration": "An angry mob gathered outside her house. Then the Nobel committee's chair tried to keep her from the ceremony.",
+      "audio_start": 11.867,
+      "audio_end": 19.307,
+      "actual_seconds": 7.439999999999998,
+      "estimated_seconds": 7.439999999999998,
+      "short_role": "pressure",
+      "emphasis_word": "mob",
+      "beat": {
+        "n": 3,
+        "narration": "An angry mob gathered outside her house. Then the Nobel committee's chair tried to keep her from the ceremony.",
+        "fact_ids": [
+          "f146",
+          "f149"
+        ],
+        "source_beat_ids": [
+          "5.4",
+          "5.5",
+          "5.7"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "mob",
+        "caption_treatment": "standard",
+        "start_char": 169,
+        "end_char": 279
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "narration": "She replied she would be present. The prize was for discovering polonium and radium, and \"there is no relation between her scientific work and the facts of her private life\".",
+      "source_narration": "She replied she would be present. The prize was for discovering polonium and radium, and \"there is no relation between her scientific work and the facts of her private life\".",
+      "audio_start": 19.507,
+      "audio_end": 31.107,
+      "actual_seconds": 11.599999999999998,
+      "estimated_seconds": 11.599999999999998,
+      "short_role": "action",
+      "emphasis_word": "present",
+      "beat": {
+        "n": 4,
+        "narration": "She replied she would be present. The prize was for discovering polonium and radium, and \"there is no relation between her scientific work and the facts of her private life\".",
+        "fact_ids": [
+          "f150"
+        ],
+        "source_beat_ids": [
+          "5.9",
+          "5.10",
+          "5.11"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "present",
+        "caption_treatment": "standard",
+        "start_char": 280,
+        "end_char": 454
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.1",
+        "4.3",
+        "5.6"
+      ],
+      "narration": "That prize made her the first person ever to win two Nobel Prizes.",
+      "source_narration": "That prize made her the first person ever to win two Nobel Prizes.",
+      "audio_start": 31.157,
+      "audio_end": 35.388416666666664,
+      "actual_seconds": 4.231416666666664,
+      "estimated_seconds": 4.231416666666664,
+      "short_role": "micro_payoff",
+      "emphasis_word": "first",
+      "beat": {
+        "n": 5,
+        "narration": "That prize made her the first person ever to win two Nobel Prizes.",
+        "fact_ids": [
+          "f119",
+          "f3"
+        ],
+        "source_beat_ids": [
+          "4.1",
+          "4.3",
+          "5.6"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "first",
+        "caption_treatment": "impact",
+        "start_char": 455,
+        "end_char": 521
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.7"
+      ],
+      "longform_beat_id": "5.7",
+      "source_asset_id": "short.1.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the chair of the Nobel committee writes a letter at his desk",
+        "supported_setting": "a Stockholm office, 1911",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Svante Arrhenius, chair of the Nobel committee, a heavy-set man in his early fifties, writing a letter"
+          }
+        ],
+        "must_show": [
+          "a stern man in a dark 1911 suit writing a letter at a desk",
+          "pen on letter paper",
+          "bookshelves behind"
+        ],
+        "must_not_show": [
+          "Marie Curie",
+          "a ceremony",
+          "a medal",
+          "readable writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1911,
+          "end_year": 1914,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f149"
+        ],
+        "event_fact_ids": [
+          "f149"
+        ]
+      },
+      "continuity_id": "continuity_45",
+      "fact_ids": [
+        "f149"
+      ],
+      "narration_excerpt": "A scientist was told to stay away from her own Nobel Prize.",
+      "start_char": 0,
+      "end_char": 59,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the pen as a barrier being drawn",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Close vertical portrait of a heavy-set Swedish professor , round face and thick moustache, in a dark 1911 frock coat and stiff collar. He leans over a polished desk and writes a letter with a steel-nibbed pen, mouth set hard. Warm lamplight falls on him, with dim bookshelves behind. His face and the hand on the pen sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.879,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.07,
+      "source_audio_end": 3.949,
+      "emphasis_word": "Nobel",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.7",
+        "narration": "But the chair of the Nobel committee, Svante Arrhenius, tried to keep her away from the ceremony, citing her questionable moral standing.",
+        "place": "Arrhenius's office in Stockholm",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f149"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_45",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Svante Arrhenius, chair of the Nobel committee, writing at his desk"
+          }
+        ],
+        "supported_action": "a man in a dark suit writes a letter at his desk",
+        "supported_setting": "a Stockholm office, 1911",
+        "must_show": [
+          "a man in a dark suit writing at a desk",
+          "bookshelves behind"
+        ],
+        "may_stage": [
+          "a window",
+          "papers stacked"
+        ],
+        "must_not_show": [
+          "a chair singled out as furniture",
+          "Marie Curie",
+          "a ceremony",
+          "anything from a later era"
+        ],
+        "visual_tension": "the pen as a barrier being drawn",
+        "visual_change": "from an exterior to one man indoors",
+        "composition_hook": "he sits center-right; the desk a wide barrier in the foreground",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f149"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Svante Arrhenius, chair of the Nobel committee, a heavy-set man in his early fifties, writing a letter"
+        }
+      ],
+      "film_visual_prompt": "A man in a dark suit and waistcoat, white collar visible, sits center-right writing with a pen at a wide wooden desk. The desk forms a broad foreground barrier, with bookshelves behind him and scientific papers stacked nearby in the Stockholm office. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/1700779e7ef1900be3b985dc4f75c8daff353e7479185b1c9c7bbd7998ae26f1.jpg",
+      "vertical_prompt": "Close vertical portrait of a heavy-set Swedish professor , round face and thick moustache, in a dark 1911 frock coat and stiff collar. He leans over a polished desk and writes a letter with a steel-nibbed pen, mouth set hard. Warm lamplight falls on him, with dim bookshelves behind. His face and the hand on the pen sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a stern man in a dark 1911 suit writing a letter at a desk; pen on letter paper; bookshelves behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.2"
+      ],
+      "longform_beat_id": "5.2",
+      "source_asset_id": "short.2.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Parisians crowd a kiosk, snatching up and opening newspapers",
+        "supported_setting": "a Paris boulevard newspaper kiosk, 1911",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Parisians buying and reading newspapers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a newspaper seller"
+          }
+        ],
+        "must_show": [
+          "a green Paris newspaper kiosk with stacked papers",
+          "a crowd reading opened newspapers"
+        ],
+        "must_not_show": [
+          "Marie Curie",
+          "Paul Langevin",
+          "a romantic scene",
+          "readable headlines",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1911,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f143",
+          "f144"
+        ],
+        "event_fact_ids": [
+          "f143",
+          "f144"
+        ]
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f143",
+        "f144"
+      ],
+      "narration_excerpt": "In 1911, Marie Curie's affair with a physicist, married but estranged from his wife, became a press scandal.",
+      "start_char": 60,
+      "end_char": 168,
+      "subject_class": "people",
+      "subject_mode": "environment",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the city's appetite: many hands on the same story",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical street scene in Paris in 1911: a green octagonal newspaper kiosk crowded with men in bowler hats and overcoats and women in long dark skirts and wide hats. They grab freshly printed newspapers and open them wide, with eager, scandalised faces. A seller in a cap holds up a bundle of papers. Grey morning light on the wet cobbles. The faces and the opened pages fill the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 7.5200000000000005,
+      "timeline_start": 3.8790000000000004,
+      "source_audio_start": 4.31,
+      "source_audio_end": 11.83,
+      "emphasis_word": "scandal",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.2",
+        "place": "a newspaper kiosk on a Paris boulevard",
+        "camera_angle": "eye_level",
+        "movement": "drift right",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f143",
+          "f144"
+        ],
+        "event_fact_ids": [
+          "f144"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Parisians crowding a kiosk, buying and reading newspapers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a newspaper seller"
+          }
+        ],
+        "supported_action": "people crowd a kiosk, snatching up and opening newspapers",
+        "supported_setting": "a Paris boulevard kiosk, 1911",
+        "must_show": [
+          "a newspaper kiosk with stacked papers",
+          "a crowd reading opened newspapers"
+        ],
+        "may_stage": [
+          "café awnings",
+          "a horse-drawn omnibus behind"
+        ],
+        "must_not_show": [
+          "Marie Curie",
+          "Paul Langevin",
+          "a romantic scene",
+          "anything from a later era"
+        ],
+        "visual_tension": "the city's appetite: many hands on the same story",
+        "visual_change": "from architecture to a crowd",
+        "composition_hook": "kiosk center; readers press in from both sides",
+        "subject_mode": "environment",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Parisians buying and reading newspapers"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a newspaper seller"
+        }
+      ],
+      "film_visual_prompt": "A green-painted newspaper kiosk stands at the center of a Paris boulevard, stacked with folded papers. People in 1911 coats and hats press in from both sides, opening newspapers to read, their shoulders and hands crowded close around the kiosk; the seller stands among the stacks. Medium view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/e79bd7b19cbb12777d355485e4d150df9eb13fabf7f2464fc2c6e18fa7a6efa8.jpg",
+      "vertical_prompt": "Vertical street scene in Paris in 1911: a green octagonal newspaper kiosk crowded with men in bowler hats and overcoats and women in long dark skirts and wide hats. They grab freshly printed newspapers and open them wide, with eager, scandalised faces. A seller in a cap holds up a bundle of papers. Grey morning light on the wet cobbles. The faces and the opened pages fill the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a green Paris newspaper kiosk with stacked papers; a crowd reading opened newspapers. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.7"
+      ],
+      "longform_beat_id": "5.5",
+      "source_asset_id": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/7e8e1f10c3270f650445e2246d808b431760c30d30fecf3b934f3956f8f5a3eb.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "an angry crowd gathers in front of her house",
+        "supported_setting": "a Paris street outside her house, 1911",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an angry crowd of Parisians outside her house"
+          }
+        ],
+        "must_show": [
+          "an angry crowd in 1911 dress",
+          "the shuttered front of a Paris house"
+        ],
+        "must_not_show": [
+          "Marie Curie",
+          "violence or weapons",
+          "readable signs",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1911,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f146"
+        ],
+        "event_fact_ids": [
+          "f146"
+        ]
+      },
+      "continuity_id": "continuity_24",
+      "fact_ids": [
+        "f146"
+      ],
+      "narration_excerpt": "An angry mob gathered outside her house.",
+      "start_char": 169,
+      "end_char": 209,
+      "subject_class": "people",
+      "subject_mode": "environment",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "three bodies drawn tight in a dim, closed room",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical view of an angry crowd of Parisians in 1911 clothes, men in caps and bowler hats and women in shawls, pressed together before the closed front door and shuttered windows of a modest stone town house. Fists are raised, mouths open in shouting, a gas street lamp burns at dusk. The tall closed door rises behind the crowd in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.4799999999999986,
+      "timeline_start": 11.399000000000001,
+      "source_audio_start": 11.867,
+      "source_audio_end": 15.347,
+      "emphasis_word": "mob",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.5",
+        "place": "the parlour of Camille Marbo's home, Paris",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f146"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_24",
+        "visual_job": "show_reaction",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, aged 44, seated with her daughters close by"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "her two daughters, girls, the elder about 14"
+          }
+        ],
+        "supported_action": "she sits on a sofa with her two daughters close against her, curtains drawn",
+        "supported_setting": "a friend's curtained parlour, 1911",
+        "must_show": [
+          "a woman and two girls close together on a sofa",
+          "drawn curtains"
+        ],
+        "may_stage": [
+          "a lamp on a side table",
+          "coats still on"
+        ],
+        "must_not_show": [
+          "the crowd",
+          "anything from a later era"
+        ],
+        "visual_tension": "three bodies drawn tight in a dim, closed room",
+        "visual_change": "from an exterior crowd to a hidden interior",
+        "composition_hook": "the three center-left; dark curtains fill the right",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f146"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "an angry crowd of Parisians outside her house"
+        }
+      ],
+      "film_visual_prompt": "Marie Curie, a Polish woman of about 43–44, sits close together on a sofa with her two daughters, one a teenage girl of about 14 and the other a girl. Their bodies lean inward beneath drawn curtains that fill the right side; a lamp rests on a side table. Medium view. Low-key light, deep shadows. Full head and shoulders in frame. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/7e8e1f10c3270f650445e2246d808b431760c30d30fecf3b934f3956f8f5a3eb.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/1cc65a39ceb0446171415c7ef5f3b200db64e2be5967ffb901043b2419a26d88.jpg",
+      "vertical_prompt": "Vertical view of an angry crowd of Parisians in 1911 clothes, men in caps and bowler hats and women in shawls, pressed together before the closed front door and shuttered windows of a modest stone town house. Fists are raised, mouths open in shouting, a gas street lamp burns at dusk. The tall closed door rises behind the crowd in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: an angry crowd in 1911 dress; the shuttered front of a Paris house. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5",
+        "5.7"
+      ],
+      "longform_beat_id": "5.5",
+      "source_asset_id": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/7e8e1f10c3270f650445e2246d808b431760c30d30fecf3b934f3956f8f5a3eb.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/7e8e1f10c3270f650445e2246d808b431760c30d30fecf3b934f3956f8f5a3eb.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "she reads a letter, grave and still",
+        "supported_setting": "a plain curtained room, 1911",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, aged 44, reading a letter"
+          }
+        ],
+        "must_show": [
+          "a woman of 44 in dark 1911 dress holding an opened letter",
+          "her grave face"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "a medal",
+          "the crowd",
+          "readable writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1911,
+          "end_year": 1914,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f149"
+        ],
+        "event_fact_ids": [
+          "f149"
+        ]
+      },
+      "continuity_id": "continuity_24",
+      "fact_ids": [
+        "f149"
+      ],
+      "narration_excerpt": "Then the Nobel committee's chair tried to keep her from the ceremony.",
+      "start_char": 210,
+      "end_char": 279,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "three bodies drawn tight in a dim, closed room",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Close vertical portrait of Marie Curie, , a slender Polish woman with greying ash-blond hair pinned back, in a plain high-collared black dress. She stands by drawn curtains holding an opened letter in both hands, reading, her face grave and very still. Soft grey light comes from a gap in the curtains. Her face and the letter sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Marie Curie (about 43 to 47 years old). 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "gentle_drift",
+      "repeats_previous_master": true,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 3.959999999999999,
+      "timeline_start": 14.879000000000001,
+      "source_audio_start": 15.347,
+      "source_audio_end": 19.307,
+      "emphasis_word": "mob",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.5",
+        "place": "the parlour of Camille Marbo's home, Paris",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f146"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_24",
+        "visual_job": "show_reaction",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, aged 44, seated with her daughters close by"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "her two daughters, girls, the elder about 14"
+          }
+        ],
+        "supported_action": "she sits on a sofa with her two daughters close against her, curtains drawn",
+        "supported_setting": "a friend's curtained parlour, 1911",
+        "must_show": [
+          "a woman and two girls close together on a sofa",
+          "drawn curtains"
+        ],
+        "may_stage": [
+          "a lamp on a side table",
+          "coats still on"
+        ],
+        "must_not_show": [
+          "the crowd",
+          "anything from a later era"
+        ],
+        "visual_tension": "three bodies drawn tight in a dim, closed room",
+        "visual_change": "from an exterior crowd to a hidden interior",
+        "composition_hook": "the three center-left; dark curtains fill the right",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f146"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 43-47",
+          "life_stage": "middle-aged",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie, aged 44, reading a letter"
+        }
+      ],
+      "film_visual_prompt": "Marie Curie, a Polish woman of about 43–44, sits close together on a sofa with her two daughters, one a teenage girl of about 14 and the other a girl. Their bodies lean inward beneath drawn curtains that fill the right side; a lamp rests on a side table. Medium view. Low-key light, deep shadows. Full head and shoulders in frame. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/6c90fad163e29d276cc6e0e2208726ae998d150747982d6811f864144cddfcff.jpg",
+      "vertical_prompt": "Close vertical portrait of Marie Curie, , a slender Polish woman with greying ash-blond hair pinned back, in a plain high-collared black dress. She stands by drawn curtains holding an opened letter in both hands, reading, her face grave and very still. Soft grey light comes from a gap in the curtains. Her face and the letter sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Marie Curie (about 43 to 47 years old). Must show: a woman of 44 in dark 1911 dress holding an opened letter; her grave face. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "longform_beat_id": "5.9",
+      "source_asset_id": "short.4.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "her hand writes a firm reply on letter paper",
+        "supported_setting": "a plain writing desk, Paris, 1911",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie's hand, aged 44, writing her reply"
+          }
+        ],
+        "must_show": [
+          "a woman's hand in a black sleeve writing with a dip pen on letter paper"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "readable writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1911,
+          "end_year": 1914,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f150"
+        ],
+        "event_fact_ids": [
+          "f150"
+        ]
+      },
+      "continuity_id": "continuity_27",
+      "fact_ids": [
+        "f150"
+      ],
+      "narration_excerpt": "She replied she would be present.",
+      "start_char": 280,
+      "end_char": 313,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "a steady hand after the crowd",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical close-up of a woman's thin, work-worn hand in a black wool cuff, gripping a dip pen and writing a firm, decisive line across cream letter paper on a plain wooden desk. An inkwell stands beside it. Raking window light picks out the wet ink as illegible flowing script. The hand and pen nib sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 2.639999999999997,
+      "timeline_start": 18.839000000000002,
+      "source_audio_start": 19.507,
+      "source_audio_end": 22.147,
+      "emphasis_word": "present",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.9",
+        "place": "Marie Curie's study in Paris",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f150"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_27",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie's hand, aged 44, writing her reply"
+          }
+        ],
+        "supported_action": "a hand writes a firm line on a sheet of letter paper",
+        "supported_setting": "a plain writing desk, Paris, 1911",
+        "must_show": [
+          "a woman's hand writing with a pen on letter paper"
+        ],
+        "may_stage": [
+          "an envelope",
+          "a lamp"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "anything from a later era"
+        ],
+        "visual_tension": "a steady hand after the crowd",
+        "visual_change": "from a crowd to a single hand",
+        "composition_hook": "the pen tip at center; the page fills the frame",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f150"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 43-47",
+          "life_stage": "middle-aged",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie's hand, aged 44, writing her reply"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. A woman's hand holds a pen to a sheet of letter paper on a plain wooden desk, the pen tip centered on the page. The paper fills nearly the whole view, with a steady hand poised mid-stroke and the edge of a lamp visible beside the writing surface. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/d0c24ae9c31ab24713765e148f84b8af23a748eb19b1952c2ffcd8d20473f34b.jpg",
+      "vertical_prompt": "Vertical close-up of a woman's thin, work-worn hand in a black wool cuff, gripping a dip pen and writing a firm, decisive line across cream letter paper on a plain wooden desk. An inkwell stands beside it. Raking window light picks out the wet ink as illegible flowing script. The hand and pen nib sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a woman's hand in a black sleeve writing with a dip pen on letter paper. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "longform_beat_id": "5.10",
+      "source_asset_id": "short.4.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a tiny glass tube of radium salt rests on a laboratory bench",
+        "supported_setting": "a laboratory bench",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "a small corked glass tube of white salt with a faint glow"
+        ],
+        "must_not_show": [
+          "a medal",
+          "people",
+          "labels or text",
+          "anything from a later era"
+        ],
+        "time_scope": "cross_time_context",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1911,
+          "end_year": 1914,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f150"
+        ],
+        "event_fact_ids": [
+          "f150"
+        ]
+      },
+      "continuity_id": "continuity_43",
+      "fact_ids": [
+        "f150"
+      ],
+      "narration_excerpt": "The prize was for discovering polonium and radium,",
+      "start_char": 314,
+      "end_char": 364,
+      "subject_class": "object",
+      "subject_mode": "object",
+      "shot_scale": "macro",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the work itself as her answer",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical close-up of a single small corked glass tube holding a pinch of white salt, standing on a worn wooden laboratory bench in near darkness. The salt gives off a faint blue-green glow that lights the glass and the scratched wood around it. A brass balance is blurred far behind. The glowing tube stands sharp in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 3.719000000000001,
+      "timeline_start": 21.478999999999996,
+      "source_audio_start": 22.147,
+      "source_audio_end": 25.866,
+      "emphasis_word": "present",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.10",
+        "narration": "The prize, she said, had been given for her discovery of polonium and radium,",
+        "place": "a bench inside the Curies' shed, 1902",
+        "camera_angle": "straight_on",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f3",
+          "f150"
+        ],
+        "event_fact_ids": [
+          "f3"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "cross_time_context",
+        "continuity_id": "continuity_43",
+        "visual_job": "callback",
+        "supported_subjects": [],
+        "supported_action": "return to the tiny tube of radium chloride",
+        "supported_setting": "the shed bench",
+        "must_show": [
+          "the small glass tube of white salt"
+        ],
+        "may_stage": [],
+        "must_not_show": [
+          "a medal",
+          "anything from a later era"
+        ],
+        "visual_tension": "the work itself as her answer",
+        "visual_change": "callback to the work the prize was for",
+        "composition_hook": "as 3.9",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "macro",
+        "focal_anchor": "center_right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "3.9",
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "Seen straight on. A tiny glass tube rests on a wooden bench, containing a small quantity of white salt. The tube occupies the center-right of the close view, its narrow glass walls and pale contents sharply distinct against the worn bench surface. Macro detail. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/b5c6bb5ade92a92f3d0b8188b469556d6a56e17e66b5f221b811ac961ae241db.jpg",
+      "vertical_prompt": "Vertical close-up of a single small corked glass tube holding a pinch of white salt, standing on a worn wooden laboratory bench in near darkness. The salt gives off a faint blue-green glow that lights the glass and the scratched wood around it. A brass balance is blurred far behind. The glowing tube stands sharp in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: a small corked glass tube of white salt with a faint glow. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed_after_repair"
+    },
+    {
+      "shot_id": "short.4.3",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.9",
+        "5.10",
+        "5.11"
+      ],
+      "longform_beat_id": "5.11",
+      "source_asset_id": "short.4.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "she sits upright at her desk, the finished letter folded before her, head raised",
+        "supported_setting": "her Paris study, 1911",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, aged 44, seated upright at her desk, looking up from her letter"
+          }
+        ],
+        "must_show": [
+          "the woman of 44 seated upright at her desk",
+          "the folded letter before her"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "a medal",
+          "readable writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1911,
+          "end_year": 1914,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f150"
+        ],
+        "event_fact_ids": [
+          "f150"
+        ]
+      },
+      "continuity_id": "continuity_27",
+      "fact_ids": [
+        "f150"
+      ],
+      "narration_excerpt": "and \"there is no relation between her scientific work and the facts of her private life\".",
+      "start_char": 365,
+      "end_char": 454,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "an upright, still figure after all the pressure",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical medium portrait of Marie Curie, , a slender Polish woman with greying ash-blond hair pinned back, in a plain black high-collared dress. She sits very upright at a simple desk with a folded letter under her hand, her head raised and her calm, steady gaze resolved. Clear daylight falls from a tall window beside her. Her face and the folded letter sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Marie Curie (about 43 to 47 years old). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 5.241,
+      "timeline_start": 25.197999999999997,
+      "source_audio_start": 25.866,
+      "source_audio_end": 31.107,
+      "emphasis_word": "present",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.11",
+        "place": "Marie Curie's study in Paris",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f150"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_27",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, aged 44, seated upright at her desk, looking up from her letter"
+          }
+        ],
+        "supported_action": "she sits upright at her desk, the finished letter before her, head raised",
+        "supported_setting": "her Paris study, 1911",
+        "must_show": [
+          "the woman seated upright at her desk",
+          "the folded letter before her"
+        ],
+        "may_stage": [
+          "a lamp",
+          "shelves of journals"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "a medal",
+          "anything from a later era"
+        ],
+        "visual_tension": "an upright, still figure after all the pressure",
+        "visual_change": "from an object to her face",
+        "composition_hook": "her face center-left, hard side light; dark space right for the quote",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "\"there is no relation between her scientific work and the facts of her private life\"",
+          "type": "quote"
+        },
+        "event_fact_ids": [
+          "f150"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 43-47",
+          "life_stage": "middle-aged",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie, aged 44, seated upright at her desk, looking up from her letter"
+        }
+      ],
+      "film_visual_prompt": "Marie Curie, a Polish woman in middle age, sits upright at a plain wooden desk, her face centered left and head raised above a folded letter before her. Her still posture contrasts with the open dark space to the right; a lamp and shelves of journals sit behind. Marie Curie (about 43 to 47 years old). Medium-close view. Hard side light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/01d2d6b175b9ac00d62798a7c748c299deb8079f40aeac0124465777a366e995.jpg",
+      "vertical_prompt": "Vertical medium portrait of Marie Curie, , a slender Polish woman with greying ash-blond hair pinned back, in a plain black high-collared dress. She sits very upright at a simple desk with a folded letter under her hand, her head raised and her calm, steady gaze resolved. Clear daylight falls from a tall window beside her. Her face and the folded letter sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Marie Curie (about 43 to 47 years old). Must show: the woman of 44 seated upright at her desk; the folded letter before her. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 641015282,
+      "image_review": "passed",
+      "transition": "zoom_through",
+      "transition_seconds": 0.4
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.3",
+        "5.6"
+      ],
+      "longform_beat_id": "4.1",
+      "source_asset_id": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/bc119b86208458a03d1dfbd3d1a4ef92d2bc35bb3ef0bb55869a8e143ccc16ba.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "her two gold Nobel medals lie side by side",
+        "supported_setting": "a dark velvet-lined case",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "two gold medals side by side on dark velvet"
+        ],
+        "must_not_show": [
+          "people",
+          "a ceremony",
+          "readable inscriptions",
+          "anything from a later era"
+        ],
+        "time_scope": "cross_time_context",
+        "event_time": {
+          "kind": "conflicting_events",
+          "years": [
+            1903,
+            1911
+          ]
+        },
+        "fact_ids": [
+          "f3",
+          "f119"
+        ],
+        "event_fact_ids": [
+          "f3",
+          "f119"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f3",
+        "f119"
+      ],
+      "narration_excerpt": "That prize made her the first person ever to win two Nobel Prizes.",
+      "start_char": 455,
+      "end_char": 521,
+      "subject_class": "people",
+      "subject_mode": "object",
+      "shot_scale": "wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a closed circle of men deciding about people far away",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical overhead close-up of two heavy gold medals lying side by side in a dark green velvet-lined leather case. Each shows a softly embossed profile in relief, with the lettering worn smooth and unreadable. A warm, low light makes the gold glow against the deep shadow. The two medals sit stacked in the centre of the frame, simple and bold. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 4.231416666666664,
+      "timeline_start": 30.438999999999997,
+      "source_audio_start": 31.157,
+      "source_audio_end": 35.388416666666664,
+      "emphasis_word": "first",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "film_visual_card": {
+        "beat_id": "4.1",
+        "place": "a committee room of the Royal Swedish Academy of Sciences, Stockholm",
+        "camera_angle": "high",
+        "movement": "drift right",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f119"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_constraint",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "committee members, men, seated around the table"
+          }
+        ],
+        "supported_action": "men in frock coats confer around a long table covered with papers",
+        "supported_setting": "a panelled committee room in Stockholm, 1903",
+        "must_show": [
+          "men in frock coats around a long baize table",
+          "papers and inkwells",
+          "panelled walls"
+        ],
+        "may_stage": [
+          "portraits on the walls",
+          "tall windows"
+        ],
+        "must_not_show": [
+          "Marie Curie",
+          "Henri Becquerel",
+          "Pierre Curie",
+          "a prize ceremony",
+          "anything from a later era"
+        ],
+        "visual_tension": "a closed circle of men deciding about people far away",
+        "visual_change": "a new scene, a new country, a room of strangers",
+        "composition_hook": "table runs across the frame from above; the circle closed",
+        "subject_mode": "environment",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "1903",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f119"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "Seen from a high angle, looking down. Men in black frock coats and white collars sit around a long green-baize table, conferring over papers and inkwells. Dark panelled walls and gilt-framed portraits enclose the committee room, while the table forms a closed circle beneath tall windows. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/bc119b86208458a03d1dfbd3d1a4ef92d2bc35bb3ef0bb55869a8e143ccc16ba.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261106T175912Z-613d222ab69d/images/b7abc202a18f39e3d6429e827ec214dc75165d0240f244379c6e636889b2d9b7.jpg",
+      "vertical_prompt": "Vertical overhead close-up of two heavy gold medals lying side by side in a dark green velvet-lined leather case. Each shows a softly embossed profile in relief, with the lettering worn smooth and unreadable. A warm, low light makes the gold glow against the deep shadow. The two medals sit stacked in the centre of the frame, simple and bold. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: two gold medals side by side on dark velvet. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed",
+      "director_retake": "The lower medal shows a woman's profile, which reads as Marie portrayed on her own prize. Both Nobel medals must carry the same bearded elderly man's profile in relief, matching the upper medal."
+    }
+  ],
+  "duration_seconds": 34.67,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Marie Curie became the first person to win two Nobel Prizes.",
+  "larger_curiosity": "",
+  "word_count": 92,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "The deal",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8",
+      "2.9",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "5.10",
+      "5.11",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8",
+      "6.9",
+      "6.10",
+      "6.11",
+      "6.12",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8"
+    ],
+    "allowed_fact_ids": [
+      "f33",
+      "f34",
+      "f35",
+      "f36",
+      "f43",
+      "f45",
+      "f46",
+      "f47",
+      "f48",
+      "f49",
+      "f9",
+      "f76",
+      "f77",
+      "f68",
+      "f72",
+      "f73",
+      "f70",
+      "f81",
+      "f82",
+      "f86",
+      "f95",
+      "f96",
+      "f85",
+      "f97",
+      "f98",
+      "f99",
+      "f103",
+      "f105",
+      "f106",
+      "f119",
+      "f120",
+      "f128",
+      "f129",
+      "f130",
+      "f131",
+      "f132",
+      "f133",
+      "f139",
+      "f143",
+      "f144",
+      "f145",
+      "f146",
+      "f3",
+      "f147",
+      "f149",
+      "f150",
+      "f12",
+      "f164",
+      "f161",
+      "f162",
+      "f163",
+      "f165",
+      "f172",
+      "f173",
+      "f169",
+      "f171",
+      "f200",
+      "f201",
+      "f202",
+      "f16",
+      "f199",
+      "f203",
+      "f204"
+    ],
+    "micro_payoff": "Maria reaches Paris and continues her studies despite poverty and exhaustion.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 7
+  },
+  "image_review": {
+    "checked": 8,
+    "unchecked": [],
+    "failed": [],
+    "remade": [
+      {
+        "id": "short.4.2",
+        "passed": true
+      }
+    ]
+  },
+  "director": {
+    "moving_cuts": 4,
+    "retakes": [
+      {
+        "shot_id": "short.5.1",
+        "note": "The lower medal shows a woman's profile, which reads as Marie portrayed on her own prize. Both Nobel medals must carry the same bearded elderly man's profile in relief, matching the upper medal."
+      }
+    ],
+    "applied": [],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "grounded_digits": [
+    "1891",
+    "1898",
+    "1911",
+    "1914",
+    "1934",
+    "1995",
+    "20"
+  ],
+  "story": {
+    "micro_payoff": "Marie Curie became the first person to win two Nobel Prizes.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261106T175912Z-613d222ab69d_short_01",
+  "source_video_id": "20261106T175912Z-613d222ab69d",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
