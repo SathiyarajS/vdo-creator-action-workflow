@@ -1,10 +1,10 @@
-# Run status at 2026-11-07 06:23:55 UTC
+# Run status at 2026-11-07 06:28:59 UTC
 
-- Job running for 15m20s
-- Director deadline in 2h29m
+- Job running for 20m24s
+- Director deadline in 2h24m
 - Film run: running
 - Director: running, 0 asks answered
-- Waiting asks: none
+- Waiting asks: 001-shot_cards (waiting 3m17s)
 
 ## Steps
 **film**: in_progress 
@@ -54,6 +54,7 @@
 ## Last director events
 ```
 2026-11-07 06:23:44Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 08:53:35Z
+2026-11-07 06:25:42Z ask 001-shot_cards written (58682 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -62,4 +63,9 @@
 2026-11-07 06:23:46,311 INFO Run 20261107T062344Z-7cfab80088dd: selected Marie Curie
 2026-11-07 06:23:47,262 INFO Verified Marie Curie -> Marie Curie via wikidata Q7186
 2026-11-07 06:23:48,479 INFO Verified source and portrait; generating grounded script
+2026-11-07 06:24:56,506 WARNING Poster quote still failing after retry: text exceeds thumbnail panel at minimum readable size; selected thumbnail must cite supporting supplied fact_ids
+2026-11-07 06:25:04,850 INFO Length plan: 288 ledger facts -> 869 words, 300-360s
+2026-11-07 06:25:23,394 INFO Estimated timings for 5 untimed word(s): facts of her private life
+2026-11-07 06:25:33,405 INFO Name reveal ran 3.40s; using 'Marie Curie was born Maria Skłodowska.'
+2026-11-07 06:25:42,712 INFO Director: ask 001-shot_cards written (58682 chars, 0 attachments); waiting
 ```
