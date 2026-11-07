@@ -1,0 +1,39 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 1",
+   "sentence": "Then, in less than two years, her family fell apart.",
+   "kind": "contradicted",
+   "issue": "The sequence from her mother's death to her father's death spans more than two years.",
+   "evidence": "Her mother died from diphtheria on December 7, 1892, and Elliott Jr. died of the same disease the following May. Her father ... died on August 14, 1894."
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 860,
+  "seconds": 356,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "verdict": "fits"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 97,
+  "seconds": 39,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "next": "run settle: the last round is used"
+}
