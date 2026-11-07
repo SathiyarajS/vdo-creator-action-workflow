@@ -1,0 +1,14 @@
+2026-11-07 05:32:45,209 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 08:01:37Z
+2026-11-07 05:32:47,161 INFO Run 20261107T053245Z-d80849b216d8: selected Marie Curie
+2026-11-07 05:32:47,762 INFO Verified Marie Curie -> Marie Curie via wikidata Q7186
+2026-11-07 05:32:48,161 INFO Verified source and portrait; generating grounded script
+2026-11-07 05:34:03,303 INFO Thumbnail pick failed (6 words — 2 to 3 words reads best at 210px; 35 characters is long for high-CTR thumbnail; text exceeds thumbnail panel at minimum readable size); using runner-up 'HER WORK SAVED WHO PAID'
+2026-11-07 05:34:16,815 INFO Length plan: 289 ledger facts -> 870 words, 300-360s
+2026-11-07 05:34:19,666 INFO Estimated timings for 1 untimed word(s): handle
+2026-11-07 05:34:36,857 INFO Estimated timings for 7 untimed word(s): she owned to survive a Paris winter
+2026-11-07 05:34:39,147 INFO Estimated timings for 2 untimed word(s): protective clothing
+2026-11-07 05:34:39,537 INFO Estimated timings for 4 untimed word(s): wartime X-ray work instead
+2026-11-07 05:34:47,789 INFO Name reveal ran 4.00s; using 'Marie Curie was Maria Skłodowska.'
+2026-11-07 05:34:49,503 INFO Estimated timings for 1 untimed word(s): Skłodowska
+2026-11-07 05:34:54,459 INFO Hook ran 6.80s; shortened to 'One woman won Nobel Prizes in two sciences. Her papers are still too radioactive to handle.' (6.30s)
+2026-11-07 05:35:06,158 INFO Director: ask 001-shot_cards written (60879 chars, 0 attachments); waiting

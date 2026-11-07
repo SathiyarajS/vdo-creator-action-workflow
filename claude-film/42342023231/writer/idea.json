@@ -6163,77 +6163,248 @@
   }
  },
  "hook": "One woman won Nobel Prizes in two different sciences. Her papers are still too radioactive to handle.",
- "hook_fact_ids": ["f4", "f208"],
+ "hook_fact_ids": [
+  "f4",
+  "f208"
+ ],
  "reveal": "Her name was Marie Curie, born Maria Skłodowska in Warsaw.",
- "reveal_fact_ids": ["f1", "f20"],
+ "reveal_fact_ids": [
+  "f1",
+  "f20"
+ ],
  "scenes": [
   {
    "title": "The pact",
-   "narration": "In Warsaw, Maria left school with a gold medal, but no university would let her enrol: she was a woman. So she and her sister Bronisława studied at the Flying University, a secret Polish school that took women. Maria wanted Paris, but she put her sister first. She would help pay for Bronisława's medical training there; two years later, Bronisława would help her. Maria became a governess. When the call to Paris finally came, she still couldn't afford the fees. It took another year and a half to save them.",
-   "fact_ids": ["f27", "f29", "f30", "f31", "f32", "f35", "f36"],
-   "source_paragraphs": [10, 11, 12]
+   "narration": "In Warsaw, Maria left school with a gold medal, but she could not enrol in higher education: she was a woman. So she and her sister Bronisława studied at the Flying University, a secret Polish school that took women. Maria wanted Paris, but she put her sister first. She would help pay for Bronisława's medical training there; two years later, Bronisława would help her. Maria became a governess. When the call to Paris finally came, she still couldn't afford the fees. It took another year and a half to save them.",
+   "fact_ids": [
+    "f27",
+    "f29",
+    "f30",
+    "f31",
+    "f32",
+    "f35",
+    "f36"
+   ],
+   "source_paragraphs": [
+    10,
+    11,
+    12
+   ]
   },
   {
    "title": "Every piece of clothing",
    "narration": "Late in 1891, she finally left for Paris, where she became Marie. In a garret, through cold winters, she kept warm by wearing every piece of clothing she owned. She studied by day, tutored at night, and sometimes forgot to eat. By 1894, she had two degrees. A search for lab space led her to a physicist, Pierre Curie. He proposed. She said no: she meant to go home. But Kraków University turned her away, because she was a woman. A letter from Pierre brought her back, and in 1895 they married.",
-   "fact_ids": ["f42", "f43", "f44", "f45", "f46", "f47", "f48", "f51", "f54", "f57", "f58", "f61"],
-   "source_paragraphs": [13, 14, 15, 16]
+   "fact_ids": [
+    "f42",
+    "f43",
+    "f44",
+    "f45",
+    "f46",
+    "f47",
+    "f48",
+    "f51",
+    "f54",
+    "f57",
+    "f58",
+    "f61"
+   ],
+   "source_paragraphs": [
+    13,
+    14,
+    15,
+    16
+   ]
   },
   {
    "title": "Four times too strong",
    "narration": "Their laboratory was a converted shed, once a dissecting room, and not even waterproof. There, with Pierre's electrometer, Marie measured how strongly uranium's rays made the air conduct electricity. Then one ore, pitchblende, read four times as active as uranium itself. Now think of that. If her earlier results were right, the rock had to hold something else, far more active. The idea was hers alone, and she later put that on record twice. Pierre dropped his work on crystals to join her. In July 1898, they announced a new element: polonium, named for her homeland, still carved up between three empires.",
-   "fact_ids": ["f65", "f67", "f73", "f74", "f78", "f79", "f82", "f83", "f90", "f93"],
-   "source_paragraphs": [17, 18, 19, 20, 21, 23, 24]
+   "fact_ids": [
+    "f65",
+    "f67",
+    "f73",
+    "f74",
+    "f78",
+    "f79",
+    "f82",
+    "f83",
+    "f90",
+    "f93"
+   ],
+   "source_paragraphs": [
+    17,
+    18,
+    19,
+    20,
+    21,
+    23,
+    24
+   ]
   },
   {
    "title": "A tonne for a tenth of a gram",
    "narration": "By December there was a second: radium. But to prove them beyond doubt, they had to isolate them pure. Back in April, they had started hopefully, with a hundred grams of ore and a pestle and mortar, not realising they would need tonnes. Radium clung to barium, its close chemical relative. By 1902, a tonne of pitchblende had given up one tenth of a gram of radium chloride. In 1903, after Pierre protested a plan to honour only him and Henri Becquerel, Marie shared the Nobel Prize in Physics: the first woman ever to win one.",
-   "fact_ids": ["f94", "f96", "f91", "f92", "f97", "f99", "f101", "f102", "f116", "f117"],
-   "source_paragraphs": [23, 24, 25, 30]
+   "fact_ids": [
+    "f94",
+    "f96",
+    "f91",
+    "f92",
+    "f97",
+    "f99",
+    "f101",
+    "f102",
+    "f116",
+    "f117"
+   ],
+   "source_paragraphs": [
+    23,
+    24,
+    25,
+    30
+   ]
   },
   {
    "title": "Rue Dauphine",
    "narration": "Then, in April 1906, Pierre was crossing a Paris street in heavy rain. A horse-drawn vehicle struck him, and he was killed instantly. Marie was devastated. Less than a month later, the University of Paris offered her the chair it had created for him. She accepted, hoping to build a world-class laboratory as a tribute to Pierre. The woman universities had turned away became the first woman professor at the University of Paris.",
-   "fact_ids": ["f125", "f126", "f127", "f128", "f129"],
-   "source_paragraphs": [33]
+   "fact_ids": [
+    "f125",
+    "f126",
+    "f127",
+    "f128",
+    "f129"
+   ],
+   "source_paragraphs": [
+    33
+   ]
   },
   {
    "title": "The mob",
    "narration": "In 1911, it was revealed that she'd had a year-long affair with physicist Paul Langevin, a married man estranged from his wife. The tabloids misrepresented her as a foreign Jewish home-wrecker. Back from a conference in Belgium, she found an angry mob outside her house, and fled with her daughters to a friend's home. That year, she won a second Nobel Prize, in chemistry. The committee's chair tried to keep her from the ceremony. She replied that she would be there. The prize, she said, was for polonium and radium, and there was \"no relation between her scientific work and the facts of her private life\".",
-   "fact_ids": ["f140", "f142", "f143", "f144", "f146", "f147", "f148"],
-   "source_paragraphs": [35, 36, 37, 38, 39]
+   "fact_ids": [
+    "f140",
+    "f142",
+    "f143",
+    "f144",
+    "f146",
+    "f147",
+    "f148"
+   ],
+   "source_paragraphs": [
+    35,
+    36,
+    37,
+    38,
+    39
+   ]
   },
   {
    "title": "The Little Curies",
    "narration": "A month after accepting it, she was in hospital with depression and a kidney ailment. For about fourteen months, she stayed away from her laboratory. She was back at work when war came. Marie saw that X-rays near the front could help surgeons save limbs that might otherwise be amputated. She made a quick study of radiology, anatomy and car mechanics, gathered X-ray machines, vehicles and generators, and built mobile units. They came to be known as the Little Curies. With a military doctor and her seventeen-year-old daughter Irène, she set up twenty X-ray vehicles and two hundred more units in the war's first year. By one estimate, over a million wounded soldiers were treated with her units. She offered her gold Nobel medals; the bank refused them. She bought war bonds with her prize money, though she had, she said, \"no illusions: this money will probably be lost.\" The French government never formally recognised any of it.",
-   "fact_ids": ["f151", "f153", "f158", "f159", "f160", "f162", "f166", "f168", "f169", "f170", "f176"],
-   "source_paragraphs": [39, 41, 42, 43, 44]
+   "fact_ids": [
+    "f151",
+    "f153",
+    "f158",
+    "f159",
+    "f160",
+    "f162",
+    "f166",
+    "f168",
+    "f169",
+    "f170",
+    "f176"
+   ],
+   "source_paragraphs": [
+    39,
+    41,
+    42,
+    43,
+    44
+   ]
   },
   {
    "title": "The faint light",
    "narration": "She had carried test tubes of radioactive material in her pocket, remarking on their faint light in the dark. The damage radiation does was not yet known. In 1934, aged sixty-six, she died of aplastic anaemia, a bone-marrow disease believed to come from long exposure to radiation. After her body was exhumed in 1995, French radiation experts ruled out a lethal dose of radium, and suspected her wartime X-ray work instead.",
-   "fact_ids": ["f197", "f198", "f199", "f200", "f201", "f202"],
-   "source_paragraphs": [50, 51]
+   "fact_ids": [
+    "f197",
+    "f198",
+    "f199",
+    "f200",
+    "f201",
+    "f202"
+   ],
+   "source_paragraphs": [
+    50,
+    51
+   ]
   }
  ],
  "payoff_scene": 7,
  "closing": "That year, she and Pierre were moved to the Panthéon, sealed in lead against the radioactivity. She was the first woman ever laid there on her own merits. Once, she wore every piece of clothing she owned to survive a Paris winter. Now anyone who wants to read her papers must wear protective clothing.",
- "closing_fact_ids": ["f204", "f205", "f207", "f208", "f210", "f44"],
+ "closing_fact_ids": [
+  "f204",
+  "f205",
+  "f207",
+  "f208",
+  "f210",
+  "f44"
+ ],
  "question": "She expected to lose her Nobel money and put it into the war anyway. Would you have done the same?",
  "title": "Barred From University, She Won Nobels in Two Sciences – Marie Curie",
  "description": "Shut out of university in Warsaw because she was a woman, Maria Skłodowska studied in secret, wore every piece of clothing she owned through Paris winters, and found in a leaking shed what no one else in physics had noticed: an ore far more active than the uranium it contained. This is how Marie Curie turned a tonne of rock into a tenth of a gram of radium, kept going after losing Pierre, stood up to a Nobel committee in the middle of a scandal, and took X-rays to the wounded of the First World War.",
- "tags": ["Marie Curie", "Maria Skłodowska", "radium", "polonium", "Nobel Prize", "women in science", "Pierre Curie", "radioactivity", "World War I", "history documentary", "science history"],
+ "tags": [
+  "Marie Curie",
+  "Maria Skłodowska",
+  "radium",
+  "polonium",
+  "Nobel Prize",
+  "women in science",
+  "Pierre Curie",
+  "radioactivity",
+  "World War I",
+  "history documentary",
+  "science history"
+ ],
  "thumbnail_text": "TOO RADIOACTIVE TO TOUCH",
  "short": {
   "title": "The Little Curies",
   "description": "When the First World War came, Marie Curie studied car mechanics and built mobile X-ray units for the front.",
   "pinned_comment": "She got no formal recognition from France for any of it. Should that have mattered to her?",
   "beats": [
-   {"label": "hook", "narration": "When war came, a Nobel winner studied car mechanics.", "fact_ids": ["f160"]},
-   {"label": "pressure", "narration": "Marie Curie saw that X-rays near the front could help surgeons save limbs that might otherwise be amputated.", "fact_ids": ["f159"]},
-   {"label": "action", "narration": "So she made a quick study of radiology, anatomy and car mechanics, and built mobile X-ray units. They came to be known as the Little Curies.", "fact_ids": ["f160"]},
-   {"label": "action", "narration": "With a military doctor and her seventeen-year-old daughter Irène, she set up twenty X-ray vehicles and two hundred more units in the war's first year.", "fact_ids": ["f162"]},
-   {"label": "micro_payoff", "narration": "By one estimate, over a million wounded soldiers were treated with her units. France never formally recognised any of it.", "fact_ids": ["f166", "f168"]}
+   {
+    "label": "hook",
+    "narration": "When war came, a Nobel winner studied car mechanics.",
+    "fact_ids": [
+     "f160"
+    ]
+   },
+   {
+    "label": "pressure",
+    "narration": "Marie Curie saw that X-rays near the front could help surgeons save limbs that might otherwise be amputated.",
+    "fact_ids": [
+     "f159"
+    ]
+   },
+   {
+    "label": "action",
+    "narration": "So she made a quick study of radiology, anatomy and car mechanics, and built mobile X-ray units. They came to be known as the Little Curies.",
+    "fact_ids": [
+     "f160"
+    ]
+   },
+   {
+    "label": "action",
+    "narration": "With a military doctor and her seventeen-year-old daughter Irène, she set up twenty X-ray vehicles and two hundred more units in the war's first year.",
+    "fact_ids": [
+     "f162"
+    ]
+   },
+   {
+    "label": "micro_payoff",
+    "narration": "By one estimate, over a million wounded soldiers were treated with her units. France never formally recognised any of it.",
+    "fact_ids": [
+     "f166",
+     "f168"
+    ]
+   }
   ]
  }
 }
