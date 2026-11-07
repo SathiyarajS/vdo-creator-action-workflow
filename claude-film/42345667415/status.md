@@ -1,9 +1,9 @@
-# Run status at 2026-11-07 06:44:11 UTC
+# Run status at 2026-11-07 06:49:15 UTC
 
-- Job running for 35m36s
-- Director deadline in 2h09m
+- Job running for 40m40s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 2 asks answered
+- Director: running, 4 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -58,6 +58,10 @@
 2026-11-07 06:43:00Z ask 001-shot_cards answered after 1038s; notes: ['7.8 keeps a 26-word sentence as one shot (about 10 s) against the 8-second rule: it is one clause and any cut would fall mid-clause; the edit should punch in or cut in.', "3.4 is a symbolic macro of the uranium compound, marked setting_mode 'transition', so the run of laboratory shots is broken by an idea, not a fourth bench.", "5.5 is the film's one callback (reuse of 3.3): the first prize is shown through the work it was earned by, not a ceremony.", "Pierre's age is never stated: the registry has no birth year for him. Bronisława is referred to only as Maria's sister, as the narration does.", 'Paul Langevin, the committee member and the Nobel chair are not in the registry, so they carry character_id null.']
 2026-11-07 06:43:00Z ask 002-visual_director written (50373 chars, 0 attachments); waiting
 2026-11-07 06:43:44Z ask 002-visual_director answered after 44s
+2026-11-07 06:44:51Z ask 003-visual_director written (49905 chars, 0 attachments); waiting
+2026-11-07 06:46:03Z ask 003-visual_director answered after 72s; notes: ['4.6 now shows the partition as a standing fact of the land (a frontier barrier on a road), not a staged event; the animation plan can lay a partition map over it.']
+2026-11-07 06:47:33Z ask 004-animation_plan written (19118 chars, 0 attachments); waiting
+2026-11-07 06:47:59Z ask 004-animation_plan answered after 26s; notes: ["No chart for 'four times as active': uranium's own value is never spoken, so a bar would need an unspoken number.", "No motion on Pierre's death or on 4.10 (it neighbours 4.9)."]
 ```
 
 ## End of the run log
@@ -75,4 +79,20 @@
 2026-11-07 06:43:00,835 WARNING Visual direction validation found 5 issue(s); running one bounded Director repair
 2026-11-07 06:43:00,837 INFO Director: ask 002-visual_director written (50373 chars, 0 attachments); waiting
 2026-11-07 06:43:44,841 INFO Director: ask 002-visual_director answered after 44s
+2026-11-07 06:44:51,331 INFO Director: ask 003-visual_director written (49905 chars, 0 attachments); waiting
+2026-11-07 06:46:03,338 INFO Director: ask 003-visual_director answered after 72s; notes: ['4.6 now shows the partition as a standing fact of the land (a frontier barrier on a road), not a staged event; the animation plan can lay a partition map over it.']
+2026-11-07 06:46:25,676 WARNING Hook narration runs 6.40s, past the 5.3s planned name reveal
+2026-11-07 06:46:25,679 WARNING Beat 3.4 runs 7.6s and has no usable split point; holding the frame
+2026-11-07 06:46:34,337 INFO Archive search: story terms ['Nobel Prize', 'Maria Sk', 'Flying University', 'Henri Becquerel', 'University of Paris']
+2026-11-07 06:47:11,500 INFO Archive focus File:Marie Sklodowska 16 years old.jpg: plain (no usable box)
+2026-11-07 06:47:14,660 INFO Archive focus File:Maria Sklodowska et sa sœur Bronislawa en 1886.jpg: plain (the detail fills too much of the picture to point at)
+2026-11-07 06:47:17,267 INFO Archive focus File:Pierre Curie et Marie Sklodowska Curie 1895.jpg: plain (the detail found is not what the line names)
+2026-11-07 06:47:22,498 INFO Archive focus File:Pierre et Marie Curie devant leur maison de Sceaux en 1895.jpg: plain (nothing found that matches the narration)
+2026-11-07 06:47:25,258 INFO Archive focus File:Marie Sklodowska, étudiante, en 1895.jpg: plain (no usable box)
+2026-11-07 06:47:28,484 INFO Archive focus File:Marie Curie in her laboratory.jpg: plain (the detail found is not what the line names)
+2026-11-07 06:47:30,971 INFO Archive focus File:Pierre and Marie Curie.jpg: pulse (detail matches the narration)
+2026-11-07 06:47:33,418 INFO Archive focus File:Marie Curie c. 1898.jpg: plain (no usable box)
+2026-11-07 06:47:33,423 INFO Director: ask 004-animation_plan written (19118 chars, 0 attachments); waiting
+2026-11-07 06:47:59,426 INFO Director: ask 004-animation_plan answered after 26s; notes: ["No chart for 'four times as active': uranium's own value is never spoken, so a bar would need an unspoken number.", "No motion on Pierre's death or on 4.10 (it neighbours 4.9)."]
+2026-11-07 06:48:26,410 WARNING Image provider 1 refused beat 1.5.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b303b9284b684c7d95bdc2b1eaed7990. safety_violations=[sexua
 ```
