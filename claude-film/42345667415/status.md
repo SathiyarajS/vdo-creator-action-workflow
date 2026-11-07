@@ -1,10 +1,10 @@
-# Run status at 2026-11-07 06:39:07 UTC
+# Run status at 2026-11-07 06:44:11 UTC
 
-- Job running for 30m32s
-- Director deadline in 2h14m
+- Job running for 35m36s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 0 asks answered
-- Waiting asks: 001-shot_cards (waiting 13m24s)
+- Director: running, 2 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -55,6 +55,9 @@
 ```
 2026-11-07 06:23:44Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 08:53:35Z
 2026-11-07 06:25:42Z ask 001-shot_cards written (58682 chars, 0 attachments); waiting
+2026-11-07 06:43:00Z ask 001-shot_cards answered after 1038s; notes: ['7.8 keeps a 26-word sentence as one shot (about 10 s) against the 8-second rule: it is one clause and any cut would fall mid-clause; the edit should punch in or cut in.', "3.4 is a symbolic macro of the uranium compound, marked setting_mode 'transition', so the run of laboratory shots is broken by an idea, not a fourth bench.", "5.5 is the film's one callback (reuse of 3.3): the first prize is shown through the work it was earned by, not a ceremony.", "Pierre's age is never stated: the registry has no birth year for him. Bronisława is referred to only as Maria's sister, as the narration does.", 'Paul Langevin, the committee member and the Nobel chair are not in the registry, so they carry character_id null.']
+2026-11-07 06:43:00Z ask 002-visual_director written (50373 chars, 0 attachments); waiting
+2026-11-07 06:43:44Z ask 002-visual_director answered after 44s
 ```
 
 ## End of the run log
@@ -68,4 +71,8 @@
 2026-11-07 06:25:23,394 INFO Estimated timings for 5 untimed word(s): facts of her private life
 2026-11-07 06:25:33,405 INFO Name reveal ran 3.40s; using 'Marie Curie was born Maria Skłodowska.'
 2026-11-07 06:25:42,712 INFO Director: ask 001-shot_cards written (58682 chars, 0 attachments); waiting
+2026-11-07 06:43:00,801 INFO Director: ask 001-shot_cards answered after 1038s; notes: ['7.8 keeps a 26-word sentence as one shot (about 10 s) against the 8-second rule: it is one clause and any cut would fall mid-clause; the edit should punch in or cut in.', "3.4 is a symbolic macro of the uranium compound, marked setting_mode 'transition', so the run of laboratory shots is broken by an idea, not a fourth bench.", "5.5 is the film's one callback (reuse of 3.3): the first prize is shown through the work it was earned by, not a ceremony.", "Pierre's age is never stated: the registry has no birth year for him. Bronisława is referred to only as Maria's sister, as the narration does.", 'Paul Langevin, the committee member and the Nobel chair are not in the registry, so they carry character_id null.']
+2026-11-07 06:43:00,835 WARNING Visual direction validation found 5 issue(s); running one bounded Director repair
+2026-11-07 06:43:00,837 INFO Director: ask 002-visual_director written (50373 chars, 0 attachments); waiting
+2026-11-07 06:43:44,841 INFO Director: ask 002-visual_director answered after 44s
 ```
