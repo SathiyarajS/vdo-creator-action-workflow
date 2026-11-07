@@ -1,10 +1,10 @@
-# Run status at 2026-11-07 05:57:07 UTC
+# Run status at 2026-11-07 06:02:11 UTC
 
-- Job running for 40m30s
-- Director deadline in 2h04m
+- Job running for 45m34s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 4 asks answered
-- Waiting asks: 005-picture_review (waiting 0m08s)
+- Director: running, 5 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -27,14 +27,14 @@
 - 17. Check the narration is ready: completed success (0s)
 - 18. Post the idea's changes on its issue: completed skipped (0s)
 - 19. Start the film run (waits on the director): completed success (0s)
-- 20. Director (Claude Opus) directs the film: in_progress 
-- 21. Report the director session: pending 
-- 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
-- 23. Report the reviewer session: pending 
-- 24. Director (Claude Opus) finishes the cut: pending 
-- 25. Report the director finish session: pending 
-- 26. Check whether an ask is left unanswered: pending 
-- 27. Director (Claude Opus) answers what is still waiting: pending 
+- 20. Director (Claude Opus) directs the film: completed success (1468s)
+- 21. Report the director session: completed success (0s)
+- 22. Reviewer (Claude Sonnet) reviews the pictures: completed success (27s)
+- 23. Report the reviewer session: completed success (0s)
+- 24. Director (Claude Opus) finishes the cut: completed success (15s)
+- 25. Report the director finish session: completed success (0s)
+- 26. Check whether an ask is left unanswered: completed success (80s)
+- 27. Director (Claude Opus) answers what is still waiting: in_progress 
 - 28. Report the last director session: pending 
 - 29. Wait for Claude's usage to reset, if an ask is still waiting: pending 
 - 30. Director (Claude Opus) answers after the usage reset: pending 
@@ -44,6 +44,9 @@
 - 34. Report the idea's result on its issue: pending 
 - 35. Ship the logs one last time: pending 
 - 36. Alert on a failure the run could not report itself: pending 
+- 65. Post Director (Claude Opus) answers what is still waiting: pending 
+- 66. Post Director (Claude Opus) finishes the cut: pending 
+- 67. Post Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 68. Post Director (Claude Opus) directs the film: pending 
 - 69. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 70. Post Restore the scene vision models: pending 
@@ -63,6 +66,7 @@
 2026-11-07 05:52:47Z ask 004-animation_plan written (23102 chars, 0 attachments); waiting
 2026-11-07 05:53:19Z ask 004-animation_plan answered after 32s; notes: ["3.3 'four times as active' has only one spoken value, so no chart; the picture of the ore carries it. Grief in scene 5 gets no motion."]
 2026-11-07 05:56:58Z ask 005-picture_review written (18004 chars, 9 attachments); waiting
+2026-11-07 06:00:36Z ask 005-picture_review answered after 218s
 ```
 
 ## End of the run log
@@ -109,4 +113,5 @@
 2026-11-07 05:56:36,312 INFO Face detected at (957,246) 308x308
 2026-11-07 05:56:36,451 INFO Face detected at (1304,239) 174x174
 2026-11-07 05:56:58,867 INFO Director: ask 005-picture_review written (18004 chars, 9 attachments); waiting
+2026-11-07 06:00:36,887 INFO Director: ask 005-picture_review answered after 218s
 ```
