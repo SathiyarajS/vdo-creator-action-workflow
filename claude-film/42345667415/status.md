@@ -1,9 +1,9 @@
-# Run status at 2026-11-07 06:59:22 UTC
+# Run status at 2026-11-07 07:04:26 UTC
 
-- Job running for 50m47s
-- Director deadline in 1h54m
+- Job running for 55m51s
+- Director deadline in 1h49m
 - Film run: running
-- Director: running, 6 asks answered
+- Director: running, 8 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -69,59 +69,14 @@
 2026-11-07 06:55:02Z ask 005-picture_review answered after 208s; notes: ['The exposure flags on 1.2, 3.6, 4.9, 4.11, 5.3, 5.6.1 and 7.8.1 are deliberate: those are lamp-lit, night or grey-rain scenes, and the pictures fit their words.', 'The retakes fix look-alike neighbours and two wrong actions (1.5.2 and 6.7.2).']
 2026-11-07 06:57:14Z ask 006-visual_editor written (35510 chars, 0 attachments); waiting
 2026-11-07 06:58:04Z ask 006-visual_editor answered after 50s; notes: ["c9 '2 VOTES' is left out on purpose: the narration says 'one or two votes', and showing '2' alone would hide that doubt.", "Of c2 and c3, which are 0.8s apart, I chose '2 DEGREES' because it carries the achievement. Of c12 and c13, I chose '200 UNITS' because a bare '20' reads as cryptic.", 'c11 is a passing age and c5 sets the scene, so both are left out.', 'No figures: none of the counts is a count of people. No accents: the film offers no question moments.', 'The moves break up runs of three identical moves (scenes 3, 5 and 7) and fit the retaken pictures: 2.1.3 meeting Pierre, 5.6.2 aftermath, 7.8.2 vehicles.']
+2026-11-07 07:00:33Z ask 007-final_cut written (1398 chars, 2 attachments); waiting
+2026-11-07 07:01:23Z ask 007-final_cut answered after 50s; notes: ['I checked the pictures retaken in the review. 1.5.2 (governess scene), 2.1.3 (Maria meets Pierre) and 6.7.2 (the committee chair writing) are right for their words and keep their pictures.', 'The retake is named on scene-7-1#10, which shares its picture with scene-7-1#9, so both shots get the new picture.']
+2026-11-07 07:01:51Z ask 008-short_visuals written (69123 chars, 0 attachments); waiting
+2026-11-07 07:03:03Z ask 008-short_visuals answered after 72s; notes: ["short.2.1 and short.2.2 had inherited the frontier-barrier card from the film's polonium shot, which matches neither line. I redrew them as the leaking shed and the Curies at their bench.", 'short.5.1 names both prizes (1903 and 1911). I show one moment instead of blending the two: Marie at her bench in 1903 with the radium the work was about. There is no ceremony, because the Curies did not go to Stockholm in 1903.', 'short.4.1 shows the committee member from behind, because his appearance is not in the facts.']
 ```
 
 ## End of the run log
 ```
-2026-11-07 06:47:22,498 INFO Archive focus File:Pierre et Marie Curie devant leur maison de Sceaux en 1895.jpg: plain (nothing found that matches the narration)
-2026-11-07 06:47:25,258 INFO Archive focus File:Marie Sklodowska, étudiante, en 1895.jpg: plain (no usable box)
-2026-11-07 06:47:28,484 INFO Archive focus File:Marie Curie in her laboratory.jpg: plain (the detail found is not what the line names)
-2026-11-07 06:47:30,971 INFO Archive focus File:Pierre and Marie Curie.jpg: pulse (detail matches the narration)
-2026-11-07 06:47:33,418 INFO Archive focus File:Marie Curie c. 1898.jpg: plain (no usable box)
-2026-11-07 06:47:33,423 INFO Director: ask 004-animation_plan written (19118 chars, 0 attachments); waiting
-2026-11-07 06:47:59,426 INFO Director: ask 004-animation_plan answered after 26s; notes: ["No chart for 'four times as active': uranium's own value is never spoken, so a bar would need an unspoken number.", "No motion on Pierre's death or on 4.10 (it neighbours 4.9)."]
-2026-11-07 06:48:26,410 WARNING Image provider 1 refused beat 1.5.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b303b9284b684c7d95bdc2b1eaed7990. safety_violations=[sexua
-2026-11-07 06:51:00,752 INFO Face detected at (1120,354) 142x142
-2026-11-07 06:51:00,898 INFO Face detected at (998,278) 144x144
-2026-11-07 06:51:01,049 INFO Face detected at (414,205) 286x286
-2026-11-07 06:51:01,192 INFO Face detected at (788,180) 424x424
-2026-11-07 06:51:01,343 INFO Face detected at (798,216) 364x364
-2026-11-07 06:51:01,474 INFO Face detected at (973,184) 398x398
-2026-11-07 06:51:01,746 INFO Face detected at (898,7) 379x379
-2026-11-07 06:51:13,900 INFO Face detected at (872,160) 267x267
-2026-11-07 06:51:34,712 INFO Director: ask 005-picture_review written (16851 chars, 10 attachments); waiting
-2026-11-07 06:55:02,731 INFO Director: ask 005-picture_review answered after 208s; notes: ['The exposure flags on 1.2, 3.6, 4.9, 4.11, 5.3, 5.6.1 and 7.8.1 are deliberate: those are lamp-lit, night or grey-rain scenes, and the pictures fit their words.', 'The retakes fix look-alike neighbours and two wrong actions (1.5.2 and 6.7.2).']
-2026-11-07 06:56:34,202 INFO Description chapters: 8
-2026-11-07 06:56:34,364 INFO Face detected at (713,114) 308x308
-2026-11-07 06:56:34,568 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail.jpg (left text)
-2026-11-07 06:56:41,115 INFO Face detected at (713,114) 308x308
-2026-11-07 06:56:41,311 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_es.jpg (left text)
-2026-11-07 06:56:48,069 INFO Face detected at (713,114) 308x308
-2026-11-07 06:56:48,267 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_pt.jpg (left text)
-2026-11-07 06:56:53,524 INFO Face detected at (713,114) 308x308
-2026-11-07 06:56:53,698 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_hi.jpg (left text)
-2026-11-07 06:57:00,804 INFO Face detected at (713,114) 308x308
-2026-11-07 06:57:01,029 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_id.jpg (left text)
-2026-11-07 06:57:05,364 INFO Face detected at (713,114) 308x308
-2026-11-07 06:57:05,567 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_de.jpg (left text)
-2026-11-07 06:57:13,004 INFO Face detected at (713,114) 308x308
-2026-11-07 06:57:13,199 INFO Thumbnail written to /tmp/video-output/runs/20261107T062344Z-7cfab80088dd/thumbnail_fr.jpg (left text)
-2026-11-07 06:57:13,199 INFO Language versions: es, pt, hi, id, de, fr
-2026-11-07 06:57:13,436 INFO Animation place 'Warsaw, Russian Empire': no such article
-2026-11-07 06:57:14,185 INFO Animation place 'Paris, Maria': no such article
-2026-11-07 06:57:14,679 INFO Director: ask 006-visual_editor written (35510 chars, 0 attachments); waiting
-2026-11-07 06:58:04,684 INFO Director: ask 006-visual_editor answered after 50s; notes: ["c9 '2 VOTES' is left out on purpose: the narration says 'one or two votes', and showing '2' alone would hide that doubt.", "Of c2 and c3, which are 0.8s apart, I chose '2 DEGREES' because it carries the achievement. Of c12 and c13, I chose '200 UNITS' because a bare '20' reads as cryptic.", 'c11 is a passing age and c5 sets the scene, so both are left out.', 'No figures: none of the counts is a count of people. No accents: the film offers no question moments.', 'The moves break up runs of three identical moves (scenes 3, 5 and 7) and fit the retaken pictures: 2.1.3 meeting Pierre, 5.6.2 aftermath, 7.8.2 vehicles.']
-2026-11-07 06:58:06,095 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:08,645 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:10,470 INFO Visual editor: 10 moves, 4 split edits, 8 callouts, 2 punch-ins
-2026-11-07 06:58:12,292 INFO Stamp 'PARIS · 1906' on scene-5-1 left out: 1903 is on screen with it
-2026-11-07 06:58:31,490 INFO Face detected at (1120,354) 142x142
-2026-11-07 06:58:33,083 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:34,790 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:36,487 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:42,571 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:44,131 INFO Face detected at (629,200) 146x146
-2026-11-07 06:58:46,000 INFO Face detected at (1435,200) 160x160
 2026-11-07 06:58:49,345 INFO No face detected; falling back to upper-third framing
 2026-11-07 06:58:53,200 INFO No face detected; falling back to upper-third framing
 2026-11-07 06:58:58,509 INFO No face detected; falling back to upper-third framing
@@ -133,4 +88,53 @@
 2026-11-07 06:59:13,455 INFO Face detected at (798,127) 231x231
 2026-11-07 06:59:14,598 INFO No face detected; falling back to upper-third framing
 2026-11-07 06:59:16,633 INFO Face detected at (1029,223) 293x293
+2026-11-07 06:59:25,135 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:28,220 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:31,316 INFO Face detected at (998,278) 144x144
+2026-11-07 06:59:33,115 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:34,977 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:36,041 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:37,114 INFO Face detected at (414,205) 286x286
+2026-11-07 06:59:49,090 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:50,149 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:51,655 INFO Face detected at (872,131) 129x129
+2026-11-07 06:59:54,986 INFO No face detected; falling back to upper-third framing
+2026-11-07 06:59:56,827 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:00,066 INFO Face detected at (788,180) 424x424
+2026-11-07 07:00:01,717 INFO Face detected at (921,184) 213x213
+2026-11-07 07:00:03,272 INFO Face detected at (798,216) 364x364
+2026-11-07 07:00:09,253 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:12,906 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:16,263 INFO Face detected at (1022,367) 141x141
+2026-11-07 07:00:17,853 INFO Face detected at (872,160) 267x267
+2026-11-07 07:00:19,604 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:23,390 INFO Face detected at (828,173) 159x159
+2026-11-07 07:00:24,832 INFO Face detected at (860,183) 146x146
+2026-11-07 07:00:28,344 INFO Face detected at (1222,270) 329x329
+2026-11-07 07:00:30,174 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:32,013 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:00:33,572 INFO Director: ask 007-final_cut written (1398 chars, 2 attachments); waiting
+2026-11-07 07:01:23,577 INFO Director: ask 007-final_cut answered after 50s; notes: ['I checked the pictures retaken in the review. 1.5.2 (governess scene), 2.1.3 (Maria meets Pierre) and 6.7.2 (the committee chair writing) are right for their words and keep their pictures.', 'The retake is named on scene-7-1#10, which shares its picture with scene-7-1#9, so both shots get the new picture.']
+2026-11-07 07:01:35,780 INFO Rendering 72 shots over 330.0 seconds
+2026-11-07 07:01:35,781 INFO Rendering segment 1/9: intro (9.50s)
+2026-11-07 07:01:35,791 INFO Short episode: scene 2 (Every piece of clothing), beats 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8, 2.9, 2.10, 2.11
+2026-11-07 07:01:36,075 INFO Face detected at (238,384) 221x221
+2026-11-07 07:01:37,289 INFO Face detected at (699,261) 149x149
+2026-11-07 07:01:40,107 INFO Face detected at (591,248) 223x223
+2026-11-07 07:01:48,619 INFO Completed segment 1/9
+2026-11-07 07:01:48,619 INFO Rendering segment 2/9: scene-1-1 (32.57s)
+2026-11-07 07:01:51,137 INFO Director: ask 008-short_visuals written (69123 chars, 0 attachments); waiting
+2026-11-07 07:01:59,263 INFO Face detected at (1120,358) 131x131
+2026-11-07 07:02:24,403 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:02:39,972 INFO Completed segment 2/9
+2026-11-07 07:02:39,972 INFO Rendering segment 3/9: scene-2-1 (31.07s)
+2026-11-07 07:02:40,180 INFO Face detected at (707,266) 166x166
+2026-11-07 07:02:46,287 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:03:03,157 INFO Director: ask 008-short_visuals answered after 72s; notes: ["short.2.1 and short.2.2 had inherited the frontier-barrier card from the film's polonium shot, which matches neither line. I redrew them as the leaking shed and the Curies at their bench.", 'short.5.1 names both prizes (1903 and 1911). I show one moment instead of blending the two: Marie at her bench in 1903 with the radium the work was about. There is no ceremony, because the Curies did not go to Stockholm in 1903.', 'short.4.1 shows the committee member from behind, because his appearance is not in the facts.']
+2026-11-07 07:03:07,656 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:03:32,457 INFO Completed segment 3/9
+2026-11-07 07:03:32,458 INFO Rendering segment 4/9: scene-3-1 (39.10s)
+2026-11-07 07:03:53,224 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:04:05,502 INFO Face detected at (1108,380) 216x216
+2026-11-07 07:04:13,590 INFO Face detected at (1157,340) 261x261
 ```

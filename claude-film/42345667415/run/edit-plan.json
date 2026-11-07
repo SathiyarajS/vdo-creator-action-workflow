@@ -1,0 +1,213 @@
+{
+  "enabled": true,
+  "editor": "v2",
+  "source": "model",
+  "notes": [],
+  "moves": [
+    {
+      "shot": "scene-2-1#1",
+      "move": "drift_left"
+    },
+    {
+      "shot": "scene-2-1#2",
+      "move": "drift_right"
+    },
+    {
+      "shot": "scene-3-1#6",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-4-1#6",
+      "move": "drift_left"
+    },
+    {
+      "shot": "scene-5-1#2",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-5-1#6",
+      "move": "pull_out"
+    },
+    {
+      "shot": "scene-5-1#7",
+      "move": "static"
+    },
+    {
+      "shot": "scene-7-1#9",
+      "move": "drift_right"
+    },
+    {
+      "shot": "scene-7-1#11",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-7-1#13",
+      "move": "pull_out"
+    }
+  ],
+  "splits": [
+    {
+      "boundary": "scene-1-1|2",
+      "type": "j",
+      "seconds": 0.3
+    },
+    {
+      "boundary": "scene-3-1|6",
+      "type": "j",
+      "seconds": 0.2
+    },
+    {
+      "boundary": "scene-4-1|9",
+      "type": "j",
+      "seconds": 0.2
+    },
+    {
+      "boundary": "scene-5-1|8",
+      "type": "j",
+      "seconds": 0.3
+    }
+  ],
+  "punch_aim": [
+    {
+      "segment": "scene-4-1",
+      "at": 8.709,
+      "target": "puddles on the floor",
+      "how": "vision",
+      "box": [
+        0.14,
+        0.72,
+        0.99,
+        0.99
+      ],
+      "zoom": 1.12
+    },
+    {
+      "segment": "scene-4-1",
+      "at": 46.13,
+      "target": "sacks of ore around her",
+      "how": "vision",
+      "box": [
+        0.71,
+        0.42,
+        1.0,
+        1.0
+      ],
+      "zoom": 1.12
+    }
+  ],
+  "plan": {
+    "callouts": [
+      "c1",
+      "c3",
+      "c4",
+      "c6",
+      "c7",
+      "c8",
+      "c10",
+      "c13"
+    ],
+    "figures": [],
+    "punches": [
+      {
+        "shot": "scene-4-1#1",
+        "target": "puddles on the floor",
+        "at": 8.709
+      },
+      {
+        "shot": "scene-4-1#12",
+        "target": "sacks of ore around her",
+        "at": 46.13
+      }
+    ],
+    "cut_sounds": [
+      {
+        "shot": "scene-3-1#4",
+        "sound": "whoosh_soft"
+      },
+      {
+        "shot": "scene-4-1#2",
+        "sound": "whoosh_soft"
+      },
+      {
+        "shot": "scene-7-1#6",
+        "sound": "whoosh_fast"
+      }
+    ],
+    "accents": []
+  },
+  "candidate_counts": {
+    "callouts": 13,
+    "shots": 72,
+    "questions": 0
+  },
+  "held_pictures_merged": 0,
+  "framing_cuts": 14,
+  "archive_pulses": 1,
+  "animation_sounds": 0,
+  "animations": 2,
+  "repeated_images_carried": 2,
+  "shots_given_motion": 30,
+  "map_style": "night",
+  "stamps": [
+    "scene-4-1: 1902",
+    "scene-6-1: 1911"
+  ],
+  "source_cards": [
+    "scene-4-1: f104 'one-tenth of a gram of radium chloride'",
+    "scene-7-1: f167 'over a million wounded soldiers were treated'"
+  ],
+  "verdicts": [],
+  "archive_labels": [
+    "scene-1-1: MARIE SKLODOWSKA AT AGE 16",
+    "scene-1-1: MARIA SKLODOWSKA AND HER SISTER BRONISLAWA",
+    "scene-2-1: PIERRE CURIE AND MARIE SKLODOWSKA CURIE",
+    "scene-2-1: PIERRE AND MARIE CURIE WITH BICYCLES",
+    "scene-3-1: MARIE SKLODOWSKA, STUDENT",
+    "scene-3-1: MARIE CURIE IN HER LABORATORY",
+    "scene-3-1: PIERRE AND MARIE CURIE WITH APPARATUS",
+    "scene-3-1: MARIE CURIE"
+  ],
+  "moving_cuts": 19,
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-1-1#4",
+        "transition": "cut",
+        "reason": "A whip out of a first love into 'his parents refused' is flippant. A plain cut lets the refusal land."
+      },
+      {
+        "shot": "scene-4-1#8",
+        "transition": "dissolve",
+        "reason": "The next line, 'no one yet knew that the work itself was dangerous', is quiet foreboding. A dissolve suits it; a whip does not."
+      },
+      {
+        "shot": "scene-5-1#5",
+        "transition": "cut",
+        "reason": "This cut leads into Pierre's death and Marie's grief. A moving push cut is too playful, and an exact cut matches how sudden it was."
+      },
+      {
+        "shot": "scene-7-1#1",
+        "transition": "dissolve",
+        "reason": "She is in hospital with depression and then away from her laboratory for fourteen months. That is a quiet stretch of time, which wants a dissolve, not a whip."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-7-1#10",
+        "note": "Remove all lettering: the word 'RADIOLOGIE' is painted on the vehicle, and there must be no text in the picture. The X-ray vehicles must be 1914 motor cars or vans, not horse-drawn wagons with spoked wooden wheels. Keep Marie, aged 47, among them at a field hospital.",
+        "image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/58e4a340f650943d59204d27abe7eb8e50e5f361b3ed4e0a7eaf8125e4d57a6d.jpg"
+      }
+    ]
+  },
+  "readability": {
+    "held": [
+      "scene-3-1: archive_caption 2.2s -> 3.0s"
+    ],
+    "dropped_short": [],
+    "dropped_repeat": [
+      "scene-3-1: archive_caption MARIE CURIE"
+    ],
+    "labels_cleared": []
+  }
+}

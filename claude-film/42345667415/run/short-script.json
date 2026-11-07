@@ -1,0 +1,134 @@
+{
+  "short_title": "Nearly erased from her own Nobel",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "Marie Curie",
+  "narration": "The Nobel committee planned to leave her name off. In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium. But the committee meant to honour only Pierre and the physicist Henri Becquerel. One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained. Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "The Nobel committee planned to leave her name off.",
+      "fact_ids": [
+        "f117"
+      ],
+      "source_beat_ids": [
+        "5.1"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "leave",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 50
+    },
+    {
+      "n": 2,
+      "narration": "In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium.",
+      "fact_ids": [
+        "f76",
+        "f95",
+        "f15",
+        "f96"
+      ],
+      "source_beat_ids": [
+        "4.2",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "leaking",
+      "caption_treatment": "standard",
+      "start_char": 51,
+      "end_char": 157
+    },
+    {
+      "n": 3,
+      "narration": "But the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+      "fact_ids": [
+        "f117"
+      ],
+      "source_beat_ids": [
+        "5.2"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "only",
+      "caption_treatment": "standard",
+      "start_char": 158,
+      "end_char": 238
+    },
+    {
+      "n": 4,
+      "narration": "One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained.",
+      "fact_ids": [
+        "f117"
+      ],
+      "source_beat_ids": [
+        "5.3",
+        "5.4"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "complained",
+      "caption_treatment": "standard",
+      "start_char": 239,
+      "end_char": 341
+    },
+    {
+      "n": 5,
+      "narration": "Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+      "fact_ids": [
+        "f117",
+        "f118",
+        "f3"
+      ],
+      "source_beat_ids": [
+        "5.4",
+        "5.5"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "first",
+      "caption_treatment": "impact",
+      "start_char": 342,
+      "end_char": 465
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Marie Curie became the first woman awarded a Nobel Prize, then won a second in chemistry in 1911.",
+  "larger_curiosity": "",
+  "word_count": 77,
+  "episode": {
+    "source_scene_index": 4,
+    "scene_title": "A tonne of rock",
+    "source_beat_ids": [
+      "4.1",
+      "4.2",
+      "4.5",
+      "4.6",
+      "4.7",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5"
+    ],
+    "allowed_fact_ids": [
+      "f75",
+      "f76",
+      "f95",
+      "f15",
+      "f96",
+      "f117",
+      "f118",
+      "f3"
+    ],
+    "micro_payoff": "By 1902, a tonne of pitchblende has yielded one-tenth of a gram of radium chloride.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}
