@@ -1,9 +1,9 @@
-# Run status at 2026-11-07 07:04:26 UTC
+# Run status at 2026-11-07 07:09:31 UTC
 
-- Job running for 55m51s
-- Director deadline in 1h49m
+- Job running for 1h00m
+- Director deadline in 1h44m
 - Film run: running
-- Director: running, 8 asks answered
+- Director: running, 9 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -73,33 +73,12 @@
 2026-11-07 07:01:23Z ask 007-final_cut answered after 50s; notes: ['I checked the pictures retaken in the review. 1.5.2 (governess scene), 2.1.3 (Maria meets Pierre) and 6.7.2 (the committee chair writing) are right for their words and keep their pictures.', 'The retake is named on scene-7-1#10, which shares its picture with scene-7-1#9, so both shots get the new picture.']
 2026-11-07 07:01:51Z ask 008-short_visuals written (69123 chars, 0 attachments); waiting
 2026-11-07 07:03:03Z ask 008-short_visuals answered after 72s; notes: ["short.2.1 and short.2.2 had inherited the frontier-barrier card from the film's polonium shot, which matches neither line. I redrew them as the leaking shed and the Curies at their bench.", 'short.5.1 names both prizes (1903 and 1911). I show one moment instead of blending the two: Marie at her bench in 1903 with the radium the work was about. There is no ceremony, because the Curies did not go to Stockholm in 1903.', 'short.4.1 shows the committee member from behind, because his appearance is not in the facts.']
+2026-11-07 07:05:25Z ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-07 07:05:45Z ask 009-short_cut answered after 20s; notes: ["I looked at short.2.1 and short.2.3, which the automatic check failed. Both are right for their words and read clearly on a phone: a bucket under a leaking roof, and exactly two tubes of powder in a woman's hands. Their darkness is on purpose.", 'The hook (the committee in council) and the loop shot (Marie writing by the glow of radium) are clean. The cuts already alternate between push and hard cuts, and no animation was offered.']
 ```
 
 ## End of the run log
 ```
-2026-11-07 06:58:49,345 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:53,200 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:58:58,509 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:00,159 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:03,226 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:06,485 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:09,783 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:12,462 INFO Face detected at (1409,102) 242x242
-2026-11-07 06:59:13,455 INFO Face detected at (798,127) 231x231
-2026-11-07 06:59:14,598 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:16,633 INFO Face detected at (1029,223) 293x293
-2026-11-07 06:59:25,135 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:28,220 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:31,316 INFO Face detected at (998,278) 144x144
-2026-11-07 06:59:33,115 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:34,977 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:36,041 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:37,114 INFO Face detected at (414,205) 286x286
-2026-11-07 06:59:49,090 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:50,149 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:51,655 INFO Face detected at (872,131) 129x129
-2026-11-07 06:59:54,986 INFO No face detected; falling back to upper-third framing
-2026-11-07 06:59:56,827 INFO No face detected; falling back to upper-third framing
 2026-11-07 07:00:00,066 INFO Face detected at (788,180) 424x424
 2026-11-07 07:00:01,717 INFO Face detected at (921,184) 213x213
 2026-11-07 07:00:03,272 INFO Face detected at (798,216) 364x364
@@ -137,4 +116,27 @@
 2026-11-07 07:03:53,224 INFO No face detected; falling back to upper-third framing
 2026-11-07 07:04:05,502 INFO Face detected at (1108,380) 216x216
 2026-11-07 07:04:13,590 INFO Face detected at (1157,340) 261x261
+2026-11-07 07:04:47,099 INFO Completed segment 4/9
+2026-11-07 07:04:47,099 INFO Rendering segment 5/9: scene-4-1 (54.20s)
+2026-11-07 07:04:48,299 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:05:02,382 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:05:13,590 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:05:24,497 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:05:25,958 INFO Director: ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-07 07:05:45,964 INFO Director: ask 009-short_cut answered after 20s; notes: ["I looked at short.2.1 and short.2.3, which the automatic check failed. Both are right for their words and read clearly on a phone: a bucket under a leaking roof, and exactly two tubes of powder in a woman's hands. Their darkness is on purpose.", 'The hook (the committee in council) and the loop shot (Marie writing by the glow of radium) are clean. The cuts already alternate between push and hard cuts, and no animation was offered.']
+2026-11-07 07:05:45,975 WARNING Short average shot 3.5s may feel static
+2026-11-07 07:05:45,980 INFO Short edit: 0 callouts, 0 sound cues, payoff punch True
+2026-11-07 07:05:47,738 INFO Short screens: none
+2026-11-07 07:05:58,745 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
+2026-11-07 07:06:30,178 INFO Face detected at (1037,235) 277x277
+2026-11-07 07:06:46,417 INFO Completed segment 5/9
+2026-11-07 07:06:46,424 INFO Rendering segment 6/9: scene-5-1 (38.27s)
+2026-11-07 07:06:48,536 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:07:10,872 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:07:26,959 INFO Face detected at (993,275) 156x156
+2026-11-07 07:07:40,708 INFO No face detected; falling back to upper-third framing
+2026-11-07 07:08:42,212 INFO Completed segment 6/9
+2026-11-07 07:08:42,214 INFO Rendering segment 7/9: scene-6-1 (40.60s)
+2026-11-07 07:09:02,641 INFO Face detected at (342,300) 222x222
+2026-11-07 07:09:22,261 INFO Face detected at (872,132) 129x129
 ```

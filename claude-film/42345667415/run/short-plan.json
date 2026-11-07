@@ -1,0 +1,1736 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Marie Curie",
+  "narration": "The Nobel committee planned to leave her name off. In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium. But the committee meant to honour only Pierre and the physicist Henri Becquerel. One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained. Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.1"
+      ],
+      "narration": "The Nobel committee planned to leave her name off.",
+      "source_narration": "The Nobel committee planned to leave her name off.",
+      "audio_start": 0.044375,
+      "audio_end": 2.843375,
+      "actual_seconds": 2.799,
+      "estimated_seconds": 2.799,
+      "short_role": "hook",
+      "emphasis_word": "leave",
+      "beat": {
+        "n": 1,
+        "narration": "The Nobel committee planned to leave her name off.",
+        "fact_ids": [
+          "f117"
+        ],
+        "source_beat_ids": [
+          "5.1"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "leave",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 50
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.2",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "narration": "In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium.",
+      "source_narration": "In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium.",
+      "audio_start": 3.123375,
+      "audio_end": 11.004375,
+      "actual_seconds": 7.881,
+      "estimated_seconds": 7.881,
+      "short_role": "context",
+      "emphasis_word": "leaking",
+      "beat": {
+        "n": 2,
+        "narration": "In a leaking shed, Marie Curie and her husband Pierre had announced two new elements, polonium and radium.",
+        "fact_ids": [
+          "f76",
+          "f95",
+          "f15",
+          "f96"
+        ],
+        "source_beat_ids": [
+          "4.2",
+          "4.5",
+          "4.6",
+          "4.7"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "leaking",
+        "caption_treatment": "standard",
+        "start_char": 51,
+        "end_char": 157
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.2"
+      ],
+      "narration": "But the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+      "source_narration": "But the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+      "audio_start": 10.864916666666668,
+      "audio_end": 15.664916666666668,
+      "actual_seconds": 4.800000000000001,
+      "estimated_seconds": 4.800000000000001,
+      "short_role": "pressure",
+      "emphasis_word": "only",
+      "beat": {
+        "n": 3,
+        "narration": "But the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+        "fact_ids": [
+          "f117"
+        ],
+        "source_beat_ids": [
+          "5.2"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "only",
+        "caption_treatment": "standard",
+        "start_char": 158,
+        "end_char": 238
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.3",
+        "5.4"
+      ],
+      "narration": "One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained.",
+      "source_narration": "One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained.",
+      "audio_start": 16.06491666666667,
+      "audio_end": 22.984916666666667,
+      "actual_seconds": 6.919999999999998,
+      "estimated_seconds": 6.919999999999998,
+      "short_role": "action",
+      "emphasis_word": "complained",
+      "beat": {
+        "n": 4,
+        "narration": "One member, a Swedish mathematician who championed women in science, warned Pierre. Pierre complained.",
+        "fact_ids": [
+          "f117"
+        ],
+        "source_beat_ids": [
+          "5.3",
+          "5.4"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "complained",
+        "caption_treatment": "standard",
+        "start_char": 239,
+        "end_char": 341
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.4",
+        "5.5"
+      ],
+      "narration": "Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+      "source_narration": "Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+      "audio_start": 23.103916666666667,
+      "audio_end": 31.772458333333333,
+      "actual_seconds": 8.668541666666666,
+      "estimated_seconds": 8.668541666666666,
+      "short_role": "micro_payoff",
+      "emphasis_word": "first",
+      "beat": {
+        "n": 5,
+        "narration": "Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+        "fact_ids": [
+          "f117",
+          "f118",
+          "f3"
+        ],
+        "source_beat_ids": [
+          "5.4",
+          "5.5"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "first",
+        "caption_treatment": "impact",
+        "start_char": 342,
+        "end_char": 465
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1"
+      ],
+      "longform_beat_id": "5.1",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/af918bd38b2db874abfc0dc43a00fc3b2f43095ded4cd325f0e27767cb15d01d.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "the members of the physics prize committee sit in council around a long table, papers before them",
+        "supported_setting": "a committee room of the Royal Swedish Academy of Sciences, Stockholm, 1903",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "elderly committee members in dark 1903 frock coats, faces unobtrusive"
+          }
+        ],
+        "must_show": [
+          "a long table with papers",
+          "older men in dark 1903 frock coats seated in council",
+          "tall windows with winter light"
+        ],
+        "must_not_show": [
+          "Marie",
+          "a ceremony",
+          "a medal",
+          "legible writing",
+          "women",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117"
+        ],
+        "event_fact_ids": [
+          "f117"
+        ]
+      },
+      "continuity_id": "continuity_25",
+      "fact_ids": [
+        "f117"
+      ],
+      "narration_excerpt": "The Nobel committee planned to leave her name off.",
+      "start_char": 0,
+      "end_char": 50,
+      "subject_class": "architecture",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "the closed tall windows",
+      "focal_anchor": "top",
+      "protected_regions": [],
+      "visual_prompt": "A committee room of the Royal Swedish Academy of Sciences in Stockholm, 1903, seen from the end of a long dark wooden table under cold winter window light. Older men in dark frock coats and high white collars sit in council, faces turned to papers, unobtrusive and half in shadow. Folded papers lie on green baize down the table. Austere, hushed, low-key. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 2.799,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.044375,
+      "source_audio_end": 2.843375,
+      "emphasis_word": "leave",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.1",
+        "place": "the Royal Swedish Academy of Sciences, Stockholm",
+        "camera_angle": "low",
+        "movement": "tilt up",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f117"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_25",
+        "visual_job": "orient",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "men in top hats at the entrance, small"
+          }
+        ],
+        "supported_action": "the stone facade of the Royal Swedish Academy of Sciences stands still",
+        "supported_setting": "the building of the Royal Swedish Academy of Sciences in Stockholm, 1903",
+        "must_show": [
+          "the stone facade with tall windows of the Academy building"
+        ],
+        "may_stage": [
+          "men in top hats at the entrance",
+          "iron railings"
+        ],
+        "must_not_show": [
+          "Marie",
+          "a ceremony",
+          "a medal",
+          "anything from a later era"
+        ],
+        "visual_tension": "the closed tall windows",
+        "visual_change": "a new scene, a new country",
+        "composition_hook": "the facade fills the frame from a low angle",
+        "subject_mode": "environment",
+        "subject_class": "architecture",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "top",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "1903",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f117"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "elderly committee members in dark 1903 frock coats, faces unobtrusive"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. The stone facade of the Royal Swedish Academy of Sciences in Stockholm fills the view from a low angle, its tall windows closed above the entrance. Small men in dark frock coats and top hats stand by the doorway, with iron railings at the base of the building. Wide view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/af918bd38b2db874abfc0dc43a00fc3b2f43095ded4cd325f0e27767cb15d01d.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/89181decf139397207b406a07a0981c9d24d21e694a9e680032cc6b232291e16.jpg",
+      "vertical_prompt": "A committee room of the Royal Swedish Academy of Sciences in Stockholm, 1903, seen from the end of a long dark wooden table under cold winter window light. Older men in dark frock coats and high white collars sit in council, faces turned to papers, unobtrusive and half in shadow. Folded papers lie on green baize down the table. Austere, hushed, low-key. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: a long table with papers; older men in dark 1903 frock coats seated in council; tall windows with winter light. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.2",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "longform_beat_id": "4.6",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/fb706605fad654dc12bdc7fa679bbc13d90f6ca476bab41274bfe7da5e5f3e03.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "rain water drips through the roof of the converted shed into a bucket between old wooden tables",
+        "supported_setting": "the inside of the converted shed, a former medical school dissecting room, beside the ESPCI in Paris, 1898",
+        "subject_mode": "environment",
+        "supported_subjects": [],
+        "must_show": [
+          "water dripping from the roof into a metal bucket",
+          "puddles on a worn floor",
+          "old wooden work tables with simple glassware"
+        ],
+        "must_not_show": [
+          "people",
+          "bodies or anatomical remains",
+          "modern equipment",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1897,
+          "end_year": 1898,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f76"
+        ],
+        "event_fact_ids": [
+          "f76"
+        ]
+      },
+      "continuity_id": "continuity_53",
+      "fact_ids": [
+        "f76"
+      ],
+      "narration_excerpt": "In a leaking shed,",
+      "start_char": 51,
+      "end_char": 69,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "one land cut in two by a pole across the road",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Inside a bare converted wooden shed in Paris, 1898, a former dissecting room turned laboratory. Rain water drips through the leaking glass-and-plank roof into a dented metal bucket in the centre of the frame; puddles spread across the worn floor. Old wooden work tables with simple glass flasks and a coal stove stand around it in grey daylight. Cold, damp, poor. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "slow_pull",
+      "repeats_previous_master": false,
+      "zoom_from": 1.14,
+      "zoom_to": 1.02,
+      "duration": 1.3210000000000002,
+      "timeline_start": 2.799,
+      "source_audio_start": 3.123375,
+      "source_audio_end": 4.444375,
+      "emphasis_word": "leaking",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.6",
+        "narration": "She named it polonium, for Poland, a country still split among three empires.",
+        "place": "a frontier on a country road in partitioned Poland",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f15",
+          "f95"
+        ],
+        "event_fact_ids": [
+          "f95"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_53",
+        "visual_job": "contrast",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a lone frontier sentry standing by his box, small in the frame"
+          }
+        ],
+        "supported_action": "a striped frontier barrier lies across an empty country road, a sentry standing still beside it",
+        "supported_setting": "a frontier between two of the partitioning empires on a Polish country road, 1898",
+        "must_show": [
+          "a striped wooden frontier barrier across a road",
+          "a sentry box",
+          "the same flat fields on both sides of the barrier"
+        ],
+        "may_stage": [
+          "a lone sentry in a greatcoat"
+        ],
+        "must_not_show": [
+          "marching troops",
+          "crowds",
+          "any confrontation",
+          "flags",
+          "Marie",
+          "anything from a later era"
+        ],
+        "visual_tension": "one land cut in two by a pole across the road",
+        "visual_change": "from the bench to the country the element is named for",
+        "composition_hook": "the barrier cuts the frame horizontally, the road running through it to the horizon",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "A striped wooden barrier crosses a dirt road between flat fields, which continue on both sides toward the same distant horizon. A small wooden sentry box stands beside it, with a lone sentry in a greatcoat and cap standing still nearby. Wide view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/fb706605fad654dc12bdc7fa679bbc13d90f6ca476bab41274bfe7da5e5f3e03.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/0e4ad6cd9dde03e0c4944225b357b6c116fefe5c3586298aec99a9910440add7.jpg",
+      "vertical_prompt": "Inside a bare converted wooden shed in Paris, 1898, a former dissecting room turned laboratory. Rain water drips through the leaking glass-and-plank roof into a dented metal bucket in the centre of the frame; puddles spread across the worn floor. Old wooden work tables with simple glass flasks and a coal stove stand around it in grey daylight. Cold, damp, poor. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: water dripping from the roof into a metal bucket; puddles on a worn floor; old wooden work tables with simple glassware. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "failed"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.2",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "longform_beat_id": "4.6",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/8618fdd466b805b4161b15e4d9bb39bfde8231e98a3cd1555fc08a20279d3fbb.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Marie and Pierre Curie work side by side at their bench in the shed",
+        "supported_setting": "the converted shed laboratory beside the ESPCI, Paris, 1898",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie Curie, aged 30-31 in 1898, in a plain dark working dress, at the bench"
+          },
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Pierre Curie, aged 39 in 1898, bearded, in a dark suit, beside her"
+          }
+        ],
+        "must_show": [
+          "Marie and Pierre side by side at a wooden bench",
+          "simple 1890s glassware and a brass electrometer"
+        ],
+        "must_not_show": [
+          "a third person",
+          "a ceremony",
+          "a medal",
+          "glowing effects",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1898,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f95",
+          "f96"
+        ],
+        "event_fact_ids": [
+          "f95",
+          "f96"
+        ]
+      },
+      "continuity_id": "continuity_53",
+      "fact_ids": [
+        "f95",
+        "f96"
+      ],
+      "narration_excerpt": "Marie Curie and her husband Pierre had announced two new elements,",
+      "start_char": 70,
+      "end_char": 136,
+      "subject_class": "environment",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "one land cut in two by a pole across the road",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Marie Curie, a slim young Polish woman with her ash-blonde hair pinned up, in a plain dark working dress, stands at a rough wooden bench beside her husband Pierre, a bearded man in a dark suit, inside a bare damp shed in Paris, 1898. Both lean over simple glass dishes and a small brass electrometer, absorbed in their work, faces lit by grey window light. Vertical framing keeps both faces central. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Curie is Pierre Curie. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "slow_pull",
+      "repeats_previous_master": false,
+      "zoom_from": 1.14,
+      "zoom_to": 1.02,
+      "duration": 4.64,
+      "timeline_start": 4.120000000000001,
+      "source_audio_start": 4.444375,
+      "source_audio_end": 9.084375,
+      "emphasis_word": "leaking",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.6",
+        "narration": "She named it polonium, for Poland, a country still split among three empires.",
+        "place": "a frontier on a country road in partitioned Poland",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f15",
+          "f95"
+        ],
+        "event_fact_ids": [
+          "f95"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_53",
+        "visual_job": "contrast",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a lone frontier sentry standing by his box, small in the frame"
+          }
+        ],
+        "supported_action": "a striped frontier barrier lies across an empty country road, a sentry standing still beside it",
+        "supported_setting": "a frontier between two of the partitioning empires on a Polish country road, 1898",
+        "must_show": [
+          "a striped wooden frontier barrier across a road",
+          "a sentry box",
+          "the same flat fields on both sides of the barrier"
+        ],
+        "may_stage": [
+          "a lone sentry in a greatcoat"
+        ],
+        "must_not_show": [
+          "marching troops",
+          "crowds",
+          "any confrontation",
+          "flags",
+          "Marie",
+          "anything from a later era"
+        ],
+        "visual_tension": "one land cut in two by a pole across the road",
+        "visual_change": "from the bench to the country the element is named for",
+        "composition_hook": "the barrier cuts the frame horizontally, the road running through it to the horizon",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-31",
+          "life_stage": "adult",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie Curie, aged 30-31 in 1898, in a plain dark working dress, at the bench"
+        },
+        {
+          "character_id": "char_005",
+          "name": "Pierre Curie",
+          "role_summary": "Husband and scientific collaborator; proposed marriage and encouraged her to return to Paris",
+          "role_in_beat": "Pierre Curie, aged 39 in 1898, bearded, in a dark suit, beside her"
+        }
+      ],
+      "film_visual_prompt": "A striped wooden barrier crosses a dirt road between flat fields, which continue on both sides toward the same distant horizon. A small wooden sentry box stands beside it, with a lone sentry in a greatcoat and cap standing still nearby. Wide view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/8618fdd466b805b4161b15e4d9bb39bfde8231e98a3cd1555fc08a20279d3fbb.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/477b11096d3ce593bed7f968790ce99fcec0b7c82eeaa77f7e4133a1bfdf6c2f.jpg",
+      "vertical_prompt": "Marie Curie, a slim young Polish woman with her ash-blonde hair pinned up, in a plain dark working dress, stands at a rough wooden bench beside her husband Pierre, a bearded man in a dark suit, inside a bare damp shed in Paris, 1898. Both lean over simple glass dishes and a small brass electrometer, absorbed in their work, faces lit by grey window light. Vertical framing keeps both faces central. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Curie is Pierre Curie. Must show: Marie and Pierre side by side at a wooden bench; simple 1890s glassware and a brass electrometer. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.3",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.2",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "longform_beat_id": "4.2",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/88e7f28b916c007f446c046977433ea0a7049fc59a798960fe40e5c1280196ed.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a woman's hands set two small glass tubes of pale powder side by side on the bench",
+        "supported_setting": "the wooden bench of the converted shed laboratory, Paris, 1898",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie Curie's hands only, aged 31, dark working sleeves"
+          }
+        ],
+        "must_show": [
+          "exactly two small stoppered glass tubes side by side",
+          "a woman's hands in dark sleeves",
+          "a worn wooden bench"
+        ],
+        "must_not_show": [
+          "labels or writing",
+          "faces",
+          "glowing effects",
+          "modern laboratory equipment",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1898,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f95",
+          "f96"
+        ],
+        "event_fact_ids": [
+          "f95",
+          "f96"
+        ]
+      },
+      "continuity_id": "continuity_23",
+      "fact_ids": [
+        "f95",
+        "f96"
+      ],
+      "narration_excerpt": "polonium and radium.",
+      "start_char": 137,
+      "end_char": 157,
+      "subject_class": "environment",
+      "subject_mode": "object",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the leaking roof over the work tables",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Close view of a woman's hands in dark wool sleeves setting down two small stoppered glass tubes, each holding a pinch of pale greyish powder, side by side on a worn, water-stained wooden bench in a bare Paris shed, 1898. Grey daylight catches the glass. Behind them, out of focus, are simple flasks and a bucket. The two tubes sit in the centre of the vertical frame, without labels. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "slow_pull",
+      "repeats_previous_master": false,
+      "zoom_from": 1.14,
+      "zoom_to": 1.02,
+      "duration": 1.92,
+      "timeline_start": 8.76,
+      "source_audio_start": 9.084375,
+      "source_audio_end": 11.004375,
+      "emphasis_word": "leaking",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.2",
+        "place": "inside the converted shed",
+        "camera_angle": "low",
+        "movement": "tilt down",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f76"
+        ],
+        "evidence_mode": "contextual_environment",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_23",
+        "visual_job": "show_constraint",
+        "supported_subjects": [],
+        "supported_action": "water drips from the glass roof into a bucket between old wooden tables",
+        "supported_setting": "the inside of the shed, a former dissecting room, 1898",
+        "must_show": [
+          "old wooden tables of a former dissecting room",
+          "water dripping from the roof into a bucket",
+          "puddles on the floor"
+        ],
+        "may_stage": [
+          "a stove",
+          "glassware"
+        ],
+        "must_not_show": [
+          "bodies or anatomical remains",
+          "people",
+          "anything from a later era"
+        ],
+        "visual_tension": "the leaking roof over the work tables",
+        "visual_change": "from outside to inside",
+        "composition_hook": "the drip and bucket in the foreground, the tables receding",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "bottom",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f76"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-31",
+          "life_stage": "adult",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie Curie's hands only, aged 31, dark working sleeves"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Inside the converted shed, a drop of water falls from the glass roof into a bucket in the foreground, with puddles spreading over the floor. Old wooden tables from the former dissecting room recede behind it, their work surfaces directly beneath the leaking roof; glassware and a stove sit among them. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/88e7f28b916c007f446c046977433ea0a7049fc59a798960fe40e5c1280196ed.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/be70fbded7e3dbc1acd9336a8ab6057af943aa05bd33930b85f1f290198fd4bd.jpg",
+      "vertical_prompt": "Close view of a woman's hands in dark wool sleeves setting down two small stoppered glass tubes, each holding a pinch of pale greyish powder, side by side on a worn, water-stained wooden bench in a bare Paris shed, 1898. Grey daylight catches the glass. Behind them, out of focus, are simple flasks and a bucket. The two tubes sit in the centre of the vertical frame, without labels. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: exactly two small stoppered glass tubes side by side; a woman's hands in dark sleeves; a worn wooden bench. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 692894371,
+      "image_review": "failed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.2"
+      ],
+      "longform_beat_id": "5.2",
+      "source_asset_id": "short.3.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "an elderly committee member lays nomination papers on the baize table",
+        "supported_setting": "a committee room of the Royal Swedish Academy of Sciences, Stockholm, 1903",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a committee member's hands and dark frock-coat sleeves laying out the papers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other committee members seated at the table, out of focus"
+          }
+        ],
+        "must_show": [
+          "a committee member's hands laying folded papers on green baize",
+          "other seated members blurred behind"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "portraits of the Curies or Becquerel",
+          "Marie",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117"
+        ],
+        "event_fact_ids": [
+          "f117"
+        ]
+      },
+      "continuity_id": "continuity_26",
+      "fact_ids": [
+        "f117"
+      ],
+      "narration_excerpt": "But the committee meant to honour",
+      "start_char": 158,
+      "end_char": 191,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "two papers, and the empty space beside them",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "In a panelled committee room in Stockholm, 1903, the hands of an man in a dark frock coat with white cuffs lay folded papers onto a green baize table. Behind him, other seated members in high collars are soft and out of focus. Cold window light falls across the cloth. Hands and papers fill the centre of the vertical frame, with room above. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos, no legible writing. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 1.5999999999999996,
+      "timeline_start": 10.679999999999998,
+      "source_audio_start": 10.864916666666668,
+      "source_audio_end": 12.464916666666667,
+      "emphasis_word": "only",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.2",
+        "narration": "At first, the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+        "place": "a committee room of the Royal Swedish Academy of Sciences",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f117"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_26",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a committee member's hands laying out the nomination papers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other committee members seated at the table, out of focus"
+          }
+        ],
+        "supported_action": "a committee member's hands lay exactly two nomination papers side by side on the baize table, leaving bare cloth beside them",
+        "supported_setting": "a committee room of the Royal Swedish Academy of Sciences, Stockholm, 1903",
+        "must_show": [
+          "exactly two folded nomination papers side by side on green baize",
+          "a committee member's hands",
+          "bare baize beside them where nothing lies"
+        ],
+        "may_stage": [
+          "frock-coated committee members around the table, out of focus",
+          "a pen and inkwell"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "portraits of the Curies or Becquerel",
+          "Marie",
+          "anything from a later era"
+        ],
+        "visual_tension": "two papers, and the empty space beside them",
+        "visual_change": "from the building outside to the decision inside",
+        "composition_hook": "the two papers in the left two-thirds, the empty cloth on the right holding the eye",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f117"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a committee member's hands and dark frock-coat sleeves laying out the papers"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "other committee members seated at the table, out of focus"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. On a long green-baize table, exactly two folded nomination papers lie side by side across the left side, with bare cloth beside them on the right. A committee member's hands rest near the papers; dark frock-coated committee members sit blurred around the table. Close view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/1923b615d0533ca23c6e110708514aede2391d9bd1a1c20c3516ec62a55e3d7c.jpg",
+      "vertical_prompt": "In a panelled committee room in Stockholm, 1903, the hands of an man in a dark frock coat with white cuffs lay folded papers onto a green baize table. Behind him, other seated members in high collars are soft and out of focus. Cold window light falls across the cloth. Hands and papers fill the centre of the vertical frame, with room above. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos, no legible writing. Must show: a committee member's hands laying folded papers on green baize; other seated members blurred behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.2"
+      ],
+      "longform_beat_id": "5.2",
+      "source_asset_id": "short.3.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "exactly two nomination papers lie side by side on the baize, bare cloth beside them",
+        "supported_setting": "a committee room of the Royal Swedish Academy of Sciences, Stockholm, 1903",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a committee member's hands resting beside the papers"
+          }
+        ],
+        "must_show": [
+          "exactly two folded papers side by side on green baize",
+          "bare baize beside them where nothing lies",
+          "a committee member's hands"
+        ],
+        "must_not_show": [
+          "a third paper",
+          "legible writing",
+          "portraits of the Curies or Becquerel",
+          "Marie",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117"
+        ],
+        "event_fact_ids": [
+          "f117"
+        ]
+      },
+      "continuity_id": "continuity_26",
+      "fact_ids": [
+        "f117"
+      ],
+      "narration_excerpt": "only Pierre and the physicist Henri Becquerel.",
+      "start_char": 192,
+      "end_char": 238,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "two papers, and the empty space beside them",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Close overhead view of a green baize committee table in Stockholm, 1903. Exactly two folded cream papers lie side by side, with an empty stretch of bare green cloth beside them where nothing lies. An man's hands in dark frock-coat sleeves and white cuffs rest at the edge of the table. Cold, precise window light. The two papers and the empty space sit in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 3.200000000000001,
+      "timeline_start": 12.28,
+      "source_audio_start": 12.464916666666667,
+      "source_audio_end": 15.664916666666668,
+      "emphasis_word": "only",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.2",
+        "narration": "At first, the committee meant to honour only Pierre and the physicist Henri Becquerel.",
+        "place": "a committee room of the Royal Swedish Academy of Sciences",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f117"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_26",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a committee member's hands laying out the nomination papers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "other committee members seated at the table, out of focus"
+          }
+        ],
+        "supported_action": "a committee member's hands lay exactly two nomination papers side by side on the baize table, leaving bare cloth beside them",
+        "supported_setting": "a committee room of the Royal Swedish Academy of Sciences, Stockholm, 1903",
+        "must_show": [
+          "exactly two folded nomination papers side by side on green baize",
+          "a committee member's hands",
+          "bare baize beside them where nothing lies"
+        ],
+        "may_stage": [
+          "frock-coated committee members around the table, out of focus",
+          "a pen and inkwell"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "portraits of the Curies or Becquerel",
+          "Marie",
+          "anything from a later era"
+        ],
+        "visual_tension": "two papers, and the empty space beside them",
+        "visual_change": "from the building outside to the decision inside",
+        "composition_hook": "the two papers in the left two-thirds, the empty cloth on the right holding the eye",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f117"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a committee member's hands resting beside the papers"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. On a long green-baize table, exactly two folded nomination papers lie side by side across the left side, with bare cloth beside them on the right. A committee member's hands rest near the papers; dark frock-coated committee members sit blurred around the table. Close view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/d585694a5ff2a40921c3b1cf818aea237a8d027f8e69df9354f2b1a20d116fce.jpg",
+      "vertical_prompt": "Close overhead view of a green baize committee table in Stockholm, 1903. Exactly two folded cream papers lie side by side, with an empty stretch of bare green cloth beside them where nothing lies. An man's hands in dark frock-coat sleeves and white cuffs rest at the edge of the table. Cold, precise window light. The two papers and the empty space sit in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: exactly two folded papers side by side on green baize; bare baize beside them where nothing lies; a committee member's hands. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.3",
+        "5.4"
+      ],
+      "longform_beat_id": "5.3",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/86c846dcb2b2d0b5665f09baa3836439902e6885489611d0d5178ba70243f597.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a committee member writes a letter at his desk",
+        "supported_setting": "a study in Stockholm, 1903",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "the Swedish mathematician on the committee, an older bearded man in 1903 dress, seen from behind and over his shoulder, face unobtrusive"
+          }
+        ],
+        "must_show": [
+          "an older man's hand writing a letter with a pen",
+          "a desk lamp and books",
+          "a window onto Stockholm rooftops"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "Marie",
+          "Pierre",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117"
+        ],
+        "event_fact_ids": [
+          "f117"
+        ]
+      },
+      "continuity_id": "continuity_54",
+      "fact_ids": [
+        "f117"
+      ],
+      "narration_excerpt": "One member, a Swedish mathematician who championed women in science,",
+      "start_char": 239,
+      "end_char": 307,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the warning held in one man's hands under a small lamp",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Over the shoulder of an older bearded man in a dark 1903 frock coat, seated at a heavy desk in a book-lined study in Stockholm. His hand moves a steel-nibbed pen across a letter, the lines unreadable. A green-shaded lamp glows and snowy rooftops show through the window. His face is turned away, unobtrusive; the hand and the letter are the focus, in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 4.32,
+      "timeline_start": 15.48,
+      "source_audio_start": 16.06491666666667,
+      "source_audio_end": 20.38491666666667,
+      "emphasis_word": "complained",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.3",
+        "narration": "One member, a champion of women in science, warned Pierre.",
+        "place": "Pierre Curie's desk at the Curies' Paris home",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f117"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_54",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Pierre Curie reading the warning from the committee member, an opened envelope beside him, over his shoulder"
+          }
+        ],
+        "supported_action": "Pierre reads a letter by lamplight, the torn-open envelope from Stockholm on the desk",
+        "supported_setting": "Pierre Curie's desk at the Curies' home in Paris, 1903",
+        "must_show": [
+          "Pierre reading a letter by lamplight",
+          "an opened envelope with foreign stamps on the desk"
+        ],
+        "may_stage": [
+          "books",
+          "a lamp"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "Marie",
+          "the committee member",
+          "anything from a later era"
+        ],
+        "visual_tension": "the warning held in one man's hands under a small lamp",
+        "visual_change": "from Stockholm's committee table to Paris, where the warning lands",
+        "composition_hook": "over his shoulder: the letter lit in the centre, the room dark",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f117"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "the Swedish mathematician on the committee, an older bearded man in 1903 dress, seen from behind and over his shoulder, face unobtrusive"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Pierre Curie reads a letter at his wooden desk in the Paris home, his hands holding the paper beneath a small lamp. An opened envelope bearing foreign stamps lies beside it. Seen over his shoulder, the letter occupies the centre while books and the dim room recede. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/86c846dcb2b2d0b5665f09baa3836439902e6885489611d0d5178ba70243f597.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/6ac9f358cbb2b7db52d2744f541b4e59d51e4f1fe66e963cc40a900c73e2ea5f.jpg",
+      "vertical_prompt": "Over the shoulder of an older bearded man in a dark 1903 frock coat, seated at a heavy desk in a book-lined study in Stockholm. His hand moves a steel-nibbed pen across a letter, the lines unreadable. A green-shaded lamp glows and snowy rooftops show through the window. His face is turned away, unobtrusive; the hand and the letter are the focus, in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: an older man's hand writing a letter with a pen; a desk lamp and books; a window onto Stockholm rooftops. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.3",
+        "5.4"
+      ],
+      "longform_beat_id": "5.3",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/86c846dcb2b2d0b5665f09baa3836439902e6885489611d0d5178ba70243f597.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/86c846dcb2b2d0b5665f09baa3836439902e6885489611d0d5178ba70243f597.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Pierre reads the warning letter by lamplight, the torn-open envelope from Stockholm on the desk",
+        "supported_setting": "Pierre Curie's desk at the Curies' home in Paris, 1903",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Pierre Curie, aged 44 in 1903, bearded, in a dark suit, reading the letter"
+          }
+        ],
+        "must_show": [
+          "Pierre reading a letter by lamplight",
+          "an opened envelope with foreign stamps on the desk"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "Marie",
+          "the committee member",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117"
+        ],
+        "event_fact_ids": [
+          "f117"
+        ]
+      },
+      "continuity_id": "continuity_54",
+      "fact_ids": [
+        "f117"
+      ],
+      "narration_excerpt": "warned Pierre. Pierre complained.",
+      "start_char": 308,
+      "end_char": 341,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the warning held in one man's hands under a small lamp",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Pierre Curie, a bearded French physicist wearing a dark suit, sits at a cluttered wooden desk in a Paris home at night, 1903. He holds a handwritten letter up to an oil lamp, and his brow tightens as he reads. A torn-open envelope with foreign stamps lies beside an inkwell. His face and the letter are central in the vertical frame, warm lamplight against dark walls, writing unreadable. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "slow_push",
+      "repeats_previous_master": true,
+      "zoom_from": 1.06,
+      "zoom_to": 1.18,
+      "duration": 2.599999999999998,
+      "timeline_start": 19.800000000000004,
+      "source_audio_start": 20.38491666666667,
+      "source_audio_end": 22.984916666666667,
+      "emphasis_word": "complained",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "5.3",
+        "narration": "One member, a champion of women in science, warned Pierre.",
+        "place": "Pierre Curie's desk at the Curies' Paris home",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f117"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_54",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Pierre Curie reading the warning from the committee member, an opened envelope beside him, over his shoulder"
+          }
+        ],
+        "supported_action": "Pierre reads a letter by lamplight, the torn-open envelope from Stockholm on the desk",
+        "supported_setting": "Pierre Curie's desk at the Curies' home in Paris, 1903",
+        "must_show": [
+          "Pierre reading a letter by lamplight",
+          "an opened envelope with foreign stamps on the desk"
+        ],
+        "may_stage": [
+          "books",
+          "a lamp"
+        ],
+        "must_not_show": [
+          "legible writing",
+          "Marie",
+          "the committee member",
+          "anything from a later era"
+        ],
+        "visual_tension": "the warning held in one man's hands under a small lamp",
+        "visual_change": "from Stockholm's committee table to Paris, where the warning lands",
+        "composition_hook": "over his shoulder: the letter lit in the centre, the room dark",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f117"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_005",
+          "name": "Pierre Curie",
+          "role_summary": "Husband and scientific collaborator; proposed marriage and encouraged her to return to Paris",
+          "role_in_beat": "Pierre Curie, aged 44 in 1903, bearded, in a dark suit, reading the letter"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Pierre Curie reads a letter at his wooden desk in the Paris home, his hands holding the paper beneath a small lamp. An opened envelope bearing foreign stamps lies beside it. Seen over his shoulder, the letter occupies the centre while books and the dim room recede. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/d2bc66fc0329fd81d8aa8fc59aeb927f7e41306981ba270f60938270e3cbe9b2.jpg",
+      "vertical_prompt": "Pierre Curie, a bearded French physicist wearing a dark suit, sits at a cluttered wooden desk in a Paris home at night, 1903. He holds a handwritten letter up to an oil lamp, and his brow tightens as he reads. A torn-open envelope with foreign stamps lies beside an inkwell. His face and the letter are central in the vertical frame, warm lamplight against dark walls, writing unreadable. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Must show: Pierre reading a letter by lamplight; an opened envelope with foreign stamps on the desk. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4",
+        "5.5"
+      ],
+      "longform_beat_id": "5.5",
+      "source_asset_id": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/e6aa95255ee51f32162bbcc65dbec0d43372b28e1178697bf270d28e2f77d806.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Marie writes a result in her notebook at the laboratory bench, a small dish of radium salt glowing faintly beside it",
+        "supported_setting": "the Curies' laboratory bench in Paris, 1903",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie Curie, aged 35-36 in 1903, in a plain dark dress, at work on the research the prize was for"
+          }
+        ],
+        "must_show": [
+          "Marie's face and hand writing in a notebook",
+          "a small glass dish glowing faintly blue-green on the bench"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "a medal",
+          "a crowd",
+          "legible writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1903,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f117",
+          "f118"
+        ],
+        "event_fact_ids": [
+          "f117",
+          "f118"
+        ]
+      },
+      "continuity_id": "continuity_28",
+      "fact_ids": [
+        "f117",
+        "f118"
+      ],
+      "narration_excerpt": "Her name was added. Marie Curie became the first woman ever awarded a Nobel Prize. In 1911, she won a second, in chemistry.",
+      "start_char": 342,
+      "end_char": 465,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the work, not the ceremony",
+      "focal_anchor": "center_right",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Close portrait of Marie Curie, a Polish woman with ash-blonde hair pinned back, in a plain dark dress, bent over a wooden laboratory bench in Paris, 1903. She writes in a notebook with a steel pen. Beside her, a tiny glass dish of radium salt glows a faint blue-green in the dim room and lights her calm, focused face. Her face, hand and the dish sit in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Marie Curie (about 35 to 36 years old). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 8.668541666666666,
+      "timeline_start": 22.400000000000002,
+      "source_audio_start": 23.103916666666667,
+      "source_audio_end": 31.772458333333333,
+      "emphasis_word": "first",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "film_visual_card": {
+        "beat_id": "5.5",
+        "place": "the small Paris laboratory room (callback)",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f118"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_28",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Marie, at work on the research the prize was for"
+          }
+        ],
+        "supported_action": "a woman writes a result in her notebook among dishes of uranium compound",
+        "supported_setting": "the laboratory bench where the prize-winning work was done",
+        "must_show": [
+          "the woman at her notebook among her dishes of uranium"
+        ],
+        "may_stage": [
+          "the electrometer"
+        ],
+        "must_not_show": [
+          "a ceremony",
+          "a medal",
+          "anything from a later era"
+        ],
+        "visual_tension": "the work, not the ceremony",
+        "visual_change": "from the letter back to the work itself",
+        "composition_hook": "as in 3.3: the dishes lead diagonally to her",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 4,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "3.3",
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f118"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Marie Curie",
+          "role_summary": "documentary subject: Polish-French physicist and chemist (1867–1934) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 35-36",
+          "life_stage": "adult",
+          "appearance_reference": "a Polish woman",
+          "role_in_beat": "Marie Curie, aged 35-36 in 1903, in a plain dark dress, at work on the research the prize was for"
+        }
+      ],
+      "film_visual_prompt": "Marie Curie, a Polish woman of about 35–38, writes in her notebook at the wooden laboratory bench. Dishes of uranium compound lead diagonally across the foreground toward her; glassware and laboratory instruments sit nearby in the converted shed in Paris. Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/e6aa95255ee51f32162bbcc65dbec0d43372b28e1178697bf270d28e2f77d806.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261107T062344Z-7cfab80088dd/images/ef3b5ae77978ca727f5b804895f373d8aa665becf96af9835732950ad68c585e.jpg",
+      "vertical_prompt": "Close portrait of Marie Curie, a Polish woman with ash-blonde hair pinned back, in a plain dark dress, bent over a wooden laboratory bench in Paris, 1903. She writes in a notebook with a steel pen. Beside her, a tiny glass dish of radium salt glows a faint blue-green in the dim room and lights her calm, focused face. Her face, hand and the dish sit in the centre of the vertical frame. Smooth cinematic painterly realism with no visible brush strokes, no text, no logos. Marie Curie (about 35 to 36 years old). Must show: Marie's face and hand writing in a notebook; a small glass dish glowing faintly blue-green on the bench. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 31.069,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Marie Curie became the first woman awarded a Nobel Prize, then won a second in chemistry in 1911.",
+  "larger_curiosity": "",
+  "word_count": 77,
+  "episode": {
+    "source_scene_index": 4,
+    "scene_title": "A tonne of rock",
+    "source_beat_ids": [
+      "4.1",
+      "4.2",
+      "4.5",
+      "4.6",
+      "4.7",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5"
+    ],
+    "allowed_fact_ids": [
+      "f75",
+      "f76",
+      "f95",
+      "f15",
+      "f96",
+      "f117",
+      "f118",
+      "f3"
+    ],
+    "micro_payoff": "By 1902, a tonne of pitchblende has yielded one-tenth of a gram of radium chloride.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 8
+  },
+  "image_review": {
+    "checked": 9,
+    "unchecked": [],
+    "failed": [
+      "short.2.1",
+      "short.2.3"
+    ],
+    "remade": [
+      {
+        "id": "short.2.1",
+        "passed": false
+      }
+    ]
+  },
+  "director": {
+    "moving_cuts": 4,
+    "retakes": [],
+    "applied": [],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "grounded_digits": [
+    "14",
+    "1891",
+    "2",
+    "200"
+  ],
+  "story": {
+    "micro_payoff": "Marie Curie became the first woman awarded a Nobel Prize, then won a second in chemistry in 1911.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261107T062344Z-7cfab80088dd_short_01",
+  "source_video_id": "20261107T062344Z-7cfab80088dd",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
