@@ -27,3 +27,12 @@
 2026-11-07 06:47:33,423 INFO Director: ask 004-animation_plan written (19118 chars, 0 attachments); waiting
 2026-11-07 06:47:59,426 INFO Director: ask 004-animation_plan answered after 26s; notes: ["No chart for 'four times as active': uranium's own value is never spoken, so a bar would need an unspoken number.", "No motion on Pierre's death or on 4.10 (it neighbours 4.9)."]
 2026-11-07 06:48:26,410 WARNING Image provider 1 refused beat 1.5.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b303b9284b684c7d95bdc2b1eaed7990. safety_violations=[sexua
+2026-11-07 06:51:00,752 INFO Face detected at (1120,354) 142x142
+2026-11-07 06:51:00,898 INFO Face detected at (998,278) 144x144
+2026-11-07 06:51:01,049 INFO Face detected at (414,205) 286x286
+2026-11-07 06:51:01,192 INFO Face detected at (788,180) 424x424
+2026-11-07 06:51:01,343 INFO Face detected at (798,216) 364x364
+2026-11-07 06:51:01,474 INFO Face detected at (973,184) 398x398
+2026-11-07 06:51:01,746 INFO Face detected at (898,7) 379x379
+2026-11-07 06:51:13,900 INFO Face detected at (872,160) 267x267
+2026-11-07 06:51:34,712 INFO Director: ask 005-picture_review written (16851 chars, 10 attachments); waiting
