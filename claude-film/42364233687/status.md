@@ -1,10 +1,10 @@
-# Run status at 2026-11-07 10:45:53 UTC
+# Run status at 2026-11-07 10:50:56 UTC
 
-- Job running for 15m18s
-- Director deadline in 2h29m
+- Job running for 20m21s
+- Director deadline in 2h24m
 - Film run: running
 - Director: running, 0 asks answered
-- Waiting asks: none
+- Waiting asks: 001-shot_cards (waiting 3m50s)
 
 ## Steps
 **film**: in_progress 
@@ -54,6 +54,7 @@
 ## Last director events
 ```
 2026-11-07 10:44:55Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 13:15:35Z
+2026-11-07 10:47:06Z ask 001-shot_cards written (57311 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -62,4 +63,9 @@
 2026-11-07 10:44:57,410 INFO Run 20261107T104455Z-255d8f6abbb8: selected Eleanor Roosevelt
 2026-11-07 10:44:58,162 INFO Verified Eleanor Roosevelt -> Eleanor Roosevelt via wikidata Q83396
 2026-11-07 10:44:58,777 INFO Verified source and portrait; generating grounded script
+2026-11-07 10:46:15,644 INFO Length plan: 491 ledger facts -> 850 words, 300-360s
+2026-11-07 10:46:18,350 INFO Estimated timings for 2 untimed word(s): the World
+2026-11-07 10:46:42,355 INFO Name reveal ran 4.60s; using 'Eleanor Roosevelt was First Lady.'
+2026-11-07 10:46:53,264 INFO Hook ran 7.00s; shortened to 'A hall of nations rose for her. As a girl, she thought she was an ugly duckling.' (5.35s)
+2026-11-07 10:47:06,117 INFO Director: ask 001-shot_cards written (57311 chars, 0 attachments); waiting
 ```
