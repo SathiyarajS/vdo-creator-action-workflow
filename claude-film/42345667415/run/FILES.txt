@@ -1,11 +1,65 @@
 20261107T062344Z-7cfab80088dd
+        1581  animations.json
        10812  archive-images.json
       646606  contact-sheet.jpg
+     1373766  explainers/scene-1-1_1.png
+     4147328  explainers/scene-1-1_1_depth.npy
+     1754629  explainers/scene-1-1_2.png
+     4147328  explainers/scene-1-1_2_depth.npy
+     2001898  explainers/scene-1-1_4.png
+     4147328  explainers/scene-1-1_4_depth.npy
+     2152165  explainers/scene-1-1_5.png
+     4147328  explainers/scene-1-1_5_depth.npy
+     1806676  explainers/scene-1-1_6.png
+     4147328  explainers/scene-1-1_6_depth.npy
+     1735401  explainers/scene-2-1_1.png
+     4147328  explainers/scene-2-1_1_depth.npy
+     2064788  explainers/scene-2-1_2.png
+     4147328  explainers/scene-2-1_2_depth.npy
+     2957071  explainers/scene-2-1_4.png
+     4147328  explainers/scene-2-1_4_depth.npy
+     2957071  explainers/scene-2-1_5.png
+     4147328  explainers/scene-2-1_5_depth.npy
+     3048441  explainers/scene-3-1_2.png
+     4147328  explainers/scene-3-1_2_depth.npy
+     2803607  explainers/scene-3-1_3.png
+     4147328  explainers/scene-3-1_3_depth.npy
+     2394774  explainers/scene-3-1_4.png
+     4147328  explainers/scene-3-1_4_depth.npy
+     2540609  explainers/scene-3-1_5.png
+     4147328  explainers/scene-3-1_5_depth.npy
+     1123343  explainers/scene-3-1_7.png
+     4147328  explainers/scene-3-1_7_depth.npy
+     3527453  explainers/scene-4-1_0.png
+     4147328  explainers/scene-4-1_0_depth.npy
+     1700305  explainers/scene-4-1_1.png
+      470087  explainers/scene-4-1_10.png
+      566649  explainers/scene-4-1_11.png
+     1859092  explainers/scene-4-1_12.png
+     4147328  explainers/scene-4-1_12_depth.npy
+      988658  explainers/scene-4-1_13.png
+     4147328  explainers/scene-4-1_13_depth.npy
+     4147328  explainers/scene-4-1_1_depth.npy
+     2089818  explainers/scene-4-1_2.png
+     4147328  explainers/scene-4-1_2_depth.npy
+     2263023  explainers/scene-4-1_3.png
+     4147328  explainers/scene-4-1_3_depth.npy
+     3272748  explainers/scene-4-1_4.png
+     4147328  explainers/scene-4-1_4_depth.npy
+     3272748  explainers/scene-4-1_5.png
+     4147328  explainers/scene-4-1_5_depth.npy
+     2153312  explainers/scene-4-1_6.png
+     4147328  explainers/scene-4-1_6_depth.npy
+     2153312  explainers/scene-4-1_7.png
+     1892458  explainers/scene-4-1_8.png
+     3241842  explainers/scene-4-1_9.png
       600339  fact-ledger.json
       354145  images/03143f0b75d2fa5ed9749a93867766bd05ddafd97c50f36c51cb9ba6cbb32e88.jpg
       458084  images/091a4fc210458e9a52fcf356bd391d2ba0af4baffd1bd94231862e79cb08a6b6.jpg
       609900  images/0c8b90aa24c59966b48415afae4579800d25af74954ab8f17fb5878a1aa1bb38.jpg
+      373529  images/135f62d8ac4df509958fa595e143665e73354c727d77db4d54a9de85f3ae282b.jpg
       443101  images/1e2fecb3763b22bc46f637cfa7f2630fef69367eff4e3b3bcd4381ce460c93ea.jpg
+      427038  images/23ff407ecd873365f92ca3102677e7cc7dda781c7952b21682be99f0dd65f249.jpg
       689346  images/3bbe1befc3e06e1efa6b3cc96d4363d3dd0242e798287bfcce2df195159a8a9f.jpg
       309021  images/3e419dd280408ac4190a97da2965b6576a1d5cae523642bf0f7c028a54a60b24.jpg
       343003  images/4f254faf5ac831c9ccc0dd04b3525e763fa2deac4136f24494e18f49617d5eb2.jpg
@@ -20,6 +74,7 @@
      1212574  images/6eeafa79f702f45b601fd13a446d6636fef6d14bf87d4e186bf0ce1820e2212c.jpg
       355114  images/6f87296497f39c2344877448a8caca4ed46597d0b7ddf58a8870716bafd1868e.jpg
       625610  images/76e137e1d5ef0308e62ca96a9b614b34d3a8ac01915c1f1fab2df3464c8bab24.jpg
+      383079  images/788d5fdde5aaad6683833f33bae9b9a12829981324d1714aff44edc46eedf8ff.jpg
       315013  images/7a96739c0170946a4212ba1fc9d9774a9cf8a268bdd17ed6f9a311de687d1ba6.jpg
       851148  images/82c91d3de4fd8cbbb85246d064a8b02ae162b3f16d2282d032f306af82750beb.jpg
       212859  images/8618fdd466b805b4161b15e4d9bb39bfde8231e98a3cd1555fc08a20279d3fbb.jpg
@@ -34,25 +89,28 @@
       775749  images/a62b722c3fb1e1121d97e5c575a4f0393f6e4496289746472b9d4204abc94257.jpg
       273870  images/af918bd38b2db874abfc0dc43a00fc3b2f43095ded4cd325f0e27767cb15d01d.jpg
       316050  images/b3fe7bbcbef555089a807160264d4b8fe0c408fa2c1353e86e1582d3176a7bd1.jpg
+      336090  images/b72b33bbb92ebbf0290c48a4321145f068763fa7099d71f38a0dfeda38513404.jpg
       476622  images/bbccbd56d97456e629c9f3f8459e0dd9e780f358b69077d42e90d876abf60006.jpg
       323410  images/bc8e9b4890240a2f2f71d45ebf2114587e148b7cde1cbb316febaca78b7f2edb.jpg
       706961  images/c670728a7c553f81987c33c0974790691954bb5e7820049ea4da2aef90068325.jpg
       515889  images/c82142eb4495a5ddc5c309f6e07be13201ba12a1bacea2da8904ee8d203efbea.jpg
       514008  images/c8fb835bd714ede72d43b00d3eb6de9ef5c7c230d6e64dc1da325b96c813db0a.jpg
       459686  images/c9808a3007fa2a491d47e913d8900ca48059322b61231112320b0f93afc3fb50.jpg
+      716861  images/ca4f1d23725a53755779731f2367810414e88318a303fb45373d954633eae76c.jpg
       484035  images/d8c1cff789670b3ef0f3d81d63e4df772fb011ae2c519ad2f1d06965777a01b3.jpg
       544037  images/de3aacb2b6372b56c66fa0499c9539e8818d8d246ca720c0fe91f0804e3ec50f.jpg
       327777  images/e626d533a75e7b134c7c933321bcd8ada01e7f70e806ad83d66626d860a29e1e.jpg
       336812  images/e6aa95255ee51f32162bbcc65dbec0d43372b28e1178697bf270d28e2f77d806.jpg
       622770  images/ed5f1a9243cd1ca3486562435d1322f3341c4c57692e1eaeeff9e8fe534d78fe.jpg
       651027  images/ef29180dbc325ab0cd8541a6e07c6c4ddb7da9437b01c6f9a5fa1a239f2989b0.jpg
+      394679  images/f0844cbf489df0399dca0218130087b05e378906e463bb968b426dbed4f3e6e9.jpg
       380800  images/f2e8107166021defd8e246e64d78567a9417cc1fb2bc6c40175048bc3696658d.jpg
       268900  images/f2f80d9123871cc6e2c7119dba7d3faff1e54c908b094a282d823a091bea91fb.jpg
       344749  images/f41452ae36003f383457d8c74b9ab95bbfdd56647e53675a39994cb4db4c0881.jpg
       359376  images/f9fb730e1ef9fe50fb95b2544de27d59965d6b1e1cda665f1e9cfad7b1718d6b.jpg
       421521  images/fb706605fad654dc12bdc7fa679bbc13d90f6ca476bab41274bfe7da5e5f3e03.jpg
       400041  images/fbee9515c89225be05b5b677867a4c87ac6d751fc15017723f13a0396675eeac.jpg
-       18602  images/scene_image_metadata.json
+         391  images/scene_image_metadata.json
         1036  media/archive-1.credit.json
       427894  media/archive-1.jpg
         1463  media/archive-2.credit.json
@@ -82,5 +140,21 @@
      1836044  narration-0/scene-5-1.wav
      1948844  narration-0/scene-6-1.wav
      2560844  narration-0/scene-7-1.wav
+        3382  picture-review.json
      1439006  script.json
        41737  source.json
+      179904  thumbnail.jpg
+      185419  thumbnail_de.jpg
+         610  thumbnail_de_textbox.json
+      205798  thumbnail_es.jpg
+         609  thumbnail_es_textbox.json
+        8984  thumbnail_feedsize.jpg
+      185297  thumbnail_fr.jpg
+         608  thumbnail_fr_textbox.json
+      180330  thumbnail_hi.jpg
+         671  thumbnail_hi_textbox.json
+      180671  thumbnail_id.jpg
+         611  thumbnail_id_textbox.json
+      197805  thumbnail_pt.jpg
+         605  thumbnail_pt_textbox.json
+         601  thumbnail_textbox.json

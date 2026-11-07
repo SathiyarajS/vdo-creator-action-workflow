@@ -1,0 +1,70 @@
+{
+  "enabled": true,
+  "planned": [
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f7"
+      ],
+      "anchors": [
+        "Warsaw"
+      ],
+      "purpose": "The opening line sets the story in Warsaw under Russian rule; placing it on the map orients the viewer at once."
+    },
+    {
+      "beat_id": "2.1.1",
+      "segment": "scene-2-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f45"
+      ],
+      "anchors": [
+        "Paris"
+      ],
+      "purpose": "The move from Warsaw to Paris is the scene change; locating Paris answers the Warsaw locator of the opening."
+    }
+  ],
+  "delegated": [],
+  "rejected": [
+    {
+      "beat_id": "4.9",
+      "template": "quantity_change",
+      "reason": "quantity change needs one compatible A-to-B numeric phrase"
+    },
+    {
+      "beat_id": "6.9",
+      "template": "quote_typography",
+      "reason": "the narrator does not speak the quotation word for word"
+    }
+  ],
+  "templates": [
+    "data_chart",
+    "journey_map",
+    "living_document",
+    "mechanism_reveal",
+    "photo_parallax",
+    "place_locator",
+    "progressive_annotation",
+    "quantity_change",
+    "quote_typography",
+    "relationship_map",
+    "time_passage",
+    "visual_callback"
+  ],
+  "resolved": [
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator"
+    },
+    {
+      "beat_id": "2.1.1",
+      "segment": "scene-2-1",
+      "template": "place_locator"
+    }
+  ],
+  "resolved_count": 2,
+  "generated_icons": 0
+}
