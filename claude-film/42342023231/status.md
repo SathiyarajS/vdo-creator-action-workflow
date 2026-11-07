@@ -1,9 +1,9 @@
-# Run status at 2026-11-07 06:02:11 UTC
+# Run status at 2026-11-07 06:02:28 UTC
 
-- Job running for 45m34s
+- Job running for 45m51s
 - Director deadline in 1h59m
-- Film run: running
-- Director: running, 5 asks answered
+- Film run: not running
+- Director: ended, 5 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -34,9 +34,9 @@
 - 24. Director (Claude Opus) finishes the cut: completed success (15s)
 - 25. Report the director finish session: completed success (0s)
 - 26. Check whether an ask is left unanswered: completed success (80s)
-- 27. Director (Claude Opus) answers what is still waiting: in_progress 
-- 28. Report the last director session: pending 
-- 29. Wait for Claude's usage to reset, if an ask is still waiting: pending 
+- 27. Director (Claude Opus) answers what is still waiting: completed success (195s)
+- 28. Report the last director session: completed success (1s)
+- 29. Wait for Claude's usage to reset, if an ask is still waiting: in_progress 
 - 30. Director (Claude Opus) answers after the usage reset: pending 
 - 31. Report the session after the reset: pending 
 - 32. Wait for the film run: pending 
@@ -114,4 +114,12 @@
 2026-11-07 05:56:36,451 INFO Face detected at (1304,239) 174x174
 2026-11-07 05:56:58,867 INFO Director: ask 005-picture_review written (18004 chars, 9 attachments); waiting
 2026-11-07 06:00:36,887 INFO Director: ask 005-picture_review answered after 218s
+2026-11-07 06:02:16,870 INFO Description chapters: 9
+2026-11-07 06:02:17,015 INFO Face detected at (328,30) 428x428
+2026-11-07 06:02:17,121 ERROR Thumbnail composition failed: text overlaps the face by 30% of face area
+Traceback (most recent call last):
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/thumbnail.py", line 602, in compose_thumbnail
+    raise ValueError('; '.join(problems))
+ValueError: text overlaps the face by 30% of face area
+2026-11-07 06:02:18,775 ERROR Main-video job failed: Thumbnail composition failed
 ```

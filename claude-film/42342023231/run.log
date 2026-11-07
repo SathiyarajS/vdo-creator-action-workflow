@@ -41,3 +41,11 @@
 2026-11-07 05:56:36,451 INFO Face detected at (1304,239) 174x174
 2026-11-07 05:56:58,867 INFO Director: ask 005-picture_review written (18004 chars, 9 attachments); waiting
 2026-11-07 06:00:36,887 INFO Director: ask 005-picture_review answered after 218s
+2026-11-07 06:02:16,870 INFO Description chapters: 9
+2026-11-07 06:02:17,015 INFO Face detected at (328,30) 428x428
+2026-11-07 06:02:17,121 ERROR Thumbnail composition failed: text overlaps the face by 30% of face area
+Traceback (most recent call last):
+  File "/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/code/thumbnail.py", line 602, in compose_thumbnail
+    raise ValueError('; '.join(problems))
+ValueError: text overlaps the face by 30% of face area
+2026-11-07 06:02:18,775 ERROR Main-video job failed: Thumbnail composition failed
