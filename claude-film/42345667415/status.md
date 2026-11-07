@@ -1,7 +1,9 @@
-# Run status at 2026-11-07 06:18:52 UTC
+# Run status at 2026-11-07 06:23:55 UTC
 
-- Job running for 10m17s
-- Director deadline in 2h34m
+- Job running for 15m20s
+- Director deadline in 2h29m
+- Film run: running
+- Director: running, 0 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -19,13 +21,13 @@
 - 11. Offline regression gate before paid work: completed success (10s)
 - 12. Read the submitted idea: completed skipped (0s)
 - 13. Research the subject: completed success (174s)
-- 14. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 15. Report the writer session: pending 
-- 16. Act on the writer's verdict: pending 
-- 17. Check the narration is ready: pending 
-- 18. Post the idea's changes on its issue: pending 
-- 19. Start the film run (waits on the director): pending 
-- 20. Director (Claude Opus) directs the film: pending 
+- 14. Writer (Claude Opus) writes and checks the narration: completed success (653s)
+- 15. Report the writer session: completed success (0s)
+- 16. Act on the writer's verdict: completed success (0s)
+- 17. Check the narration is ready: completed success (0s)
+- 18. Post the idea's changes on its issue: completed skipped (0s)
+- 19. Start the film run (waits on the director): completed success (0s)
+- 20. Director (Claude Opus) directs the film: in_progress 
 - 21. Report the director session: pending 
 - 22. Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 23. Report the reviewer session: pending 
@@ -42,8 +44,22 @@
 - 34. Report the idea's result on its issue: pending 
 - 35. Ship the logs one last time: pending 
 - 36. Alert on a failure the run could not report itself: pending 
+- 68. Post Director (Claude Opus) directs the film: pending 
 - 69. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 70. Post Restore the scene vision models: pending 
 - 71. Post Set up Python 3.11: pending 
 - 72. Post Check out the pipeline code: pending 
 **route**: completed skipped
+
+## Last director events
+```
+2026-11-07 06:23:44Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 08:53:35Z
+```
+
+## End of the run log
+```
+2026-11-07 06:23:44,021 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-07 08:53:35Z
+2026-11-07 06:23:46,311 INFO Run 20261107T062344Z-7cfab80088dd: selected Marie Curie
+2026-11-07 06:23:47,262 INFO Verified Marie Curie -> Marie Curie via wikidata Q7186
+2026-11-07 06:23:48,479 INFO Verified source and portrait; generating grounded script
+```

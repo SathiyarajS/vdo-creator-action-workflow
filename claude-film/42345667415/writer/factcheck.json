@@ -1,0 +1,31 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [],
+ "sentence_check": "done",
+ "clean": true,
+ "length": {
+  "words": 870,
+  "seconds": 360,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "verdict": "fits"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 77,
+  "seconds": 31,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "next": "clean: go on"
+}
