@@ -1,10 +1,10 @@
-# Run status at 2026-11-07 05:52:05 UTC
+# Run status at 2026-11-07 05:57:07 UTC
 
-- Job running for 35m28s
-- Director deadline in 2h09m
+- Job running for 40m30s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 3 asks answered
-- Waiting asks: none
+- Director: running, 4 asks answered
+- Waiting asks: 005-picture_review (waiting 0m08s)
 
 ## Steps
 **film**: in_progress 
@@ -60,6 +60,9 @@
 2026-11-07 05:49:20Z ask 002-visual_director answered after 76s; notes: ['The shed is one place: new profiles 44 (scene 3, 1898) and 45 (scene 4, 1898-1903) describe only the shed interior. 4.4 is now classed as the protagonist at work (a person), not a process.']
 2026-11-07 05:50:38Z ask 003-visual_director written (44971 chars, 0 attachments); waiting
 2026-11-07 05:51:26Z ask 003-visual_director answered after 48s; notes: ["7.3 now shows Marie herself back at work in 1914, with the war arriving as a newspaper on her bench; 7.4 puts the X-ray plate in the surgeons' hands; 7.9 shows the fleet and stacked apparatus, so the scale reads, with one van open on its X-ray tube (8.7 still calls back to it)."]
+2026-11-07 05:52:47Z ask 004-animation_plan written (23102 chars, 0 attachments); waiting
+2026-11-07 05:53:19Z ask 004-animation_plan answered after 32s; notes: ["3.3 'four times as active' has only one spoken value, so no chart; the picture of the ore carries it. Grief in scene 5 gets no motion."]
+2026-11-07 05:56:58Z ask 005-picture_review written (18004 chars, 9 attachments); waiting
 ```
 
 ## End of the run log
@@ -86,4 +89,24 @@
 2026-11-07 05:51:26,903 INFO Director: ask 003-visual_director answered after 48s; notes: ["7.3 now shows Marie herself back at work in 1914, with the war arriving as a newspaper on her bench; 7.4 puts the X-ray plate in the surgeons' hands; 7.9 shows the fleet and stacked apparatus, so the scale reads, with one van open on its X-ray tube (8.7 still calls back to it)."]
 2026-11-07 05:51:40,542 WARNING Hook narration runs 7.20s, past the 5.3s planned name reveal
 2026-11-07 05:51:44,798 INFO Archive search: story terms ['University of Paris', 'Flying University', 'Henri Becquerel', 'Physics Nobel', 'Paul Langevin']
+2026-11-07 05:52:20,079 INFO Archive focus File:Marie Sklodowska 16 years old.jpg: plain (no usable box)
+2026-11-07 05:52:24,368 INFO Archive focus File:Maria Sklodowska et sa sœur Bronislawa en 1886.jpg: pulse (detail matches the narration)
+2026-11-07 05:52:32,081 INFO Archive focus File:Maria Skłodowska arrives in Paris, 1891.jpg: plain (nothing found that matches the narration)
+2026-11-07 05:52:36,003 INFO Archive focus File:Marie Sklodowska, étudiante, en 1895.jpg: plain (no usable box)
+2026-11-07 05:52:38,750 INFO Archive focus File:Marie and Pierre Curie Converse.jpg: pulse (detail matches the narration)
+2026-11-07 05:52:43,050 INFO Archive focus File:Marie Curie in her laboratory.jpg: pulse (detail matches the narration)
+2026-11-07 05:52:45,447 INFO Archive focus File:Pierre and Marie Curie.jpg: plain (nothing found that matches the narration)
+2026-11-07 05:52:47,701 INFO Archive focus File:Mariecurie.jpg: plain (nothing found that matches the narration)
+2026-11-07 05:52:47,707 INFO Director: ask 004-animation_plan written (23102 chars, 0 attachments); waiting
+2026-11-07 05:53:19,711 INFO Director: ask 004-animation_plan answered after 32s; notes: ["3.3 'four times as active' has only one spoken value, so no chart; the picture of the ore carries it. Grief in scene 5 gets no motion."]
+2026-11-07 05:56:24,371 INFO No face detected; falling back to upper-third framing
+2026-11-07 05:56:35,393 INFO Face detected at (804,235) 298x298
+2026-11-07 05:56:35,535 INFO Face detected at (989,191) 196x196
+2026-11-07 05:56:35,674 INFO Face detected at (723,179) 250x250
+2026-11-07 05:56:35,817 INFO Face detected at (711,188) 289x289
+2026-11-07 05:56:35,956 INFO Face detected at (605,362) 228x228
+2026-11-07 05:56:36,086 INFO Face detected at (793,155) 287x287
+2026-11-07 05:56:36,312 INFO Face detected at (957,246) 308x308
+2026-11-07 05:56:36,451 INFO Face detected at (1304,239) 174x174
+2026-11-07 05:56:58,867 INFO Director: ask 005-picture_review written (18004 chars, 9 attachments); waiting
 ```
