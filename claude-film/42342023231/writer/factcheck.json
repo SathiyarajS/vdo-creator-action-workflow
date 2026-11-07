@@ -1,0 +1,39 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 1",
+   "sentence": "In Warsaw, Maria left school with a gold medal, but no university would let her enrol: she was a woman.",
+   "kind": "overstated",
+   "issue": "The source says she could not enrol in a regular institution of higher education; it does not establish that no university would admit her.",
+   "evidence": "Unable to enrol in a regular institution of higher education because she was a woman, she and her sister Bronisława became involved with the clandestine Flying University."
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 869,
+  "seconds": 360,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "verdict": "fits"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 98,
+  "seconds": 39,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "next": "run settle: the last round is used"
+}
