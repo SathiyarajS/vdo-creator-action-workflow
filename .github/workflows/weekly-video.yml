@@ -35,6 +35,12 @@ on:
         type: choice
         options: ['', metadata, thumbnail]
         default: ''
+      subject_kind:
+        description: 'What the film is about: a person, or a historic event told through its people'
+        required: false
+        type: choice
+        options: [person, event]
+        default: person
       person_override:
         description: 'Optional subject name (blank = next subject from the roster)'
         required: false
@@ -69,6 +75,9 @@ env:
   # One branch makes both films: FILM picks the regular film's behaviour where the two
   # differ (its GPT final cut). claude-film.yml sets "claude".
   FILM: regular
+  # A person (default) or a historic event (code/subject_kind.py): the dispatch input,
+  # or an idea issue that also carries the "event" label.
+  SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || 'person' }}
 
 
 jobs:

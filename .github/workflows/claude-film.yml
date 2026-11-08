@@ -40,6 +40,12 @@ on:
     types: [labeled]
   workflow_dispatch:
     inputs:
+      subject_kind:
+        description: 'What the film is about: a person, or a historic event told through its people'
+        required: false
+        type: choice
+        options: [person, event]
+        default: person
       person_override:
         description: 'Subject name (blank = next subject from the roster)'
         required: false
@@ -78,6 +84,9 @@ permissions:
 env:
   # One branch makes both films: this is the Claude film (code/claude_film/).
   FILM: claude
+  # A person (default) or a historic event (code/subject_kind.py): the dispatch input,
+  # or an idea issue that also carries the "event" label.
+  SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || 'person' }}
   PYTHONUNBUFFERED: '1'
   TARGET_FOLDER: /tmp/video-output
   WORK: work
