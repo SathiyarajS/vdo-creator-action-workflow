@@ -270,9 +270,11 @@ jobs:
           mkdir -p "$WORK"
           if [ -n "$IDEA" ]; then
             python -m code.stages research --work "$WORK" --idea-file "$IDEA"
-          elif [ -n "$PERSON_OVERRIDE" ]; then
+          elif [ -n "$PERSON_OVERRIDE" ] && [ "$SUBJECT_KIND" != "event" ]; then
             python -m code.stages research --work "$WORK" --name "$PERSON_OVERRIDE"
           else
+            # An event named by hand still comes from its row (the pick honours
+            # PERSON_OVERRIDE): the row's about line is THE STORY the film tells.
             # The roster's pick is screened first (one GPT call): an unsuitable one is
             # skipped with its reason before any Claude session starts.
             python -m code.stages pick --work "$WORK" --judge
@@ -280,6 +282,9 @@ jobs:
             about=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('about',''))")
             qid=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('wikidata_id',''))")
             python -m code.stages research --work "$WORK" --name "$name" --about "$about" ${qid:+--wikidata-id "$qid"}
+            if [ "$SUBJECT_KIND" = "event" ] && [ -n "$about" ]; then
+              { echo "SUBJECT_FOCUS<<FOCUS_END"; echo "$about"; echo "FOCUS_END"; } >> "$GITHUB_ENV"
+            fi
           fi
 
       - name: Writer (Claude Opus) writes and checks the narration

@@ -1,0 +1,67 @@
+name: Add subjects
+
+# Check a list of new subjects (people or events) against Wikipedia, Wikidata and
+# Commons, and optionally add the ones that pass to the Azure NamesBank. The first
+# run is a dry run: it only reports. Events go in their own partition, so the
+# weekly person pick never takes one; an event film (subject_kind=event) does.
+# Nothing is made, uploaded or published.
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: 'CSV in video-creator (e.g. data/events_starter.csv)'
+        required: true
+        type: string
+        default: 'data/events_starter.csv'
+      kind:
+        description: 'What the rows are'
+        required: true
+        type: choice
+        options: [event, person]
+        default: event
+      write:
+        description: 'Add the rows that pass (unticked: report only)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the pipeline code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: main
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the packages
+        run: pip install azure-data-tables==12.6.0 python-dotenv==1.2.2 requests
+
+      - name: Check the subjects (and add them when asked)
+        env:
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          # Inputs arrive through the environment, never inside the command.
+          FILE: ${{ inputs.file }}
+          KIND: ${{ inputs.kind }}
+          WRITE: ${{ inputs.write && '--write' || '' }}
+        run: |
+          python -m code.add_names "$FILE" --kind "$KIND" $WRITE | tee /tmp/add.txt
+          {
+            echo '## Subjects'
+            echo '```'
+            cat /tmp/add.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
