@@ -283,7 +283,8 @@ jobs:
             qid=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('wikidata_id',''))")
             python -m code.stages research --work "$WORK" --name "$name" --about "$about" ${qid:+--wikidata-id "$qid"}
             if [ "$SUBJECT_KIND" = "event" ] && [ -n "$about" ]; then
-              { echo "SUBJECT_FOCUS<<FOCUS_END"; echo "$about"; echo "FOCUS_END"; } >> "$GITHUB_ENV"
+              focus=$(python -c "import json; from code.subject_kind import focus; s=json.load(open('$WORK/subject.json')); print(focus(s.get('about',''), s.get('people','')))")
+              { echo "SUBJECT_FOCUS<<FOCUS_END"; echo "$focus"; echo "FOCUS_END"; } >> "$GITHUB_ENV"
             fi
           fi
 
