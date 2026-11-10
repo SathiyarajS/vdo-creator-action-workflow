@@ -67,9 +67,11 @@ jobs:
         with:
           python-version: '3.11'
           cache: pip
-          cache-dependency-path: candidate/code/requirements.txt
+          cache-dependency-path: candidate/code/requirements*.txt
       - name: Install dependencies
-        run: pip install -r candidate/code/requirements.txt
+        run: |
+          pip install -r candidate/code/requirements.txt
+          [ ! -f candidate/code/requirements-nodeps.txt ] || pip install --no-deps -r candidate/code/requirements-nodeps.txt   # moviepy, without its Pillow cap
       - name: Offline contract gate before paid calls
         working-directory: candidate
         env:
