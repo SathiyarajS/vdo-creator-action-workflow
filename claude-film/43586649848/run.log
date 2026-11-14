@@ -44,3 +44,57 @@
 2026-11-14 11:14:18,940 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_fr.jpg (left text)
 2026-11-14 11:14:18,940 INFO Language versions: es, pt, hi, id, de, fr
 2026-11-14 11:14:19,441 INFO Director: ask 006-visual_editor written (32904 chars, 0 attachments); waiting
+2026-11-14 11:15:15,446 INFO Director: ask 006-visual_editor answered after 56s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.', 'Scene 6 statics broken up so no three static shots run together, while keeping the release scene slow (push_in and pull_out only, no drifts).']
+2026-11-14 11:15:15,447 WARNING Visual editor unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the v1 edit plan
+2026-11-14 11:15:15,473 INFO Director: ask 007-edit_plan written (13441 chars, 0 attachments); waiting
+2026-11-14 11:15:31,474 INFO Director: ask 007-edit_plan answered after 16s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.']
+2026-11-14 11:15:31,475 WARNING Edit plan skipped: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+2026-11-14 11:15:34,109 INFO Stamp 'TUTICORIN · 18 NOVEMBER 1936' on scene-7-1 left out: the scene opens in 1929
+2026-11-14 11:15:53,622 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:15:55,370 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:15:56,925 INFO Face detected at (825,162) 346x346
+2026-11-14 11:15:58,488 INFO Face detected at (1285,39) 166x166
+2026-11-14 11:16:00,207 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:03,164 INFO Face detected at (542,430) 154x154
+2026-11-14 11:16:04,682 INFO Face detected at (1448,93) 155x155
+2026-11-14 11:16:10,826 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:13,986 INFO Face detected at (776,327) 136x136
+2026-11-14 11:16:15,568 INFO Face detected at (1275,300) 166x166
+2026-11-14 11:16:17,278 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:18,997 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:20,570 INFO Face detected at (821,162) 295x295
+2026-11-14 11:16:22,028 INFO Face detected at (836,168) 124x124
+2026-11-14 11:16:25,291 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:26,829 INFO Face detected at (622,389) 120x120
+2026-11-14 11:16:28,613 INFO Face detected at (895,310) 137x137
+2026-11-14 11:16:30,216 INFO Face detected at (1243,128) 215x215
+2026-11-14 11:16:31,908 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:43,786 INFO Face detected at (815,144) 143x143
+2026-11-14 11:16:48,340 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:49,930 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:51,395 INFO Face detected at (327,107) 184x184
+2026-11-14 11:16:54,522 INFO Face detected at (1334,72) 171x171
+2026-11-14 11:16:56,293 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:59,428 INFO Face detected at (1043,252) 161x161
+2026-11-14 11:17:01,065 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:02,839 INFO Face detected at (1278,464) 189x189
+2026-11-14 11:17:07,959 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:11,072 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:14,812 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:16,470 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:18,268 INFO Face detected at (918,400) 306x306
+2026-11-14 11:17:19,981 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:21,711 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:23,423 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:25,106 INFO Face detected at (451,149) 371x371
+2026-11-14 11:17:26,838 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:28,691 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:30,380 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:33,366 INFO Face detected at (824,109) 343x343
+2026-11-14 11:17:37,368 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:38,901 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:41,880 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:42,705 INFO Face detected at (866,395) 195x195
+2026-11-14 11:17:44,702 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:45,357 INFO Director: ask 008-final_cut written (1398 chars, 2 attachments); waiting
+2026-11-14 11:18:59,364 INFO Director: ask 008-final_cut answered after 74s; notes: ["Retakes are limited to a neighbouring near-duplicate, a picture that shows the wrong side of the story, and a picture where Pillai's age and look don't match the next shot. Owned pictures are untouched."]

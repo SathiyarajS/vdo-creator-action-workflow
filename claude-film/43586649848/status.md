@@ -1,10 +1,10 @@
-# Run status at 2026-11-14 11:14:32 UTC
+# Run status at 2026-11-14 11:19:40 UTC
 
-- Job running for 30m37s
-- Director deadline in 2h14m
+- Job running for 35m45s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 5 asks answered
-- Waiting asks: 006-visual_editor (waiting 0m13s)
+- Director: running, 8 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -67,54 +67,73 @@
 2026-11-14 11:11:48Z ask 005-picture_review written (15041 chars, 2 attachments); waiting
 2026-11-14 11:12:18Z ask 005-picture_review answered after 30s
 2026-11-14 11:14:19Z ask 006-visual_editor written (32904 chars, 0 attachments); waiting
+2026-11-14 11:15:15Z ask 006-visual_editor answered after 56s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.', 'Scene 6 statics broken up so no three static shots run together, while keeping the release scene slow (push_in and pull_out only, no drifts).']
+2026-11-14 11:15:15Z ask 007-edit_plan written (13441 chars, 0 attachments); waiting
+2026-11-14 11:15:31Z ask 007-edit_plan answered after 16s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.']
+2026-11-14 11:17:45Z ask 008-final_cut written (1398 chars, 2 attachments); waiting
+2026-11-14 11:18:59Z ask 008-final_cut answered after 74s; notes: ["Retakes are limited to a neighbouring near-duplicate, a picture that shows the wrong side of the story, and a picture where Pillai's age and look don't match the next shot. Owned pictures are untouched."]
 ```
 
 ## End of the run log
 ```
-2026-11-14 10:54:45,851 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-14 13:28:55Z
-2026-11-14 10:54:47,783 INFO Run 20261114T105445Z-94e409b6bacf: selected V. O. Chidambaram Pillai
-2026-11-14 10:54:48,527 INFO Verified V. O. Chidambaram Pillai -> V. O. Chidambaram Pillai via wikidata Q492527
-2026-11-14 10:54:48,884 INFO Verified source and portrait; generating grounded script
-2026-11-14 10:56:04,290 INFO Length plan: 114 ledger facts -> 840 words, 300-360s
-2026-11-14 10:56:23,382 INFO Estimated timings for 5 untimed word(s): store and a kerosene store
-2026-11-14 10:56:27,793 INFO Name reveal ran 5.40s; using 'This is V. O. Chidambaram Pillai.'
-2026-11-14 10:56:35,817 INFO Hook ran 7.15s; shortened to 'He raced Indian-owned ships against a British monopoly. Then a sedition trial gave him forty years.' (6.55s)
-2026-11-14 10:56:35,823 WARNING Submitted narration runs 296.9s, outside the 300-360s target; keeping it
-2026-11-14 10:56:48,668 INFO Director: ask 001-shot_cards written (50450 chars, 0 attachments); waiting
-2026-11-14 11:03:00,700 INFO Director: ask 001-shot_cards answered after 372s; notes: ['Shot 5.8 runs past 20 words: the Padmanabhan quote cannot be cut mid-clause, so the oil-press image holds for the whole quote (the edit can keep it alive with a push-in and quote type).', "Ages: born 5 September 1872, so 34 in 1906, 35 in 1907 to mid-1908, 36-40 in prison, 40 on release in December 1912, about 57 in 1929, 64 at death. The Coimbatore and Kovilpatti years have no date in the facts, so they are written as 'in his forties' and 'late forties or fifties'.", 'Subramanya Siva, the head clerk and Winch have no stated gender in the registry; they are described only by role.', '6.3 is a deliberate callback to the Gallia, drawn new rather than reused, because it is now under a British flag.', "Doubt kept visible: 1.10 overlay says 'as the story goes'; 4.6 keeps 'said to be' India's first political strike."]
-2026-11-14 11:03:00,728 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
-2026-11-14 11:03:00,730 INFO Director: ask 002-visual_director written (51263 chars, 0 attachments); waiting
-2026-11-14 11:03:30,733 INFO Director: ask 002-visual_director answered after 30s; notes: ["1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."]
-2026-11-14 11:05:19,012 INFO Director: ask 003-visual_director written (63152 chars, 0 attachments); waiting
-2026-11-14 11:06:09,017 INFO Director: ask 003-visual_director answered after 50s; notes: ["6.3 is now a deliberate callback: it reuses the 2.1 picture of the Gallia; the words carry the change of owner. This is the film's one return to an earlier picture."]
-2026-11-14 11:07:05,533 WARNING Hook narration runs 7.45s, past the 5.3s planned name reveal
-2026-11-14 11:07:05,537 WARNING Beat 3.1 runs 7.6s and has no usable split point; holding the frame
-2026-11-14 11:07:09,447 INFO Archive search: story terms ['Swadeshi Steam Navigation Company', 'Pandithurai Thevar', 'Sri Lanka', 'Tuticorin and Colombo', 'Coral Mill']
-2026-11-14 11:07:26,468 INFO Archive focus File:V. O. Chidambaram Pillai.jpg: plain (nothing found that matches the narration)
-2026-11-14 11:07:26,474 INFO Director: ask 004-animation_plan written (21613 chars, 0 attachments); waiting
-2026-11-14 11:08:04,478 INFO Director: ask 004-animation_plan answered after 38s; notes: ['Scene 5 has no candidates, so the sentence of forty years stays with the courtroom picture and its caption; the oil-press quote belongs to the picture, undecorated.', 'No animation on the arrest, the killings, the jail or the death: those belong to the pictures.']
-2026-11-14 11:11:01,332 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:11:13,317 INFO Face detected at (825,162) 346x346
-2026-11-14 11:11:13,565 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:11:27,076 INFO Face detected at (821,162) 295x295
-2026-11-14 11:11:48,030 INFO Director: ask 005-picture_review written (15041 chars, 2 attachments); waiting
-2026-11-14 11:12:18,033 INFO Director: ask 005-picture_review answered after 30s
-2026-11-14 11:13:31,968 WARNING YouTube title is 85 characters (target at most 80); keeping it for manual upload-time correction: 'How did one pleader challenge a British shipping monopoly? — V. O. Chidambaram Pillai'
-2026-11-14 11:13:37,202 INFO Description chapters: 8
-2026-11-14 11:13:37,364 INFO Face detected at (631,112) 302x302
-2026-11-14 11:13:37,464 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail.jpg (left text)
-2026-11-14 11:13:43,090 INFO Face detected at (631,112) 302x302
-2026-11-14 11:13:43,183 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_es.jpg (left text)
-2026-11-14 11:13:49,279 INFO Face detected at (631,112) 302x302
-2026-11-14 11:13:49,370 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_pt.jpg (left text)
-2026-11-14 11:13:56,275 INFO Face detected at (631,112) 302x302
-2026-11-14 11:13:56,375 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_hi.jpg (left text)
-2026-11-14 11:14:02,123 INFO Face detected at (631,112) 302x302
-2026-11-14 11:14:02,214 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_id.jpg (left text)
 2026-11-14 11:14:10,129 INFO Face detected at (631,112) 302x302
 2026-11-14 11:14:10,222 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_de.jpg (left text)
 2026-11-14 11:14:18,846 INFO Face detected at (631,112) 302x302
 2026-11-14 11:14:18,940 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_fr.jpg (left text)
 2026-11-14 11:14:18,940 INFO Language versions: es, pt, hi, id, de, fr
 2026-11-14 11:14:19,441 INFO Director: ask 006-visual_editor written (32904 chars, 0 attachments); waiting
+2026-11-14 11:15:15,446 INFO Director: ask 006-visual_editor answered after 56s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.', 'Scene 6 statics broken up so no three static shots run together, while keeping the release scene slow (push_in and pull_out only, no drifts).']
+2026-11-14 11:15:15,447 WARNING Visual editor unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the v1 edit plan
+2026-11-14 11:15:15,473 INFO Director: ask 007-edit_plan written (13441 chars, 0 attachments); waiting
+2026-11-14 11:15:31,474 INFO Director: ask 007-edit_plan answered after 16s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.']
+2026-11-14 11:15:31,475 WARNING Edit plan skipped: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
+2026-11-14 11:15:34,109 INFO Stamp 'TUTICORIN · 18 NOVEMBER 1936' on scene-7-1 left out: the scene opens in 1929
+2026-11-14 11:15:53,622 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:15:55,370 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:15:56,925 INFO Face detected at (825,162) 346x346
+2026-11-14 11:15:58,488 INFO Face detected at (1285,39) 166x166
+2026-11-14 11:16:00,207 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:03,164 INFO Face detected at (542,430) 154x154
+2026-11-14 11:16:04,682 INFO Face detected at (1448,93) 155x155
+2026-11-14 11:16:10,826 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:13,986 INFO Face detected at (776,327) 136x136
+2026-11-14 11:16:15,568 INFO Face detected at (1275,300) 166x166
+2026-11-14 11:16:17,278 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:18,997 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:20,570 INFO Face detected at (821,162) 295x295
+2026-11-14 11:16:22,028 INFO Face detected at (836,168) 124x124
+2026-11-14 11:16:25,291 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:26,829 INFO Face detected at (622,389) 120x120
+2026-11-14 11:16:28,613 INFO Face detected at (895,310) 137x137
+2026-11-14 11:16:30,216 INFO Face detected at (1243,128) 215x215
+2026-11-14 11:16:31,908 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:43,786 INFO Face detected at (815,144) 143x143
+2026-11-14 11:16:48,340 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:49,930 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:51,395 INFO Face detected at (327,107) 184x184
+2026-11-14 11:16:54,522 INFO Face detected at (1334,72) 171x171
+2026-11-14 11:16:56,293 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:16:59,428 INFO Face detected at (1043,252) 161x161
+2026-11-14 11:17:01,065 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:02,839 INFO Face detected at (1278,464) 189x189
+2026-11-14 11:17:07,959 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:11,072 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:14,812 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:16,470 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:18,268 INFO Face detected at (918,400) 306x306
+2026-11-14 11:17:19,981 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:21,711 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:23,423 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:25,106 INFO Face detected at (451,149) 371x371
+2026-11-14 11:17:26,838 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:28,691 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:30,380 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:33,366 INFO Face detected at (824,109) 343x343
+2026-11-14 11:17:37,368 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:38,901 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:41,880 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:42,705 INFO Face detected at (866,395) 195x195
+2026-11-14 11:17:44,702 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:17:45,357 INFO Director: ask 008-final_cut written (1398 chars, 2 attachments); waiting
+2026-11-14 11:18:59,364 INFO Director: ask 008-final_cut answered after 74s; notes: ["Retakes are limited to a neighbouring near-duplicate, a picture that shows the wrong side of the story, and a picture where Pillai's age and look don't match the next shot. Owned pictures are untouched."]
 ```

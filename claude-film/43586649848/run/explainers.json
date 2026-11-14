@@ -1,0 +1,60 @@
+{
+  "enabled": true,
+  "shots": 25,
+  "graphics": [
+    "scene-1-1#4: name_tag SWADESHI STEAM NAVIGATION COMPANY",
+    "scene-2-1#4: name_tag BRITISH COMPANY"
+  ],
+  "effects": [
+    "scene-1-1#0: depth",
+    "scene-1-1#2: depth",
+    "scene-1-1#4: depth",
+    "scene-1-1#7: depth",
+    "scene-2-1#0: depth",
+    "scene-2-1#2: depth",
+    "scene-2-1#4: depth",
+    "scene-2-1#6: depth",
+    "scene-3-1#0: depth",
+    "scene-3-1#2: depth",
+    "scene-3-1#4: depth",
+    "scene-3-1#6: depth",
+    "scene-3-1#8: depth",
+    "scene-4-1#0: depth",
+    "scene-4-1#2: depth",
+    "scene-4-1#4: drain",
+    "scene-4-1#4: depth",
+    "scene-4-1#6: depth",
+    "scene-4-1#8: marks",
+    "scene-4-1#9: depth",
+    "scene-5-1#2: depth",
+    "scene-5-1#10: depth",
+    "scene-6-1#1: drain",
+    "scene-6-1#1: depth",
+    "scene-6-1#2: annotate",
+    "scene-6-1#4: depth",
+    "scene-7-1#1: depth"
+  ],
+  "timelines": [],
+  "walls": [
+    [
+      "1929 MOVED TO THOOTHUKUDI",
+      "1935 WRITTEN COMMENTARY",
+      "1936 DIED"
+    ]
+  ],
+  "dropped": [
+    "scene-1-1#0: name_tag has no time to be read",
+    "scene-1-1#5: 'landlord' not clearly visible, or its words mean something else there",
+    "scene-1-1#5: annotation has no time to be read",
+    "scene-3-1#3: 'out' not clearly visible, or its words mean something else there",
+    "scene-3-1#5: 'head clerk' not clearly visible, or its words mean something else there",
+    "scene-3-1#6: 'workers' not clearly visible, or its words mean something else there",
+    "scene-3-1#1: name_tag has no time to be read",
+    "scene-3-1#8: 'pay' not clearly visible, or its words mean something else there",
+    "scene-4-1#4: name_tag has no time to be read",
+    "scene-4-1#5: annotation has no time to be read"
+  ],
+  "notes": [],
+  "wording": 37,
+  "edit_plan_items_removed": 1
+}
