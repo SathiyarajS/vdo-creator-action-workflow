@@ -1,0 +1,94 @@
+{
+  "enabled": true,
+  "source": "model",
+  "notes": [
+    "v2 editor fell back to v1: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'",
+    "skipped: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'"
+  ],
+  "editor": "v1 (fallback)",
+  "held_pictures_merged": 0,
+  "framing_cuts": 13,
+  "archive_pulses": 0,
+  "animation_sounds": 0,
+  "animations": 3,
+  "repeated_images_carried": 1,
+  "shots_given_motion": 31,
+  "map_style": "paper",
+  "stamps": [
+    "scene-1-1: INDIA · 1906",
+    "scene-2-1: TUTICORIN",
+    "scene-3-1: THOOTHUKUDI · FEBRUARY 1908",
+    "scene-5-1: COIMBATORE"
+  ],
+  "source_cards": [
+    "scene-4-1: f56 'the first political strike in India'"
+  ],
+  "verdicts": [
+    "scene-4-1: ARRESTED at 19.31s"
+  ],
+  "archive_labels": [
+    "scene-7-1: V. O. CHIDAMBARAM PILLAI"
+  ],
+  "moving_cuts": 14,
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-4-1#5",
+        "transition": "cut",
+        "reason": "4-1#5 and 4-1#6 are the same rioting picture; a dissolve from a picture into itself reads as a glitch, a straight cut-in is cleaner."
+      },
+      {
+        "shot": "scene-4-1#8",
+        "transition": "cut",
+        "reason": "A whip out of 'Four people were killed by the police' is flippant; an exact cut respects the deaths."
+      },
+      {
+        "shot": "scene-5-1#6",
+        "move": "static",
+        "reason": "Close-up of the hands at hard labour: stillness, not motion, for the cost to his health."
+      },
+      {
+        "shot": "scene-7-1#3",
+        "transition": "dissolve",
+        "reason": "Going into his last years and death, a push is too energetic; a dissolve gives the closing moment quiet."
+      }
+    ],
+    "refused": [
+      {
+        "shot": "scene-5-1#2",
+        "move": "static",
+        "custom": null,
+        "transition": null,
+        "reason": "'Two life terms. In effect, forty years.' is a hard fact with a callout over it; a still frame lets it land.",
+        "why": "the shot is owned by its graphic"
+      }
+    ],
+    "retakes": [
+      {
+        "shot": "scene-2-1#3",
+        "note": "This picture repeats the previous shot (a British clerk at a barred ticket window). The words are now about Pillai's answer: 'Pillai's company answered with half a rupee.' Show the Swadeshi Steam Navigation Company's own ticket counter at the Tuticorin waterfront, about 1907, with an Indian clerk in period Tamil dress handing tickets to Tamil passengers. Use a different composition from the British booking office, and no European clerk. Nothing from a later era.",
+        "image": "/tmp/video-output/runs/20261114T105445Z-94e409b6bacf/images/0adcb7e1a0d7e05f041cf9501f4ef9362fcb4310e3acb963efa2961025f675b6.jpg"
+      },
+      {
+        "shot": "scene-4-1#7",
+        "note": "Nearly the same picture as the next shot (the wharf with bullock carts and seated men). Keep the subject, the general strike in Thoothukudi in March 1908, but show the town instead: a street of shuttered shops, idle carts, and townspeople and workers standing about in 1908 Tamil dress. No wharf, no ships, nothing from a later era.",
+        "image": "/tmp/video-output/runs/20261114T105445Z-94e409b6bacf/images/1f5a8fcad24f231c68508a2d2dbe502478aca163e9ccc2b36e4321bbe60376fb.jpg"
+      },
+      {
+        "shot": "scene-5-1#7",
+        "note": "The man at the oil press must be V. O. Chidambaram Pillai, aged about 37 (born 1872, jailed 1908 to 1912): a lean Tamil man with his thick black moustache, in coarse white jail cotton (shirt and dhoti), yoked to the beam of a wooden oil press in a stone jail yard under hot sun. He should match the man in the next shot. Right now he looks like a beardless youth in shorts. No modern clothing, and nothing from a later era.",
+        "image": "/tmp/video-output/runs/20261114T105445Z-94e409b6bacf/images/3111078a53430d6a367ea0b8dce6ce8e97742a8357417db0409c5ab6b2deb3e7.jpg"
+      }
+    ]
+  },
+  "readability": {
+    "held": [],
+    "dropped_short": [],
+    "dropped_repeat": [],
+    "labels_cleared": [
+      "scene-2-1: One rupee a head",
+      "scene-4-1: said to be India's first political strike",
+      "scene-5-1: \"yoked (in place of bulls) to the oil press like an animal and made to work it in the cruel hot sun\" — R. A. Padmanabhan"
+    ]
+  }
+}

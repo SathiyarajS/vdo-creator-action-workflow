@@ -1,7 +1,7 @@
-# Run status at 2026-11-14 11:19:40 UTC
+# Run status at 2026-11-14 11:24:44 UTC
 
-- Job running for 35m45s
-- Director deadline in 2h09m
+- Job running for 40m49s
+- Director deadline in 2h04m
 - Film run: running
 - Director: running, 8 asks answered
 - Waiting asks: none
@@ -76,44 +76,6 @@
 
 ## End of the run log
 ```
-2026-11-14 11:14:10,129 INFO Face detected at (631,112) 302x302
-2026-11-14 11:14:10,222 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_de.jpg (left text)
-2026-11-14 11:14:18,846 INFO Face detected at (631,112) 302x302
-2026-11-14 11:14:18,940 INFO Thumbnail written to /tmp/video-output/runs/20261114T105445Z-94e409b6bacf/thumbnail_fr.jpg (left text)
-2026-11-14 11:14:18,940 INFO Language versions: es, pt, hi, id, de, fr
-2026-11-14 11:14:19,441 INFO Director: ask 006-visual_editor written (32904 chars, 0 attachments); waiting
-2026-11-14 11:15:15,446 INFO Director: ask 006-visual_editor answered after 56s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.', 'Scene 6 statics broken up so no three static shots run together, while keeping the release scene slow (push_in and pull_out only, no drifts).']
-2026-11-14 11:15:15,447 WARNING Visual editor unavailable (int() argument must be a string, a bytes-like object or a real number, not 'NoneType'); using the v1 edit plan
-2026-11-14 11:15:15,473 INFO Director: ask 007-edit_plan written (13441 chars, 0 attachments); waiting
-2026-11-14 11:15:31,474 INFO Director: ask 007-edit_plan answered after 16s; notes: ["Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.", "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.", 'No accents: the film has no questions, and the turns already carry callouts and punches.']
-2026-11-14 11:15:31,475 WARNING Edit plan skipped: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'
-2026-11-14 11:15:34,109 INFO Stamp 'TUTICORIN · 18 NOVEMBER 1936' on scene-7-1 left out: the scene opens in 1929
-2026-11-14 11:15:53,622 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:15:55,370 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:15:56,925 INFO Face detected at (825,162) 346x346
-2026-11-14 11:15:58,488 INFO Face detected at (1285,39) 166x166
-2026-11-14 11:16:00,207 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:03,164 INFO Face detected at (542,430) 154x154
-2026-11-14 11:16:04,682 INFO Face detected at (1448,93) 155x155
-2026-11-14 11:16:10,826 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:13,986 INFO Face detected at (776,327) 136x136
-2026-11-14 11:16:15,568 INFO Face detected at (1275,300) 166x166
-2026-11-14 11:16:17,278 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:18,997 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:20,570 INFO Face detected at (821,162) 295x295
-2026-11-14 11:16:22,028 INFO Face detected at (836,168) 124x124
-2026-11-14 11:16:25,291 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:26,829 INFO Face detected at (622,389) 120x120
-2026-11-14 11:16:28,613 INFO Face detected at (895,310) 137x137
-2026-11-14 11:16:30,216 INFO Face detected at (1243,128) 215x215
-2026-11-14 11:16:31,908 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:43,786 INFO Face detected at (815,144) 143x143
-2026-11-14 11:16:48,340 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:49,930 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:51,395 INFO Face detected at (327,107) 184x184
-2026-11-14 11:16:54,522 INFO Face detected at (1334,72) 171x171
-2026-11-14 11:16:56,293 INFO No face detected; falling back to upper-third framing
-2026-11-14 11:16:59,428 INFO Face detected at (1043,252) 161x161
 2026-11-14 11:17:01,065 INFO No face detected; falling back to upper-third framing
 2026-11-14 11:17:02,839 INFO Face detected at (1278,464) 189x189
 2026-11-14 11:17:07,959 INFO No face detected; falling back to upper-third framing
@@ -136,4 +98,42 @@
 2026-11-14 11:17:44,702 INFO No face detected; falling back to upper-third framing
 2026-11-14 11:17:45,357 INFO Director: ask 008-final_cut written (1398 chars, 2 attachments); waiting
 2026-11-14 11:18:59,364 INFO Director: ask 008-final_cut answered after 74s; notes: ["Retakes are limited to a neighbouring near-duplicate, a picture that shows the wrong side of the story, and a picture where Pillai's age and look don't match the next shot. Owned pictures are untouched."]
+2026-11-14 11:19:43,111 INFO Rendering 68 shots over 298.8 seconds
+2026-11-14 11:19:43,111 INFO Rendering segment 1/9: intro (9.70s)
+2026-11-14 11:19:43,342 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:19:45,003 INFO Face detected at (594,181) 151x151
+2026-11-14 11:19:47,783 INFO Face detected at (498,138) 198x198
+2026-11-14 11:19:52,119 INFO Completed segment 1/9
+2026-11-14 11:19:52,119 INFO Rendering segment 2/9: scene-1-1 (43.80s)
+2026-11-14 11:19:53,047 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:20:07,978 INFO Face detected at (827,165) 344x344
+2026-11-14 11:20:17,128 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:20:37,694 INFO Face detected at (544,430) 156x156
+2026-11-14 11:20:54,147 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:21:06,692 INFO Completed segment 2/9
+2026-11-14 11:21:06,692 INFO Rendering segment 3/9: scene-2-1 (34.67s)
+2026-11-14 11:21:07,645 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:21:18,412 INFO Face detected at (776,328) 136x136
+2026-11-14 11:21:24,908 INFO Face detected at (337,313) 142x142
+2026-11-14 11:21:31,227 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:21:45,165 INFO Face detected at (821,162) 296x296
+2026-11-14 11:21:51,943 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:22:08,121 INFO Completed segment 3/9
+2026-11-14 11:22:08,121 INFO Rendering segment 4/9: scene-3-1 (41.67s)
+2026-11-14 11:22:09,004 INFO Face detected at (836,169) 124x124
+2026-11-14 11:22:21,180 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:22:38,603 INFO Face detected at (893,310) 138x138
+2026-11-14 11:22:54,250 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:23:04,706 INFO Face detected at (816,144) 143x143
+2026-11-14 11:23:16,685 INFO Completed segment 4/9
+2026-11-14 11:23:16,685 INFO Rendering segment 5/9: scene-4-1 (43.60s)
+2026-11-14 11:23:17,681 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:23:32,183 INFO Face detected at (324,104) 190x190
+2026-11-14 11:23:43,139 INFO Face detected at (780,248) 267x267
+2026-11-14 11:23:59,094 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:24:03,675 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:24:11,107 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:24:25,963 INFO Face detected at (1270,463) 197x197
+2026-11-14 11:24:35,715 INFO Completed segment 5/9
+2026-11-14 11:24:35,716 INFO Rendering segment 6/9: scene-5-1 (46.10s)
 ```
