@@ -1,0 +1,87 @@
+{
+  "enabled": true,
+  "planned": [
+    {
+      "beat_id": "1.10",
+      "segment": "scene-1-1",
+      "template": "quote_typography",
+      "fact_ids": [
+        "f32"
+      ],
+      "anchors": [],
+      "purpose": "spoken quotation",
+      "chosen_by": "code"
+    },
+    {
+      "beat_id": "2.8",
+      "segment": "scene-2-1",
+      "template": "journey_map",
+      "fact_ids": [
+        "f39"
+      ],
+      "anchors": [
+        "Tuticorin",
+        "Colombo"
+      ],
+      "purpose": "The regular run is a real sea route; the map shows the crossing the company held against the British."
+    },
+    {
+      "beat_id": "6.4.2",
+      "segment": "scene-6-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f74"
+      ],
+      "anchors": [
+        "Madras"
+      ],
+      "purpose": "Barred from his own district, he goes to Madras; the locator shows how far from home that is."
+    }
+  ],
+  "delegated": [],
+  "rejected": [
+    {
+      "beat_id": "1.10",
+      "template": "quote_typography",
+      "reason": "a quotation already owns this shot"
+    },
+    {
+      "beat_id": "2.3.2",
+      "template": "quantity_change",
+      "reason": "a rare effect needs motion value 8 or more"
+    }
+  ],
+  "templates": [
+    "data_chart",
+    "journey_map",
+    "living_document",
+    "mechanism_reveal",
+    "photo_parallax",
+    "place_locator",
+    "progressive_annotation",
+    "quantity_change",
+    "quote_typography",
+    "relationship_map",
+    "time_passage",
+    "visual_callback"
+  ],
+  "resolved": [
+    {
+      "beat_id": "1.10",
+      "segment": "scene-1-1",
+      "template": "quote_typography"
+    },
+    {
+      "beat_id": "2.8",
+      "segment": "scene-2-1",
+      "template": "journey_map"
+    },
+    {
+      "beat_id": "6.4.2",
+      "segment": "scene-6-1",
+      "template": "place_locator"
+    }
+  ],
+  "resolved_count": 3,
+  "generated_icons": 0
+}
