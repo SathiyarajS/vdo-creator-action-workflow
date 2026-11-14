@@ -1,9 +1,9 @@
-# Run status at 2026-11-14 11:04:21 UTC
+# Run status at 2026-11-14 11:09:24 UTC
 
-- Job running for 20m26s
-- Director deadline in 2h24m
+- Job running for 25m29s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 2 asks answered
+- Director: running, 4 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -58,6 +58,10 @@
 2026-11-14 11:03:00Z ask 001-shot_cards answered after 372s; notes: ['Shot 5.8 runs past 20 words: the Padmanabhan quote cannot be cut mid-clause, so the oil-press image holds for the whole quote (the edit can keep it alive with a push-in and quote type).', "Ages: born 5 September 1872, so 34 in 1906, 35 in 1907 to mid-1908, 36-40 in prison, 40 on release in December 1912, about 57 in 1929, 64 at death. The Coimbatore and Kovilpatti years have no date in the facts, so they are written as 'in his forties' and 'late forties or fifties'.", 'Subramanya Siva, the head clerk and Winch have no stated gender in the registry; they are described only by role.', '6.3 is a deliberate callback to the Gallia, drawn new rather than reused, because it is now under a British flag.', "Doubt kept visible: 1.10 overlay says 'as the story goes'; 4.6 keeps 'said to be' India's first political strike."]
 2026-11-14 11:03:00Z ask 002-visual_director written (51263 chars, 0 attachments); waiting
 2026-11-14 11:03:30Z ask 002-visual_director answered after 30s; notes: ["1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."]
+2026-11-14 11:05:19Z ask 003-visual_director written (63152 chars, 0 attachments); waiting
+2026-11-14 11:06:09Z ask 003-visual_director answered after 50s; notes: ["6.3 is now a deliberate callback: it reuses the 2.1 picture of the Gallia; the words carry the change of owner. This is the film's one return to an earlier picture."]
+2026-11-14 11:07:26Z ask 004-animation_plan written (21613 chars, 0 attachments); waiting
+2026-11-14 11:08:04Z ask 004-animation_plan answered after 38s; notes: ['Scene 5 has no candidates, so the sentence of forty years stays with the courtroom picture and its caption; the oil-press quote belongs to the picture, undecorated.', 'No animation on the arrest, the killings, the jail or the death: those belong to the pictures.']
 ```
 
 ## End of the run log
@@ -76,4 +80,12 @@
 2026-11-14 11:03:00,728 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
 2026-11-14 11:03:00,730 INFO Director: ask 002-visual_director written (51263 chars, 0 attachments); waiting
 2026-11-14 11:03:30,733 INFO Director: ask 002-visual_director answered after 30s; notes: ["1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."]
+2026-11-14 11:05:19,012 INFO Director: ask 003-visual_director written (63152 chars, 0 attachments); waiting
+2026-11-14 11:06:09,017 INFO Director: ask 003-visual_director answered after 50s; notes: ["6.3 is now a deliberate callback: it reuses the 2.1 picture of the Gallia; the words carry the change of owner. This is the film's one return to an earlier picture."]
+2026-11-14 11:07:05,533 WARNING Hook narration runs 7.45s, past the 5.3s planned name reveal
+2026-11-14 11:07:05,537 WARNING Beat 3.1 runs 7.6s and has no usable split point; holding the frame
+2026-11-14 11:07:09,447 INFO Archive search: story terms ['Swadeshi Steam Navigation Company', 'Pandithurai Thevar', 'Sri Lanka', 'Tuticorin and Colombo', 'Coral Mill']
+2026-11-14 11:07:26,468 INFO Archive focus File:V. O. Chidambaram Pillai.jpg: plain (nothing found that matches the narration)
+2026-11-14 11:07:26,474 INFO Director: ask 004-animation_plan written (21613 chars, 0 attachments); waiting
+2026-11-14 11:08:04,478 INFO Director: ask 004-animation_plan answered after 38s; notes: ['Scene 5 has no candidates, so the sentence of forty years stays with the courtroom picture and its caption; the oil-press quote belongs to the picture, undecorated.', 'No animation on the arrest, the killings, the jail or the death: those belong to the pictures.']
 ```

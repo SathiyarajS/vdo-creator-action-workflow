@@ -1,0 +1,40 @@
+{
+  "enabled": true,
+  "candidates": 3,
+  "proposed": [
+    {
+      "beat": "7.1",
+      "title": "File:V. O. Chidambaram Pillai.jpg",
+      "why": "The file is a 1919 portrait of Chidambaram Pillai, matching the beat about his post-release work as a bank manager."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "7.1",
+      "title": "File:V. O. Chidambaram Pillai.jpg",
+      "path": "/tmp/video-output/runs/20261114T105445Z-94e409b6bacf/media/archive-1.jpg",
+      "shows": "A monochrome, stylized portrait of a mustached man wearing a turban and dark clothing.",
+      "narration": "He kept going. Working as a bank manager in Coimbatore and unhappy with the pay,",
+      "source_page": "https://commons.wikimedia.org/wiki/File:V._O._Chidambaram_Pillai.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "clip_candidates": 0,
+  "focus": {
+    "enabled": true,
+    "shots": [
+      {
+        "segment": "scene-7-1",
+        "title": "File:V. O. Chidambaram Pillai.jpg",
+        "kind": "drawing",
+        "narration": "He kept going. Working as a bank manager in Coimbatore and unhappy with the pay",
+        "treatment": "plain",
+        "reason": "nothing found that matches the narration",
+        "confidence": 0.98,
+        "text_seen": ""
+      }
+    ]
+  }
+}
