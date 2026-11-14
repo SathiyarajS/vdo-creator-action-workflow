@@ -136,3 +136,35 @@
 2026-11-14 11:24:25,963 INFO Face detected at (1270,463) 197x197
 2026-11-14 11:24:35,715 INFO Completed segment 5/9
 2026-11-14 11:24:35,716 INFO Rendering segment 6/9: scene-5-1 (46.10s)
+2026-11-14 11:24:45,871 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:25:08,650 INFO Face detected at (1342,178) 131x131
+2026-11-14 11:25:25,268 INFO Face detected at (444,149) 375x375
+2026-11-14 11:25:35,544 INFO Completed segment 6/9
+2026-11-14 11:25:35,545 INFO Rendering segment 7/9: scene-6-1 (28.10s)
+2026-11-14 11:25:42,306 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:25:54,687 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:26:05,592 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:26:13,512 INFO Face detected at (341,114) 177x177
+2026-11-14 11:26:31,240 INFO Completed segment 7/9
+2026-11-14 11:26:31,241 INFO Rendering segment 8/9: scene-7-1 (34.60s)
+2026-11-14 11:26:40,984 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:27:22,650 INFO Completed segment 8/9
+2026-11-14 11:27:22,651 INFO Rendering segment 9/9: outro (16.60s)
+2026-11-14 11:27:22,863 INFO No face detected; falling back to upper-third framing
+2026-11-14 11:27:38,815 INFO Completed segment 9/9
+::notice title=Film edit::Edit (v1 (fallback), from model): 0 of ? spoken years/numbers shown, 0 punch-ins, 0 cut sounds, 14 moving cuts, 13 cut-ins, map style paper%0AEdit notes: v2 editor fell back to v1: int() argument must be a string, a bytes-like object or a real number, not 'NoneType' | skipped: int() argument must be a string, a bytes-like object or a real number, not 'NoneType'%0AAnimations: 3 planned, 3 made (journey_map, place_locator, quote_typography), 2 rejected: 1x a quotation already owns this shot | 1x a rare effect needs motion value 8 or more%0AExplainer graphics: ['scene-1-1#4: name_tag SWADESHI STEAM NAVIGATION COMPANY', 'scene-2-1#4: name_tag BRITISH COMPANY'] graphics, [] timelines/walls, ['scene-1-1#0: depth', 'scene-1-1#2: depth', 'scene-1-1#4: depth', 'scene-1-1#7: depth', 'scene-2-1#0: depth', 'scene-2-1#2: depth', 'scene-2-1#4: depth', 'scene-2-1#6: depth', 'scene-3-1#0: depth', 'scene-3-1#2: depth', 'scene-3-1#4: depth', 'scene-3-1#6: depth', 'scene-3-1#8: depth', 'scene-4-1#0: depth', 'scene-4-1#2: depth', 'scene-4-1#4: drain', 'scene-4-1#4: depth', 'scene-4-1#6: depth', 'scene-4-1#8: marks', 'scene-4-1#9: depth', 'scene-5-1#2: depth', 'scene-5-1#10: depth', 'scene-6-1#1: drain', 'scene-6-1#1: depth', 'scene-6-1#2: annotate', 'scene-6-1#4: depth', 'scene-7-1#1: depth'] effects; dropped ['scene-1-1#0: name_tag has no time to be read', "scene-1-1#5: 'landlord' not clearly visible, or its words mean something else there", 'scene-1-1#5: annotation has no time to be read', "scene-3-1#3: 'out' not clearly visible, or its words mean something else there", "scene-3-1#5: 'head clerk' not clearly visible, or its words mean something else there", "scene-3-1#6: 'workers' not clearly visible, or its words mean something else there", 'scene-3-1#1: name_tag has no time to be read', "scene-3-1#8: 'pay' not clearly visible, or its words mean something else there", 'scene-4-1#4: name_tag has no time to be read', 'scene-4-1#5: annotation has no time to be read']%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-14 11:27:59,175 INFO Short kit packed: 116 files
+2026-11-14 11:27:59,304 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-14 11:27:59,304 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-14 11:27:59,304 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-14 11:28:43,200 INFO Ready for YouTube: youtube/2026-11-14-v-o-chidambaram-pillai
+::warning title=Review note::Idea correction in scene 2: 'His ships kept a regular run between Tuticorin and Colombo, against British traders and the government itself.' -> "The company's ships kept a regular run between Tuticorin and Colombo, against British traders and the government itself."
+::warning title=Review note::Idea correction in closing: "Today, Tuticorin is one of India's thirteen major ports." -> "Today, Tuticorin Port Trust is one of India's thirteen major ports."
+::warning title=Review note::Idea correction in short 2: 'Its rival was V. O. Chidambaram Pillai, a Tamil lawyer running Indian-owned ships between Tuticorin and Colombo.' -> 'Its rival was V. O. Chidambaram Pillai, a Tamil lawyer; his company ran Indian-owned ships between Tuticorin and Colombo.'
+::warning title=Review note::Idea correction in short 6: 'His ships kept sailing, against British traders and the government itself.' -> "The company's ships kept sailing, against British traders and the government itself."
+::warning title=Review note::Idea hook still has 18 words for a 10-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 1.4: cites separate dated events [1906, 2026] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 2.8: continuity profile 'continuity_14' joins separate places ('the open sea of the Gulf of Mannar between Tuticorin and Colombo, 1907'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 5.9: continuity profile 'continuity_35' joins separate places ("a convict's cell in the Coimbatore or Kannanoor jail, 1908-1912"); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 7.1: second face-led protagonist image in a row; show them by hands, back, silhouette or as a small figure (face_required false)
+::warning title=Review note::1.4: content prompt requests readable text ('legible'), which the compiled style forbids

@@ -1,0 +1,341 @@
+{
+  "run_id": "20261114T105445Z-94e409b6bacf",
+  "warnings": [
+    "Idea correction in scene 2: 'His ships kept a regular run between Tuticorin and Colombo, against British traders and the government itself.' -> \"The company's ships kept a regular run between Tuticorin and Colombo, against British traders and the government itself.\"",
+    "Idea correction in closing: \"Today, Tuticorin is one of India's thirteen major ports.\" -> \"Today, Tuticorin Port Trust is one of India's thirteen major ports.\"",
+    "Idea correction in short 2: 'Its rival was V. O. Chidambaram Pillai, a Tamil lawyer running Indian-owned ships between Tuticorin and Colombo.' -> 'Its rival was V. O. Chidambaram Pillai, a Tamil lawyer; his company ran Indian-owned ships between Tuticorin and Colombo.'",
+    "Idea correction in short 6: 'His ships kept sailing, against British traders and the government itself.' -> \"The company's ships kept sailing, against British traders and the government itself.\"",
+    "Idea hook still has 18 words for a 10-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 1.4: cites separate dated events [1906, 2026] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 2.8: continuity profile 'continuity_14' joins separate places ('the open sea of the Gulf of Mannar between Tuticorin and Colombo, 1907'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 5.9: continuity profile 'continuity_35' joins separate places (\"a convict's cell in the Coimbatore or Kannanoor jail, 1908-1912\"); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 7.1: second face-led protagonist image in a row; show them by hands, back, silhouette or as a small figure (face_required false)",
+    "1.4: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "3.5: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "5.4: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "5.7: compiled prompt has 64 words; preferred range is 65-105",
+    "6.5: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "7.1: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "7.2: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "7.7: content prompt requests readable text ('legible'), which the compiled style forbids",
+    "scene 1: narration starts with a date",
+    "montage.2: replaced after visual review: The fact is the launch of the first indigenous shipping service between Tuticorin and Colombo, but the prompt shows an anchored ship and Pillai directing attention toward it rather than showing the service operating.",
+    "montage.3: replaced after visual review: The fact establishes a sedition charge, life sentence and revoked barrister license, but the specific Thirunelveli courtroom proceedings, officials and clerk are not established.",
+    "6.3: compiled prompt has 61 words; preferred range is 65-105",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 7.1: File:V. O. Chidambaram Pillai.jpg (shows: A monochrome, stylized portrait of a mustached man wearing a turban and dark clothing.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'indian owned ships' across scenes 1, 2",
+    "narration repeats 'come back with' across scenes 2, 7",
+    "narration repeats 'back with ships' across scenes 2, 3",
+    "narration repeats 'he refused to' across scenes 5, 6",
+    "narration repeats 'he was not' across scenes 6, 7",
+    "narration repeats 'he moved to' across scenes 7, 8",
+    "narration repeats 'indian owned ships' across scenes 1, 2",
+    "narration repeats 'come back with' across scenes 2, 7",
+    "narration repeats 'back with ships' across scenes 2, 3",
+    "narration repeats 'he refused to' across scenes 5, 6",
+    "narration repeats 'he was not' across scenes 6, 7",
+    "narration repeats 'he moved to' across scenes 7, 8"
+  ],
+  "first_scene_seconds": 9.7,
+  "average_shot_seconds": 4.208920187793425,
+  "generated_images": 53,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261114T105445Z-94e409b6bacf/images/fafeb5ef30c853a2db9a2b6778c60ee15b2e3f984d4e56a6aa15b4acf6afbbb3.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of V. O. Chidambaram Pillai, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: . V. O. Chidambaram Pillai is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: Chidambaram refused to accept his conditions, so he and Siva were arrested on 12 March 1908. He was charged with sedition, and a sentence of two life imprisonments (in effect forty years) was imposed.. Express defiance through upright posture, a steady natural expression and firm directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across V. O. Chidambaram Pillai's life: colonial prison corridor; steamships at harbor; mill workers gathered; colonial courtroom. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only V. O. Chidambaram Pillai is in sharp focus. No empty, plain or black areas. Visual concept: Pillai's determined face dominates a layered montage of a prison, ships, a workers' crowd and a courtroom, suggesting the causes and cost behind the forty-year sentence.. Details: Documentary-style portrait of V. O. Chidambaram Pillai, chest-up, in period-appropriate early-1900s Indian clothing, face large and sharply focused, steady defiant expression. Behind him, a full-frame hazy montage dissolves together: a colonial prison corridor, steamships at a harbor, mill workers gathered, and a colonial courtroom. Keep backdrop softly blurred, darker on the left for text, with no readable writing or added symbols.. camera: Chest-up, slightly low angle. lighting: Warm harbor light against muted prison-gray shadows. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "Chest-up, slightly low angle",
+      "lighting": "Warm harbor light against muted prison-gray shadows",
+      "reason": "The heavy sentence is framed by the public struggle and the imprisonment that followed.",
+      "life_elements": [
+        "colonial prison corridor",
+        "steamships at harbor",
+        "mill workers gathered",
+        "colonial courtroom"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [
+      {
+        "beat_id": "1.10",
+        "segment": "scene-1-1",
+        "template": "quote_typography",
+        "fact_ids": [
+          "f32"
+        ],
+        "anchors": [],
+        "purpose": "spoken quotation",
+        "chosen_by": "code"
+      },
+      {
+        "beat_id": "2.8",
+        "segment": "scene-2-1",
+        "template": "journey_map",
+        "fact_ids": [
+          "f39"
+        ],
+        "anchors": [
+          "Tuticorin",
+          "Colombo"
+        ],
+        "purpose": "The regular run is a real sea route; the map shows the crossing the company held against the British."
+      },
+      {
+        "beat_id": "6.4.2",
+        "segment": "scene-6-1",
+        "template": "place_locator",
+        "fact_ids": [
+          "f74"
+        ],
+        "anchors": [
+          "Madras"
+        ],
+        "purpose": "Barred from his own district, he goes to Madras; the locator shows how far from home that is."
+      }
+    ],
+    "delegated": [],
+    "rejected": [
+      {
+        "beat_id": "1.10",
+        "template": "quote_typography",
+        "reason": "a quotation already owns this shot"
+      },
+      {
+        "beat_id": "2.3.2",
+        "template": "quantity_change",
+        "reason": "a rare effect needs motion value 8 or more"
+      }
+    ],
+    "templates": [
+      "data_chart",
+      "journey_map",
+      "living_document",
+      "mechanism_reveal",
+      "photo_parallax",
+      "place_locator",
+      "progressive_annotation",
+      "quantity_change",
+      "quote_typography",
+      "relationship_map",
+      "time_passage",
+      "visual_callback"
+    ],
+    "resolved": [
+      {
+        "beat_id": "1.10",
+        "segment": "scene-1-1",
+        "template": "quote_typography"
+      },
+      {
+        "beat_id": "2.8",
+        "segment": "scene-2-1",
+        "template": "journey_map"
+      },
+      {
+        "beat_id": "6.4.2",
+        "segment": "scene-6-1",
+        "template": "place_locator"
+      }
+    ],
+    "resolved_count": 3,
+    "generated_icons": 0
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 25,
+    "graphics": [
+      "scene-1-1#4: name_tag SWADESHI STEAM NAVIGATION COMPANY",
+      "scene-2-1#4: name_tag BRITISH COMPANY"
+    ],
+    "effects": [
+      "scene-1-1#0: depth",
+      "scene-1-1#2: depth",
+      "scene-1-1#4: depth",
+      "scene-1-1#7: depth",
+      "scene-2-1#0: depth",
+      "scene-2-1#2: depth",
+      "scene-2-1#4: depth",
+      "scene-2-1#6: depth",
+      "scene-3-1#0: depth",
+      "scene-3-1#2: depth",
+      "scene-3-1#4: depth",
+      "scene-3-1#6: depth",
+      "scene-3-1#8: depth",
+      "scene-4-1#0: depth",
+      "scene-4-1#2: depth",
+      "scene-4-1#4: drain",
+      "scene-4-1#4: depth",
+      "scene-4-1#6: depth",
+      "scene-4-1#8: marks",
+      "scene-4-1#9: depth",
+      "scene-5-1#2: depth",
+      "scene-5-1#10: depth",
+      "scene-6-1#1: drain",
+      "scene-6-1#1: depth",
+      "scene-6-1#2: annotate",
+      "scene-6-1#4: depth",
+      "scene-7-1#1: depth"
+    ],
+    "timelines": [],
+    "dropped": [
+      "scene-1-1#0: name_tag has no time to be read",
+      "scene-1-1#5: 'landlord' not clearly visible, or its words mean something else there",
+      "scene-1-1#5: annotation has no time to be read",
+      "scene-3-1#3: 'out' not clearly visible, or its words mean something else there",
+      "scene-3-1#5: 'head clerk' not clearly visible, or its words mean something else there",
+      "scene-3-1#6: 'workers' not clearly visible, or its words mean something else there",
+      "scene-3-1#1: name_tag has no time to be read",
+      "scene-3-1#8: 'pay' not clearly visible, or its words mean something else there",
+      "scene-4-1#4: name_tag has no time to be read",
+      "scene-4-1#5: annotation has no time to be read"
+    ],
+    "notes": []
+  },
+  "duration_seconds": 298.8333333333333,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "asks": [
+      {
+        "ask": "001-shot_cards",
+        "stage": "shot_cards",
+        "answered": true,
+        "seconds": 372,
+        "notes": [
+          "Shot 5.8 runs past 20 words: the Padmanabhan quote cannot be cut mid-clause, so the oil-press image holds for the whole quote (the edit can keep it alive with a push-in and quote type).",
+          "Ages: born 5 September 1872, so 34 in 1906, 35 in 1907 to mid-1908, 36-40 in prison, 40 on release in December 1912, about 57 in 1929, 64 at death. The Coimbatore and Kovilpatti years have no date in the facts, so they are written as 'in his forties' and 'late forties or fifties'.",
+          "Subramanya Siva, the head clerk and Winch have no stated gender in the registry; they are described only by role.",
+          "6.3 is a deliberate callback to the Gallia, drawn new rather than reused, because it is now under a British flag.",
+          "Doubt kept visible: 1.10 overlay says 'as the story goes'; 4.6 keeps 'said to be' India's first political strike."
+        ]
+      },
+      {
+        "ask": "002-visual_director",
+        "stage": "visual_director",
+        "answered": true,
+        "seconds": 30,
+        "notes": [
+          "1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."
+        ]
+      },
+      {
+        "ask": "003-visual_director",
+        "stage": "visual_director",
+        "answered": true,
+        "seconds": 50,
+        "notes": [
+          "6.3 is now a deliberate callback: it reuses the 2.1 picture of the Gallia; the words carry the change of owner. This is the film's one return to an earlier picture."
+        ]
+      },
+      {
+        "ask": "004-animation_plan",
+        "stage": "animation_plan",
+        "answered": true,
+        "seconds": 38,
+        "notes": [
+          "Scene 5 has no candidates, so the sentence of forty years stays with the courtroom picture and its caption; the oil-press quote belongs to the picture, undecorated.",
+          "No animation on the arrest, the killings, the jail or the death: those belong to the pictures."
+        ]
+      },
+      {
+        "ask": "005-picture_review",
+        "stage": "picture_review",
+        "answered": true,
+        "seconds": 30,
+        "notes": []
+      },
+      {
+        "ask": "006-visual_editor",
+        "stage": "visual_editor",
+        "answered": true,
+        "seconds": 56,
+        "notes": [
+          "Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.",
+          "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.",
+          "No accents: the film has no questions, and the turns already carry callouts and punches.",
+          "Scene 6 statics broken up so no three static shots run together, while keeping the release scene slow (push_in and pull_out only, no drifts)."
+        ]
+      },
+      {
+        "ask": "007-edit_plan",
+        "stage": "edit_plan",
+        "answered": true,
+        "seconds": 16,
+        "notes": [
+          "Callouts keep the years that date the turns and the numbers of Pillai's own story (40,000 shares, fifty workers, forty years); the four killed by police is left as spoken words, not a graphic, since it is a death count about others.",
+          "'2' life terms is skipped because 'forty years' 2s later says the cost more plainly; '4 years'/'6' skipped to avoid three numbers in eight seconds.",
+          "No accents: the film has no questions, and the turns already carry callouts and punches."
+        ]
+      },
+      {
+        "ask": "008-final_cut",
+        "stage": "final_cut",
+        "answered": true,
+        "seconds": 74,
+        "notes": [
+          "Retakes are limited to a neighbouring near-duplicate, a picture that shows the wrong side of the story, and a picture where Pillai's age and look don't match the next shot. Owned pictures are untouched."
+        ]
+      }
+    ],
+    "answered": 8,
+    "unanswered": []
+  },
+  "elapsed_seconds": 1990.4976372219999,
+  "peak_rss_mib": 1431.67578125,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review",
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 62,
+        "cached": 0,
+        "billable": 62,
+        "usd": 0.2976000000000002,
+        "unpriced": 0
+      }
+    ],
+    "images": 62,
+    "billable_images": 62,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.2976,
+    "total_is_partial": false
+  }
+}
