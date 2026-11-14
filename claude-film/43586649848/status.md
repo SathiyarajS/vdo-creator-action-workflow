@@ -1,10 +1,10 @@
-# Run status at 2026-11-14 10:59:12 UTC
+# Run status at 2026-11-14 11:04:21 UTC
 
-- Job running for 15m17s
-- Director deadline in 2h29m
+- Job running for 20m26s
+- Director deadline in 2h24m
 - Film run: running
-- Director: running, 0 asks answered
-- Waiting asks: 001-shot_cards (waiting 2m23s)
+- Director: running, 2 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -55,6 +55,9 @@
 ```
 2026-11-14 10:54:45Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-14 13:28:55Z
 2026-11-14 10:56:48Z ask 001-shot_cards written (50450 chars, 0 attachments); waiting
+2026-11-14 11:03:00Z ask 001-shot_cards answered after 372s; notes: ['Shot 5.8 runs past 20 words: the Padmanabhan quote cannot be cut mid-clause, so the oil-press image holds for the whole quote (the edit can keep it alive with a push-in and quote type).', "Ages: born 5 September 1872, so 34 in 1906, 35 in 1907 to mid-1908, 36-40 in prison, 40 on release in December 1912, about 57 in 1929, 64 at death. The Coimbatore and Kovilpatti years have no date in the facts, so they are written as 'in his forties' and 'late forties or fifties'.", 'Subramanya Siva, the head clerk and Winch have no stated gender in the registry; they are described only by role.', '6.3 is a deliberate callback to the Gallia, drawn new rather than reused, because it is now under a British flag.', "Doubt kept visible: 1.10 overlay says 'as the story goes'; 4.6 keeps 'said to be' India's first political strike."]
+2026-11-14 11:03:00Z ask 002-visual_director written (51263 chars, 0 attachments); waiting
+2026-11-14 11:03:30Z ask 002-visual_director answered after 30s; notes: ["1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."]
 ```
 
 ## End of the run log
@@ -69,4 +72,8 @@
 2026-11-14 10:56:35,817 INFO Hook ran 7.15s; shortened to 'He raced Indian-owned ships against a British monopoly. Then a sedition trial gave him forty years.' (6.55s)
 2026-11-14 10:56:35,823 WARNING Submitted narration runs 296.9s, outside the 300-360s target; keeping it
 2026-11-14 10:56:48,668 INFO Director: ask 001-shot_cards written (50450 chars, 0 attachments); waiting
+2026-11-14 11:03:00,700 INFO Director: ask 001-shot_cards answered after 372s; notes: ['Shot 5.8 runs past 20 words: the Padmanabhan quote cannot be cut mid-clause, so the oil-press image holds for the whole quote (the edit can keep it alive with a push-in and quote type).', "Ages: born 5 September 1872, so 34 in 1906, 35 in 1907 to mid-1908, 36-40 in prison, 40 on release in December 1912, about 57 in 1929, 64 at death. The Coimbatore and Kovilpatti years have no date in the facts, so they are written as 'in his forties' and 'late forties or fifties'.", 'Subramanya Siva, the head clerk and Winch have no stated gender in the registry; they are described only by role.', '6.3 is a deliberate callback to the Gallia, drawn new rather than reused, because it is now under a British flag.', "Doubt kept visible: 1.10 overlay says 'as the story goes'; 4.6 keeps 'said to be' India's first political strike."]
+2026-11-14 11:03:00,728 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-11-14 11:03:00,730 INFO Director: ask 002-visual_director written (51263 chars, 0 attachments); waiting
+2026-11-14 11:03:30,733 INFO Director: ask 002-visual_director answered after 30s; notes: ["1.4 now cites only f26 (the October 1906 registration); f104's 2026 money equivalent is not on screen. 7.1 is now over the shoulder so 6.7 and 7.1 are not consecutive face shots."]
 ```
