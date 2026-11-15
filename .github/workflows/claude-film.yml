@@ -326,7 +326,7 @@ jobs:
           AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
           ATTEMPT: ${{ inputs.attempt || '1' }}
           CODE_REF: ${{ inputs.code_ref || 'main' }}
-          SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
+          SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
         run: |
           read -r decision name reason < <(python - <<'PY'
           import json, pathlib
@@ -399,7 +399,7 @@ jobs:
           DIRECTOR_STAGES: ${{ vars.DIRECTOR_STAGES }}
           # No stand-in: an ask waits for Claude until DIRECTOR_DEADLINE (set above).
           DIRECTOR_WAIT_SECONDS: ${{ vars.DIRECTOR_WAIT_SECONDS || '10800' }}
-          BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
+          BUILD_TEASER_SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}

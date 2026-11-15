@@ -300,7 +300,7 @@ jobs:
         env:
           PYTHONUNBUFFERED: '1'
           TARGET_FOLDER: /tmp/video-output
-          BUILD_TEASER_SHORT: ${{ inputs.build_teaser_short != false && 'true' || 'false' }}
+          BUILD_TEASER_SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
           # The refined idea when the refinement finished; else the idea as submitted.
           IDEA_JSON: ${{ steps.refine.outputs.ready == 'true' && format('{0}/work/idea.json', github.workspace) || '' }}
