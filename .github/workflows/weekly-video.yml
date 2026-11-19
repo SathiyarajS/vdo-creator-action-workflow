@@ -169,7 +169,7 @@ jobs:
       # depth) need three small vision models; without them the stage switches off.
       - name: Restore the scene vision models
         id: scene_models
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: assets/models
           key: scene-models-${{ hashFiles('deploy/fetch_scene_models.py') }}
@@ -180,10 +180,24 @@ jobs:
         run: python deploy/fetch_scene_models.py assets/models
 
       - name: Check the scene vision models
+        id: check_models
         run: |
-          for m in yunet.onnx yolox.onnx midas_small.onnx; do
-            [ -s "assets/models/$m" ] || echo "::warning title=Scene models::$m missing: explainer graphics are skipped in this film"
+          complete=true
+          for m in yunet.onnx yolox.onnx midas_small.onnx isnet-general-use.onnx; do
+            if [ ! -s "assets/models/$m" ]; then
+              complete=false
+              echo "::warning title=Scene models::$m missing: the graphics that need it are skipped in this film"
+            fi
           done
+          echo "complete=$complete" >> "$GITHUB_OUTPUT"
+
+      # Saved only when every model arrived, so a failed download is never cached.
+      - name: Save the scene vision models
+        if: steps.scene_models.outputs.cache-hit != 'true' && steps.check_models.outputs.complete == 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: assets/models
+          key: scene-models-${{ hashFiles('deploy/fetch_scene_models.py') }}
 
       # A broken commit must never reach the paid run.
       - name: Show the model settings
