@@ -352,11 +352,6 @@ jobs:
           # No cap on how many animations a film gets: each must still earn its
           # moment, and two never sit on neighbouring shots. Set the variable to
           # a number only to cap them again.
-          ANIMATION_LIMIT: ${{ vars.ANIMATION_LIMIT }}
-          ANIMATION_TEMPLATES: ${{ vars.ANIMATION_TEMPLATES }}
-          ANIMATION_QUANTITY_ICONS: ${{ vars.ANIMATION_QUANTITY_ICONS || 'off' }}
-          ARCHIVE_PULSE: ${{ vars.ARCHIVE_PULSE }}
-          ARCHIVE_MEANING: ${{ vars.ARCHIVE_MEANING }}
           AZURE_TTS_REGION: ${{ vars.AZURE_TTS_REGION }}
           AZURE_TTS_VOICE: ${{ vars.AZURE_TTS_VOICE }}
           SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}

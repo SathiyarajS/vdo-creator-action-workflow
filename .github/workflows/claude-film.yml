@@ -432,11 +432,6 @@ jobs:
           AZURE_STORAGE_ALLOW_PUBLIC: ${{ vars.AZURE_STORAGE_ALLOW_PUBLIC }}
           PIPELINE: ${{ vars.PIPELINE || 'v2' }}
           ANIMATIONS: ${{ vars.ANIMATIONS }}
-          ANIMATION_LIMIT: ${{ vars.ANIMATION_LIMIT }}
-          ANIMATION_TEMPLATES: ${{ vars.ANIMATION_TEMPLATES }}
-          ANIMATION_QUANTITY_ICONS: ${{ vars.ANIMATION_QUANTITY_ICONS || 'off' }}
-          ARCHIVE_PULSE: ${{ vars.ARCHIVE_PULSE }}
-          ARCHIVE_MEANING: ${{ vars.ARCHIVE_MEANING }}
           AZURE_TTS_REGION: ${{ vars.AZURE_TTS_REGION }}
           AZURE_TTS_VOICE: ${{ vars.AZURE_TTS_VOICE }}
           SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}

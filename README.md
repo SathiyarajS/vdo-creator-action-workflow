@@ -59,10 +59,11 @@ or `thumbnail` with `person_override` to revise only that saved film package; th
 requires an existing kit and cannot be combined with `shorts_only` or `script_only`.
 These modes update Azure review files, not the published YouTube upload.
 
-`IMAGE_LIMIT` defaults to 80 request attempts shared across roles, providers and
-retries. `ANIMATION_LIMIT` defaults to 3, including quote typography.
-`ANIMATIONS=off` disables animations. `ANIMATION_TEMPLATES` restricts templates;
-`ANIMATION_QUANTITY_ICONS` defaults to off to avoid extra image requests.
+`IMAGE_LIMIT` (150 when unset) caps image request attempts shared across roles,
+providers and retries. Animations are part of the effects library like every other
+effect: chosen per film (the animation plan, and again at the final cut), checked
+against real data, with any limits in code. `ANIMATIONS=off` is kept only as an
+emergency switch.
 No model upgrades are imposed by these changes. The private code repository also
 runs its full offline suite on pushes and pull requests without generation secrets.
 
