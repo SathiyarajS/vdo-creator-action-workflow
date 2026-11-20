@@ -1,9 +1,9 @@
-# Run status at 2026-11-20 10:57:05 UTC
+# Run status at 2026-11-20 11:02:08 UTC
 
-- Job running for 25m22s
-- Director deadline in 2h19m
+- Job running for 30m25s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 4 asks answered
+- Director: running, 5 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -28,9 +28,9 @@
 - 18. Check the narration is ready: completed success (0s)
 - 19. Post the idea's changes on its issue: completed skipped (0s)
 - 20. Start the film run (waits on the director): completed success (1s)
-- 21. Director (Claude Opus) directs the film: in_progress 
-- 22. Report the director session: pending 
-- 23. Reviewer (Claude Sonnet) reviews the pictures: pending 
+- 21. Director (Claude Opus) directs the film: completed success (1005s)
+- 22. Report the director session: completed success (0s)
+- 23. Reviewer (Claude Sonnet) reviews the pictures: in_progress 
 - 24. Report the reviewer session: pending 
 - 25. Director (Claude Opus) finishes the cut: pending 
 - 26. Report the director finish session: pending 
@@ -45,6 +45,7 @@
 - 35. Report the idea's result on its issue: pending 
 - 36. Ship the logs one last time: pending 
 - 37. Alert on a failure the run could not report itself: pending 
+- 70. Post Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 71. Post Director (Claude Opus) directs the film: pending 
 - 72. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 73. Post Set up Python 3.11: pending 
@@ -63,6 +64,8 @@
 2026-11-20 10:55:19Z ask 003-visual_director answered after 18s; notes: ["3.3 draws the spoken demand (food and pay) as the mutineers' gesture: empty mess tins and open hands raised at an officer, from the approved narration line."]
 2026-11-20 10:55:59Z ask 004-animation_plan written (19210 chars, 0 attachments); waiting
 2026-11-20 10:56:21Z ask 004-animation_plan answered after 22s; notes: ["5.2 (Bolívar's death on the way to Santa Marta) keeps its still picture: a route there would decorate a death."]
+2026-11-20 11:01:05Z ask 005-picture_review written (19678 chars, 15 attachments); waiting
+2026-11-20 11:01:39Z ask 005-picture_review answered after 34s
 ```
 
 ## End of the run log
@@ -94,4 +97,10 @@
 2026-11-20 10:55:59,757 INFO Archive focus File:Manuela saenz.jpg: plain (no usable box)
 2026-11-20 10:55:59,763 INFO Director: ask 004-animation_plan written (19210 chars, 0 attachments); waiting
 2026-11-20 10:56:21,765 INFO Director: ask 004-animation_plan answered after 22s; notes: ["5.2 (Bolívar's death on the way to Santa Marta) keeps its still picture: a route there would decorate a death."]
+2026-11-20 11:00:34,499 INFO Face detected at (756,260) 262x262
+2026-11-20 11:00:34,622 INFO Face detected at (908,110) 136x136
+2026-11-20 11:00:34,791 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:00:47,855 INFO Face detected at (851,219) 258x258
+2026-11-20 11:01:05,949 INFO Director: ask 005-picture_review written (19678 chars, 15 attachments); waiting
+2026-11-20 11:01:39,952 INFO Director: ask 005-picture_review answered after 34s
 ```
