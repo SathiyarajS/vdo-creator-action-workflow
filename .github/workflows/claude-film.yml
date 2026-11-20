@@ -86,6 +86,11 @@ env:
   # A person (default) or a historic event (code/subject_kind.py): the dispatch input,
   # or an idea issue that also carries the "event" label.
   SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || 'person' }}
+  # Campaign mode (code/subject.py): a series or an audience lane narrows the automatic
+  # pick to its rows, best packaged first. Unset (the default), the pick is as before.
+  ACTIVE_SERIES_KEY: ${{ vars.ACTIVE_SERIES_KEY }}
+  ACTIVE_AUDIENCE_LANE: ${{ vars.ACTIVE_AUDIENCE_LANE }}
+  MIN_PACKAGE_SCORE: ${{ vars.MIN_PACKAGE_SCORE }}
   PYTHONUNBUFFERED: '1'
   TARGET_FOLDER: /tmp/video-output
   WORK: work
@@ -299,7 +304,7 @@ jobs:
             qid=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('wikidata_id',''))")
             python -m code.stages research --work "$WORK" --name "$name" --about "$about" ${qid:+--wikidata-id "$qid"}
             if [ "$SUBJECT_KIND" = "event" ] && [ -n "$about" ]; then
-              focus=$(python -c "import json; from code.subject_kind import focus; s=json.load(open('$WORK/subject.json')); print(focus(s.get('about',''), s.get('people','')))")
+              focus=$(python -c "import json; from code.subject_kind import focus; s=json.load(open('$WORK/subject.json')); print(focus(s.get('about',''), s.get('people',''), s.get('hero',''), s.get('hero_mode','')))")
               { echo "SUBJECT_FOCUS<<FOCUS_END"; echo "$focus"; echo "FOCUS_END"; } >> "$GITHUB_ENV"
             fi
           fi
@@ -384,6 +389,9 @@ jobs:
           print(f"{len(idea['scenes'])} scenes, fact check round {check['round']}, clean={check['clean']}")
           length = check.get('length') or {}
           print(f"Expected length: {length.get('words')} words, about {length.get('seconds')} s ({length.get('verdict')})")
+          from code.subject import scope_line
+          if check.get('scope'):
+              print(scope_line(check['scope']))
           if length and length.get('verdict') != 'fits':
               print(f"::warning title=Film length::{length['verdict']} (about {length['seconds']} s; the voiced length decides)")
           PY

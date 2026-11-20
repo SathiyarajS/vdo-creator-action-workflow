@@ -77,6 +77,11 @@ env:
   # A person (default) or a historic event (code/subject_kind.py): the dispatch input,
   # or an idea issue that also carries the "event" label.
   SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || 'person' }}
+  # Campaign mode (code/subject.py): a series or an audience lane narrows the automatic
+  # pick to its rows, best packaged first. Unset (the default), the pick is as before.
+  ACTIVE_SERIES_KEY: ${{ vars.ACTIVE_SERIES_KEY }}
+  ACTIVE_AUDIENCE_LANE: ${{ vars.ACTIVE_AUDIENCE_LANE }}
+  MIN_PACKAGE_SCORE: ${{ vars.MIN_PACKAGE_SCORE }}
 
 
 jobs:
