@@ -1,0 +1,98 @@
+{
+  "enabled": true,
+  "planned": [
+    {
+      "beat_id": "5.7.1",
+      "segment": "scene-5-1",
+      "template": "quote_typography",
+      "fact_ids": [
+        "f63"
+      ],
+      "anchors": [],
+      "purpose": "spoken quotation",
+      "chosen_by": "code"
+    },
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f16"
+      ],
+      "anchors": [
+        "Lima"
+      ],
+      "purpose": "the film opens in Lima: set the viewer on the continent before the story moves to Quito, Bogotá and back"
+    },
+    {
+      "beat_id": "3.9.2",
+      "segment": "scene-3-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f43"
+      ],
+      "anchors": [
+        "Bogotá"
+      ],
+      "purpose": "exile from Lima to Bogotá: locate the city where the next scene's night happens"
+    },
+    {
+      "beat_id": "6.1",
+      "segment": "scene-6-1",
+      "template": "place_locator",
+      "fact_ids": [
+        "f64"
+      ],
+      "anchors": [
+        "Paita"
+      ],
+      "purpose": "a small port in northern Peru: show how far from Quito and Bogotá she ended"
+    }
+  ],
+  "delegated": [],
+  "rejected": [
+    {
+      "beat_id": "5.7.1",
+      "template": "quote_typography",
+      "reason": "a quotation already owns this shot"
+    }
+  ],
+  "templates": [
+    "data_chart",
+    "journey_map",
+    "living_document",
+    "mechanism_reveal",
+    "photo_parallax",
+    "place_locator",
+    "progressive_annotation",
+    "quantity_change",
+    "quote_typography",
+    "relationship_map",
+    "time_passage",
+    "visual_callback"
+  ],
+  "resolved": [
+    {
+      "beat_id": "1.1",
+      "segment": "scene-1-1",
+      "template": "place_locator"
+    },
+    {
+      "beat_id": "3.9.2",
+      "segment": "scene-3-1",
+      "template": "place_locator"
+    },
+    {
+      "beat_id": "5.7.1",
+      "segment": "scene-5-1",
+      "template": "quote_typography"
+    },
+    {
+      "beat_id": "6.1",
+      "segment": "scene-6-1",
+      "template": "place_locator"
+    }
+  ],
+  "resolved_count": 4,
+  "generated_icons": 0
+}
