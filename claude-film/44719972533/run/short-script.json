@@ -1,0 +1,143 @@
+{
+  "short_title": "She Sent Bolívar Out the Window",
+  "story_warnings": [
+    "Short picture short.1.2: removed unsupported age",
+    "Short picture short.2.2: removed unsupported age",
+    "Grip images failed: short.1.1, short.5.1"
+  ],
+  "mode": "hybrid_loop",
+  "person_name": "Manuela Sáenz",
+  "narration": "Assassins came for the Liberator. She sent him out a window. Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead. Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man. They lost patience. They beat her, and they left. Bolívar got away. He called her the Liberator of the Liberator.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "Assassins came for the Liberator. She sent him out a window.",
+      "fact_ids": [
+        "f46",
+        "f47",
+        "f50"
+      ],
+      "source_beat_ids": [
+        "4.1",
+        "4.10",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.8"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "window",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 60
+    },
+    {
+      "n": 2,
+      "narration": "Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead.",
+      "fact_ids": [
+        "f47",
+        "f98"
+      ],
+      "source_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "fighting",
+      "caption_treatment": "standard",
+      "start_char": 61,
+      "end_char": 216
+    },
+    {
+      "n": 3,
+      "narration": "Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man.",
+      "fact_ids": [
+        "f47",
+        "f48"
+      ],
+      "source_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "lost",
+      "caption_treatment": "standard",
+      "start_char": 217,
+      "end_char": 381
+    },
+    {
+      "n": 4,
+      "narration": "They lost patience. They beat her, and they left.",
+      "fact_ids": [
+        "f49"
+      ],
+      "source_beat_ids": [
+        "4.9"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "beat",
+      "caption_treatment": "standard",
+      "start_char": 382,
+      "end_char": 431
+    },
+    {
+      "n": 5,
+      "narration": "Bolívar got away. He called her the Liberator of the Liberator.",
+      "fact_ids": [
+        "f98",
+        "f50"
+      ],
+      "source_beat_ids": [
+        "4.8",
+        "4.10"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "Liberator",
+      "caption_treatment": "impact",
+      "start_char": 432,
+      "end_char": 495
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Bolívar escaped, and later called Manuela the Liberator of the Liberator.",
+  "larger_curiosity": "",
+  "word_count": 94,
+  "episode": {
+    "source_scene_index": 4,
+    "scene_title": "The window",
+    "source_beat_ids": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10"
+    ],
+    "allowed_fact_ids": [
+      "f46",
+      "f98",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f6"
+    ],
+    "micro_payoff": "Bolívar escapes the assassins, who beat Manuela and leave; later he calls her the Liberator of the Liberator.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}

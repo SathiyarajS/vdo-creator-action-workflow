@@ -1,0 +1,94 @@
+{
+ "shots": [
+  {
+   "shot_id": "short.1.1",
+   "seconds": 2.2,
+   "role": "hook",
+   "words": "Assassins came for the Liberator",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/short-vertical/archive-3-framed-vertical.jpg",
+   "how_made": "framed_archive",
+   "transition_out": "push",
+   "image_review": "failed"
+  },
+  {
+   "shot_id": "short.1.2",
+   "seconds": 1.6,
+   "role": "hook",
+   "words": "She sent him out a window",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/e4433d6886a0cd7be1e85ee6c598c4d160d816cffe2168bbc9ec48324e785ca6.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.2.1",
+   "seconds": 7.12,
+   "role": "context",
+   "words": "Assassins had entered the palace in Bogot\u00e1 Bol\u00edvar woke to the fighting and wanted to go and see",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/130b93827d3b2c9bbabc2be54d06ec4e53d87c03df29513ec7a0761b73c323ec.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.2.2",
+   "seconds": 3.36,
+   "role": "context",
+   "words": "Manuela S\u00e1enz talked him out through the window instead",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/b077a98b688b1c8120ece809a0c5382dcbeb8d476c3151397644a61c465f7fc9.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.1",
+   "seconds": 3.92,
+   "role": "action",
+   "words": "Then she turned to face them She told them he was still in the building",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/18d76dacb13c79666ec2bcb8b33622a9747b8de91ba3273a154c00f9695da846.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "push",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.3.2",
+   "seconds": 5.96,
+   "role": "action",
+   "words": "and led them room to room pretending to get lost She even stopped to tend a wounded man",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/b73d40b091874446ef80e855503be353524248bbfee80e3c64304f198317e403.jpg",
+   "how_made": "coverage_regen",
+   "transition_out": "cut",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.4.1",
+   "seconds": 3.76,
+   "role": "pressure",
+   "words": "They lost patience They beat her and they left",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4854eb37b9d189186ca5f929dae7227938c496d1fa23c4fccacf1b1604960e3a.jpg",
+   "how_made": "vertical_regen",
+   "transition_out": "zoom_through",
+   "image_review": "passed"
+  },
+  {
+   "shot_id": "short.5.1",
+   "seconds": 4.01,
+   "role": "micro_payoff",
+   "words": "Bol\u00edvar got away. He called her the Liberator of the Liberator.",
+   "picture": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/short-vertical/archive-3-framed-vertical.jpg",
+   "how_made": "framed_archive",
+   "transition_out": "cut",
+   "image_review": "failed"
+  }
+ ],
+ "animations_offered": [
+  {
+   "id": "a1",
+   "shot_id": "short.2.1",
+   "template": "place_locator",
+   "anchors": [
+    "Bogot\u00e1"
+   ]
+  }
+ ]
+}

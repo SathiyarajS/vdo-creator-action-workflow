@@ -1,0 +1,73 @@
+{
+  "enabled": true,
+  "shots": 25,
+  "graphics": [
+    "scene-1-1#1: name_tag ARRANGED FOR HER MARRIAGE",
+    "scene-5-1#2: name_tag BOLÍVAR DIED IN SANTA MARTA",
+    "scene-5-1#6: name_tag PASSPORT WAS REVOKED",
+    "scene-6-1#6: name_tag THE SOCIETY OF PATRIOTIC LADIES",
+    "scene-7-1#0: name_tag MANUELA DIED IN PAITA"
+  ],
+  "effects": [
+    "scene-1-1#1: depth",
+    "scene-1-1#3: depth",
+    "scene-1-1#5: depth",
+    "scene-2-1#2: depth",
+    "scene-2-1#4: depth",
+    "scene-2-1#6: depth",
+    "scene-3-1#1: depth",
+    "scene-3-1#3: depth",
+    "scene-3-1#4: annotate",
+    "scene-3-1#5: depth",
+    "scene-3-1#7: drain",
+    "scene-3-1#7: depth",
+    "scene-3-1#10: drain",
+    "scene-3-1#10: depth",
+    "scene-4-1#9: depth",
+    "scene-5-1#0: depth",
+    "scene-5-1#2: drain",
+    "scene-5-1#2: depth",
+    "scene-5-1#4: drain",
+    "scene-5-1#4: depth",
+    "scene-5-1#6: drain",
+    "scene-5-1#6: depth",
+    "scene-5-1#8: depth",
+    "scene-6-1#1: depth",
+    "scene-6-1#3: depth",
+    "scene-6-1#5: depth",
+    "scene-6-1#7: depth",
+    "scene-7-1#0: drain",
+    "scene-7-1#0: depth",
+    "scene-7-1#2: depth"
+  ],
+  "timelines": [],
+  "walls": [
+    [
+      "1821 AWARDED HIGHEST DISTINCTION",
+      "1822 MET SIMÓN BOLÍVAR",
+      "1822 MET SIMÓN BOLÍVAR"
+    ],
+    [
+      "1847 HUSBAND WAS MURDERED",
+      "1856 MANUELA DIED IN PAITA",
+      "(untagged)",
+      "1856 GAVE O'LEARY HER LETTERS"
+    ]
+  ],
+  "dropped": [
+    "scene-1-1#3: 'Rosa Campuzano' not clearly visible, or its words mean something else there",
+    "scene-1-1#3: 'women' not clearly visible, or its words mean something else there",
+    "scene-1-1#4: name_tag has no time to be read",
+    "scene-3-1#3: 'seizing' not clearly visible, or its words mean something else there",
+    "scene-3-1#3: 'food and pay' not clearly visible, or its words mean something else there",
+    "scene-3-1#5: 'sergeants' not clearly visible, or its words mean something else there",
+    "scene-3-1#8: 'girl' not clearly visible, or its words mean something else there",
+    "scene-5-1#4: 'Santander' not clearly visible, or its words mean something else there",
+    "scene-6-1#1: 'North American' not clearly visible, or its words mean something else there",
+    "scene-6-1#2: 'writing' not clearly visible, or its words mean something else there",
+    "scene-6-1#5: 'other' not clearly visible, or its words mean something else there"
+  ],
+  "notes": [],
+  "wording": 21,
+  "edit_plan_items_removed": 10
+}

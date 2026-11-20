@@ -1,10 +1,10 @@
-# Run status at 2026-11-20 11:07:10 UTC
+# Run status at 2026-11-20 11:12:14 UTC
 
-- Job running for 35m27s
-- Director deadline in 2h09m
+- Job running for 40m31s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 6 asks answered
-- Waiting asks: none
+- Director: running, 8 asks answered
+- Waiting asks: 009-short_cut (waiting 0m15s)
 
 ## Steps
 **film**: in_progress 
@@ -69,50 +69,15 @@
 2026-11-20 11:01:39Z ask 005-picture_review answered after 34s
 2026-11-20 11:04:19Z ask 006-visual_editor written (31100 chars, 0 attachments); waiting
 2026-11-20 11:05:25Z ask 006-visual_editor answered after 66s; notes: ['All six callouts: five years date each turn of her life (leaving the marriage, the mutiny, the assassination night, the revoked passport, her death), and the 8,000 pesos is what the exile cost her. They come about every 40 s.', 'No figures: the only count is money, not people. No accents: the film has no question moments to land them on.', 'One punch only, onto her uniform as she walks out to the mutineers. The aged hands giving away the letters stay still, because it is a quiet moment near her death.', 'Moves changed to break three statics in a row in scenes 1, 3 and 4, and the repeated pull_out in scene 2. The 1827 date line and the inheritance line are static so the fact lands under its callout.']
+2026-11-20 11:07:27Z ask 007-final_cut written (18616 chars, 2 attachments); waiting
+2026-11-20 11:09:13Z ask 007-final_cut answered after 106s; notes: ["Intro: the opening is mystery and the reveal is mosaic. History overlooked her and her belongings were burned, so the film's own pictures assemble her face.", 'Two handovers only: a carry (troops at the arsenal to the march to San Martín) and a push_through (the cell door into the convent girl). They are in different scenes, never in a row.', "Whips are moved off the quiet and heavy beats (arrest, beating, 'Imagine that', the murder) and kept where the pace really jumps. The last scene gets a fade and dissolves.", "Retake: the 1856 Paita street shows electric lights and power lines. Other pictures checked: ages and dress fit their years. The late-20th-century archive in the last shots is correct for 'until the late twentieth century'."]
+2026-11-20 11:09:27Z ask 008-short_visuals written (37994 chars, 0 attachments); waiting
+2026-11-20 11:10:31Z ask 008-short_visuals answered after 64s; notes: ['short.1.2 and short.2.2 had inherited a card of Bolívar alone sitting up in bed, which does not show either line. Both lines are about Manuela sending him out of the window, so they now show her: 1.2, the hook, is the window itself; 2.2 is her face as she talks him out.', "short.3.1 now shows her facing the officers, as the line says ('turned to face them'). short.3.2 is the most surprising moment of the line, her tending the wounded man while they wait.", 'Ages: Manuela born December 1797, so 30 on 25 September 1828. Bolívar born July 1783, so 45.']
+2026-11-20 11:11:58Z ask 009-short_cut written (1244 chars, 2 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-20 11:00:47,855 INFO Face detected at (851,219) 258x258
-2026-11-20 11:01:05,949 INFO Director: ask 005-picture_review written (19678 chars, 15 attachments); waiting
-2026-11-20 11:01:39,952 INFO Director: ask 005-picture_review answered after 34s
-2026-11-20 11:03:26,018 INFO Description chapters: 8
-2026-11-20 11:03:26,180 INFO Face detected at (617,187) 224x224
-2026-11-20 11:03:26,271 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail.jpg (left text)
-2026-11-20 11:03:35,528 INFO Face detected at (617,187) 224x224
-2026-11-20 11:03:35,609 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_es.jpg (left text)
-2026-11-20 11:03:45,178 INFO Face detected at (617,187) 224x224
-2026-11-20 11:03:45,253 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_pt.jpg (left text)
-2026-11-20 11:03:55,301 INFO Face detected at (617,187) 224x224
-2026-11-20 11:03:55,390 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_hi.jpg (left text)
-2026-11-20 11:04:03,071 INFO Face detected at (617,187) 224x224
-2026-11-20 11:04:03,147 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_id.jpg (left text)
-2026-11-20 11:04:09,788 INFO Face detected at (617,187) 224x224
-2026-11-20 11:04:09,867 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_de.jpg (left text)
-2026-11-20 11:04:19,290 INFO Face detected at (617,187) 224x224
-2026-11-20 11:04:19,367 INFO Thumbnail written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/thumbnail_fr.jpg (left text)
-2026-11-20 11:04:19,367 INFO Language versions: es, pt, hi, id, de, fr
-2026-11-20 11:04:19,724 INFO Director: ask 006-visual_editor written (31100 chars, 0 attachments); waiting
-2026-11-20 11:05:25,730 INFO Director: ask 006-visual_editor answered after 66s; notes: ['All six callouts: five years date each turn of her life (leaving the marriage, the mutiny, the assassination night, the revoked passport, her death), and the 8,000 pesos is what the exile cost her. They come about every 40 s.', 'No figures: the only count is money, not people. No accents: the film has no question moments to land them on.', 'One punch only, onto her uniform as she walks out to the mutineers. The aged hands giving away the letters stay still, because it is a quiet moment near her death.', 'Moves changed to break three statics in a row in scenes 1, 3 and 4, and the repeated pull_out in scene 2. The 1827 date line and the inheritance line are static so the fact lands under its callout.']
-2026-11-20 11:05:28,579 INFO Face detected at (908,110) 136x136
-2026-11-20 11:05:30,947 INFO Visual editor: 7 moves, 4 split edits, 6 callouts, 1 punch-ins
-2026-11-20 11:05:48,589 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:05:50,285 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:05:51,920 INFO Face detected at (910,286) 192x192
-2026-11-20 11:05:53,337 INFO Face detected at (1279,224) 180x180
-2026-11-20 11:05:54,742 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:05:56,204 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:00,594 INFO Face detected at (688,463) 242x242
-2026-11-20 11:06:01,495 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:02,273 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:03,718 INFO Face detected at (669,504) 258x258
-2026-11-20 11:06:05,071 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:06,497 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:07,843 INFO Face detected at (684,263) 131x131
-2026-11-20 11:06:09,357 INFO Face detected at (968,545) 126x126
-2026-11-20 11:06:11,813 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:14,489 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:16,503 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:06:17,638 INFO Face detected at (579,171) 354x354
 2026-11-20 11:06:18,981 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:06:20,313 INFO No face detected; falling back to upper-third framing
@@ -133,4 +98,44 @@
 2026-11-20 11:06:59,252 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:07:00,692 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:07:03,609 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:12,598 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:13,907 INFO Face detected at (692,263) 146x146
+2026-11-20 11:07:16,812 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:17,630 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:18,474 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:19,246 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:21,812 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:23,305 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:24,850 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:07:27,646 INFO Director: ask 007-final_cut written (18616 chars, 2 attachments); waiting
+2026-11-20 11:09:13,655 INFO Director: ask 007-final_cut answered after 106s; notes: ["Intro: the opening is mystery and the reveal is mosaic. History overlooked her and her belongings were burned, so the film's own pictures assemble her face.", 'Two handovers only: a carry (troops at the arsenal to the march to San Martín) and a push_through (the cell door into the convent girl). They are in different scenes, never in a row.', "Whips are moved off the quiet and heavy beats (arrest, beating, 'Imagine that', the murder) and kept where the pace really jumps. The last scene gets a fade and dissolves.", "Retake: the 1856 Paita street shows electric lights and power lines. Other pictures checked: ages and dress fit their years. The late-20th-century archive in the last shots is correct for 'until the late twentieth century'."]
+2026-11-20 11:09:13,795 INFO Face detected at (339,286) 243x243
+2026-11-20 11:09:13,823 INFO Rendering 66 shots over 305.1 seconds
+2026-11-20 11:09:13,824 INFO Rendering segment 1/9: intro (9.93s)
+2026-11-20 11:09:13,833 INFO Short episode: scene 3 (The mutiny), beats 3.5, 3.6, 3.7, 3.8, 3.9, 3.10, 3.11
+2026-11-20 11:09:14,061 INFO Face detected at (1418,342) 374x374
+2026-11-20 11:09:17,713 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:09:22,335 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:09:26,369 INFO Estimated timings for 10 untimed word(s): got away He called her the Liberator of the Liberator
+2026-11-20 11:09:27,174 INFO Director: ask 008-short_visuals written (37994 chars, 0 attachments); waiting
+2026-11-20 11:09:39,871 INFO Completed segment 1/9
+2026-11-20 11:09:39,871 INFO Rendering segment 2/9: scene-1-1 (38.30s)
+2026-11-20 11:09:39,980 INFO Face detected at (756,260) 262x262
+2026-11-20 11:09:45,289 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:09:59,467 INFO Face detected at (909,291) 181x181
+2026-11-20 11:10:24,891 INFO Completed segment 2/9
+2026-11-20 11:10:24,891 INFO Rendering segment 3/9: scene-2-1 (30.37s)
+2026-11-20 11:10:31,209 INFO Director: ask 008-short_visuals answered after 64s; notes: ['short.1.2 and short.2.2 had inherited a card of Bolívar alone sitting up in bed, which does not show either line. Both lines are about Manuela sending him out of the window, so they now show her: 1.2, the hook, is the window itself; 2.2 is her face as she talks him out.', "short.3.1 now shows her facing the officers, as the line says ('turned to face them'). short.3.2 is the most surprising moment of the line, her tending the wounded man while they wait.", 'Ages: Manuela born December 1797, so 30 on 25 September 1828. Bolívar born July 1783, so 45.']
+2026-11-20 11:10:36,993 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:10:47,485 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:10:57,212 INFO Face detected at (686,263) 129x129
+2026-11-20 11:11:04,872 INFO Completed segment 3/9
+2026-11-20 11:11:04,873 INFO Rendering segment 4/9: scene-3-1 (50.97s)
+2026-11-20 11:11:13,353 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:11:23,414 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:11:31,247 INFO Face detected at (906,109) 137x137
+2026-11-20 11:11:38,002 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:11:48,683 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:11:58,871 INFO Director: ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-20 11:12:08,311 INFO No face detected; falling back to upper-third framing
 ```
