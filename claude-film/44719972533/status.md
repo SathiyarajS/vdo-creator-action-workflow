@@ -1,10 +1,10 @@
-# Run status at 2026-11-20 10:52:02 UTC
+# Run status at 2026-11-20 10:57:05 UTC
 
-- Job running for 20m19s
-- Director deadline in 2h24m
+- Job running for 25m22s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 0 asks answered
-- Waiting asks: 001-shot_cards (waiting 5m34s)
+- Director: running, 4 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -56,6 +56,13 @@
 ```
 2026-11-20 10:44:34Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-20 13:16:43Z
 2026-11-20 10:46:28Z ask 001-shot_cards written (49928 chars, 0 attachments); waiting
+2026-11-20 10:53:28Z ask 001-shot_cards answered after 420s; notes: ["3.7 is the film's one callback: the convent schoolroom returns as she is imprisoned in a convent.", 'James Thorne appears only as hands (2.3); his gender is not stated by the registry, so his figure is never shown.', 'Scene 4 leaves the beating off screen: the picture is its aftermath, the men leaving.']
+2026-11-20 10:53:28Z ask 002-visual_director written (40366 chars, 0 attachments); waiting
+2026-11-20 10:53:58Z ask 002-visual_director answered after 30s; notes: ['1.1 shows her gatherings as a repeated practice of 1819-1820, so representative_period.', '2.4 is the life she is being begged back to; built on f27 and f5 only.']
+2026-11-20 10:55:01Z ask 003-visual_director written (24432 chars, 0 attachments); waiting
+2026-11-20 10:55:19Z ask 003-visual_director answered after 18s; notes: ["3.3 draws the spoken demand (food and pay) as the mutineers' gesture: empty mess tins and open hands raised at an officer, from the approved narration line."]
+2026-11-20 10:55:59Z ask 004-animation_plan written (19210 chars, 0 attachments); waiting
+2026-11-20 10:56:21Z ask 004-animation_plan answered after 22s; notes: ["5.2 (Bolívar's death on the way to Santa Marta) keeps its still picture: a route there would decorate a death."]
 ```
 
 ## End of the run log
@@ -72,4 +79,19 @@
 2026-11-20 10:46:18,492 INFO Estimated timings for 3 untimed word(s): a mass grave
 2026-11-20 10:46:18,569 INFO Hook ran 7.10s; shortened to 'She fooled the assassins, and the Liberator survived. She was buried in a mass grave.' (6.20s)
 2026-11-20 10:46:28,291 INFO Director: ask 001-shot_cards written (49928 chars, 0 attachments); waiting
+2026-11-20 10:53:28,328 INFO Director: ask 001-shot_cards answered after 420s; notes: ["3.7 is the film's one callback: the convent schoolroom returns as she is imprisoned in a convent.", 'James Thorne appears only as hands (2.3); his gender is not stated by the registry, so his figure is never shown.', 'Scene 4 leaves the beating off screen: the picture is its aftermath, the men leaving.']
+2026-11-20 10:53:28,352 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-11-20 10:53:28,353 INFO Director: ask 002-visual_director written (40366 chars, 0 attachments); waiting
+2026-11-20 10:53:58,356 INFO Director: ask 002-visual_director answered after 30s; notes: ['1.1 shows her gatherings as a repeated practice of 1819-1820, so representative_period.', '2.4 is the life she is being begged back to; built on f27 and f5 only.']
+2026-11-20 10:55:01,172 INFO Director: ask 003-visual_director written (24432 chars, 0 attachments); waiting
+2026-11-20 10:55:19,174 INFO Director: ask 003-visual_director answered after 18s; notes: ["3.3 draws the spoken demand (food and pay) as the mutineers' gesture: empty mess tins and open hands raised at an officer, from the approved narration line."]
+2026-11-20 10:55:30,264 INFO Story scope: event_sequence (writer) -- The Numancia regiment conspiracy in Lima (1820-21); Refusing her husband's offer to return (1822 onward); The Third Division mutiny in Lima (1827); The assassination night in Bogotá (25 September 1828); Exile and the revoked passport (1830-1835); Poverty in Paita and the saved letters; Death, the mass grave and the soil burial (1856, 2010) -- The film follows one linked thread, how she put herself between Bolívar and his enemies and what it cost her, from the drawing room to the mass grave and the soil that finally honoured her.
+::notice title=Film story::Story scope: event_sequence (writer) -- The Numancia regiment conspiracy in Lima (1820-21); Refusing her husband's offer to return (1822 onward); The Third Division mutiny in Lima (1827); The assassination night in Bogotá (25 September 1828); Exile and the revoked passport (1830-1835); Poverty in Paita and the saved letters; Death, the mass grave and the soil burial (1856, 2010) -- The film follows one linked thread, how she put herself between Bolívar and his enemies and what it cost her, from the drawing room to the mass grave and the soil that finally honoured her.
+2026-11-20 10:55:30,281 WARNING Hook narration runs 7.10s, past the 5.3s planned name reveal
+2026-11-20 10:55:35,204 INFO Archive search: story terms ['San Mart', 'Rosa Campuzano', 'Third Division', 'Gran Colombia', 'Santa Marta']
+2026-11-20 10:55:54,584 INFO Archive focus File:Manuela Saenz 1825.jpg: plain (no usable box)
+2026-11-20 10:55:56,339 INFO Archive focus File:Manuelita Záenz.jpg: plain (nothing found that matches the narration)
+2026-11-20 10:55:59,757 INFO Archive focus File:Manuela saenz.jpg: plain (no usable box)
+2026-11-20 10:55:59,763 INFO Director: ask 004-animation_plan written (19210 chars, 0 attachments); waiting
+2026-11-20 10:56:21,765 INFO Director: ask 004-animation_plan answered after 22s; notes: ["5.2 (Bolívar's death on the way to Santa Marta) keeps its still picture: a route there would decorate a death."]
 ```

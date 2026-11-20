@@ -1,0 +1,88 @@
+{
+  "enabled": true,
+  "candidates": 16,
+  "proposed": [
+    {
+      "beat": "3.1",
+      "title": "File:Manuela Saenz 1825.jpg",
+      "why": "The 1825 portrait shows Manuela during the period when she remained in Lima and looked after Bolívar’s affairs."
+    },
+    {
+      "beat": "4.1",
+      "title": "File:Manuelita Záenz.jpg",
+      "why": "The circa-1828 watercolor is a portrait of Manuela from about the time of the palace assassination attempt."
+    },
+    {
+      "beat": "4.10",
+      "title": "File:Manuela saenz.jpg",
+      "why": "The 1828 portrait shows Manuela from about the time Bolívar called her the Liberator of the Liberator."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "3.1",
+      "title": "File:Manuela Saenz 1825.jpg",
+      "path": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-1.jpg",
+      "shows": "A painted portrait of a dark-haired woman wearing a black dress and holding a small object.",
+      "narration": "Bolívar had left Lima, trusting Manuela to look after his affairs.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Manuela_Saenz_1825.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "4.1",
+      "title": "File:Manuelita Záenz.jpg",
+      "path": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-2.jpg",
+      "shows": "A woman in a light-colored dress and dark headpiece is shown in a blue-tinted portrait.",
+      "narration": "On the night of 25 September 1828, mutinous officers came for Bolívar inside his palace.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Manuelita_Z%C3%A1enz.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "4.10",
+      "title": "File:Manuela saenz.jpg",
+      "path": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-3.jpg",
+      "shows": "A painted portrait of a woman with dark curled hair, wearing jewelry and a dark dress.",
+      "narration": "Bolívar escaped. Later, he gave the woman who had stayed behind a new name: the Liberator of the Liberator.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Manuela_saenz.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "clip_candidates": 3,
+  "focus": {
+    "enabled": true,
+    "shots": [
+      {
+        "segment": "scene-3-1",
+        "title": "File:Manuela Saenz 1825.jpg",
+        "kind": "painting",
+        "narration": "Bolívar had left Lima, trusting Manuela to look after his affairs.",
+        "treatment": "plain",
+        "reason": "no usable box",
+        "confidence": 0.97,
+        "text_seen": "Portrait of Manuela"
+      },
+      {
+        "segment": "scene-4-1",
+        "title": "File:Manuelita Záenz.jpg",
+        "kind": "painting",
+        "narration": "On the night of 25 September 1828",
+        "treatment": "plain",
+        "reason": "nothing found that matches the narration",
+        "confidence": 0.98,
+        "text_seen": ""
+      },
+      {
+        "segment": "scene-4-1",
+        "title": "File:Manuela saenz.jpg",
+        "kind": "painting",
+        "narration": "Bolívar escaped. Later, he gave the woman who had stayed behind a new name: the Liberator of the Liberator",
+        "treatment": "plain",
+        "reason": "no usable box",
+        "confidence": 0.85,
+        "text_seen": "Portrait of a woman"
+      }
+    ]
+  }
+}
