@@ -1,10 +1,10 @@
-# Run status at 2026-11-20 11:12:14 UTC
+# Run status at 2026-11-20 11:17:18 UTC
 
-- Job running for 40m31s
-- Director deadline in 2h04m
+- Job running for 45m35s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 8 asks answered
-- Waiting asks: 009-short_cut (waiting 0m15s)
+- Director: running, 9 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -74,39 +74,11 @@
 2026-11-20 11:09:27Z ask 008-short_visuals written (37994 chars, 0 attachments); waiting
 2026-11-20 11:10:31Z ask 008-short_visuals answered after 64s; notes: ['short.1.2 and short.2.2 had inherited a card of Bolívar alone sitting up in bed, which does not show either line. Both lines are about Manuela sending him out of the window, so they now show her: 1.2, the hook, is the window itself; 2.2 is her face as she talks him out.', "short.3.1 now shows her facing the officers, as the line says ('turned to face them'). short.3.2 is the most surprising moment of the line, her tending the wounded man while they wait.", 'Ages: Manuela born December 1797, so 30 on 25 September 1828. Bolívar born July 1783, so 45.']
 2026-11-20 11:11:58Z ask 009-short_cut written (1244 chars, 2 attachments); waiting
+2026-11-20 11:12:30Z ask 009-short_cut answered after 32s; notes: ["The hook and the payoff share the real portrait. That is the loop: the last line, 'the Liberator of the Liberator', runs straight back into 'Assassins came for the Liberator' on the same face. It is a real archive image, so it can't be retaken anyway.", 'The Bogotá place_locator is not used: in a 30-second Short, the assassins coming through the palace door is the stronger picture for that line, and the push already moves the long hold.', 'No retakes: all six generated pictures show their line, at the right ages and in 1828 night dress.']
 ```
 
 ## End of the run log
 ```
-2026-11-20 11:06:17,638 INFO Face detected at (579,171) 354x354
-2026-11-20 11:06:18,981 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:20,313 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:34,679 INFO Face detected at (371,88) 136x136
-2026-11-20 11:06:35,944 INFO Face detected at (1488,484) 168x168
-2026-11-20 11:06:37,218 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:38,468 INFO Face detected at (1107,168) 399x399
-2026-11-20 11:06:39,599 INFO Face detected at (1276,159) 126x126
-2026-11-20 11:06:40,972 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:42,164 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:44,414 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:47,041 INFO Face detected at (1075,214) 189x189
-2026-11-20 11:06:49,623 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:50,910 INFO Face detected at (851,219) 258x258
-2026-11-20 11:06:52,207 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:06:53,515 INFO Face detected at (671,108) 173x173
-2026-11-20 11:06:54,918 INFO Face detected at (954,81) 208x208
-2026-11-20 11:06:59,252 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:00,692 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:03,609 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:12,598 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:13,907 INFO Face detected at (692,263) 146x146
-2026-11-20 11:07:16,812 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:17,630 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:18,474 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:19,246 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:21,812 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:23,305 INFO No face detected; falling back to upper-third framing
-2026-11-20 11:07:24,850 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:07:27,646 INFO Director: ask 007-final_cut written (18616 chars, 2 attachments); waiting
 2026-11-20 11:09:13,655 INFO Director: ask 007-final_cut answered after 106s; notes: ["Intro: the opening is mystery and the reveal is mosaic. History overlooked her and her belongings were burned, so the film's own pictures assemble her face.", 'Two handovers only: a carry (troops at the arsenal to the march to San Martín) and a push_through (the cell door into the convent girl). They are in different scenes, never in a row.', "Whips are moved off the quiet and heavy beats (arrest, beating, 'Imagine that', the murder) and kept where the pace really jumps. The last scene gets a fade and dissolves.", "Retake: the 1856 Paita street shows electric lights and power lines. Other pictures checked: ages and dress fit their years. The late-20th-century archive in the last shots is correct for 'until the late twentieth century'."]
 2026-11-20 11:09:13,795 INFO Face detected at (339,286) 243x243
@@ -138,4 +110,33 @@
 2026-11-20 11:11:48,683 INFO No face detected; falling back to upper-third framing
 2026-11-20 11:11:58,871 INFO Director: ask 009-short_cut written (1244 chars, 2 attachments); waiting
 2026-11-20 11:12:08,311 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:12:14,421 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:12:21,178 INFO Completed segment 4/9
+2026-11-20 11:12:21,179 INFO Rendering segment 5/9: scene-4-1 (51.50s)
+2026-11-20 11:12:30,880 INFO Director: ask 009-short_cut answered after 32s; notes: ["The hook and the payoff share the real portrait. That is the loop: the last line, 'the Liberator of the Liberator', runs straight back into 'Assassins came for the Liberator' on the same face. It is a real archive image, so it can't be retaken anyway.", 'The Bogotá place_locator is not used: in a 30-second Short, the assassins coming through the palace door is the stronger picture for that line, and the push already moves the long hold.', 'No retakes: all six generated pictures show their line, at the right ages and in 1828 night dress.']
+2026-11-20 11:12:30,888 WARNING Short average shot 4.0s may feel static
+2026-11-20 11:12:30,899 INFO Short edit: 0 callouts, 0 sound cues, payoff punch False
+2026-11-20 11:12:32,222 INFO Short screens: none
+2026-11-20 11:12:48,777 INFO Short music bed at -22.1 dB (24.0 LU under the narration)
+2026-11-20 11:13:21,134 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:13:53,863 INFO Completed segment 5/9
+2026-11-20 11:13:53,872 INFO Rendering segment 6/9: scene-5-1 (36.97s)
+2026-11-20 11:13:55,506 INFO Face detected at (1076,212) 189x189
+2026-11-20 11:14:11,605 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:14:57,526 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:15:18,873 INFO Face detected at (954,79) 210x210
+2026-11-20 11:15:39,974 INFO Face detected at (704,104) 287x287
+2026-11-20 11:15:55,473 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:16:03,489 INFO Completed segment 6/9
+2026-11-20 11:16:03,492 INFO Rendering segment 7/9: scene-6-1 (45.77s)
+2026-11-20 11:16:03,919 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:16:15,539 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:16:31,335 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:16:46,668 INFO No face detected; falling back to upper-third framing
+2026-11-20 11:16:48,671 INFO Short mastered to -14.0 LUFS
+2026-11-20 11:16:48,672 INFO Derived mini-story Short written to /tmp/video-output/runs/20261120T104434Z-879f875cff11/teaser_short.mp4 (31.9s, 8 shots)
+2026-11-20 11:16:49,006 INFO Grip Short built: /tmp/video-output/runs/20261120T104434Z-879f875cff11/teaser_short.mp4
+2026-11-20 11:16:49,237 INFO Face detected at (328,614) 333x333
+2026-11-20 11:16:52,147 INFO Face detected at (693,265) 145x145
+2026-11-20 11:16:58,842 INFO Face detected at (693,265) 145x145
 ```

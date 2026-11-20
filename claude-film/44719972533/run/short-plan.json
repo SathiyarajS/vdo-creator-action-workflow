@@ -1,0 +1,1582 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Manuela Sáenz",
+  "narration": "Assassins came for the Liberator. She sent him out a window. Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead. Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man. They lost patience. They beat her, and they left. Bolívar got away. He called her the Liberator of the Liberator.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.1",
+        "4.10",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.8"
+      ],
+      "narration": "Assassins came for the Liberator. She sent him out a window.",
+      "source_narration": "Assassins came for the Liberator. She sent him out a window.",
+      "audio_start": 0.07,
+      "audio_end": 3.869,
+      "actual_seconds": 3.7990000000000004,
+      "estimated_seconds": 3.7990000000000004,
+      "short_role": "hook",
+      "emphasis_word": "window",
+      "beat": {
+        "n": 1,
+        "narration": "Assassins came for the Liberator. She sent him out a window.",
+        "fact_ids": [
+          "f46",
+          "f47",
+          "f50"
+        ],
+        "source_beat_ids": [
+          "4.1",
+          "4.10",
+          "4.2",
+          "4.3",
+          "4.4",
+          "4.8"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "window",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 60
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "narration": "Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead.",
+      "source_narration": "Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead.",
+      "audio_start": 4.069,
+      "audio_end": 14.549,
+      "actual_seconds": 10.48,
+      "estimated_seconds": 10.48,
+      "short_role": "context",
+      "emphasis_word": "fighting",
+      "beat": {
+        "n": 2,
+        "narration": "Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see. Manuela Sáenz talked him out through the window instead.",
+        "fact_ids": [
+          "f47",
+          "f98"
+        ],
+        "source_beat_ids": [
+          "4.1",
+          "4.2",
+          "4.3"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "fighting",
+        "caption_treatment": "standard",
+        "start_char": 61,
+        "end_char": 216
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "narration": "Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man.",
+      "source_narration": "Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man.",
+      "audio_start": 14.447083333333332,
+      "audio_end": 24.326083333333333,
+      "actual_seconds": 9.879000000000001,
+      "estimated_seconds": 9.879000000000001,
+      "short_role": "action",
+      "emphasis_word": "lost",
+      "beat": {
+        "n": 3,
+        "narration": "Then she turned to face them. She told them he was still in the building, and led them room to room, pretending to get lost. She even stopped to tend a wounded man.",
+        "fact_ids": [
+          "f47",
+          "f48"
+        ],
+        "source_beat_ids": [
+          "4.4",
+          "4.5",
+          "4.6",
+          "4.7"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "lost",
+        "caption_treatment": "standard",
+        "start_char": 217,
+        "end_char": 381
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.9"
+      ],
+      "narration": "They lost patience. They beat her, and they left.",
+      "source_narration": "They lost patience. They beat her, and they left.",
+      "audio_start": 24.687083333333334,
+      "audio_end": 28.44708333333333,
+      "actual_seconds": 3.759999999999998,
+      "estimated_seconds": 3.759999999999998,
+      "short_role": "pressure",
+      "emphasis_word": "beat",
+      "beat": {
+        "n": 4,
+        "narration": "They lost patience. They beat her, and they left.",
+        "fact_ids": [
+          "f49"
+        ],
+        "source_beat_ids": [
+          "4.9"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "beat",
+        "caption_treatment": "standard",
+        "start_char": 382,
+        "end_char": 431
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.8",
+        "4.10"
+      ],
+      "narration": "Bolívar got away. He called her the Liberator of the Liberator.",
+      "source_narration": "Bolívar got away. He called her the Liberator of the Liberator.",
+      "audio_start": 29.326083333333333,
+      "audio_end": 33.33819444444445,
+      "actual_seconds": 4.012111111111114,
+      "estimated_seconds": 4.012111111111114,
+      "short_role": "micro_payoff",
+      "emphasis_word": "Liberator",
+      "beat": {
+        "n": 5,
+        "narration": "Bolívar got away. He called her the Liberator of the Liberator.",
+        "fact_ids": [
+          "f98",
+          "f50"
+        ],
+        "source_beat_ids": [
+          "4.8",
+          "4.10"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "Liberator",
+        "caption_treatment": "impact",
+        "start_char": 432,
+        "end_char": 495
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.10",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.8"
+      ],
+      "longform_beat_id": "4.10",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-3.jpg",
+      "source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-3.jpg",
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "beat_id": "4.10",
+        "place": "the palace bedchamber, at the open window",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f98",
+          "f50"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "reveal",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 30, standing still by the open window"
+          }
+        ],
+        "supported_action": "Manuela stands at the open window he escaped through",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, 1828",
+        "must_show": [
+          "Manuela at the open window",
+          "the window's frame"
+        ],
+        "may_stage": [
+          "the empty bed behind",
+          "a candle"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "a ceremony",
+          "anything from a later era"
+        ],
+        "visual_tension": "the empty window and the woman who stayed",
+        "visual_change": "from the floor to her standing at the window",
+        "composition_hook": "Manuela in profile at the window, the dark night beyond",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "the Liberator of the Liberator",
+          "type": "quote"
+        },
+        "event_fact_ids": [
+          "f98",
+          "f50"
+        ],
+        "view_direction": "front"
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f46",
+        "f47",
+        "f50"
+      ],
+      "narration_excerpt": "Assassins came for the Liberator.",
+      "start_char": 0,
+      "end_char": 33,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the empty window and the woman who stayed",
+      "focal_anchor": "center_right",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Manuela Sáenz, a woman, stands in profile beside the open window of Bolivar’s bedchamber. The empty window frame opens onto the dark night; the bed sits behind her in the shadowed room. Her still figure remains beside the opening, framed by the window and the dim interior. Manuela Sáenz (Not specified). Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "vertical_strategy": "framed_archive",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "duration": 2.2,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.07,
+      "source_audio_end": 2.27,
+      "emphasis_word": "window",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/short-vertical/archive-3-framed-vertical.jpg",
+      "image_review": "failed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.1.2",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.10",
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.8"
+      ],
+      "longform_beat_id": "4.2",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/c580008acbc3f7108bcd35ff892ca9929d3f7a4f816cdb0e15f1518d42ba5de2.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Manuela pushes the shutter wide while Bolívar swings one leg over the windowsill into the night",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, Bogotá, the night of 25 September 1828",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Manuela Sáenz, aged 30, in a white nightdress with a dark shawl, holding the shutter open"
+          },
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Simón Bolívar, aged 45, in a nightshirt, climbing out of the window"
+          }
+        ],
+        "must_show": [
+          "an open colonial window onto the night",
+          "Bolívar halfway over the sill",
+          "Manuela holding the shutter, urging him on"
+        ],
+        "must_not_show": [
+          "the assassins",
+          "daylight",
+          "a uniform on Bolívar",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1828,
+          "end_year": 1830,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f47"
+        ]
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f47"
+      ],
+      "narration_excerpt": "She sent him out a window.",
+      "start_char": 34,
+      "end_char": 60,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "his body turning toward the danger",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828. Inside a colonial bedchamber, a tall wooden window with its shutter thrown open onto darkness. Simón Bolívar, , lean, dark curly hair with grey and side-whiskers, in a white linen nightshirt, swings one leg over the sill. Manuela Sáenz, aged 30, dark hair loose, in a white nightdress with a dark shawl, holds the shutter wide and leans close, urging him out. A single candle lights both faces from inside, set in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Simón Bolívar (a man). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 1.5990000000000002,
+      "timeline_start": 2.2,
+      "source_audio_start": 2.27,
+      "source_audio_end": 3.869,
+      "emphasis_word": "window",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.2",
+        "place": "Bolívar's bedchamber in the palace",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f47"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "show_reaction",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Simón Bolívar, aged 45, sitting up in bed, about to rise"
+          }
+        ],
+        "supported_action": "Bolívar sits up in bed and turns toward the door",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, 1828",
+        "must_show": [
+          "Bolívar rising from a canopy bed",
+          "the closed door of the chamber"
+        ],
+        "may_stage": [
+          "a sword on a chair",
+          "his coat"
+        ],
+        "must_not_show": [
+          "the assassins in the room",
+          "daylight",
+          "anything from a later era"
+        ],
+        "visual_tension": "his body turning toward the danger",
+        "visual_change": "from the intruders to the man they want",
+        "composition_hook": "Bolívar left, the door at the right of frame",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f47"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Manuela Sáenz",
+          "role_summary": "documentary subject: Ecuadorian revolutionary who supported South American independence and saved Simón Bolívar from an assassination attempt in 1828 (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-33",
+          "life_stage": "adult",
+          "physical_condition": "Not specified",
+          "role_in_beat": "Manuela Sáenz, aged 30, in a white nightdress with a dark shawl, holding the shutter open"
+        },
+        {
+          "character_id": "char_002",
+          "name": "Simón Bolívar",
+          "role_summary": "Collaborator and romantic partner; trusted her with his affairs",
+          "gender": "male",
+          "age_display": "about 44-47",
+          "life_stage": "middle-aged",
+          "role_in_beat": "Simón Bolívar, aged 45, in a nightshirt, climbing out of the window"
+        }
+      ],
+      "film_visual_prompt": "Simón Bolívar, a man about forty-four to forty-seven, sits up in nightclothes on a canopy bed and turns toward the closed chamber door. His body twists toward the door at the right of the room; dark wood and whitewashed walls surround the bedchamber. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/c580008acbc3f7108bcd35ff892ca9929d3f7a4f816cdb0e15f1518d42ba5de2.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/e4433d6886a0cd7be1e85ee6c598c4d160d816cffe2168bbc9ec48324e785ca6.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828. Inside a colonial bedchamber, a tall wooden window with its shutter thrown open onto darkness. Simón Bolívar, , lean, dark curly hair with grey and side-whiskers, in a white linen nightshirt, swings one leg over the sill. Manuela Sáenz, aged 30, dark hair loose, in a white nightdress with a dark shawl, holds the shutter wide and leans close, urging him out. A single candle lights both faces from inside, set in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Simón Bolívar (a man). Must show: an open colonial window onto the night; Bolívar halfway over the sill; Manuela holding the shutter, urging him on. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1520359645,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "longform_beat_id": "4.1",
+      "source_asset_id": "short.2.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "armed mutinous officers push through a palace door into a dark gallery",
+        "supported_setting": "the Palacio de San Carlos in Bogotá, the night of 25 September 1828",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "mutinous officers of the Colombian army, armed, entering the palace"
+          }
+        ],
+        "must_show": [
+          "armed officers with drawn swords and pistols coming through a door",
+          "a colonial palace gallery in darkness"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "Manuela",
+          "daylight",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f98",
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f98",
+          "f47"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f98",
+        "f47"
+      ],
+      "narration_excerpt": "Assassins had entered the palace in Bogotá. Bolívar woke to the fighting and wanted to go and see.",
+      "start_char": 61,
+      "end_char": 159,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the blades and the dark",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828. A heavy carved door of a colonial palace bursts open into a dark arcaded gallery. Four officers in 1820s dark-blue army coats with high collars and crossbelts push through, swords drawn and pistols raised, lit from behind by a single lantern. The lead officer's tense face is in the centre of the frame. Stone floor, whitewashed walls, deep shadow. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 7.1209999999999996,
+      "timeline_start": 3.7990000000000004,
+      "source_audio_start": 4.069,
+      "source_audio_end": 11.19,
+      "emphasis_word": "fighting",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.1",
+        "place": "the Palacio de San Carlos in Bogotá",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f46",
+          "f98"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_20",
+        "visual_job": "orient",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "mutinous officers of the Colombian army, armed, entering the palace"
+          }
+        ],
+        "supported_action": "armed officers push through a palace door into a dark gallery",
+        "supported_setting": "the Palacio de San Carlos in Bogotá, the night of 25 September 1828",
+        "must_show": [
+          "armed officers with swords and pistols entering",
+          "a colonial palace gallery in darkness"
+        ],
+        "may_stage": [
+          "a lantern",
+          "a fallen guard's musket"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "Manuela",
+          "daylight",
+          "anything from a later era"
+        ],
+        "visual_tension": "the blades and the dark",
+        "visual_change": "a new scene: night and threat",
+        "composition_hook": "low angle; the officers loom in the doorway, the dark gallery ahead",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "25 September 1828",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f46",
+          "f98"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "mutinous officers of the Colombian army, armed, entering the palace"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Mutinous Colombian army officers in uniform push through a wooden palace doorway, swords and pistols visible as they enter the dark gallery. A lantern hangs nearby, its glow falling across the stone floor, whitewashed walls, and the open doorway ahead. Wide view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/130b93827d3b2c9bbabc2be54d06ec4e53d87c03df29513ec7a0761b73c323ec.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828. A heavy carved door of a colonial palace bursts open into a dark arcaded gallery. Four officers in 1820s dark-blue army coats with high collars and crossbelts push through, swords drawn and pistols raised, lit from behind by a single lantern. The lead officer's tense face is in the centre of the frame. Stone floor, whitewashed walls, deep shadow. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: armed officers with drawn swords and pistols coming through a door; a colonial palace gallery in darkness. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "longform_beat_id": "4.2",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/c580008acbc3f7108bcd35ff892ca9929d3f7a4f816cdb0e15f1518d42ba5de2.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Manuela kneels on the bed, gripping Bolívar's arm, and turns him from the door toward the window",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, Bogotá, the night of 25 September 1828",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Manuela Sáenz, aged 30, in a white nightdress, speaking urgently, gripping his arm"
+          },
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Simón Bolívar, aged 45, in a nightshirt, half risen from the bed, sword in hand, turned toward the door"
+          }
+        ],
+        "must_show": [
+          "Manuela's face, urgent and set",
+          "her hand on Bolívar's arm",
+          "a window behind them"
+        ],
+        "must_not_show": [
+          "the assassins in the room",
+          "daylight",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1828,
+          "end_year": 1830,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f47"
+        ]
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f47"
+      ],
+      "narration_excerpt": "Manuela Sáenz talked him out through the window instead.",
+      "start_char": 160,
+      "end_char": 216,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "his body turning toward the danger",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828, candlelit colonial bedchamber with a canopy bed. Manuela Sáenz, aged 30, dark hair loose, in a white nightdress, kneels on the bed and grips the arm of Simón Bolívar, , lean, greying dark curly hair, in a linen nightshirt, half risen with a sword in hand, facing the door. Her face, close and centred, is urgent and certain as she turns him toward a shuttered window behind them. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Simón Bolívar (a man). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.06,
+      "zoom_to": 1.12,
+      "duration": 3.359,
+      "timeline_start": 10.920000000000002,
+      "source_audio_start": 11.19,
+      "source_audio_end": 14.549,
+      "emphasis_word": "fighting",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.2",
+        "place": "Bolívar's bedchamber in the palace",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f47"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "show_reaction",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Simón Bolívar, aged 45, sitting up in bed, about to rise"
+          }
+        ],
+        "supported_action": "Bolívar sits up in bed and turns toward the door",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, 1828",
+        "must_show": [
+          "Bolívar rising from a canopy bed",
+          "the closed door of the chamber"
+        ],
+        "may_stage": [
+          "a sword on a chair",
+          "his coat"
+        ],
+        "must_not_show": [
+          "the assassins in the room",
+          "daylight",
+          "anything from a later era"
+        ],
+        "visual_tension": "his body turning toward the danger",
+        "visual_change": "from the intruders to the man they want",
+        "composition_hook": "Bolívar left, the door at the right of frame",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f47"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Manuela Sáenz",
+          "role_summary": "documentary subject: Ecuadorian revolutionary who supported South American independence and saved Simón Bolívar from an assassination attempt in 1828 (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-33",
+          "life_stage": "adult",
+          "physical_condition": "Not specified",
+          "role_in_beat": "Manuela Sáenz, aged 30, in a white nightdress, speaking urgently, gripping his arm"
+        },
+        {
+          "character_id": "char_002",
+          "name": "Simón Bolívar",
+          "role_summary": "Collaborator and romantic partner; trusted her with his affairs",
+          "gender": "male",
+          "age_display": "about 44-47",
+          "life_stage": "middle-aged",
+          "role_in_beat": "Simón Bolívar, aged 45, in a nightshirt, half risen from the bed, sword in hand, turned toward the door"
+        }
+      ],
+      "film_visual_prompt": "Simón Bolívar, a man about forty-four to forty-seven, sits up in nightclothes on a canopy bed and turns toward the closed chamber door. His body twists toward the door at the right of the room; dark wood and whitewashed walls surround the bedchamber. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/c580008acbc3f7108bcd35ff892ca9929d3f7a4f816cdb0e15f1518d42ba5de2.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/b077a98b688b1c8120ece809a0c5382dcbeb8d476c3151397644a61c465f7fc9.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828, candlelit colonial bedchamber with a canopy bed. Manuela Sáenz, aged 30, dark hair loose, in a white nightdress, kneels on the bed and grips the arm of Simón Bolívar, , lean, greying dark curly hair, in a linen nightshirt, half risen with a sword in hand, facing the door. Her face, close and centred, is urgent and certain as she turns him toward a shuttered window behind them. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Simón Bolívar (a man). Must show: Manuela's face, urgent and set; her hand on Bolívar's arm; a window behind them. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "longform_beat_id": "4.5",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4caedf73b5edb87f52ea3c73b4f5b8fc5a8f54c722eea521c43fad5799a5e145.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Manuela stands in the gallery facing the armed officers and points them down the corridor",
+        "supported_setting": "a gallery of the Palacio de San Carlos, Bogotá, the night of 25 September 1828",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Manuela Sáenz, aged 30, in a nightdress and dark shawl, seen over her shoulder, facing the officers"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the mutinous officers, swords drawn, listening to her"
+          }
+        ],
+        "must_show": [
+          "Manuela facing the officers alone",
+          "the officers' swords and faces turned to her",
+          "her arm pointing down the dark gallery"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "daylight",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1828,
+          "end_year": 1830,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f48",
+          "f47"
+        ],
+        "event_fact_ids": [
+          "f48",
+          "f47"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f48",
+        "f47"
+      ],
+      "narration_excerpt": "Then she turned to face them. She told them he was still in the building,",
+      "start_char": 217,
+      "end_char": 290,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the men's attention pulled away from the window",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828, a dark colonial palace gallery lit by one lantern. Over the shoulder of Manuela Sáenz, aged 30, dark hair loose, a dark shawl over a white nightdress, standing alone and calm. Before her, three officers in 1820s dark-blue army coats, swords drawn, faces turned to her, listening. Her arm points steadily past them down the long dark corridor. The officers' faces sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.9200000000000017,
+      "timeline_start": 14.279,
+      "source_audio_start": 14.447083333333332,
+      "source_audio_end": 18.367083333333333,
+      "emphasis_word": "lost",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.5",
+        "place": "a palace gallery",
+        "camera_angle": "over_the_shoulder",
+        "movement": "drift left",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "reaction",
+        "fact_ids": [
+          "f48"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "the mutinous officers, listening, swords drawn, looking down the gallery"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 30, seen from behind, pointing down the gallery"
+          }
+        ],
+        "supported_action": "the officers turn where she points",
+        "supported_setting": "a gallery of the Palacio de San Carlos, 1828",
+        "must_show": [
+          "the officers turning to look where she points",
+          "her arm pointing down the dark gallery"
+        ],
+        "may_stage": [
+          "lanterns",
+          "doors along the gallery"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "her face",
+          "anything from a later era"
+        ],
+        "visual_tension": "the men's attention pulled away from the window",
+        "visual_change": "the men's faces react to her lie",
+        "composition_hook": "over her shoulder; the officers' faces in the light",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f48"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Manuela Sáenz",
+          "role_summary": "documentary subject: Ecuadorian revolutionary who supported South American independence and saved Simón Bolívar from an assassination attempt in 1828 (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-33",
+          "life_stage": "adult",
+          "physical_condition": "Not specified",
+          "role_in_beat": "Manuela Sáenz, aged 30, in a nightdress and dark shawl, seen over her shoulder, facing the officers"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "the mutinous officers, swords drawn, listening to her"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. From behind Manuela Sáenz, a woman about thirty to thirty-three, her outstretched arm points down the palace gallery. Mutinous officers with drawn swords turn their faces toward the direction of her gesture, lantern light catching them among the wooden doors and stone floor. Manuela Sáenz (Not specified). Medium view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4caedf73b5edb87f52ea3c73b4f5b8fc5a8f54c722eea521c43fad5799a5e145.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/18d76dacb13c79666ec2bcb8b33622a9747b8de91ba3273a154c00f9695da846.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828, a dark colonial palace gallery lit by one lantern. Over the shoulder of Manuela Sáenz, aged 30, dark hair loose, a dark shawl over a white nightdress, standing alone and calm. Before her, three officers in 1820s dark-blue army coats, swords drawn, faces turned to her, listening. Her arm points steadily past them down the long dark corridor. The officers' faces sit in the centre of the frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Must show: Manuela facing the officers alone; the officers' swords and faces turned to her; her arm pointing down the dark gallery. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed",
+      "transition": "push",
+      "transition_seconds": 0.3
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6",
+        "4.7"
+      ],
+      "longform_beat_id": "4.5",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4caedf73b5edb87f52ea3c73b4f5b8fc5a8f54c722eea521c43fad5799a5e145.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4caedf73b5edb87f52ea3c73b4f5b8fc5a8f54c722eea521c43fad5799a5e145.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Manuela kneels to tend a wounded man on the floor while the armed officers wait over her with a lantern",
+        "supported_setting": "a corridor of the Palacio de San Carlos, Bogotá, the night of 25 September 1828",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Manuela Sáenz, aged 30, in a nightdress and shawl, kneeling beside a wounded man"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a wounded man lying against the wall"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the mutinous officers, standing impatiently over her, one holding a lantern"
+          }
+        ],
+        "must_show": [
+          "Manuela kneeling, her hands tending the wounded man",
+          "the officers standing over her with a lantern and swords",
+          "an open doorway to another room"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "gore",
+          "daylight",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1828,
+          "end_year": 1830,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f48"
+        ],
+        "event_fact_ids": [
+          "f48"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f48"
+      ],
+      "narration_excerpt": "and led them room to room, pretending to get lost. She even stopped to tend a wounded man.",
+      "start_char": 291,
+      "end_char": 381,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the men's attention pulled away from the window",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828, a dim corridor in a colonial palace with an open doorway beyond. Manuela Sáenz, aged 30, dark hair loose, dark shawl over a white nightdress, kneels and presses a cloth to the shoulder of a wounded man slumped against the wall. Above her, two officers in 1820s dark-blue army coats with drawn swords wait impatiently, one holding a lantern. Her calm face and hands sit in the centre of the frame. No gore. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": true,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 5.959,
+      "timeline_start": 18.199000000000005,
+      "source_audio_start": 18.367083333333333,
+      "source_audio_end": 24.326083333333333,
+      "emphasis_word": "lost",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.5",
+        "place": "a palace gallery",
+        "camera_angle": "over_the_shoulder",
+        "movement": "drift left",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "reaction",
+        "fact_ids": [
+          "f48"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "the mutinous officers, listening, swords drawn, looking down the gallery"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 30, seen from behind, pointing down the gallery"
+          }
+        ],
+        "supported_action": "the officers turn where she points",
+        "supported_setting": "a gallery of the Palacio de San Carlos, 1828",
+        "must_show": [
+          "the officers turning to look where she points",
+          "her arm pointing down the dark gallery"
+        ],
+        "may_stage": [
+          "lanterns",
+          "doors along the gallery"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "her face",
+          "anything from a later era"
+        ],
+        "visual_tension": "the men's attention pulled away from the window",
+        "visual_change": "the men's faces react to her lie",
+        "composition_hook": "over her shoulder; the officers' faces in the light",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f48"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Manuela Sáenz",
+          "role_summary": "documentary subject: Ecuadorian revolutionary who supported South American independence and saved Simón Bolívar from an assassination attempt in 1828 (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-33",
+          "life_stage": "adult",
+          "physical_condition": "Not specified",
+          "role_in_beat": "Manuela Sáenz, aged 30, in a nightdress and shawl, kneeling beside a wounded man"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a wounded man lying against the wall"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "the mutinous officers, standing impatiently over her, one holding a lantern"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. From behind Manuela Sáenz, a woman about thirty to thirty-three, her outstretched arm points down the palace gallery. Mutinous officers with drawn swords turn their faces toward the direction of her gesture, lantern light catching them among the wooden doors and stone floor. Manuela Sáenz (Not specified). Medium view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/b73d40b091874446ef80e855503be353524248bbfee80e3c64304f198317e403.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828, a dim corridor in a colonial palace with an open doorway beyond. Manuela Sáenz, aged 30, dark hair loose, dark shawl over a white nightdress, kneels and presses a cloth to the shoulder of a wounded man slumped against the wall. Above her, two officers in 1820s dark-blue army coats with drawn swords wait impatiently, one holding a lantern. Her calm face and hands sit in the centre of the frame. No gore. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Must show: Manuela kneeling, her hands tending the wounded man; the officers standing over her with a lantern and swords; an open doorway to another room. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.9"
+      ],
+      "longform_beat_id": "4.9",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4aa02e9c05a747c7bec72bc8391f5e14d11bd24d2fde1e68eefe8230c4b87cec.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Manuela lies on the gallery floor while the last of the officers go out through the far door",
+        "supported_setting": "a gallery of the Palacio de San Carlos, Bogotá, the night of 25 September 1828",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Manuela Sáenz, aged 30, on the floor after the beating, seen from above at a distance"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the officers leaving through the far door"
+          }
+        ],
+        "must_show": [
+          "Manuela on the floor",
+          "the officers leaving through a far door"
+        ],
+        "must_not_show": [
+          "blows being struck",
+          "blood",
+          "her face",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1828,
+          "end_year": 1830,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f49"
+        ],
+        "event_fact_ids": [
+          "f49"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f49"
+      ],
+      "narration_excerpt": "They lost patience. They beat her, and they left.",
+      "start_char": 382,
+      "end_char": 431,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "loss",
+      "emotional_evidence": "the distance between the fallen woman and the departing men",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, night, Bogotá 1828, seen from above down a long colonial palace gallery with a stone floor. In the foreground, Manuela Sáenz, aged 30, lies still on the floor, her dark shawl and white nightdress spread around her, face turned away. Far down the gallery, the last officers in dark-blue 1820s army coats walk out through a lit doorway, their backs to her. Cold moonlight through arches, one fading lantern. No blood. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.02,
+      "zoom_to": 1.12,
+      "duration": 3.759999999999998,
+      "timeline_start": 24.158,
+      "source_audio_start": 24.687083333333334,
+      "source_audio_end": 28.44708333333333,
+      "emphasis_word": "beat",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "film_visual_card": {
+        "beat_id": "4.9",
+        "place": "a palace gallery",
+        "camera_angle": "eye_level",
+        "movement": "static",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f49"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_20",
+        "visual_job": "aftermath",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 30, on the floor after the beating, seen from above at a distance"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the officers leaving through the far door"
+          }
+        ],
+        "supported_action": "Manuela lies on the gallery floor while the last of the officers go out through the far door",
+        "supported_setting": "a gallery of the Palacio de San Carlos, 1828",
+        "must_show": [
+          "Manuela on the floor",
+          "the officers leaving through a far door"
+        ],
+        "may_stage": [
+          "a lantern on its side",
+          "an open door"
+        ],
+        "must_not_show": [
+          "blows being struck",
+          "blood",
+          "her face",
+          "anything from a later era"
+        ],
+        "visual_tension": "the distance between the fallen woman and the departing men",
+        "visual_change": "the empty room fills with the aftermath",
+        "composition_hook": "high angle; her figure low in the frame, the door and departing men far away",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "bottom",
+        "visual_emotion": "loss",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f49"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Manuela Sáenz",
+          "role_summary": "documentary subject: Ecuadorian revolutionary who supported South American independence and saved Simón Bolívar from an assassination attempt in 1828 (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 30-33",
+          "life_stage": "adult",
+          "physical_condition": "Not specified",
+          "role_in_beat": "Manuela Sáenz, aged 30, on the floor after the beating, seen from above at a distance"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "the officers leaving through the far door"
+        }
+      ],
+      "film_visual_prompt": "Manuela Sáenz, a woman about thirty to thirty-three, lies on the palace gallery floor in the lower part of the view. Far across the stone passage, officers leave through a distant door; the broad space between her still figure and the departing men fills the gallery. Manuela Sáenz (Not specified). Wide view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4aa02e9c05a747c7bec72bc8391f5e14d11bd24d2fde1e68eefe8230c4b87cec.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/images/4854eb37b9d189186ca5f929dae7227938c496d1fa23c4fccacf1b1604960e3a.jpg",
+      "vertical_prompt": "Vertical 9:16, night, Bogotá 1828, seen from above down a long colonial palace gallery with a stone floor. In the foreground, Manuela Sáenz, aged 30, lies still on the floor, her dark shawl and white nightdress spread around her, face turned away. Far down the gallery, the last officers in dark-blue 1820s army coats walk out through a lit doorway, their backs to her. Cold moonlight through arches, one fading lantern. No blood. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Manuela Sáenz (a woman; Not specified). Must show: Manuela on the floor; the officers leaving through a far door. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed",
+      "transition": "cut",
+      "transition_seconds": 0
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.8",
+        "4.10"
+      ],
+      "longform_beat_id": "4.10",
+      "source_asset_id": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-3.jpg",
+      "source_image": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/media/archive-3.jpg",
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "beat_id": "4.10",
+        "place": "the palace bedchamber, at the open window",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f98",
+          "f50"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "reveal",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 30, standing still by the open window"
+          }
+        ],
+        "supported_action": "Manuela stands at the open window he escaped through",
+        "supported_setting": "Bolívar's bedchamber in the Palacio de San Carlos, 1828",
+        "must_show": [
+          "Manuela at the open window",
+          "the window's frame"
+        ],
+        "may_stage": [
+          "the empty bed behind",
+          "a candle"
+        ],
+        "must_not_show": [
+          "Bolívar",
+          "a ceremony",
+          "anything from a later era"
+        ],
+        "visual_tension": "the empty window and the woman who stayed",
+        "visual_change": "from the floor to her standing at the window",
+        "composition_hook": "Manuela in profile at the window, the dark night beyond",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "the Liberator of the Liberator",
+          "type": "quote"
+        },
+        "event_fact_ids": [
+          "f98",
+          "f50"
+        ],
+        "view_direction": "front"
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f98",
+        "f50"
+      ],
+      "narration_excerpt": "Bolívar got away. He called her the Liberator of the Liberator.",
+      "start_char": 432,
+      "end_char": 495,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the empty window and the woman who stayed",
+      "focal_anchor": "center_right",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Manuela Sáenz, a woman, stands in profile beside the open window of Bolivar’s bedchamber. The empty window frame opens onto the dark night; the bed sits behind her in the shadowed room. Her still figure remains beside the opening, framed by the window and the dim interior. Manuela Sáenz (Not specified). Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "vertical_strategy": "framed_archive",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "slow_push",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "duration": 4.012111111111114,
+      "timeline_start": 27.918000000000003,
+      "source_audio_start": 29.326083333333333,
+      "source_audio_end": 33.33819444444445,
+      "emphasis_word": "Liberator",
+      "sfx_hint": null,
+      "ambience_hint": null,
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "vertical_asset": "/tmp/video-output/runs/20261120T104434Z-879f875cff11/short-vertical/archive-3-framed-vertical.jpg",
+      "image_review": "failed"
+    }
+  ],
+  "duration_seconds": 31.93,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Bolívar escaped, and later called Manuela the Liberator of the Liberator.",
+  "larger_curiosity": "",
+  "word_count": 94,
+  "episode": {
+    "source_scene_index": 4,
+    "scene_title": "The window",
+    "source_beat_ids": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10"
+    ],
+    "allowed_fact_ids": [
+      "f46",
+      "f98",
+      "f47",
+      "f48",
+      "f49",
+      "f50",
+      "f6"
+    ],
+    "micro_payoff": "Bolívar escapes the assassins, who beat Manuela and leave; later he calls her the Liberator of the Liberator.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 2,
+    "vertical_crops": 0,
+    "vertical_regenerations": 5
+  },
+  "image_review": {
+    "checked": 8,
+    "unchecked": [],
+    "failed": [
+      "short.1.1",
+      "short.5.1"
+    ],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 4,
+    "retakes": [],
+    "applied": [
+      {
+        "shot_id": "short.4.1",
+        "transition": "cut",
+        "reason": "From her on the floor to 'Bolívar got away', a hard cut lands the payoff. A zoom_through would turn the beating into a flourish."
+      }
+    ],
+    "refused": [],
+    "offered": [
+      {
+        "id": "a1",
+        "shot_id": "short.2.1",
+        "template": "place_locator",
+        "anchors": [
+          "Bogotá"
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "grounded_digits": [
+    "1827"
+  ],
+  "story": {
+    "micro_payoff": "Bolívar escaped, and later called Manuela the Liberator of the Liberator.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261120T104434Z-879f875cff11_short_01",
+  "source_video_id": "20261120T104434Z-879f875cff11",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
