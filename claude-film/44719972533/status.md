@@ -1,7 +1,7 @@
-# Run status at 2026-11-20 10:31:51 UTC
+# Run status at 2026-11-20 10:36:55 UTC
 
-- Job running for 0m08s
-- Director deadline in 2h44m
+- Job running for 5m12s
+- Director deadline in 2h39m
 - Waiting asks: none
 
 ## Steps
@@ -10,17 +10,17 @@
 - 2. Set the time limits: completed success (0s)
 - 3. Check out the pipeline code: completed success (5s)
 - 4. Set up Python 3.11: completed success (2s)
-- 5. Ship the logs every 5 minutes (to the run-logs branch): in_progress 
-- 6. Install system dependencies and fonts: pending 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Save the scene vision models: pending 
-- 12. Offline regression gate before paid work: pending 
-- 13. Read the submitted idea: pending 
-- 14. Research the subject: pending 
-- 15. Writer (Claude Opus) writes and checks the narration: pending 
+- 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
+- 6. Install system dependencies and fonts: completed success (20s)
+- 7. Install Python dependencies: completed success (24s)
+- 8. Restore the scene vision models: completed success (0s)
+- 9. Download the scene vision models: completed success (2s)
+- 10. Check the scene vision models: completed success (0s)
+- 11. Save the scene vision models: completed success (3s)
+- 12. Offline regression gate before paid work: completed success (9s)
+- 13. Read the submitted idea: completed skipped (0s)
+- 14. Research the subject: completed success (73s)
+- 15. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 16. Report the writer session: pending 
 - 17. Act on the writer's verdict: pending 
 - 18. Check the narration is ready: pending 
@@ -43,6 +43,7 @@
 - 35. Report the idea's result on its issue: pending 
 - 36. Ship the logs one last time: pending 
 - 37. Alert on a failure the run could not report itself: pending 
+- 72. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 73. Post Set up Python 3.11: pending 
 - 74. Post Check out the pipeline code: pending 
 **route**: completed skipped
