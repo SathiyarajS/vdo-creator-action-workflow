@@ -1,19 +1,12 @@
 {
- "round": 3,
+ "round": 6,
  "max_rounds": 3,
- "flagged": [
-  {
-   "part": "scene 6",
-   "sentence": "But until the mid-1840s, she stayed in the fight.",
-   "kind": "code",
-   "issue": "the number '1840' is in neither its facts nor the article"
-  }
- ],
+ "flagged": [],
  "sentence_check": "done",
- "clean": false,
+ "clean": true,
  "length": {
-  "words": 874,
-  "seconds": 362,
+  "words": 857,
+  "seconds": 355,
   "target_words": [
    720,
    870
@@ -22,7 +15,7 @@
    300.0,
    360.0
   ],
-  "verdict": "too long: cut about 4 words"
+  "verdict": "fits"
  },
  "short_length": {
   "beats": 5,
@@ -82,5 +75,5 @@
   "source": "writer",
   "widened": []
  },
- "next": "run settle: the last round is used; length: too long: cut about 4 words"
+ "next": "clean: go on"
 }

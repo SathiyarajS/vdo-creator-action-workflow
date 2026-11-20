@@ -1,8 +1,10 @@
-# Run status at 2026-11-20 10:41:57 UTC
+# Run status at 2026-11-20 10:47:00 UTC
 
-- Job running for 10m14s
-- Director deadline in 2h34m
-- Waiting asks: none
+- Job running for 15m17s
+- Director deadline in 2h29m
+- Film run: running
+- Director: running, 0 asks answered
+- Waiting asks: 001-shot_cards (waiting 0m31s)
 
 ## Steps
 **film**: in_progress 
@@ -20,13 +22,13 @@
 - 12. Offline regression gate before paid work: completed success (9s)
 - 13. Read the submitted idea: completed skipped (0s)
 - 14. Research the subject: completed success (73s)
-- 15. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 16. Report the writer session: pending 
-- 17. Act on the writer's verdict: pending 
-- 18. Check the narration is ready: pending 
-- 19. Post the idea's changes on its issue: pending 
-- 20. Start the film run (waits on the director): pending 
-- 21. Director (Claude Opus) directs the film: pending 
+- 15. Writer (Claude Opus) writes and checks the narration: completed success (630s)
+- 16. Report the writer session: completed success (0s)
+- 17. Act on the writer's verdict: completed success (0s)
+- 18. Check the narration is ready: completed success (0s)
+- 19. Post the idea's changes on its issue: completed skipped (0s)
+- 20. Start the film run (waits on the director): completed success (1s)
+- 21. Director (Claude Opus) directs the film: in_progress 
 - 22. Report the director session: pending 
 - 23. Reviewer (Claude Sonnet) reviews the pictures: pending 
 - 24. Report the reviewer session: pending 
@@ -43,8 +45,31 @@
 - 35. Report the idea's result on its issue: pending 
 - 36. Ship the logs one last time: pending 
 - 37. Alert on a failure the run could not report itself: pending 
+- 71. Post Director (Claude Opus) directs the film: pending 
 - 72. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 73. Post Set up Python 3.11: pending 
 - 74. Post Check out the pipeline code: pending 
 **route**: completed skipped
 **keepalive**: completed skipped
+
+## Last director events
+```
+2026-11-20 10:44:34Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-20 13:16:43Z
+2026-11-20 10:46:28Z ask 001-shot_cards written (49928 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-11-20 10:44:34,142 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-20 13:16:43Z
+2026-11-20 10:44:36,085 INFO Run 20261120T104434Z-879f875cff11: selected Manuela Sáenz
+2026-11-20 10:44:36,643 INFO Verified Manuela Sáenz -> Manuela Sáenz via wikidata Q372074
+2026-11-20 10:44:37,160 INFO No signature for the reveal: No free signature linked to the verified subject
+2026-11-20 10:44:37,160 INFO Verified source and portrait; generating grounded script
+2026-11-20 10:45:14,838 INFO Story scope: event_sequence (writer) -- The Numancia regiment conspiracy in Lima (1820-21); Refusing her husband's offer to return (1822 onward); The Third Division mutiny in Lima (1827); The assassination night in Bogotá (25 September 1828); Exile and the revoked passport (1830-1835); Poverty in Paita and the saved letters; Death, the mass grave and the soil burial (1856, 2010) -- The film follows one linked thread, how she put herself between Bolívar and his enemies and what it cost her, from the drawing room to the mass grave and the soil that finally honoured her.
+2026-11-20 10:45:42,370 INFO Length plan: 98 ledger facts -> 834 words, 300-360s
+2026-11-20 10:46:00,863 INFO Estimated timings for 1 untimed word(s): home
+2026-11-20 10:46:10,978 INFO Name reveal ran 4.50s; using 'This is Manuela Sáenz.'
+2026-11-20 10:46:18,492 INFO Estimated timings for 3 untimed word(s): a mass grave
+2026-11-20 10:46:18,569 INFO Hook ran 7.10s; shortened to 'She fooled the assassins, and the Liberator survived. She was buried in a mass grave.' (6.20s)
+2026-11-20 10:46:28,291 INFO Director: ask 001-shot_cards written (49928 chars, 0 attachments); waiting
+```
