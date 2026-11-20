@@ -1,0 +1,86 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 6",
+   "sentence": "But until the mid-1840s, she stayed in the fight.",
+   "kind": "code",
+   "issue": "the number '1840' is in neither its facts nor the article"
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 874,
+  "seconds": 362,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "verdict": "too long: cut about 4 words"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 91,
+  "seconds": 36,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "The Numancia regiment conspiracy in Lima (1820-21)",
+   "Refusing her husband's offer to return (1822 onward)",
+   "The Third Division mutiny in Lima (1827)",
+   "The assassination night in Bogotá (25 September 1828)",
+   "Exile and the revoked passport (1830-1835)",
+   "Poverty in Paita and the saved letters",
+   "Death, the mass grave and the soil burial (1856, 2010)"
+  ],
+  "fact_ids": [
+   "f16",
+   "f17",
+   "f18",
+   "f19",
+   "f21",
+   "f24",
+   "f27",
+   "f28",
+   "f39",
+   "f40",
+   "f41",
+   "f42",
+   "f43",
+   "f44",
+   "f46",
+   "f47",
+   "f48",
+   "f49",
+   "f50",
+   "f52",
+   "f53",
+   "f58",
+   "f61",
+   "f63",
+   "f64",
+   "f66",
+   "f70",
+   "f71",
+   "f93",
+   "f94"
+  ],
+  "role": "",
+  "reason": "The film follows one linked thread, how she put herself between Bolívar and his enemies and what it cost her, from the drawing room to the mass grave and the soil that finally honoured her.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "run settle: the last round is used; length: too long: cut about 4 words"
+}
