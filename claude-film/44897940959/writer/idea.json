@@ -6,9 +6,9 @@
   "package_score": 0
  },
  "origin": "director",
- "hook": "A young woman led over a hundred people across the mountains to freedom. Neither side believed her.",
+ "hook": "A young woman walked over a hundred people to freedom. She confessed, and her captors didn't believe her.",
  "hook_shape": "feat",
- "hook_fact_ids": ["f3", "f53", "f36", "f64"],
+ "hook_fact_ids": ["f3", "f53", "f46", "f64"],
  "reveal": "Her name was Andrée de Jongh, code-named Postman.",
  "reveal_fact_ids": ["f1", "f41"],
  "story_scope": {
@@ -26,7 +26,7 @@
   },
   {
    "title": "Cavell's district",
-   "narration": "Her road to that door began when German troops overran Belgium in May 1940. She was twenty-three. In Brussels, she found safe houses, civilian clothes and false papers for British soldiers left behind at Dunkirk. Her heroine was Edith Cavell, a British nurse executed in Andrée's home district during the last war, for helping soldiers escape occupied Belgium. Now Andrée was doing the same work. She and two friends formed a group to get these men back to Britain. But a collaborator got inside it, and one of the three founders was arrested, then executed.",
+   "narration": "Her road to that door began when German troops overran Belgium in May 1940. She was twenty-three. In Brussels, she found safe houses, civilian clothes and false papers for British soldiers left behind at Dunkirk. Her heroine was Edith Cavell, a British nurse executed during the last war in Schaerbeek, where Andrée was born, for helping soldiers escape occupied Belgium. Now Andrée was doing the same work. She and two friends formed a group to get these men back to Britain. But a collaborator got inside it, and one of the three founders was arrested, then executed.",
    "fact_ids": ["f13", "f17", "f18", "f9", "f10", "f20", "f22"],
    "source_paragraphs": [6]
   },
@@ -38,31 +38,31 @@
   },
   {
    "title": "Her terms",
-   "narration": "Her offer was blunt. Pay the costs, about 8,000 of today's dollars a man, and she would bring out more. For three weeks, British officials doubted and delayed. One agent, Donald Darling, spoke up: the men she had brought, he said, were \"full of admiration for her.\" The British agreed. She took their money, and refused everything else they offered. Outsiders trying to control the line, she said, \"did not understand the spirit that drove the team.\" She was twenty-four, setting terms for governments at war. Darling gave her a code name: Postman.",
+   "narration": "Back in Bilbao, her offer was blunt. Pay the costs, about 8,000 of today's dollars a man, and she would bring out more. For three weeks, British officials doubted and delayed. One agent, Donald Darling, spoke up: the men she had brought, he said, were \"full of admiration for her.\" The British agreed. She took their money, and refused everything else they offered. The British and Belgian efforts to control the line, she said, came from people who \"did not understand the spirit that drove the team.\" She was twenty-four, setting terms for governments at war. Darling gave her a code name: Postman.",
    "fact_ids": ["f37", "f38", "f106", "f107", "f39", "f40", "f93", "f96", "f95", "f89", "f41"],
    "source_paragraphs": []
   },
   {
    "title": "The road south",
-   "narration": "Now the Postman had a route to run. With Belgium unsafe after Deppé's arrest, she moved to France. Her father took over in Belgium, then joined her in Paris. Airmen were hidden, given false papers, and taken some 700 kilometres south by train, usually with Andrée as their escort. Then she walked them over the mountains into Spain, handed them to the British, took money and messages, and turned back to do it again. Most helpers along the way were never repaid. Estimates of her round trips run from sixteen to twenty-four.",
+   "narration": "Now the Postman had a route to run. With Belgium unsafe after Deppé's arrest, she moved to France. Her father took over in Belgium, then joined her in Paris. Airmen were hidden, given false papers, and taken some 700 kilometres south by train, usually escorted by Andrée. Then she walked them over the mountains into Spain, handed them to the British, took money and messages, and turned back to do it again. Most helpers along the way were never repaid. Estimates of her round trips run from sixteen to twenty-four. Every one of them meant crossing the Pyrenees on foot.",
    "fact_ids": ["f42", "f43", "f44", "f101", "f102", "f103", "f46", "f49", "f50", "f51", "f52"],
    "source_paragraphs": []
   },
   {
    "title": "The flooded river",
-   "narration": "In January 1943, Andrée led three British airmen south once more. From the station at Saint-Jean-de-Luz, they walked two hours in the rain to Urrugne, the last stop before the mountains. With them was her favourite guide, a Basque smuggler wanted by the police on both sides of the border. They stopped at the house of a Basque woman, Frantxia Usandizanga. The border was seven kilometres away. But the river was in flood, too dangerous to cross. So they spent the night. The next morning, ten German soldiers arrested them in the house. They had been betrayed, probably by a farm worker Andrée knew but did not trust.",
+   "narration": "In January 1943, Andrée led three British airmen south once more. From the station at Saint-Jean-de-Luz, they walked two hours in the rain to Urrugne, the last stop before the mountains. With them was her favourite guide, a Basque smuggler wanted by the police on both sides of the border. They stopped at the house of a Basque woman, Frantxia Usandizanga. The border was seven kilometres away. But the river was in flood, too dangerous to cross. The guide slept at another house. Andrée and the airmen stayed with Frantxia. The next morning, ten German soldiers arrested all four of them, and Frantxia too. They had been betrayed, probably by a farm worker Andrée knew but did not trust.",
    "fact_ids": ["f54", "f55", "f56", "f57", "f58", "f59", "f60", "f61"],
    "source_paragraphs": []
   },
   {
    "title": "The truth nobody believed",
-   "narration": "She was sent to Fresnes prison in Paris, and later to Ravensbrück and Mauthausen. German military intelligence interrogated her nineteen times. The Gestapo, twice more. Her father was under suspicion. She could stay silent. Or she could shield him by claiming the line as her own, though one of its founders had already been executed. She told them the truth. She was the leader. They did not believe her. They saw a slight young woman, a minor helper at most. Think of that. Their mistake probably saved her from execution.",
-   "fact_ids": ["f62", "f63", "f64", "f65", "f22"],
+   "narration": "She was sent to Fresnes prison in Paris, and later to Ravensbrück and Mauthausen. German military intelligence interrogated her nineteen times. The Gestapo, twice more. Her father was under suspicion. To shield him, she could take the whole line on herself, and the danger with it. She told them the truth. She was the leader. They did not believe her. They saw a slight young woman, a minor helper at most. Their mistake probably saved her from execution.",
+   "fact_ids": ["f62", "f63", "f64", "f65"],
    "source_paragraphs": []
   },
   {
    "title": "Who paid",
-   "narration": "The line did not die with her arrest. Under Jean Greindl and Antoine d'Ursel it kept running, and by the war's end it had helped more than seven hundred Allied soldiers reach safety. But the people around her paid. Her father was arrested that June, and executed the next spring. Frantxia Usandizanga died at a guard's hands in Ravensbrück, shortly before the camp was freed. Many of Andrée's colleagues died in captivity. When the Allies freed Andrée in April 1945, she was gravely ill and undernourished. But she was alive.",
+   "narration": "The line did not die with her arrest. Jean Greindl and Antoine d'Ursel kept it running, and by the war's end it had helped more than seven hundred Allied soldiers reach safety. But not everyone came home. Her father was arrested that June, and executed the next spring. Frantxia Usandizanga died at a guard's hands in Ravensbrück, shortly before the camp was freed. Many of Andrée's colleagues died in captivity. When the Allies freed Andrée in April 1945, she was gravely ill and undernourished. But she was alive.",
    "fact_ids": ["f67", "f70", "f72", "f69", "f71", "f68"],
    "source_paragraphs": []
   }
@@ -70,7 +70,7 @@
  "payoff_scene": 7,
  "closing": "That summer, in the middle of the night, she turned up at Donald Darling's office in Paris, still in the pink and white striped dress of the camp. Her health never fully recovered. Yet she finished her nursing studies and went to treat lepers in Africa. The novelist Graham Greene wrote that he asked her why she had come to the Congo. \"Because from the age of fifteen I wanted to cure lepers,\" she said. \"If I had delayed any longer it would have been too late.\"",
  "closing_fact_ids": ["f73", "f74", "f75", "f76", "f77", "f12", "f81", "f82"],
- "question": "Her father was under suspicion and she was facing her interrogators: would you have claimed the escape line as your own to shield him?",
+ "question": "Would you own up to something dangerous to protect someone you love?",
  "title": "She Smuggled 100+ People Over the Pyrenees Past the Nazis — Andrée de Jongh",
  "description": "In 1941 a young Belgian woman walked into the British consulate in Bilbao with three men she had led out of occupied Belgium and over the Pyrenees on foot. The British suspected she was a German spy. This is the story of Andrée de Jongh and the Comet Line: the crossings, the flooded river that ended them, and the confession her captors refused to believe.",
  "tags": ["Andrée de Jongh", "Comet Line", "Belgian Resistance", "World War II", "WW2 history", "Pyrenees", "escape lines", "Allied airmen", "women in history", "Ravensbrück", "true story documentary"],

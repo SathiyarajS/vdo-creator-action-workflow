@@ -110,6 +110,45 @@
    "answered": true,
    "seconds": 14.002,
    "notes": []
+  },
+  {
+   "ask": "012-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 234.024,
+   "notes": [
+    "Title, thumbnail, hook and reveal are left alone. The title is 75 characters, the hook falls in its first 55, and '100+' and 'over a hundred' are supported by the 118 escorted (f3, f53). The 16-24 round-trip range keeps the disagreement between sources visible.",
+    "The pinned question borrowed her interrogation and her father. The replacement keeps the theme (owning a dangerous truth to protect someone) without any detail of her life."
+   ]
+  },
+  {
+   "ask": "013-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 56.006,
+   "notes": []
+  },
+  {
+   "ask": "014-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.006,
+   "notes": []
+  },
+  {
+   "ask": "015-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 56.007,
+   "notes": []
   }
  ],
  "vision_calls": []

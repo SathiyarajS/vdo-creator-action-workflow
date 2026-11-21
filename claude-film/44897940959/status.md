@@ -1,9 +1,9 @@
-# Run status at 2026-11-21 11:27:18 UTC
+# Run status at 2026-11-21 11:32:21 UTC
 
-- Job running for 15m22s
-- Director deadline in 2h29m
-- Director: running, 11 asks answered
-- Waiting asks: 012-repair (waiting 2m41s)
+- Job running for 20m25s
+- Director deadline in 2h24m
+- Director: running, 15 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -44,12 +44,6 @@
 
 ## Last director events
 ```
-2026-11-21 11:13:59Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
-2026-11-21 11:13:59Z ask 001-suitability written (14161 chars, 0 attachments); waiting
-2026-11-21 11:14:11Z ask 001-suitability answered after 12s
-2026-11-21 11:14:12Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
-2026-11-21 11:14:12Z ask 002-ledger written (16262 chars, 0 attachments); waiting
-2026-11-21 11:14:12Z ask 003-ledger written (18081 chars, 0 attachments); waiting
 2026-11-21 11:14:12Z ask 004-ledger written (5768 chars, 0 attachments); waiting
 2026-11-21 11:14:38Z ask 002-ledger answered after 26s
 2026-11-21 11:15:04Z ask 003-ledger answered after 52s
@@ -71,4 +65,13 @@
 2026-11-21 11:24:21Z ask 011-table_read answered after 14s
 2026-11-21 11:24:37Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
 2026-11-21 11:24:37Z ask 012-repair written (175361 chars, 0 attachments); waiting
+2026-11-21 11:28:31Z ask 012-repair answered after 234s; notes: ["Title, thumbnail, hook and reveal are left alone. The title is 75 characters, the hook falls in its first 55, and '100+' and 'over a hundred' are supported by the 118 escorted (f3, f53). The 16-24 round-trip range keeps the disagreement between sources visible.", 'The pinned question borrowed her interrogation and her father. The replacement keeps the theme (owning a dangerous truth to protect someone) without any detail of her life.']
+2026-11-21 11:29:00Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
+2026-11-21 11:29:00Z ask 013-fact_check written (173854 chars, 0 attachments); waiting
+2026-11-21 11:29:56Z ask 013-fact_check answered after 56s
+2026-11-21 11:30:25Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
+2026-11-21 11:30:25Z ask 014-fact_check written (173856 chars, 0 attachments); waiting
+2026-11-21 11:31:19Z ask 014-fact_check answered after 54s
+2026-11-21 11:31:19Z ask 015-fact_check written (173856 chars, 0 attachments); waiting
+2026-11-21 11:32:15Z ask 015-fact_check answered after 56s
 ```
