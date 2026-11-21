@@ -1,9 +1,10 @@
-# Run status at 2026-11-21 11:32:21 UTC
+# Run status at 2026-11-21 11:37:23 UTC
 
-- Job running for 20m25s
-- Director deadline in 2h24m
-- Director: running, 15 asks answered
-- Waiting asks: none
+- Job running for 25m27s
+- Director deadline in 2h19m
+- Film run: running
+- Director: running, 19 asks answered
+- Waiting asks: 020-montage (waiting 0m13s)
 
 ## Steps
 **film**: in_progress 
@@ -23,13 +24,13 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (16s)
 - 15. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 16. Research the subject: completed success (240s)
-- 17. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 18. Report the writer session: pending 
-- 19. Act on the writer's verdict: pending 
-- 20. Check the narration is ready: pending 
-- 21. Post the idea's changes on its issue: pending 
-- 22. Start the film run (waits on the director): pending 
-- 23. Wait for the film run: pending 
+- 17. Writer (Claude Opus) writes and checks the narration: completed success (966s)
+- 18. Report the writer session: completed success (0s)
+- 19. Act on the writer's verdict: completed success (0s)
+- 20. Check the narration is ready: completed success (0s)
+- 21. Post the idea's changes on its issue: completed skipped (0s)
+- 22. Start the film run (waits on the director): completed success (0s)
+- 23. Wait for the film run: in_progress 
 - 24. Stop tier sessions and archive result records: pending 
 - 25. Keep validated declarative recipes in the library: pending 
 - 26. Propose new Python effects for review: pending 
@@ -44,17 +45,6 @@
 
 ## Last director events
 ```
-2026-11-21 11:14:12Z ask 004-ledger written (5768 chars, 0 attachments); waiting
-2026-11-21 11:14:38Z ask 002-ledger answered after 26s
-2026-11-21 11:15:04Z ask 003-ledger answered after 52s
-2026-11-21 11:15:14Z ask 004-ledger answered after 62s
-2026-11-21 11:15:14Z ask 005-ledger written (4898 chars, 0 attachments); waiting
-2026-11-21 11:15:24Z ask 005-ledger answered after 10s
-2026-11-21 11:15:26Z ask 006-ledger written (10853 chars, 0 attachments); waiting
-2026-11-21 11:15:46Z ask 006-ledger answered after 20s
-2026-11-21 11:15:46Z ask 007-ledger written (4986 chars, 0 attachments); waiting
-2026-11-21 11:15:58Z ask 007-ledger answered after 12s
-2026-11-21 11:15:58Z ask 008-ledger written (4833 chars, 0 attachments); waiting
 2026-11-21 11:16:10Z ask 008-ledger answered after 12s
 2026-11-21 11:16:10Z ask 009-dossier written (233698 chars, 0 attachments); waiting
 2026-11-21 11:17:16Z ask 009-dossier answered after 66s
@@ -74,4 +64,32 @@
 2026-11-21 11:31:19Z ask 014-fact_check answered after 54s
 2026-11-21 11:31:19Z ask 015-fact_check written (173856 chars, 0 attachments); waiting
 2026-11-21 11:32:15Z ask 015-fact_check answered after 56s
+2026-11-21 11:32:38Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
+2026-11-21 11:32:38Z ask 016-fact_check written (173815 chars, 0 attachments); waiting
+2026-11-21 11:33:30Z ask 016-fact_check answered after 52s
+2026-11-21 11:34:02Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
+2026-11-21 11:34:04Z ask 017-idea_check written (51433 chars, 0 attachments); waiting
+2026-11-21 11:34:28Z ask 017-idea_check answered after 24s
+2026-11-21 11:34:28Z ask 018-screenplay written (17452 chars, 0 attachments); waiting
+2026-11-21 11:35:18Z ask 018-screenplay answered after 50s; notes: ["Payoff is scene 7: the doubt that met her at the Bilbao consulate in scene 1 comes back as the Germans' disbelief, and this time it saves her life. Scene 8 is the aftermath that resolves it.", "physical_description uses only f64's 'slight, young woman'; no other appearance facts exist.", 'Montage in story order: safe houses and false papers in Brussels (f18), escorting airmen by train and over the Pyrenees (f46), the arrest in Urrugne (f60).', "The central question leaves out the 700+ figure on purpose: f67 credits it to the line under Greindl and d'Ursel after her arrest, not to her personally."]
+2026-11-21 11:35:19Z ask 019-poster written (153825 chars, 0 attachments); waiting
+2026-11-21 11:37:09Z ask 019-poster answered after 110s; notes: ['Age check: born 30 November 1916, so she is 26 in January 1943 (arrest and interrogations) and 24 in August 1941 (Bilbao). Use the portrait for identity only, not a later-life look.', "'No one believed' follows the film's own words ('They did not believe her') and the story promise ('a young woman nobody believed'). It refers to her German captors; the British doubt in Bilbao supports the same theme.", 'The lopsided candidate uses 19, the spoken Abwehr count, not a total of 21 that is never said on screen. It undercounts and never inflates.']
+2026-11-21 11:37:10Z ask 020-montage written (224878 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-11-21 11:34:02,422 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
+2026-11-21 11:34:03,345 INFO Run 20261121T113402Z-9bc5fe3cd3c4: selected Andrée de Jongh
+2026-11-21 11:34:03,939 INFO Verified Andrée de Jongh -> Andrée de Jongh via wikidata Q461027
+2026-11-21 11:34:04,820 INFO No signature for the reveal: No free signature linked to the verified subject
+2026-11-21 11:34:04,820 INFO Verified source and portrait; generating grounded script
+2026-11-21 11:34:04,823 INFO Director: ask 017-idea_check written (51433 chars, 0 attachments); waiting
+2026-11-21 11:34:28,825 INFO Director: ask 017-idea_check answered after 24s
+2026-11-21 11:34:28,839 INFO Director: ask 018-screenplay written (17452 chars, 0 attachments); waiting
+2026-11-21 11:35:18,845 INFO Director: ask 018-screenplay answered after 50s; notes: ["Payoff is scene 7: the doubt that met her at the Bilbao consulate in scene 1 comes back as the Germans' disbelief, and this time it saves her life. Scene 8 is the aftermath that resolves it.", "physical_description uses only f64's 'slight, young woman'; no other appearance facts exist.", 'Montage in story order: safe houses and false papers in Brussels (f18), escorting airmen by train and over the Pyrenees (f46), the arrest in Urrugne (f60).', "The central question leaves out the 700+ figure on purpose: f67 credits it to the line under Greindl and d'Ursel after her arrest, not to her personally."]
+2026-11-21 11:35:18,849 INFO Story scope: event_sequence (writer) -- the walk into the Bilbao consulate and her terms (1941); building the escape route over the Pyrenees; the flooded river and the arrest at Urrugne (January 1943); the interrogations and the confession nobody believed; what it cost and her return in 1945 -- The line from Bilbao to the arrest and the disbelieved confession is one linked arc of stakes, action and consequence; childhood and honours are left out.
+2026-11-21 11:35:19,208 INFO Director: ask 019-poster written (153825 chars, 0 attachments); waiting
+2026-11-21 11:37:09,221 INFO Director: ask 019-poster answered after 110s; notes: ['Age check: born 30 November 1916, so she is 26 in January 1943 (arrest and interrogations) and 24 in August 1941 (Bilbao). Use the portrait for identity only, not a later-life look.', "'No one believed' follows the film's own words ('They did not believe her') and the story promise ('a young woman nobody believed'). It refers to her German captors; the British doubt in Bilbao supports the same theme.", 'The lopsided candidate uses 19, the spoken Abwehr count, not a total of 21 that is never said on screen. It undercounts and never inflates.']
+2026-11-21 11:37:10,355 INFO Director: ask 020-montage written (224878 chars, 0 attachments); waiting
 ```

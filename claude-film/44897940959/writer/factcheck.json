@@ -1,12 +1,12 @@
 {
- "round": 2,
+ "round": 3,
  "max_rounds": 3,
  "flagged": [],
  "sentence_check": "done",
  "clean": true,
  "length": {
-  "words": 876,
-  "seconds": 362,
+  "words": 869,
+  "seconds": 360,
   "target_words": [
    720,
    870
@@ -15,7 +15,7 @@
    300.0,
    360.0
   ],
-  "verdict": "too long: cut about 6 words"
+  "verdict": "fits"
  },
  "short_length": {
   "beats": 6,
@@ -61,5 +61,5 @@
   "source": "writer",
   "widened": []
  },
- "next": "clean: go on; length: too long: cut about 6 words"
+ "next": "clean: go on"
 }
