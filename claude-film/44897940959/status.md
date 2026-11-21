@@ -1,10 +1,10 @@
-# Run status at 2026-11-21 13:23:32 UTC
+# Run status at 2026-11-21 13:28:35 UTC
 
-- Job running for 2h11m
-- Director deadline in 33m23s
+- Job running for 2h16m
+- Director deadline in 28m20s
 - Film run: running
-- Director: running, 61 asks answered
-- Waiting asks: none
+- Director: running, 62 asks answered
+- Waiting asks: 063-edit_decisions (waiting 0m18s)
 
 ## Steps
 **film**: in_progress 
@@ -45,9 +45,6 @@
 
 ## Last director events
 ```
-2026-11-21 13:08:59Z ask 044-prompt_writer answered after 134s; notes: ["3.2 is an environment card, so no one is named; the walkers number thirteen, the card's count, which matches the resolved characters (de Jongh, Deppé, Dupuich and ten escapers).", "3.5: the counted-people rule asks for visible faces, but this card's must_not_show rules out faces, so the seven are shown from behind, kept distinct and spaced so each can still be marked.", "3.3 and 3.7: no gender or age was supplied for Dupuich, Cromar, Merchiers or Sterckmans, so none is stated; Cromar's soldier role is left out because the wardrobe for this beat is civilian travelling clothes.", "3.7: 'as in 1.2' could not be resolved from this ask, so the framing follows the card's centre_right anchor and continuity_01, and no consulate staff are added because the card does not allow them."]
-2026-11-21 13:09:33Z ask 045-prompt_writer answered after 168s; notes: ['No age_display or life_stage was supplied; I used twenty-four because the card\'s must_show and role_in_beat both give it ("a slight young woman of 24", "aged 24").', 'Donald Darling has no age or appearance fields, so the prompt states neither and describes only his suit and the action.', '4.3 and 4.4 are object/environment cards, so nobody is named in them; 4.3 shows hands only, as the card requires.', "4.4's composition hook says 'as in 3.2'. I don't have 3.2's picture, so I followed focal_anchor 'top' and the continuity_08 profile: the file climbs toward the ridge at the top of the frame."]
-2026-11-21 13:10:21Z ask 046-prompt_writer answered after 216s; notes: ["5.3: this beat supplies no age_display or life_stage for Andrée de Jongh, so I left out the card's 'of 25' and the 'young' in her appearance_reference, and kept only 'a slight woman'. Her age comes through from the beats on either side.", "5.3: I wrote 'two men in borrowed civilian jackets' instead of 'airmen' so the image model doesn't draw flight gear. Both are counted, set apart and have visible faces so a later edit can mark them.", "5.1: I left the word 'Paris' out of the prompt so the model doesn't reach for landmarks; the Haussmann facades place the city.", "5.2: Frederic de Jongh's age is not given, so I didn't describe him as old, even though the continuity wardrobe says 'older'."]
 2026-11-21 13:11:07Z ask 047-prompt_writer answered after 262s; notes: ['6.7: the counted-people rule asks for visible faces, but the card requires the five arrested seen from behind, so they stay back-turned and clearly separated so the edit can still mark each one.', "6.4, 6.6, 6.7: Frantxia Usandizanga has no gender or age on record, so the prompts give neither and use only the supplied 'a Basque person'.", "6.2: the card's main_person mode puts the named walkers in frame, so they are introduced once each while every figure stays seen from behind."]
 2026-11-21 13:11:47Z ask 048-prompt_writer answered after 264s; notes: ["Ages for Andrée use the supplied age_display (about 26-29) rather than the card's '26', per the age rule.", "7.3: Frederic has no supplied age, gender or appearance fields, so the continuity wardrobe's 'older' is dropped; only clothing and the arrival suitcase from the 5.2 continuity profile are kept for the callback.", '7.5 is an object card, so the distant figure is left unnamed.']
 2026-11-21 13:12:19Z ask 049-prompt_writer answered after 252s; notes: ["8.2: the card allows four or five airmen; five makes the room feel more crowded than it can hide, which is the card's tension.", "8.5: the age is written from age_display 'about 28-29', and the gender comes from the appearance_reference 'A slight young woman' in one noun phrase. Her expression is left out and the feeling is carried by her body, the blanket and the open space."]
@@ -75,68 +72,71 @@
 2026-11-21 13:22:09Z ask 060-prompt_writer answered after 40s; notes: ["7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.", "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.", '7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering.']
 2026-11-21 13:22:46Z ask 061-metadata written (137855 chars, 0 attachments); waiting
 2026-11-21 13:23:18Z ask 061-metadata answered after 32s; notes: ["Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).", "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.", "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."]
+2026-11-21 13:26:39Z ask 062-picture_review written (18783 chars, 13 attachments); waiting
+2026-11-21 13:27:01Z ask 062-picture_review answered after 22s
+2026-11-21 13:28:16Z ask 063-edit_decisions written (111789 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-21 12:54:55,983 INFO Director: ask 033-beat_slicer answered after 52s
-2026-11-21 12:55:05,986 INFO Director: ask 034-beat_slicer answered after 62s
-2026-11-21 12:55:15,987 INFO Director: ask 035-beat_slicer answered after 60s
-2026-11-21 12:55:25,988 INFO Director: ask 036-beat_slicer answered after 60s
-2026-11-21 12:55:25,991 INFO Director: ask 037-character_registry written (13921 chars, 0 attachments); waiting
-2026-11-21 12:55:53,994 INFO Director: ask 037-character_registry answered after 28s; notes: ["Her father is named only as 'Frederic' in the facts, so the name is kept as written and no surname is added.", 'Merchiers and Sterckmans appear only by surname (f34), so they are given as written.', "Arnold Deppé is spelled 'Deppè' once in f20 and 'Deppé' everywhere else; the majority spelling is used.", 'Edith Cavell is included as her stated heroine (f10). She is not a participant in the 1940s scenes.']
-2026-11-21 12:55:55,109 INFO Director: ask 038-character_registry written (13627 chars, 0 attachments); waiting
-2026-11-21 12:56:11,111 INFO Director: ask 038-character_registry answered after 16s; notes: ["Only 'Basque' is stated as an ethnicity: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.", "Left out: 'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans), 'British' (Cavell, Darling, Creswell) and 'from Aberdeen' (Cromar). These are nationality or place of origin, not heritage.", 'Left out: Deppé, de Bliqui, de Greef and Frederic, because the source gives no heritage for them.']
-2026-11-21 12:56:11,114 INFO Director: ask 039-character_registry written (14097 chars, 0 attachments); waiting
-2026-11-21 12:56:29,116 INFO Director: ask 039-character_registry answered after 18s; notes: ['No listed person has a lasting, visible physical disability stated in the source.', "Andrée de Jongh: 'health problems that lasted for the rest of her life' is lasting but the source does not say how it shows; 'thin' (summer 1945) and 'gravely ill and undernourished' (April 1945) describe the post-camp moment, not a lasting condition. Pictures of 1945 may show her thin, but this is not a registry condition.", "Florentino Goikoetxea was 'wounded and captured' in 1944; the source gives no lasting effect, so he is omitted.", "Usandizanga's death and Frédéric de Jongh's execution are causes of death, so they are excluded."]
-2026-11-21 12:56:29,120 INFO Director: ask 040-visual_director written (54417 chars, 0 attachments); waiting
-2026-11-21 13:05:33,177 INFO Director: ask 040-visual_director answered after 544s; notes: ["Five callbacks, each source image reused only once: 3.7 goes back to 1.2 (her three men arrive in the opening scene), 4.4 to 3.2 (the team's work under the officials' quote), 6.1 to 5.3 (the same train south, 'once more'), 7.3 to 5.2 (the father she is shielding) and 8.1 to 1.3 (the route goes on without her). Callback cards cite only facts from their own scene.", "The registry gives no gender for de Bliqui, Deppe, Dupuich, Cromar, Merchiers, Sterckmans, Frederic or Usandizanga, so their roles avoid gendered words. They appear as back-turned figures, hands or distant shapes, or by name. The narration and f57 do call Frantxia 'a Basque woman' and Frederic 'her father', so a later stage may use those words.", '6.8 is about a betrayal the facts only call probable, so the doubt stays visible: a far, unidentifiable farm worker in the fields, never shown with soldiers or money.', "Only two beats are rated 5: the arrest at the farmhouse (6.7) and her liberation (8.5). The protagonist's face is required on at most two images per scene, and never on two new images in a row.", "2.3 shows Cavell doing the work she was executed for rather than the execution. 3.6 shows Deppe's imprisonment as an empty prison corridor. 8.3 shows the father's death as his coat on a hook. 8.4 shows the camp, not the killing."]
-2026-11-21 13:05:33,191 WARNING Visual direction validation found 5 issue(s); running one bounded Director repair
-2026-11-21 13:05:33,192 INFO Director: ask 041-visual_director written (42502 chars, 0 attachments); waiting
-2026-11-21 13:06:45,201 INFO Director: ask 041-visual_director answered after 72s; notes: ["1.3 and 8.1 share new profile continuity_30: 8.1 is a deliberate reuse_asset callback of the 1.3 crossing picture, so it is the same physical place; the profile's period 1941-44 covers both the 1941 crossing and the line continuing after her arrest.", '6.2 and 6.3 share continuity_31, one road outside Urrugne; the station at Saint-Jean-de-Luz is kept out of the frame.', "8.2's place is not given by the facts, so continuity_32 names one safe-house room without assigning it to a country."]
-2026-11-21 13:06:45,221 INFO Director: ask 042-prompt_writer written (17164 chars, 0 attachments); waiting
-2026-11-21 13:06:45,223 INFO Director: ask 043-prompt_writer written (19539 chars, 0 attachments); waiting
-2026-11-21 13:06:45,224 INFO Director: ask 044-prompt_writer written (23009 chars, 0 attachments); waiting
-2026-11-21 13:06:45,224 INFO Director: ask 045-prompt_writer written (18027 chars, 0 attachments); waiting
-2026-11-21 13:06:45,224 INFO Director: ask 046-prompt_writer written (18960 chars, 0 attachments); waiting
-2026-11-21 13:06:45,224 INFO Director: ask 047-prompt_writer written (25915 chars, 0 attachments); waiting
-2026-11-21 13:07:23,229 INFO Director: ask 042-prompt_writer answered after 38s; notes: ["1.1 uses the supplied age_display (about 24-25) and appearance_reference as one noun phrase; the date and place come from the card's supported_setting.", '1.2 has no gender, age or appearance for Cromar, Merchiers or Sterckmans, so the prompt calls them only escapers by name, with no age, gender or role words. It also leaves out the soldier role, so no uniform is suggested.', '1.3 is an environment card, so no named person appears; the four figures are anonymous dots, as the card asks.', "1.4 has no age_display or life_stage for Andrée, so 'young' is taken out of her appearance_reference ('a slight woman') to follow the no-implied-age rule."]
-2026-11-21 13:07:23,231 INFO Director: ask 048-prompt_writer written (17370 chars, 0 attachments); waiting
-2026-11-21 13:08:07,235 INFO Director: ask 043-prompt_writer answered after 82s; notes: ["2.1: no age_display or life_stage was supplied for Andrée de Jongh on this beat, so the prompt gives no age, and the word 'young' is left out of her appearance_reference.", '2.4 and 2.5: Henri de Bliqui and Arnold Deppé have no gender, age or appearance fields, so they are named only as a sleeve and hand, or as a distant back-turned figure.']
-2026-11-21 13:08:07,237 INFO Director: ask 049-prompt_writer written (16372 chars, 0 attachments); waiting
-2026-11-21 13:08:59,243 INFO Director: ask 044-prompt_writer answered after 134s; notes: ["3.2 is an environment card, so no one is named; the walkers number thirteen, the card's count, which matches the resolved characters (de Jongh, Deppé, Dupuich and ten escapers).", "3.5: the counted-people rule asks for visible faces, but this card's must_not_show rules out faces, so the seven are shown from behind, kept distinct and spaced so each can still be marked.", "3.3 and 3.7: no gender or age was supplied for Dupuich, Cromar, Merchiers or Sterckmans, so none is stated; Cromar's soldier role is left out because the wardrobe for this beat is civilian travelling clothes.", "3.7: 'as in 1.2' could not be resolved from this ask, so the framing follows the card's centre_right anchor and continuity_01, and no consulate staff are added because the card does not allow them."]
-2026-11-21 13:09:33,247 INFO Director: ask 045-prompt_writer answered after 168s; notes: ['No age_display or life_stage was supplied; I used twenty-four because the card\'s must_show and role_in_beat both give it ("a slight young woman of 24", "aged 24").', 'Donald Darling has no age or appearance fields, so the prompt states neither and describes only his suit and the action.', '4.3 and 4.4 are object/environment cards, so nobody is named in them; 4.3 shows hands only, as the card requires.', "4.4's composition hook says 'as in 3.2'. I don't have 3.2's picture, so I followed focal_anchor 'top' and the continuity_08 profile: the file climbs toward the ridge at the top of the frame."]
-2026-11-21 13:10:21,254 INFO Director: ask 046-prompt_writer answered after 216s; notes: ["5.3: this beat supplies no age_display or life_stage for Andrée de Jongh, so I left out the card's 'of 25' and the 'young' in her appearance_reference, and kept only 'a slight woman'. Her age comes through from the beats on either side.", "5.3: I wrote 'two men in borrowed civilian jackets' instead of 'airmen' so the image model doesn't draw flight gear. Both are counted, set apart and have visible faces so a later edit can mark them.", "5.1: I left the word 'Paris' out of the prompt so the model doesn't reach for landmarks; the Haussmann facades place the city.", "5.2: Frederic de Jongh's age is not given, so I didn't describe him as old, even though the continuity wardrobe says 'older'."]
-2026-11-21 13:11:07,260 INFO Director: ask 047-prompt_writer answered after 262s; notes: ['6.7: the counted-people rule asks for visible faces, but the card requires the five arrested seen from behind, so they stay back-turned and clearly separated so the edit can still mark each one.', "6.4, 6.6, 6.7: Frantxia Usandizanga has no gender or age on record, so the prompts give neither and use only the supplied 'a Basque person'.", "6.2: the card's main_person mode puts the named walkers in frame, so they are introduced once each while every figure stays seen from behind."]
-2026-11-21 13:11:47,266 INFO Director: ask 048-prompt_writer answered after 264s; notes: ["Ages for Andrée use the supplied age_display (about 26-29) rather than the card's '26', per the age rule.", "7.3: Frederic has no supplied age, gender or appearance fields, so the continuity wardrobe's 'older' is dropped; only clothing and the arrival suitcase from the 5.2 continuity profile are kept for the callback.", '7.5 is an object card, so the distant figure is left unnamed.']
-2026-11-21 13:12:19,269 INFO Director: ask 049-prompt_writer answered after 252s; notes: ["8.2: the card allows four or five airmen; five makes the room feel more crowded than it can hide, which is the card's tension.", "8.5: the age is written from age_display 'about 28-29', and the gender comes from the appearance_reference 'A slight young woman' in one noun phrase. Her expression is left out and the feeling is carried by her body, the blanket and the open space."]
-2026-11-21 13:12:19,281 INFO Director: ask 050-prompt_writer written (15429 chars, 0 attachments); waiting
-2026-11-21 13:13:01,285 INFO Director: ask 050-prompt_writer answered after 42s; notes: ["All three prompts trimmed to roughly 50-60 content words for the compiler's safe range.", "1.1 uses only the supplied age_display (about 24-25) and drops the word 'young'; 1.4 has no age_display or life_stage, so it states no age.", "1.2's companions have no recorded gender, so they are called escapers, not men; exactly three, spaced apart with faces visible for later marking."]
-2026-11-21 13:13:01,288 INFO Director: ask 051-prompt_writer written (12512 chars, 0 attachments); waiting
-2026-11-21 13:13:35,292 INFO Director: ask 051-prompt_writer answered after 34s; notes: ["Repair: dropped 'young' everywhere and stated Andrée de Jongh's age only from her supplied age_display (about 23-25 for 2.2, about 24-25 for 2.4), written as prose.", '2.2: the soldier is described only by the borrowed civilian jacket, so no uniform is named; the frame holds her hands and forearms, so her face stays out without being mentioned.', '2.4: the co-founders were given no gender or age, so they appear only as a named sleeve and hand at each edge, with nothing else said about them.']
-2026-11-21 13:13:35,295 INFO Director: ask 052-prompt_writer written (14685 chars, 0 attachments); waiting
-2026-11-21 13:14:09,299 INFO Director: ask 052-prompt_writer answered after 34s; notes: ["Removed 'young' everywhere: no age_display or life_stage was supplied, so I kept only 'slight' from the appearance reference and did not state the age from role_in_beat.", '4.1 trimmed to about 55 content words so the compiled prompt stays inside the safe range.', '4.3 is an object card, so it shows only unnamed hands, no faces and no named person.']
-2026-11-21 13:14:09,302 INFO Director: ask 053-prompt_writer written (18266 chars, 0 attachments); waiting
-2026-11-21 13:15:03,309 INFO Director: ask 053-prompt_writer answered after 54s; notes: ["Dropped 'young' everywhere: the checker counts it as an unsupplied life-stage word. Ages appear only as the exact age_display values.", '5.3 gives no age for Andrée because that beat supplies no age_display or life_stage.', "5.2 gives no age or gender noun for Frederic, since neither was supplied. The card's own 'her father' carries the relationship.", "5.3 and 5.4 call the airmen 'men in civilian clothes' so the image model does not draw flight gear. Each prompt is cut to about 55-60 content words."]
-2026-11-21 13:15:03,312 INFO Director: ask 054-prompt_writer written (18770 chars, 0 attachments); waiting
-2026-11-21 13:15:55,318 INFO Director: ask 054-prompt_writer answered after 52s; notes: ["Repair: 'young' removed everywhere; de Jongh's age is given only from her supplied age_display (about 26-27), and Frantxia Usandizanga, who has no age or gender on file, gets none.", '6.2 and 6.6 cut to under 60 content words, with the same event, place, people and composition.', '6.2 and 6.7 show five people each, as counted; in 6.7 all five are seen from behind, so no faces of the arrested appear without the prompt having to say so.']
-2026-11-21 13:15:55,322 INFO Director: ask 055-prompt_writer written (11877 chars, 0 attachments); waiting
-2026-11-21 13:16:17,324 INFO Director: ask 055-prompt_writer answered after 22s; notes: ["Repair: dropped 'young' from both beats; the age is now stated only as the supplied age_display (about 26-29), merged into one noun phrase with the appearance_reference.", "Same image kept: 7.2 stays a wide from behind with her silhouette centre-bottom; 7.4 stays a medium close with the officer's shoulder as a dark wedge at right."]
-2026-11-21 13:16:17,327 INFO Director: ask 056-prompt_writer written (9158 chars, 0 attachments); waiting
-2026-11-21 13:16:37,329 INFO Director: ask 056-prompt_writer answered after 20s; notes: ["Repair: dropped 'young' (from appearance_reference) and kept only the supplied age_display, written as 'about 28 or 29'; image, place, people and composition unchanged."]
-2026-11-21 13:16:37,335 INFO Director: ask 057-visual_reviewer written (181712 chars, 0 attachments); waiting
-2026-11-21 13:18:17,347 INFO Director: ask 057-visual_reviewer answered after 100s
-2026-11-21 13:18:17,349 INFO Director: ask 058-visual_director written (45000 chars, 0 attachments); waiting
-2026-11-21 13:20:59,367 INFO Director: ask 058-visual_director answered after 162s; notes: ['4.5 leaves the consulate office: she walks out of its door into the Bilbao street (continuity_10), her face visible, alone. That is a new place, a new action and no officials, so it no longer repeats 4.1. The street was seen before only as an empty facade in 3.4.', "4.1 stays the scene's single look inside the inner office, face-on and close. I added 'a second official across the desk' to must_not_show so it reads differently from 1.4, which is shot over her shoulder at two diplomats.", '7.2 is kept as the single interrogation-room shot in the scene body (montage.3 previews it), wide and from behind.', "7.4 moves to her Fresnes cell (new continuity_33, built on f62): she is alone, with no officer, table or lamp. Her face carries 'she told them the truth' without returning to the room.", "7.5 is the object-only shot the reviewer suggested, in a different place (new continuity_34): a thin folder beside thick dossiers, with no people and no readable text. It is interpretive and stands for their underestimation (f64, f65). The doubt stays in the narration's 'probably'.", "7.5's supported_subjects is empty because no person appears. Andrée is no longer drawn as a blur, since object-only is the point of the shot."]
-2026-11-21 13:20:59,387 INFO Director: ask 059-prompt_writer written (18176 chars, 0 attachments); waiting
-2026-11-21 13:21:29,390 INFO Director: ask 059-prompt_writer answered after 30s; notes: ['4.3 is an object card, so no one is named: only the two hands, as the card asks.', '4.4 is an environment callback, so the walkers stay unnamed and are kept small under the ridge, with the path near the top as the focal anchor asks.', '4.2 states no age for Darling because none is supplied.']
-2026-11-21 13:21:29,393 INFO Director: ask 060-prompt_writer written (17030 chars, 0 attachments); waiting
-2026-11-21 13:22:09,397 INFO Director: ask 060-prompt_writer answered after 40s; notes: ["7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.", "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.", '7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering.']
-2026-11-21 13:22:09,429 INFO Story scope: event_sequence (writer) -- the walk into the Bilbao consulate and her terms (1941); building the escape route over the Pyrenees; the flooded river and the arrest at Urrugne (January 1943); the interrogations and the confession nobody believed; what it cost and her return in 1945 -- The line from Bilbao to the arrest and the disbelieved confession is one linked arc of stakes, action and consequence; childhood and honours are left out.
-::notice title=Film story::Story scope: event_sequence (writer) -- the walk into the Bilbao consulate and her terms (1941); building the escape route over the Pyrenees; the flooded river and the arrest at Urrugne (January 1943); the interrogations and the confession nobody believed; what it cost and her return in 1945 -- The line from Bilbao to the arrest and the disbelieved confession is one linked arc of stakes, action and consequence; childhood and honours are left out.
-2026-11-21 13:22:09,442 WARNING Hook narration runs 7.10s, past the 5.3s planned name reveal
-2026-11-21 13:22:12,895 INFO Archive search: story terms ['Frantxia Usandizanga', 'Edith Cavell', 'Arnold Depp', 'Elvire de Greef', 'Donald Darling']
-2026-11-21 13:22:46,103 INFO Director: ask 061-metadata written (137855 chars, 0 attachments); waiting
-2026-11-21 13:22:59,408 WARNING Image provider 1 refused beat ?; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_a12fa3c6c1d740919b822a79d7a305a3. safety_violations=[abuse
-2026-11-21 13:23:18,114 INFO Director: ask 061-metadata answered after 32s; notes: ["Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).", "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.", "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."]
+2026-11-21 13:26:21,639 INFO Face detected at (607,170) 278x278
+2026-11-21 13:26:21,736 INFO Face detected at (540,177) 247x247
+2026-11-21 13:26:21,849 INFO Face detected at (492,102) 122x122
+2026-11-21 13:26:21,944 INFO Face detected at (255,325) 211x211
+2026-11-21 13:26:22,042 INFO Face detected at (334,215) 322x322
+2026-11-21 13:26:22,143 INFO Face detected at (578,251) 182x182
+2026-11-21 13:26:22,357 INFO Face detected at (1040,242) 140x140
+2026-11-21 13:26:39,097 INFO Director: ask 062-picture_review written (18783 chars, 13 attachments); waiting
+2026-11-21 13:27:01,099 INFO Director: ask 062-picture_review answered after 22s
+2026-11-21 13:27:05,003 INFO Archive focus File:Civilian Bravery Awards during the Second World War HU55451.jpg: plain (no usable box)
+2026-11-21 13:27:07,488 INFO Archive focus File:Andrée De Jongh vers 1941.jpg: plain (no usable box)
+2026-11-21 13:27:12,022 INFO Archive focus File:Elvire De Greef vers 1940.jpg: plain (the detail found is not what the line names)
+2026-11-21 13:27:12,274 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:13,869 INFO Face detected at (1217,118) 127x127
+2026-11-21 13:27:15,208 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:16,615 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:17,870 INFO Face detected at (770,149) 138x138
+2026-11-21 13:27:19,042 INFO Face detected at (736,152) 281x281
+2026-11-21 13:27:20,398 INFO Face detected at (136,393) 361x361
+2026-11-21 13:27:21,641 INFO Face detected at (580,318) 152x152
+2026-11-21 13:27:22,746 INFO Face detected at (1405,208) 129x129
+2026-11-21 13:27:23,754 INFO Face detected at (861,267) 275x275
+2026-11-21 13:27:24,998 INFO Face detected at (1188,263) 136x136
+2026-11-21 13:27:26,309 INFO Face detected at (1252,157) 130x130
+2026-11-21 13:27:27,621 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:29,121 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:30,565 INFO Face detected at (294,432) 124x124
+2026-11-21 13:27:32,073 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:33,536 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:36,191 INFO Face detected at (540,177) 247x247
+2026-11-21 13:27:37,381 INFO Face detected at (607,170) 278x278
+2026-11-21 13:27:38,678 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:40,064 INFO Face detected at (1074,275) 300x300
+2026-11-21 13:27:41,324 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:42,754 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:43,970 INFO Face detected at (492,102) 122x122
+2026-11-21 13:27:45,483 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:46,695 INFO Face detected at (1274,399) 120x120
+2026-11-21 13:27:47,925 INFO Face detected at (255,325) 211x211
+2026-11-21 13:27:49,149 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:50,636 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:51,963 INFO Face detected at (1032,236) 125x125
+2026-11-21 13:27:53,353 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:54,698 INFO Face detected at (1282,145) 321x321
+2026-11-21 13:27:56,202 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:57,674 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:27:59,082 INFO Face detected at (334,215) 322x322
+2026-11-21 13:28:00,512 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:01,960 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:03,419 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:04,796 INFO Face detected at (1713,437) 182x182
+2026-11-21 13:28:06,189 INFO Face detected at (665,482) 142x142
+2026-11-21 13:28:07,428 INFO Face detected at (578,251) 182x182
+2026-11-21 13:28:08,714 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:09,908 INFO Face detected at (1384,253) 159x159
+2026-11-21 13:28:11,331 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:12,746 INFO Face detected at (625,565) 148x148
+2026-11-21 13:28:14,153 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:28:15,559 INFO Face detected at (1040,242) 140x140
+2026-11-21 13:28:16,905 INFO Director: ask 063-edit_decisions written (111789 chars, 0 attachments); waiting
 ```

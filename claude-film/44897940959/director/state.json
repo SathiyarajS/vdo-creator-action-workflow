@@ -713,6 +713,15 @@
     "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.",
     "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."
    ]
+  },
+  {
+   "ask": "062-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -791,6 +800,27 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.373,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.888,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.472,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.529,
    "success": true
   }
  ]
