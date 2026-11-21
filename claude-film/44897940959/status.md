@@ -1,10 +1,10 @@
-# Run status at 2026-11-21 13:18:29 UTC
+# Run status at 2026-11-21 13:23:32 UTC
 
-- Job running for 2h06m
-- Director deadline in 38m26s
+- Job running for 2h11m
+- Director deadline in 33m23s
 - Film run: running
-- Director: running, 57 asks answered
-- Waiting asks: 058-visual_director (waiting 0m12s)
+- Director: running, 61 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -45,13 +45,6 @@
 
 ## Last director events
 ```
-2026-11-21 13:06:45Z ask 045-prompt_writer written (18027 chars, 0 attachments); waiting
-2026-11-21 13:06:45Z ask 046-prompt_writer written (18960 chars, 0 attachments); waiting
-2026-11-21 13:06:45Z ask 047-prompt_writer written (25915 chars, 0 attachments); waiting
-2026-11-21 13:07:23Z ask 042-prompt_writer answered after 38s; notes: ["1.1 uses the supplied age_display (about 24-25) and appearance_reference as one noun phrase; the date and place come from the card's supported_setting.", '1.2 has no gender, age or appearance for Cromar, Merchiers or Sterckmans, so the prompt calls them only escapers by name, with no age, gender or role words. It also leaves out the soldier role, so no uniform is suggested.', '1.3 is an environment card, so no named person appears; the four figures are anonymous dots, as the card asks.', "1.4 has no age_display or life_stage for Andrée, so 'young' is taken out of her appearance_reference ('a slight woman') to follow the no-implied-age rule."]
-2026-11-21 13:07:23Z ask 048-prompt_writer written (17370 chars, 0 attachments); waiting
-2026-11-21 13:08:07Z ask 043-prompt_writer answered after 82s; notes: ["2.1: no age_display or life_stage was supplied for Andrée de Jongh on this beat, so the prompt gives no age, and the word 'young' is left out of her appearance_reference.", '2.4 and 2.5: Henri de Bliqui and Arnold Deppé have no gender, age or appearance fields, so they are named only as a sleeve and hand, or as a distant back-turned figure.']
-2026-11-21 13:08:07Z ask 049-prompt_writer written (16372 chars, 0 attachments); waiting
 2026-11-21 13:08:59Z ask 044-prompt_writer answered after 134s; notes: ["3.2 is an environment card, so no one is named; the walkers number thirteen, the card's count, which matches the resolved characters (de Jongh, Deppé, Dupuich and ten escapers).", "3.5: the counted-people rule asks for visible faces, but this card's must_not_show rules out faces, so the seven are shown from behind, kept distinct and spaced so each can still be marked.", "3.3 and 3.7: no gender or age was supplied for Dupuich, Cromar, Merchiers or Sterckmans, so none is stated; Cromar's soldier role is left out because the wardrobe for this beat is civilian travelling clothes.", "3.7: 'as in 1.2' could not be resolved from this ask, so the framing follows the card's centre_right anchor and continuity_01, and no consulate staff are added because the card does not allow them."]
 2026-11-21 13:09:33Z ask 045-prompt_writer answered after 168s; notes: ['No age_display or life_stage was supplied; I used twenty-four because the card\'s must_show and role_in_beat both give it ("a slight young woman of 24", "aged 24").', 'Donald Darling has no age or appearance fields, so the prompt states neither and describes only his suit and the action.', '4.3 and 4.4 are object/environment cards, so nobody is named in them; 4.3 shows hands only, as the card requires.', "4.4's composition hook says 'as in 3.2'. I don't have 3.2's picture, so I followed focal_anchor 'top' and the continuity_08 profile: the file climbs toward the ridge at the top of the frame."]
 2026-11-21 13:10:21Z ask 046-prompt_writer answered after 216s; notes: ["5.3: this beat supplies no age_display or life_stage for Andrée de Jongh, so I left out the card's 'of 25' and the 'young' in her appearance_reference, and kept only 'a slight woman'. Her age comes through from the beats on either side.", "5.3: I wrote 'two men in borrowed civilian jackets' instead of 'airmen' so the image model doesn't draw flight gear. Both are counted, set apart and have visible faces so a later edit can mark them.", "5.1: I left the word 'Paris' out of the prompt so the model doesn't reach for landmarks; the Haussmann facades place the city.", "5.2: Frederic de Jongh's age is not given, so I didn't describe him as old, even though the continuity wardrobe says 'older'."]
@@ -75,22 +68,17 @@
 2026-11-21 13:16:37Z ask 057-visual_reviewer written (181712 chars, 0 attachments); waiting
 2026-11-21 13:18:17Z ask 057-visual_reviewer answered after 100s
 2026-11-21 13:18:17Z ask 058-visual_director written (45000 chars, 0 attachments); waiting
+2026-11-21 13:20:59Z ask 058-visual_director answered after 162s; notes: ['4.5 leaves the consulate office: she walks out of its door into the Bilbao street (continuity_10), her face visible, alone. That is a new place, a new action and no officials, so it no longer repeats 4.1. The street was seen before only as an empty facade in 3.4.', "4.1 stays the scene's single look inside the inner office, face-on and close. I added 'a second official across the desk' to must_not_show so it reads differently from 1.4, which is shot over her shoulder at two diplomats.", '7.2 is kept as the single interrogation-room shot in the scene body (montage.3 previews it), wide and from behind.', "7.4 moves to her Fresnes cell (new continuity_33, built on f62): she is alone, with no officer, table or lamp. Her face carries 'she told them the truth' without returning to the room.", "7.5 is the object-only shot the reviewer suggested, in a different place (new continuity_34): a thin folder beside thick dossiers, with no people and no readable text. It is interpretive and stands for their underestimation (f64, f65). The doubt stays in the narration's 'probably'.", "7.5's supported_subjects is empty because no person appears. Andrée is no longer drawn as a blur, since object-only is the point of the shot."]
+2026-11-21 13:20:59Z ask 059-prompt_writer written (18176 chars, 0 attachments); waiting
+2026-11-21 13:21:29Z ask 059-prompt_writer answered after 30s; notes: ['4.3 is an object card, so no one is named: only the two hands, as the card asks.', '4.4 is an environment callback, so the walkers stay unnamed and are kept small under the ridge, with the path near the top as the focal anchor asks.', '4.2 states no age for Darling because none is supplied.']
+2026-11-21 13:21:29Z ask 060-prompt_writer written (17030 chars, 0 attachments); waiting
+2026-11-21 13:22:09Z ask 060-prompt_writer answered after 40s; notes: ["7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.", "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.", '7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering.']
+2026-11-21 13:22:46Z ask 061-metadata written (137855 chars, 0 attachments); waiting
+2026-11-21 13:23:18Z ask 061-metadata answered after 32s; notes: ["Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).", "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.", "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."]
 ```
 
 ## End of the run log
 ```
-2026-11-21 12:54:03,973 INFO Director: ask 029-beat_slicer written (2433 chars, 0 attachments); waiting
-2026-11-21 12:54:03,974 INFO Director: ask 030-beat_slicer written (2590 chars, 0 attachments); waiting
-2026-11-21 12:54:03,974 INFO Director: ask 032-beat_slicer written (2561 chars, 0 attachments); waiting
-2026-11-21 12:54:03,975 INFO Director: ask 031-beat_slicer written (2610 chars, 0 attachments); waiting
-2026-11-21 12:54:03,975 INFO Director: ask 033-beat_slicer written (2481 chars, 0 attachments); waiting
-2026-11-21 12:54:03,975 INFO Director: ask 034-beat_slicer written (2648 chars, 0 attachments); waiting
-2026-11-21 12:54:15,977 INFO Director: ask 029-beat_slicer answered after 12s
-2026-11-21 12:54:15,979 INFO Director: ask 035-beat_slicer written (2457 chars, 0 attachments); waiting
-2026-11-21 12:54:25,979 INFO Director: ask 030-beat_slicer answered after 22s
-2026-11-21 12:54:25,980 INFO Director: ask 036-beat_slicer written (2528 chars, 0 attachments); waiting
-2026-11-21 12:54:33,980 INFO Director: ask 031-beat_slicer answered after 30s
-2026-11-21 12:54:45,981 INFO Director: ask 032-beat_slicer answered after 42s
 2026-11-21 12:54:55,983 INFO Director: ask 033-beat_slicer answered after 52s
 2026-11-21 12:55:05,986 INFO Director: ask 034-beat_slicer answered after 62s
 2026-11-21 12:55:15,987 INFO Director: ask 035-beat_slicer answered after 60s
@@ -139,4 +127,16 @@
 2026-11-21 13:16:37,335 INFO Director: ask 057-visual_reviewer written (181712 chars, 0 attachments); waiting
 2026-11-21 13:18:17,347 INFO Director: ask 057-visual_reviewer answered after 100s
 2026-11-21 13:18:17,349 INFO Director: ask 058-visual_director written (45000 chars, 0 attachments); waiting
+2026-11-21 13:20:59,367 INFO Director: ask 058-visual_director answered after 162s; notes: ['4.5 leaves the consulate office: she walks out of its door into the Bilbao street (continuity_10), her face visible, alone. That is a new place, a new action and no officials, so it no longer repeats 4.1. The street was seen before only as an empty facade in 3.4.', "4.1 stays the scene's single look inside the inner office, face-on and close. I added 'a second official across the desk' to must_not_show so it reads differently from 1.4, which is shot over her shoulder at two diplomats.", '7.2 is kept as the single interrogation-room shot in the scene body (montage.3 previews it), wide and from behind.', "7.4 moves to her Fresnes cell (new continuity_33, built on f62): she is alone, with no officer, table or lamp. Her face carries 'she told them the truth' without returning to the room.", "7.5 is the object-only shot the reviewer suggested, in a different place (new continuity_34): a thin folder beside thick dossiers, with no people and no readable text. It is interpretive and stands for their underestimation (f64, f65). The doubt stays in the narration's 'probably'.", "7.5's supported_subjects is empty because no person appears. Andrée is no longer drawn as a blur, since object-only is the point of the shot."]
+2026-11-21 13:20:59,387 INFO Director: ask 059-prompt_writer written (18176 chars, 0 attachments); waiting
+2026-11-21 13:21:29,390 INFO Director: ask 059-prompt_writer answered after 30s; notes: ['4.3 is an object card, so no one is named: only the two hands, as the card asks.', '4.4 is an environment callback, so the walkers stay unnamed and are kept small under the ridge, with the path near the top as the focal anchor asks.', '4.2 states no age for Darling because none is supplied.']
+2026-11-21 13:21:29,393 INFO Director: ask 060-prompt_writer written (17030 chars, 0 attachments); waiting
+2026-11-21 13:22:09,397 INFO Director: ask 060-prompt_writer answered after 40s; notes: ["7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.", "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.", '7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering.']
+2026-11-21 13:22:09,429 INFO Story scope: event_sequence (writer) -- the walk into the Bilbao consulate and her terms (1941); building the escape route over the Pyrenees; the flooded river and the arrest at Urrugne (January 1943); the interrogations and the confession nobody believed; what it cost and her return in 1945 -- The line from Bilbao to the arrest and the disbelieved confession is one linked arc of stakes, action and consequence; childhood and honours are left out.
+::notice title=Film story::Story scope: event_sequence (writer) -- the walk into the Bilbao consulate and her terms (1941); building the escape route over the Pyrenees; the flooded river and the arrest at Urrugne (January 1943); the interrogations and the confession nobody believed; what it cost and her return in 1945 -- The line from Bilbao to the arrest and the disbelieved confession is one linked arc of stakes, action and consequence; childhood and honours are left out.
+2026-11-21 13:22:09,442 WARNING Hook narration runs 7.10s, past the 5.3s planned name reveal
+2026-11-21 13:22:12,895 INFO Archive search: story terms ['Frantxia Usandizanga', 'Edith Cavell', 'Arnold Depp', 'Elvire de Greef', 'Donald Darling']
+2026-11-21 13:22:46,103 INFO Director: ask 061-metadata written (137855 chars, 0 attachments); waiting
+2026-11-21 13:22:59,408 WARNING Image provider 1 refused beat ?; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_a12fa3c6c1d740919b822a79d7a305a3. safety_violations=[abuse
+2026-11-21 13:23:18,114 INFO Director: ask 061-metadata answered after 32s; notes: ["Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).", "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.", "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."]
 ```

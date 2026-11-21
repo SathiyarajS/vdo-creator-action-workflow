@@ -658,7 +658,140 @@
    "answered": true,
    "seconds": 100.011,
    "notes": []
+  },
+  {
+   "ask": "058-visual_director",
+   "stage": "visual_director",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 162.017,
+   "notes": [
+    "4.5 leaves the consulate office: she walks out of its door into the Bilbao street (continuity_10), her face visible, alone. That is a new place, a new action and no officials, so it no longer repeats 4.1. The street was seen before only as an empty facade in 3.4.",
+    "4.1 stays the scene's single look inside the inner office, face-on and close. I added 'a second official across the desk' to must_not_show so it reads differently from 1.4, which is shot over her shoulder at two diplomats.",
+    "7.2 is kept as the single interrogation-room shot in the scene body (montage.3 previews it), wide and from behind.",
+    "7.4 moves to her Fresnes cell (new continuity_33, built on f62): she is alone, with no officer, table or lamp. Her face carries 'she told them the truth' without returning to the room.",
+    "7.5 is the object-only shot the reviewer suggested, in a different place (new continuity_34): a thin folder beside thick dossiers, with no people and no readable text. It is interpretive and stands for their underestimation (f64, f65). The doubt stays in the narration's 'probably'.",
+    "7.5's supported_subjects is empty because no person appears. Andr\u00e9e is no longer drawn as a blur, since object-only is the point of the shot."
+   ]
+  },
+  {
+   "ask": "059-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 30.003,
+   "notes": [
+    "4.3 is an object card, so no one is named: only the two hands, as the card asks.",
+    "4.4 is an environment callback, so the walkers stay unnamed and are kept small under the ridge, with the path near the top as the focal anchor asks.",
+    "4.2 states no age for Darling because none is supplied."
+   ]
+  },
+  {
+   "ask": "060-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 40.004,
+   "notes": [
+    "7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.",
+    "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.",
+    "7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering."
+   ]
+  },
+  {
+   "ask": "061-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.011,
+   "notes": [
+    "Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).",
+    "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.",
+    "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.599,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.696,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.328,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.702,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.415,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.732,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.398,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.893,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.751,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.327,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.373,
+   "success": true
+  }
+ ]
 }
