@@ -1,10 +1,10 @@
-# Run status at 2026-11-21 13:33:39 UTC
+# Run status at 2026-11-21 13:38:42 UTC
 
-- Job running for 2h21m
-- Director deadline in 23m16s
+- Job running for 2h26m
+- Director deadline in 18m13s
 - Film run: running
-- Director: running, 63 asks answered
-- Waiting asks: 064-final_cut (waiting 2m27s)
+- Director: running, 68 asks answered
+- Waiting asks: 069-short_visuals (waiting 2m00s)
 
 ## Steps
 **film**: in_progress 
@@ -45,16 +45,6 @@
 
 ## Last director events
 ```
-2026-11-21 13:12:19Z ask 049-prompt_writer answered after 252s; notes: ["8.2: the card allows four or five airmen; five makes the room feel more crowded than it can hide, which is the card's tension.", "8.5: the age is written from age_display 'about 28-29', and the gender comes from the appearance_reference 'A slight young woman' in one noun phrase. Her expression is left out and the feeling is carried by her body, the blanket and the open space."]
-2026-11-21 13:12:19Z ask 050-prompt_writer written (15429 chars, 0 attachments); waiting
-2026-11-21 13:13:01Z ask 050-prompt_writer answered after 42s; notes: ["All three prompts trimmed to roughly 50-60 content words for the compiler's safe range.", "1.1 uses only the supplied age_display (about 24-25) and drops the word 'young'; 1.4 has no age_display or life_stage, so it states no age.", "1.2's companions have no recorded gender, so they are called escapers, not men; exactly three, spaced apart with faces visible for later marking."]
-2026-11-21 13:13:01Z ask 051-prompt_writer written (12512 chars, 0 attachments); waiting
-2026-11-21 13:13:35Z ask 051-prompt_writer answered after 34s; notes: ["Repair: dropped 'young' everywhere and stated Andrée de Jongh's age only from her supplied age_display (about 23-25 for 2.2, about 24-25 for 2.4), written as prose.", '2.2: the soldier is described only by the borrowed civilian jacket, so no uniform is named; the frame holds her hands and forearms, so her face stays out without being mentioned.', '2.4: the co-founders were given no gender or age, so they appear only as a named sleeve and hand at each edge, with nothing else said about them.']
-2026-11-21 13:13:35Z ask 052-prompt_writer written (14685 chars, 0 attachments); waiting
-2026-11-21 13:14:09Z ask 052-prompt_writer answered after 34s; notes: ["Removed 'young' everywhere: no age_display or life_stage was supplied, so I kept only 'slight' from the appearance reference and did not state the age from role_in_beat.", '4.1 trimmed to about 55 content words so the compiled prompt stays inside the safe range.', '4.3 is an object card, so it shows only unnamed hands, no faces and no named person.']
-2026-11-21 13:14:09Z ask 053-prompt_writer written (18266 chars, 0 attachments); waiting
-2026-11-21 13:15:03Z ask 053-prompt_writer answered after 54s; notes: ["Dropped 'young' everywhere: the checker counts it as an unsupplied life-stage word. Ages appear only as the exact age_display values.", '5.3 gives no age for Andrée because that beat supplies no age_display or life_stage.', "5.2 gives no age or gender noun for Frederic, since neither was supplied. The card's own 'her father' carries the relationship.", "5.3 and 5.4 call the airmen 'men in civilian clothes' so the image model does not draw flight gear. Each prompt is cut to about 55-60 content words."]
-2026-11-21 13:15:03Z ask 054-prompt_writer written (18770 chars, 0 attachments); waiting
 2026-11-21 13:15:55Z ask 054-prompt_writer answered after 52s; notes: ["Repair: 'young' removed everywhere; de Jongh's age is given only from her supplied age_display (about 26-27), and Frantxia Usandizanga, who has no age or gender on file, gets none.", '6.2 and 6.6 cut to under 60 content words, with the same event, place, people and composition.', '6.2 and 6.7 show five people each, as counted; in 6.7 all five are seen from behind, so no faces of the arrested appear without the prompt having to say so.']
 2026-11-21 13:15:55Z ask 055-prompt_writer written (11877 chars, 0 attachments); waiting
 2026-11-21 13:16:17Z ask 055-prompt_writer answered after 22s; notes: ["Repair: dropped 'young' from both beats; the age is now stated only as the supplied age_display (about 26-29), merged into one noun phrase with the appearance_reference.", "Same image kept: 7.2 stays a wide from behind with her silhouette centre-bottom; 7.4 stays a medium close with the officer's shoulder as a dark wedge at right."]
@@ -75,57 +65,20 @@
 2026-11-21 13:28:16Z ask 063-edit_decisions written (111789 chars, 0 attachments); waiting
 2026-11-21 13:31:10Z ask 063-edit_decisions answered after 174s; notes: ["Restraint by design: one ARRESTED stamp in the whole film, for Andree's own arrest. The other arrest and imprisonment stamps are left off so they don't become routine.", "I declined the archive image for 2.2 because it shows her later, with medals pinned on, which doesn't fit 1940 Brussels. I also declined the 2.3 photo wall because it would have covered the verified 1941 portrait on 2.4.", "No quote typography on 4.4: the f95 quotation is longer than what the narrator speaks, so it can't match word for word. A full-shot text recipe would show the words before they are spoken.", "I skipped the '16' callout on 5.5 because it would hide the stated uncertainty of 'sixteen to twenty-four'.", 'No author_bounded_recipe or python_effect: the offered library covers every treatment this film needs.']
 2026-11-21 13:31:12Z ask 064-final_cut written (26528 chars, 2 attachments); waiting
+2026-11-21 13:33:44Z ask 064-final_cut answered after 152s
+2026-11-21 13:34:11Z ask 065-translations written (4649 chars, 0 attachments); waiting
+2026-11-21 13:34:41Z ask 065-translations answered after 30s
+2026-11-21 13:34:41Z ask 066-translations written (4632 chars, 0 attachments); waiting
+2026-11-21 13:35:21Z ask 066-translations answered after 40s
+2026-11-21 13:35:21Z ask 067-translations written (4672 chars, 0 attachments); waiting
+2026-11-21 13:35:59Z ask 067-translations answered after 38s
+2026-11-21 13:36:01Z ask 068-short written (26900 chars, 0 attachments); waiting
+2026-11-21 13:36:31Z ask 068-short answered after 30s; notes: ["The episode's suggested micro_payoff ('sixteen to twenty-four round trips') isn't what this submitted Short delivers, and 'sixteen' isn't in the supplied facts. I used the Short's actual result: f65 (probably saved her from execution, with 'probably' kept) plus f90 (survived the war).", 'Beat 2 rests on f2 (she organised and led the Comet Line) and f46 (trekked airmen across the Pyrenees to Spain). No source beat carries f2, so only 5.4, which carries f46, is cited.', "Beat 3: 'January 1943' and 'ten German soldiers' come from f60. 'Basque safe house' comes from f60's source context (Frantxia Usandizanga's safe house in the French Basque Country).", "Beat 6 cites f90 for 'She survived the war'. No source beat carries it; it is in the allowed facts. Ending is closure because the result is the last beat."]
+2026-11-21 13:36:41Z ask 069-short_visuals written (43315 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-21 13:26:22,042 INFO Face detected at (334,215) 322x322
-2026-11-21 13:26:22,143 INFO Face detected at (578,251) 182x182
-2026-11-21 13:26:22,357 INFO Face detected at (1040,242) 140x140
-2026-11-21 13:26:39,097 INFO Director: ask 062-picture_review written (18783 chars, 13 attachments); waiting
-2026-11-21 13:27:01,099 INFO Director: ask 062-picture_review answered after 22s
-2026-11-21 13:27:05,003 INFO Archive focus File:Civilian Bravery Awards during the Second World War HU55451.jpg: plain (no usable box)
-2026-11-21 13:27:07,488 INFO Archive focus File:Andrée De Jongh vers 1941.jpg: plain (no usable box)
-2026-11-21 13:27:12,022 INFO Archive focus File:Elvire De Greef vers 1940.jpg: plain (the detail found is not what the line names)
-2026-11-21 13:27:12,274 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:13,869 INFO Face detected at (1217,118) 127x127
-2026-11-21 13:27:15,208 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:16,615 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:17,870 INFO Face detected at (770,149) 138x138
-2026-11-21 13:27:19,042 INFO Face detected at (736,152) 281x281
-2026-11-21 13:27:20,398 INFO Face detected at (136,393) 361x361
-2026-11-21 13:27:21,641 INFO Face detected at (580,318) 152x152
-2026-11-21 13:27:22,746 INFO Face detected at (1405,208) 129x129
-2026-11-21 13:27:23,754 INFO Face detected at (861,267) 275x275
-2026-11-21 13:27:24,998 INFO Face detected at (1188,263) 136x136
-2026-11-21 13:27:26,309 INFO Face detected at (1252,157) 130x130
-2026-11-21 13:27:27,621 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:29,121 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:30,565 INFO Face detected at (294,432) 124x124
-2026-11-21 13:27:32,073 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:33,536 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:36,191 INFO Face detected at (540,177) 247x247
-2026-11-21 13:27:37,381 INFO Face detected at (607,170) 278x278
-2026-11-21 13:27:38,678 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:40,064 INFO Face detected at (1074,275) 300x300
-2026-11-21 13:27:41,324 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:42,754 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:43,970 INFO Face detected at (492,102) 122x122
-2026-11-21 13:27:45,483 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:46,695 INFO Face detected at (1274,399) 120x120
-2026-11-21 13:27:47,925 INFO Face detected at (255,325) 211x211
-2026-11-21 13:27:49,149 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:50,636 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:51,963 INFO Face detected at (1032,236) 125x125
-2026-11-21 13:27:53,353 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:54,698 INFO Face detected at (1282,145) 321x321
-2026-11-21 13:27:56,202 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:57,674 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:27:59,082 INFO Face detected at (334,215) 322x322
-2026-11-21 13:28:00,512 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:28:01,960 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:28:03,419 INFO No face detected; falling back to upper-third framing
-2026-11-21 13:28:04,796 INFO Face detected at (1713,437) 182x182
 2026-11-21 13:28:06,189 INFO Face detected at (665,482) 142x142
 2026-11-21 13:28:07,428 INFO Face detected at (578,251) 182x182
 2026-11-21 13:28:08,714 INFO No face detected; falling back to upper-third framing
@@ -139,4 +92,51 @@
 2026-11-21 13:31:11,790 INFO Animation place 'France, She': no such article
 2026-11-21 13:31:12,388 INFO Rejected 1 selected animation/graphic choices
 2026-11-21 13:31:12,402 INFO Director: ask 064-final_cut written (26528 chars, 2 attachments); waiting
+2026-11-21 13:33:44,418 INFO Director: ask 064-final_cut answered after 152s
+2026-11-21 13:33:58,624 INFO Face detected at (182,119) 298x298
+2026-11-21 13:34:11,693 INFO Description chapters: 9
+2026-11-21 13:34:11,818 INFO Face detected at (722,162) 286x286
+2026-11-21 13:34:11,904 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail.jpg (left text)
+2026-11-21 13:34:11,908 INFO Director: ask 065-translations written (4649 chars, 0 attachments); waiting
+2026-11-21 13:34:41,912 INFO Director: ask 065-translations answered after 30s
+2026-11-21 13:34:41,914 INFO Director: ask 066-translations written (4632 chars, 0 attachments); waiting
+2026-11-21 13:35:21,918 INFO Director: ask 066-translations answered after 40s
+2026-11-21 13:35:21,920 INFO Director: ask 067-translations written (4672 chars, 0 attachments); waiting
+2026-11-21 13:35:59,925 INFO Director: ask 067-translations answered after 38s
+2026-11-21 13:36:00,050 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,130 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_es.jpg (left text)
+2026-11-21 13:36:00,254 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,336 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_pt.jpg (left text)
+2026-11-21 13:36:00,461 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,549 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_hi.jpg (left text)
+2026-11-21 13:36:00,674 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,752 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_id.jpg (left text)
+2026-11-21 13:36:00,878 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,956 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_de.jpg (left text)
+2026-11-21 13:36:01,081 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:01,163 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_fr.jpg (left text)
+2026-11-21 13:36:01,163 INFO Language versions: es, pt, hi, id, de, fr
+2026-11-21 13:36:01,191 INFO Rendering 54 shots over 310.5 seconds
+2026-11-21 13:36:01,192 INFO Rendering segment 1/10: intro (9.93s)
+2026-11-21 13:36:01,200 INFO Short episode: scene 6 (The flooded river), beats 6.3, 6.4, 6.5, 6.6, 6.7, 6.8
+2026-11-21 13:36:01,202 INFO Director: ask 068-short written (26900 chars, 0 attachments); waiting
+2026-11-21 13:36:01,358 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:04,398 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:06,175 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:17,106 INFO Completed segment 1/10
+2026-11-21 13:36:17,106 INFO Rendering segment 2/10: scene-1-1 (25.57s)
+2026-11-21 13:36:31,217 INFO Director: ask 068-short answered after 30s; notes: ["The episode's suggested micro_payoff ('sixteen to twenty-four round trips') isn't what this submitted Short delivers, and 'sixteen' isn't in the supplied facts. I used the Short's actual result: f65 (probably saved her from execution, with 'probably' kept) plus f90 (survived the war).", 'Beat 2 rests on f2 (she organised and led the Comet Line) and f46 (trekked airmen across the Pyrenees to Spain). No source beat carries f2, so only 5.4, which carries f46, is cited.', "Beat 3: 'January 1943' and 'ten German soldiers' come from f60. 'Basque safe house' comes from f60's source context (Frantxia Usandizanga's safe house in the French Basque Country).", "Beat 6 cites f90 for 'She survived the war'. No source beat carries it; it is in the allowed facts. Ending is closure because the result is the last beat."]
+2026-11-21 13:36:38,410 INFO Completed segment 2/10
+2026-11-21 13:36:38,410 INFO Rendering segment 3/10: scene-2-1 (38.87s)
+2026-11-21 13:36:40,469 INFO Estimated timings for 6 untimed word(s): from execution She survived the war
+2026-11-21 13:36:41,944 INFO Director: ask 069-short_visuals written (43315 chars, 0 attachments); waiting
+2026-11-21 13:37:00,939 INFO Completed segment 3/10
+2026-11-21 13:37:00,939 INFO Rendering segment 4/10: scene-3-1 (37.57s)
+2026-11-21 13:37:30,663 INFO Completed segment 4/10
+2026-11-21 13:37:30,663 INFO Rendering segment 5/10: scene-4-1 (38.97s)
+2026-11-21 13:38:01,553 INFO Completed segment 5/10
+2026-11-21 13:38:01,554 INFO Rendering segment 6/10: scene-5-1 (29.50s)
+2026-11-21 13:38:06,124 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:38:20,898 INFO Completed segment 6/10
+2026-11-21 13:38:20,898 INFO Rendering segment 7/10: scene-6-1 (41.87s)
 ```

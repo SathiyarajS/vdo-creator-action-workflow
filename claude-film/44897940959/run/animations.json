@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "planned": [],
+  "delegated": [],
+  "rejected": [
+    {
+      "beat_id": "1.3.1",
+      "template": "journey_map",
+      "why": "journey does not fit this shot with readable route moves"
+    }
+  ],
+  "resolved": [
+    {
+      "beat_id": "4.2.2",
+      "template": "quote_typography",
+      "replaced": null,
+      "joined_cut_in": false
+    },
+    {
+      "beat_id": "6.2",
+      "template": "place_locator",
+      "replaced": null,
+      "joined_cut_in": false
+    }
+  ],
+  "resolved_count": 2
+}

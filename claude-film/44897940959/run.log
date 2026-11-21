@@ -177,3 +177,50 @@
 2026-11-21 13:31:11,790 INFO Animation place 'France, She': no such article
 2026-11-21 13:31:12,388 INFO Rejected 1 selected animation/graphic choices
 2026-11-21 13:31:12,402 INFO Director: ask 064-final_cut written (26528 chars, 2 attachments); waiting
+2026-11-21 13:33:44,418 INFO Director: ask 064-final_cut answered after 152s
+2026-11-21 13:33:58,624 INFO Face detected at (182,119) 298x298
+2026-11-21 13:34:11,693 INFO Description chapters: 9
+2026-11-21 13:34:11,818 INFO Face detected at (722,162) 286x286
+2026-11-21 13:34:11,904 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail.jpg (left text)
+2026-11-21 13:34:11,908 INFO Director: ask 065-translations written (4649 chars, 0 attachments); waiting
+2026-11-21 13:34:41,912 INFO Director: ask 065-translations answered after 30s
+2026-11-21 13:34:41,914 INFO Director: ask 066-translations written (4632 chars, 0 attachments); waiting
+2026-11-21 13:35:21,918 INFO Director: ask 066-translations answered after 40s
+2026-11-21 13:35:21,920 INFO Director: ask 067-translations written (4672 chars, 0 attachments); waiting
+2026-11-21 13:35:59,925 INFO Director: ask 067-translations answered after 38s
+2026-11-21 13:36:00,050 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,130 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_es.jpg (left text)
+2026-11-21 13:36:00,254 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,336 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_pt.jpg (left text)
+2026-11-21 13:36:00,461 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,549 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_hi.jpg (left text)
+2026-11-21 13:36:00,674 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,752 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_id.jpg (left text)
+2026-11-21 13:36:00,878 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:00,956 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_de.jpg (left text)
+2026-11-21 13:36:01,081 INFO Face detected at (722,162) 286x286
+2026-11-21 13:36:01,163 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_fr.jpg (left text)
+2026-11-21 13:36:01,163 INFO Language versions: es, pt, hi, id, de, fr
+2026-11-21 13:36:01,191 INFO Rendering 54 shots over 310.5 seconds
+2026-11-21 13:36:01,192 INFO Rendering segment 1/10: intro (9.93s)
+2026-11-21 13:36:01,200 INFO Short episode: scene 6 (The flooded river), beats 6.3, 6.4, 6.5, 6.6, 6.7, 6.8
+2026-11-21 13:36:01,202 INFO Director: ask 068-short written (26900 chars, 0 attachments); waiting
+2026-11-21 13:36:01,358 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:04,398 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:06,175 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:36:17,106 INFO Completed segment 1/10
+2026-11-21 13:36:17,106 INFO Rendering segment 2/10: scene-1-1 (25.57s)
+2026-11-21 13:36:31,217 INFO Director: ask 068-short answered after 30s; notes: ["The episode's suggested micro_payoff ('sixteen to twenty-four round trips') isn't what this submitted Short delivers, and 'sixteen' isn't in the supplied facts. I used the Short's actual result: f65 (probably saved her from execution, with 'probably' kept) plus f90 (survived the war).", 'Beat 2 rests on f2 (she organised and led the Comet Line) and f46 (trekked airmen across the Pyrenees to Spain). No source beat carries f2, so only 5.4, which carries f46, is cited.', "Beat 3: 'January 1943' and 'ten German soldiers' come from f60. 'Basque safe house' comes from f60's source context (Frantxia Usandizanga's safe house in the French Basque Country).", "Beat 6 cites f90 for 'She survived the war'. No source beat carries it; it is in the allowed facts. Ending is closure because the result is the last beat."]
+2026-11-21 13:36:38,410 INFO Completed segment 2/10
+2026-11-21 13:36:38,410 INFO Rendering segment 3/10: scene-2-1 (38.87s)
+2026-11-21 13:36:40,469 INFO Estimated timings for 6 untimed word(s): from execution She survived the war
+2026-11-21 13:36:41,944 INFO Director: ask 069-short_visuals written (43315 chars, 0 attachments); waiting
+2026-11-21 13:37:00,939 INFO Completed segment 3/10
+2026-11-21 13:37:00,939 INFO Rendering segment 4/10: scene-3-1 (37.57s)
+2026-11-21 13:37:30,663 INFO Completed segment 4/10
+2026-11-21 13:37:30,663 INFO Rendering segment 5/10: scene-4-1 (38.97s)
+2026-11-21 13:38:01,553 INFO Completed segment 5/10
+2026-11-21 13:38:01,554 INFO Rendering segment 6/10: scene-5-1 (29.50s)
+2026-11-21 13:38:06,124 INFO No face detected; falling back to upper-third framing
+2026-11-21 13:38:20,898 INFO Completed segment 6/10
+2026-11-21 13:38:20,898 INFO Rendering segment 7/10: scene-6-1 (41.87s)

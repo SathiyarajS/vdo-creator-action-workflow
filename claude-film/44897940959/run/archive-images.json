@@ -1,0 +1,242 @@
+{
+  "enabled": true,
+  "candidates": 13,
+  "proposed": [
+    {
+      "beat": "2.3",
+      "title": "File:PStatue of Nurse Edith Cavell, 1918.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: cavell, edith, nurse"
+    },
+    {
+      "beat": "2.2",
+      "title": "File:Civilian Bravery Awards during the Second World War HU55451.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: after, british, civilian, jongh, soldiers"
+    },
+    {
+      "beat": "3.1",
+      "title": "File:Elvire De Greef vers 1940.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: elvire, greef"
+    },
+    {
+      "beat": "2.4",
+      "title": "File:Andrée De Jongh vers 1941.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    },
+    {
+      "beat": "4.2",
+      "title": "File:USMC-110310-M-6457M-001.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: darling, donald"
+    },
+    {
+      "beat": "5.3",
+      "title": "File:Stolperteine pour la famille Wittek-De Jonghe, avenue Emile Verhaeren n°73 à Schaerbeek.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    },
+    {
+      "beat": "6.6",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 1.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    },
+    {
+      "beat": "6.8",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 2.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    },
+    {
+      "beat": "8.5",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 3.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    },
+    {
+      "beat": "1.1",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 4.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh"
+    }
+  ],
+  "placed": [
+    {
+      "beat": "2.4",
+      "title": "File:Andrée De Jongh vers 1941.jpg",
+      "path": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/media/archive-3.jpg",
+      "shows": "A black-and-white portrait photograph of a woman with dark, wavy hair, wearing a dark jacket over a light blouse.",
+      "narration": "Now Andrée was doing the same work. She and two friends formed a group to get these men back to Britain.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9e_De_Jongh_vers_1941.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "3.1",
+      "title": "File:Elvire De Greef vers 1940.jpg",
+      "path": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/media/archive-2.jpg",
+      "shows": "A black-and-white portrait photograph of a woman holding a Boston terrier.",
+      "narration": "Her co-founder, Arnold Deppé, found helpers in southwestern France: Elvire de Greef and her family.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elvire_De_Greef_vers_1940.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "2.3",
+      "title": "File:PStatue of Nurse Edith Cavell, 1918.jpg",
+      "verdict": {
+        "shows": "A black-and-white photograph of a full-length statue depicting a nurse in a long dress, with a caption identifying it as a statue of a martyred nurse to be placed on the children’s hospital at Auckland.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.91,
+        "reason": "The image shows a statue identified by its caption as Edith Cavell, the specific person named in the narration, but it is a statue rather than a view of the historical events described."
+      }
+    },
+    {
+      "beat": "4.2",
+      "title": "File:USMC-110310-M-6457M-001.jpg",
+      "verdict": {
+        "shows": "Several men, including uniformed military personnel and a man in a suit, stand outside a modern brick building behind a ribbon-cutting ribbon.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The image shows a modern ribbon-cutting ceremony, not Andrée de Jongh, Donald Darling, or the events described in the narration."
+      }
+    },
+    {
+      "beat": "5.3",
+      "title": "File:Stolperteine pour la famille Wittek-De Jonghe, avenue Emile Verhaeren n°73 à Schaerbeek.jpg",
+      "verdict": {
+        "shows": "Four small memorial plaques are set into a stone pavement, with white roses laid across them.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The image shows a modern memorial with plaques bearing family names, not airmen being hidden or escorted by train."
+      }
+    },
+    {
+      "beat": "6.6",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 1.jpg",
+      "verdict": {
+        "shows": "A photograph of a cemetery grave with a large stone headstone, engraved names and dates, and flowers.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The image shows Andrée de Jongh’s grave, not the house or people described in the narration."
+      }
+    },
+    {
+      "beat": "6.8",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 2.jpg",
+      "verdict": {
+        "shows": "A modern photograph of Andrée de Jongh’s grave, with engraved lettering, a cross, and flowers.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows her grave, not the betrayal or a farm worker mentioned in the narration; it is a modern photograph of a memorial."
+      }
+    },
+    {
+      "beat": "8.5",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 3.jpg",
+      "verdict": {
+        "shows": "A sunlit grave marker engraved with the name and dates of Andrée de Jongh, alongside other family inscriptions and a small plaque.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows a modern photograph of Andrée de Jongh’s grave, not her during the period described or her release in 1945."
+      }
+    },
+    {
+      "beat": "1.1",
+      "title": "File:Tombe d'Andrée De Jongh (1916–2007) 4.jpg",
+      "verdict": {
+        "shows": "A grave marker engraved with Andrée de Jongh’s name and dates, with a smaller plaque and an emblem beside it.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "object",
+        "confidence": 0.99,
+        "reason": "This is a modern grave memorial, not a scene of a young woman entering the British consulate in 1941."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 0,
+  "final_credits": [
+    {
+      "title": "File:Andrée De Jongh vers 1941.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Andr%C3%A9e_De_Jongh_vers_1941.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9e_De_Jongh_vers_1941.jpg",
+      "artist": "Unknown author",
+      "description": "Andrée De Jongh vers 1941.",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 978,
+      "height": 1410,
+      "date": "circa 1941",
+      "object_name": "Andrée De Jongh vers 1941",
+      "relevance_evidence": "Commons says the file depicts Andrée de Jongh (Q461027)",
+      "path": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/media/archive-3.jpg",
+      "source_dimensions": [
+        978,
+        1410
+      ],
+      "match": {
+        "beat_id": "2.4",
+        "why": "Words in the narration or cited facts also occur in the file metadata: andrée, jongh",
+        "shows": "A black-and-white portrait photograph of a woman with dark, wavy hair, wearing a dark jacket over a light blouse.",
+        "reason": "The image is a period portrait of Andrée de Jongh, but it does not show her forming a group or helping men return to Britain.",
+        "confidence": 0.95
+      }
+    },
+    {
+      "title": "File:Elvire De Greef vers 1940.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Elvire_De_Greef_vers_1940.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Elvire_De_Greef_vers_1940.jpg",
+      "artist": "unknown, undisclosed",
+      "description": "Elvire De Greef vers 1940",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 662,
+      "height": 942,
+      "date": "circa 1940",
+      "object_name": "Elvire De Greef vers 1940",
+      "story_term": "Elvire de Greef",
+      "relevance_evidence": "File metadata names Elvire de Greef, a place or event in the film, dated 1940",
+      "path": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/media/archive-2.jpg",
+      "source_dimensions": [
+        662,
+        942
+      ],
+      "match": {
+        "beat_id": "3.1",
+        "why": "Words in the narration or cited facts also occur in the file metadata: elvire, greef",
+        "shows": "A black-and-white portrait photograph of a woman holding a Boston terrier.",
+        "reason": "The image appears to be a historical portrait of Elvire de Greef, matching the person named in the narration.",
+        "confidence": 0.75
+      }
+    }
+  ]
+}
