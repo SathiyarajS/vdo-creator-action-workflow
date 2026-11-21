@@ -1,10 +1,10 @@
-# Run status at 2026-11-21 12:53:12 UTC
+# Run status at 2026-11-21 12:58:15 UTC
 
-- Job running for 1h41m
-- Director deadline in 1h03m
+- Job running for 1h46m
+- Director deadline in 58m40s
 - Film run: running
-- Director: running, 27 asks answered
-- Waiting asks: 028-shot_prompts (waiting 53m02s)
+- Director: running, 39 asks answered
+- Waiting asks: 040-visual_director (waiting 1m46s)
 
 ## Steps
 **film**: in_progress 
@@ -45,42 +45,40 @@
 
 ## Last director events
 ```
-2026-11-21 11:31:19Z ask 014-fact_check answered after 54s
-2026-11-21 11:31:19Z ask 015-fact_check written (173856 chars, 0 attachments); waiting
-2026-11-21 11:32:15Z ask 015-fact_check answered after 56s
-2026-11-21 11:32:38Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
-2026-11-21 11:32:38Z ask 016-fact_check written (173815 chars, 0 attachments); waiting
-2026-11-21 11:33:30Z ask 016-fact_check answered after 52s
-2026-11-21 11:34:02Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
-2026-11-21 11:34:04Z ask 017-idea_check written (51433 chars, 0 attachments); waiting
-2026-11-21 11:34:28Z ask 017-idea_check answered after 24s
-2026-11-21 11:34:28Z ask 018-screenplay written (17452 chars, 0 attachments); waiting
-2026-11-21 11:35:18Z ask 018-screenplay answered after 50s; notes: ["Payoff is scene 7: the doubt that met her at the Bilbao consulate in scene 1 comes back as the Germans' disbelief, and this time it saves her life. Scene 8 is the aftermath that resolves it.", "physical_description uses only f64's 'slight, young woman'; no other appearance facts exist.", 'Montage in story order: safe houses and false papers in Brussels (f18), escorting airmen by train and over the Pyrenees (f46), the arrest in Urrugne (f60).', "The central question leaves out the 700+ figure on purpose: f67 credits it to the line under Greindl and d'Ursel after her arrest, not to her personally."]
-2026-11-21 11:35:19Z ask 019-poster written (153825 chars, 0 attachments); waiting
-2026-11-21 11:37:09Z ask 019-poster answered after 110s; notes: ['Age check: born 30 November 1916, so she is 26 in January 1943 (arrest and interrogations) and 24 in August 1941 (Bilbao). Use the portrait for identity only, not a later-life look.', "'No one believed' follows the film's own words ('They did not believe her') and the story promise ('a young woman nobody believed'). It refers to her German captors; the British doubt in Bilbao supports the same theme.", 'The lopsided candidate uses 19, the spoken Abwehr count, not a total of 21 that is never said on screen. It undercounts and never inflates.']
-2026-11-21 11:37:10Z ask 020-montage written (224878 chars, 0 attachments); waiting
-2026-11-21 11:38:40Z ask 020-montage answered after 90s; notes: ['Image 2 grounds f53 (about 118 people escorted, mostly airmen) in the escort itself. Its train is taken from the facts: airmen were escorted by railroad to Bayonne. So the middle beat shows cover kept in plain sight, and it does not repeat the mountain from image 1.', 'Image 3 gives only the year and no place, because f64 does not say where she was interrogated. The arrest on 15 January 1943 fixes the year.']
-2026-11-21 11:39:03Z ask 021-narration written (434 chars, 0 attachments); waiting
-2026-11-21 11:39:31Z ask 021-narration answered after 28s; notes: ["Dropped 'Her name was' to fit 2.1s: about 8 syllables, down from 13 in 3.2s. Kept the name and the code name, which the dossier supports (s1: 'called Dédée and Postman'; s47: Donald Darling gave her the code name 'Postman').", "It is a spoken title line with an appositive. A version with a verb ('Andrée de Jongh was codenamed Postman.') would run about 2.25s, which is over budget."]
-2026-11-21 11:39:33Z ask 022-narration written (537 chars, 0 attachments); waiting
-2026-11-21 11:39:49Z ask 022-narration answered after 16s
-2026-11-21 11:39:52Z ask 023-character_registry written (13921 chars, 0 attachments); waiting
-2026-11-21 11:40:22Z ask 023-character_registry answered after 30s; notes: ["Edith Cavell is included because the facts name her as de Jongh's heroine; she died in 1915 and should never be shown alongside de Jongh in a scene.", 'Her father is listed as "Frederic" because that is the only name the facts give him; I have not added a surname.', 'Merchiers and Sterckmans appear in the facts by surname only, so their names stay as written.', 'The facts spell Deppé two ways (Deppè in f20, Deppé everywhere else); I used the majority spelling, Deppé, with the full name from f42.']
-2026-11-21 11:40:23Z ask 024-character_registry written (13627 chars, 0 attachments); waiting
-2026-11-21 11:40:41Z ask 024-character_registry answered after 18s; notes: ["Only 'Basque' is stated as heritage: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.", "'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans) and 'British' (Cavell, Darling, Creswell, Cromar) are given only as nationality or service, so those people are left out. 'From Aberdeen' (Cromar) is a place of origin, not heritage."]
-2026-11-21 11:40:41Z ask 025-character_registry written (14097 chars, 0 attachments); waiting
 2026-11-21 11:40:59Z ask 025-character_registry answered after 18s; notes: ['The source states no lasting visible disability or condition for any listed person.', "Andrée de Jongh: 'thin and suffering from health problems that lasted for the rest of her life' (summer 1945). The thinness is a state on her release, not stated as lasting, and the lasting 'health problems' are not described as visible, so neither is registered. Pictures of her in summer 1945 can still show her thin, in the pink and white striped camp dress, as the facts say.", "'frail young girl' and 'slight, young woman' describe her build, not a condition. Her gravely ill state on release in 1945 was a passing illness.", "Florentino Goikoetxea was 'wounded and captured' in 1944. The source gives no lasting effect, so it is omitted."]
 2026-11-21 11:40:59Z ask 026-shot_cards written (52434 chars, 0 attachments); waiting
 2026-11-21 11:58:21Z ask 026-shot_cards answered after 1042s; notes: ['4.6 runs to 23 words (about 9 s), over the ~20-word guide, so that her quotation is never cut mid-clause; the edit can hold it with a slow move.', '1.3/1.4 split the journey sentence at its list comma: the train through occupied territory (f34) and the walk over the Pyrenees each get their own picture.', "3.6, 3.10 and 3.11 are deliberate returns to 1.1, 1.4 and 1.2: the August 1941 journey and arrival the film opened on. Each earlier picture is reused only once. 8.4 and 8.6 recall the father's window and the prison corridor as loss.", "The registry gives no gender for Deppe, de Bliqui, Cromar, Merchiers, Sterckmans, Frederic or Frantxia. They appear as backs, hands, small figures or by role (father; the facts' 'Basque woman'), and no appearance is invented for them.", "1.3 and 2.1 are reconstructions of 'occupied' and 'overran' based on the narration. 2.4 places Cavell in an illustrative ward because the fact gives only her profession, and her execution is never shown; 2.5 shows the Tir national empty.", "6.9 shows the farm worker only at work, with nothing of informing in the picture, so the 'probably' stays visible. 8.5 shows Frantxia's death only as an empty bunk.", '7.2 shows Ravensbruck alone, because one frame cannot hold two camps. The facts do not name the camp in 8.7, so it shows no insignia.', "8.8 holds 8.7 for 'But she was alive.': stillness for the payoff, not a new image."]
 2026-11-21 11:58:21Z ask 027-visual_director written (55051 chars, 0 attachments); waiting
 2026-11-21 12:00:09Z ask 027-visual_director answered after 108s; notes: ["5.6 and 5.9 now share continuity_49, a single mountain-footpath world. The old profile was flagged only because its wording 'between France and Spain' read as two places; the border appears in supported_setting instead.", '5.9 age widened to 24-26: f52 covers 1941 and 1942, and she was born in 1916.', "6.2 and 6.3 now share continuity_50, one rainy road near Urrugne, in place of the 'from ... to ...' wording that read as two places. 6.3's lighting changed from hard_side to soft so it matches the steady rain and the profile.", "8.3: f70 is the only fact for this beat and it carries both the arrest (June 1943) and the execution (March 1944), and the narration names no year to narrow it. The picture stays the arrest, but it is now marked representative_period / contextual_environment: one continuous stretch from arrest through captivity to execution. The facts give Paris but not the building, so the stairwell is a representative setting, not a literal record. Overlay 'June 1943' stays as sourced."]
 2026-11-21 12:00:09Z ask 028-shot_prompts written (86906 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 028-shot_prompts answered after 3234s; notes: ["Ages are stated only where the beat supplies age_display; beats without one (1.3-1.6, 3.10, 4.1-4.7, 5.5) describe her as 'a slight woman', dropping 'young' from the appearance reference so no age is implied.", "4.1's event_time reads 2025, which is plainly wrong; its prompt follows the card's supported_setting of August 1941.", '7.1 is an environment card, so the prisoner under guard stays unnamed.', "8.8 repeats 8.7's frame without the soldier, because its card lists only her; the ideal is to reuse 8.7's picture for the closing push-in."]
+2026-11-21 12:54:03Z ask 029-beat_slicer written (2433 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 030-beat_slicer written (2590 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 032-beat_slicer written (2561 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 031-beat_slicer written (2610 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 033-beat_slicer written (2481 chars, 0 attachments); waiting
+2026-11-21 12:54:03Z ask 034-beat_slicer written (2648 chars, 0 attachments); waiting
+2026-11-21 12:54:15Z ask 029-beat_slicer answered after 12s
+2026-11-21 12:54:15Z ask 035-beat_slicer written (2457 chars, 0 attachments); waiting
+2026-11-21 12:54:25Z ask 030-beat_slicer answered after 22s
+2026-11-21 12:54:25Z ask 036-beat_slicer written (2528 chars, 0 attachments); waiting
+2026-11-21 12:54:33Z ask 031-beat_slicer answered after 30s
+2026-11-21 12:54:45Z ask 032-beat_slicer answered after 42s
+2026-11-21 12:54:55Z ask 033-beat_slicer answered after 52s
+2026-11-21 12:55:05Z ask 034-beat_slicer answered after 62s
+2026-11-21 12:55:15Z ask 035-beat_slicer answered after 60s
+2026-11-21 12:55:25Z ask 036-beat_slicer answered after 60s
+2026-11-21 12:55:25Z ask 037-character_registry written (13921 chars, 0 attachments); waiting
+2026-11-21 12:55:53Z ask 037-character_registry answered after 28s; notes: ["Her father is named only as 'Frederic' in the facts, so the name is kept as written and no surname is added.", 'Merchiers and Sterckmans appear only by surname (f34), so they are given as written.', "Arnold Deppé is spelled 'Deppè' once in f20 and 'Deppé' everywhere else; the majority spelling is used.", 'Edith Cavell is included as her stated heroine (f10). She is not a participant in the 1940s scenes.']
+2026-11-21 12:55:55Z ask 038-character_registry written (13627 chars, 0 attachments); waiting
+2026-11-21 12:56:11Z ask 038-character_registry answered after 16s; notes: ["Only 'Basque' is stated as an ethnicity: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.", "Left out: 'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans), 'British' (Cavell, Darling, Creswell) and 'from Aberdeen' (Cromar). These are nationality or place of origin, not heritage.", 'Left out: Deppé, de Bliqui, de Greef and Frederic, because the source gives no heritage for them.']
+2026-11-21 12:56:11Z ask 039-character_registry written (14097 chars, 0 attachments); waiting
+2026-11-21 12:56:29Z ask 039-character_registry answered after 18s; notes: ['No listed person has a lasting, visible physical disability stated in the source.', "Andrée de Jongh: 'health problems that lasted for the rest of her life' is lasting but the source does not say how it shows; 'thin' (summer 1945) and 'gravely ill and undernourished' (April 1945) describe the post-camp moment, not a lasting condition. Pictures of 1945 may show her thin, but this is not a registry condition.", "Florentino Goikoetxea was 'wounded and captured' in 1944; the source gives no lasting effect, so he is omitted.", "Usandizanga's death and Frédéric de Jongh's execution are causes of death, so they are excluded."]
+2026-11-21 12:56:29Z ask 040-visual_director written (54417 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-21 11:34:02,422 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-21 13:56:56Z
-2026-11-21 11:34:03,345 INFO Run 20261121T113402Z-9bc5fe3cd3c4: selected Andrée de Jongh
 2026-11-21 11:34:03,939 INFO Verified Andrée de Jongh -> Andrée de Jongh via wikidata Q461027
 2026-11-21 11:34:04,820 INFO No signature for the reveal: No free signature linked to the verified subject
 2026-11-21 11:34:04,820 INFO Verified source and portrait; generating grounded script
@@ -116,4 +114,29 @@
 2026-11-21 11:58:21,564 INFO Director: ask 027-visual_director written (55051 chars, 0 attachments); waiting
 2026-11-21 12:00:09,577 INFO Director: ask 027-visual_director answered after 108s; notes: ["5.6 and 5.9 now share continuity_49, a single mountain-footpath world. The old profile was flagged only because its wording 'between France and Spain' read as two places; the border appears in supported_setting instead.", '5.9 age widened to 24-26: f52 covers 1941 and 1942, and she was born in 1916.', "6.2 and 6.3 now share continuity_50, one rainy road near Urrugne, in place of the 'from ... to ...' wording that read as two places. 6.3's lighting changed from hard_side to soft so it matches the steady rain and the profile.", "8.3: f70 is the only fact for this beat and it carries both the arrest (June 1943) and the execution (March 1944), and the narration names no year to narrow it. The picture stays the arrest, but it is now marked representative_period / contextual_environment: one continuous stretch from arrest through captivity to execution. The facts give Paris but not the building, so the stairwell is a representative setting, not a literal record. Overlay 'June 1943' stays as sourced."]
 2026-11-21 12:00:09,613 INFO Director: ask 028-shot_prompts written (86906 chars, 0 attachments); waiting
+2026-11-21 12:54:03,967 INFO Director: ask 028-shot_prompts answered after 3234s; notes: ["Ages are stated only where the beat supplies age_display; beats without one (1.3-1.6, 3.10, 4.1-4.7, 5.5) describe her as 'a slight woman', dropping 'young' from the appearance reference so no age is implied.", "4.1's event_time reads 2025, which is plainly wrong; its prompt follows the card's supported_setting of August 1941.", '7.1 is an environment card, so the prisoner under guard stays unnamed.', "8.8 repeats 8.7's frame without the soldier, because its card lists only her; the ideal is to reuse 8.7's picture for the closing push-in."]
+2026-11-21 12:54:03,972 WARNING v2 shot planner failed (combined Claude shot prompts unavailable for ['1.1', '1.5', '2.2', '2.3', '2.6', '3.6', '4.6', '5.1', '5.3', '5.5', '5.6', '5.7', '6.1', '6.2', '6.7', '6.8', '7.3', '7.5', '7.6', '7.7', '8.7', '8.8']); planning visuals with v1
+2026-11-21 12:54:03,973 INFO Director: ask 029-beat_slicer written (2433 chars, 0 attachments); waiting
+2026-11-21 12:54:03,974 INFO Director: ask 030-beat_slicer written (2590 chars, 0 attachments); waiting
+2026-11-21 12:54:03,974 INFO Director: ask 032-beat_slicer written (2561 chars, 0 attachments); waiting
+2026-11-21 12:54:03,975 INFO Director: ask 031-beat_slicer written (2610 chars, 0 attachments); waiting
+2026-11-21 12:54:03,975 INFO Director: ask 033-beat_slicer written (2481 chars, 0 attachments); waiting
+2026-11-21 12:54:03,975 INFO Director: ask 034-beat_slicer written (2648 chars, 0 attachments); waiting
+2026-11-21 12:54:15,977 INFO Director: ask 029-beat_slicer answered after 12s
+2026-11-21 12:54:15,979 INFO Director: ask 035-beat_slicer written (2457 chars, 0 attachments); waiting
+2026-11-21 12:54:25,979 INFO Director: ask 030-beat_slicer answered after 22s
+2026-11-21 12:54:25,980 INFO Director: ask 036-beat_slicer written (2528 chars, 0 attachments); waiting
+2026-11-21 12:54:33,980 INFO Director: ask 031-beat_slicer answered after 30s
+2026-11-21 12:54:45,981 INFO Director: ask 032-beat_slicer answered after 42s
+2026-11-21 12:54:55,983 INFO Director: ask 033-beat_slicer answered after 52s
+2026-11-21 12:55:05,986 INFO Director: ask 034-beat_slicer answered after 62s
+2026-11-21 12:55:15,987 INFO Director: ask 035-beat_slicer answered after 60s
+2026-11-21 12:55:25,988 INFO Director: ask 036-beat_slicer answered after 60s
+2026-11-21 12:55:25,991 INFO Director: ask 037-character_registry written (13921 chars, 0 attachments); waiting
+2026-11-21 12:55:53,994 INFO Director: ask 037-character_registry answered after 28s; notes: ["Her father is named only as 'Frederic' in the facts, so the name is kept as written and no surname is added.", 'Merchiers and Sterckmans appear only by surname (f34), so they are given as written.', "Arnold Deppé is spelled 'Deppè' once in f20 and 'Deppé' everywhere else; the majority spelling is used.", 'Edith Cavell is included as her stated heroine (f10). She is not a participant in the 1940s scenes.']
+2026-11-21 12:55:55,109 INFO Director: ask 038-character_registry written (13627 chars, 0 attachments); waiting
+2026-11-21 12:56:11,111 INFO Director: ask 038-character_registry answered after 16s; notes: ["Only 'Basque' is stated as an ethnicity: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.", "Left out: 'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans), 'British' (Cavell, Darling, Creswell) and 'from Aberdeen' (Cromar). These are nationality or place of origin, not heritage.", 'Left out: Deppé, de Bliqui, de Greef and Frederic, because the source gives no heritage for them.']
+2026-11-21 12:56:11,114 INFO Director: ask 039-character_registry written (14097 chars, 0 attachments); waiting
+2026-11-21 12:56:29,116 INFO Director: ask 039-character_registry answered after 18s; notes: ['No listed person has a lasting, visible physical disability stated in the source.', "Andrée de Jongh: 'health problems that lasted for the rest of her life' is lasting but the source does not say how it shows; 'thin' (summer 1945) and 'gravely ill and undernourished' (April 1945) describe the post-camp moment, not a lasting condition. Pictures of 1945 may show her thin, but this is not a registry condition.", "Florentino Goikoetxea was 'wounded and captured' in 1944; the source gives no lasting effect, so he is omitted.", "Usandizanga's death and Frédéric de Jongh's execution are causes of death, so they are excluded."]
+2026-11-21 12:56:29,120 INFO Director: ask 040-visual_director written (54417 chars, 0 attachments); waiting
 ```
