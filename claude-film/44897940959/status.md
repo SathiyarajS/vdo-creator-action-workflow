@@ -1,9 +1,9 @@
-# Run status at 2026-11-21 13:43:46 UTC
+# Run status at 2026-11-21 13:45:43 UTC
 
-- Job running for 2h31m
-- Director deadline in 13m09s
-- Film run: running
-- Director: running, 70 asks answered
+- Job running for 2h33m
+- Director deadline in 11m12s
+- Film run: not running
+- Director: ended, 70 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -30,12 +30,12 @@
 - 20. Check the narration is ready: completed success (0s)
 - 21. Post the idea's changes on its issue: completed skipped (0s)
 - 22. Start the film run (waits on the director): completed success (0s)
-- 23. Wait for the film run: in_progress 
-- 24. Stop tier sessions and archive result records: pending 
-- 25. Keep validated declarative recipes in the library: pending 
-- 26. Propose new Python effects for review: pending 
-- 27. Report the idea's result on its issue: pending 
-- 28. Ship the logs one last time: pending 
+- 23. Wait for the film run: completed success (7902s)
+- 24. Stop tier sessions and archive result records: completed success (0s)
+- 25. Keep validated declarative recipes in the library: completed success (1s)
+- 26. Propose new Python effects for review: completed success (0s)
+- 27. Report the idea's result on its issue: completed skipped (0s)
+- 28. Ship the logs one last time: in_progress 
 - 29. Alert on a failure the run could not report itself: pending 
 - 56. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 57. Post Set up Python 3.11: pending 
@@ -79,31 +79,6 @@
 
 ## End of the run log
 ```
-2026-11-21 13:33:58,624 INFO Face detected at (182,119) 298x298
-2026-11-21 13:34:11,693 INFO Description chapters: 9
-2026-11-21 13:34:11,818 INFO Face detected at (722,162) 286x286
-2026-11-21 13:34:11,904 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail.jpg (left text)
-2026-11-21 13:34:11,908 INFO Director: ask 065-translations written (4649 chars, 0 attachments); waiting
-2026-11-21 13:34:41,912 INFO Director: ask 065-translations answered after 30s
-2026-11-21 13:34:41,914 INFO Director: ask 066-translations written (4632 chars, 0 attachments); waiting
-2026-11-21 13:35:21,918 INFO Director: ask 066-translations answered after 40s
-2026-11-21 13:35:21,920 INFO Director: ask 067-translations written (4672 chars, 0 attachments); waiting
-2026-11-21 13:35:59,925 INFO Director: ask 067-translations answered after 38s
-2026-11-21 13:36:00,050 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:00,130 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_es.jpg (left text)
-2026-11-21 13:36:00,254 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:00,336 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_pt.jpg (left text)
-2026-11-21 13:36:00,461 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:00,549 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_hi.jpg (left text)
-2026-11-21 13:36:00,674 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:00,752 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_id.jpg (left text)
-2026-11-21 13:36:00,878 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:00,956 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_de.jpg (left text)
-2026-11-21 13:36:01,081 INFO Face detected at (722,162) 286x286
-2026-11-21 13:36:01,163 INFO Thumbnail written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/thumbnail_fr.jpg (left text)
-2026-11-21 13:36:01,163 INFO Language versions: es, pt, hi, id, de, fr
-2026-11-21 13:36:01,191 INFO Rendering 54 shots over 310.5 seconds
-2026-11-21 13:36:01,192 INFO Rendering segment 1/10: intro (9.93s)
 2026-11-21 13:36:01,200 INFO Short episode: scene 6 (The flooded river), beats 6.3, 6.4, 6.5, 6.6, 6.7, 6.8
 2026-11-21 13:36:01,202 INFO Director: ask 068-short written (26900 chars, 0 attachments); waiting
 2026-11-21 13:36:01,358 INFO No face detected; falling back to upper-third framing
@@ -139,4 +114,29 @@
 2026-11-21 13:42:36,058 INFO Director: ask 070-short_cut answered after 52s; notes: ['The hook stays plain, without flash_reveal: her steady face at the interrogation table already reads in the first second.', 'No animations were offered and none were added. The Short has no custom shot either, because ink_bleed would only clutter a 30-second piece driven by faces.', 'Ages checked: Andrée de Jongh, born 1916, is 26 in January 1943, and the pictures show a woman of about that age. Her father reads as a man in his mid-forties in 1940s dress, which fits.', 'short.3.2 shows fewer than ten soldiers at the door, but the narration gives the count and the picture shows nothing that contradicts it. I kept it rather than spend a retake on it.']
 2026-11-21 13:42:46,623 WARNING Image provider 1 refused beat short-director:short.5.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_910231f03fd047cf8c76281a0af5c471. safety_violations=[abuse
 2026-11-21 13:43:10,550 INFO Short music bed at -22.0 dB (24.0 LU under the narration)
+2026-11-21 13:44:59,863 INFO Short video encode and mix: 109.31s
+2026-11-21 13:45:02,894 INFO Short mastered to -14.0 LUFS
+2026-11-21 13:45:02,894 INFO Short mastering timing: measure 0.93s, encode 1.93s, verify 0.16s, correction 0.00s
+2026-11-21 13:45:02,894 INFO Derived mini-story Short written to /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/teaser_short.mp4 (32.1s, 10 shots)
+2026-11-21 13:45:02,965 INFO Grip Short built: /tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/teaser_short.mp4
+2026-11-21 13:45:03,094 INFO Face detected at (423,290) 275x275
+2026-11-21 13:45:03,600 INFO Short kit packed: 64 files, 40.0 MiB in 0.21s
+2026-11-21 13:45:04,076 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-21 13:45:04,077 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-21 13:45:04,077 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-21 13:45:04,094 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-11-21 13:45:04,094 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-11-21 13:45:15,348 INFO Short kit uploaded in 2.89s
+2026-11-21 13:45:18,717 INFO Ready for YouTube: youtube/2026-11-21-andree-de-jongh
+2026-11-21 13:45:23,966 INFO Retention removed 23 expired file(s)
+::warning title=Review note::Idea note (scene 2): 'left behind at Dunkirk' is not in the facts (they say captured or wounded Allied troops); it does not contradict them, so it is left as written.
+::warning title=Review note::Idea note (scene 2): tells a claim the source records as doubted (f17, f18, f20, f22) with no attribution
+::warning title=Review note::Idea note (scene 3): tells a claim the source records as doubted (f23, f24) with no attribution
+::warning title=Review note::Idea note (scene 5): tells a claim the source records as doubted (f42, f43, f44, f46) with no attribution
+::warning title=Review note::Idea note (short 2): tells a claim the source records as doubted (f46) with no attribution
+::warning title=Review note::Idea hook still has 18 words for a 15-word montage; the intro timing step will fit it
+::warning title=Review note::v2 shot planner unavailable (combined Claude shot prompts unavailable for ['1.1', '1.5', '2.2', '2.3', '2.6', '3.6', '4.6', '5.1', '5.3', '5.5', '5.6', '5.7', '6.1', '6.2', '6.7', '6.8', '7.3', '7.5', '7.6', '7.7', '8.7', '8.8']); visuals planned with v1
+::warning title=Review note::visual direction repair requested: 1.3: continuity profile 'continuity_02' joins separate places ('a steep mountain footpath in the Basque Pyrenees between France and Spain, 1941'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 6.2: continuity profile 'continuity_20' joins separate places ('a country road in the French Basque Country from Saint-Jean-de-Luz to the village of Urrugne, January 1943, in rain'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 6.3: continuity profile 'continuity_20' joins separate places ('a country road in the French Basque Country from Saint-Jean-de-Luz to the village of Urrugne, January 1943, in rain'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
 ```

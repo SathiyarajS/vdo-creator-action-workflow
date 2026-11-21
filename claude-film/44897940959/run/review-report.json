@@ -955,6 +955,20 @@
           "The interrogation room appears three times (1.1 hook close-up, 4.3 profile, 5.1 the captors' view). Each one is a different view chosen for its own line, because this Short is about that room.",
           "short.6.1: the facts do not describe how she survived or how she was freed, so the loop shot does not show 1945 or the camps. It stays in her 1943 imprisonment: a close, lit face that echoes the hook's close-up so the Short loops cleanly. 'Probably' stays in the narration."
         ]
+      },
+      {
+        "ask": "070-short_cut",
+        "stage": "short_cut",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 52.006,
+        "notes": [
+          "The hook stays plain, without flash_reveal: her steady face at the interrogation table already reads in the first second.",
+          "No animations were offered and none were added. The Short has no custom shot either, because ink_bleed would only clutter a 30-second piece driven by faces.",
+          "Ages checked: Andrée de Jongh, born 1916, is 26 in January 1943, and the pictures show a woman of about that age. Her father reads as a man in his mid-forties in 1940s dress, which fits.",
+          "short.3.2 shows fewer than ten soldiers at the door, but the narration gives the count and the picture shows nothing that contradicts it. I kept it rather than spend a retake on it."
+        ]
       }
     ],
     "vision_calls": [
@@ -1055,13 +1069,94 @@
         "provider": "openai",
         "seconds": 4.529,
         "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 5.197,
+        "success": true
       }
     ],
-    "answered": 69,
+    "answered": 70,
     "unanswered": []
   },
-  "elapsed_seconds": 7590.993119273,
+  "elapsed_seconds": 7860.038,
   "peak_rss_mib": 1907.11328125,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 82,
+  "short_story_warnings": [
+    "Short picture short.2.1: removed unsupported age",
+    "Short picture short.3.2: removed unsupported age",
+    "Short picture short.4.1: removed unsupported age",
+    "Short picture short.4.2: removed unsupported age",
+    "Short picture short.4.3: removed unsupported age",
+    "Short picture short.5.1: removed unsupported age",
+    "Short picture short.6.1: removed unsupported age"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 32.079,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 61,
+        "cached": 0,
+        "billable": 61,
+        "usd": 0.29280000000000017,
+        "unpriced": 0
+      },
+      {
+        "provider": "pollinations",
+        "model": "x-ai/grok-imagine-image",
+        "quality": null,
+        "images": 3,
+        "cached": 0,
+        "billable": 3,
+        "usd": 0.0,
+        "unpriced": 3
+      }
+    ],
+    "images": 64,
+    "billable_images": 64,
+    "cached_images": 0,
+    "unpriced_images": 3,
+    "known_usd": 0.2928,
+    "total_is_partial": true
+  },
+  "stage_seconds": {
+    "narration_packaging": 33.718,
+    "scene_images": 216.262,
+    "picture_review": 38.743,
+    "final_cut": 166.236,
+    "main_render": 273.373,
+    "short_teaser_build": 542.014,
+    "kit_pack": 0.219
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 3132,
+      "chapter_count": 9,
+      "batches_planned": 3,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 3414,
+      "chapter_count": 9,
+      "batches_planned": 3,
+      "asks": 3,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }
