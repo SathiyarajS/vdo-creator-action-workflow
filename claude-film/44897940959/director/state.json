@@ -573,6 +573,91 @@
     "1.1 uses only the supplied age_display (about 24-25) and drops the word 'young'; 1.4 has no age_display or life_stage, so it states no age.",
     "1.2's companions have no recorded gender, so they are called escapers, not men; exactly three, spaced apart with faces visible for later marking."
    ]
+  },
+  {
+   "ask": "051-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 34.004,
+   "notes": [
+    "Repair: dropped 'young' everywhere and stated Andr\u00e9e de Jongh's age only from her supplied age_display (about 23-25 for 2.2, about 24-25 for 2.4), written as prose.",
+    "2.2: the soldier is described only by the borrowed civilian jacket, so no uniform is named; the frame holds her hands and forearms, so her face stays out without being mentioned.",
+    "2.4: the co-founders were given no gender or age, so they appear only as a named sleeve and hand at each edge, with nothing else said about them."
+   ]
+  },
+  {
+   "ask": "052-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 34.004,
+   "notes": [
+    "Removed 'young' everywhere: no age_display or life_stage was supplied, so I kept only 'slight' from the appearance reference and did not state the age from role_in_beat.",
+    "4.1 trimmed to about 55 content words so the compiled prompt stays inside the safe range.",
+    "4.3 is an object card, so it shows only unnamed hands, no faces and no named person."
+   ]
+  },
+  {
+   "ask": "053-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 54.006,
+   "notes": [
+    "Dropped 'young' everywhere: the checker counts it as an unsupplied life-stage word. Ages appear only as the exact age_display values.",
+    "5.3 gives no age for Andr\u00e9e because that beat supplies no age_display or life_stage.",
+    "5.2 gives no age or gender noun for Frederic, since neither was supplied. The card's own 'her father' carries the relationship.",
+    "5.3 and 5.4 call the airmen 'men in civilian clothes' so the image model does not draw flight gear. Each prompt is cut to about 55-60 content words."
+   ]
+  },
+  {
+   "ask": "054-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 52.006,
+   "notes": [
+    "Repair: 'young' removed everywhere; de Jongh's age is given only from her supplied age_display (about 26-27), and Frantxia Usandizanga, who has no age or gender on file, gets none.",
+    "6.2 and 6.6 cut to under 60 content words, with the same event, place, people and composition.",
+    "6.2 and 6.7 show five people each, as counted; in 6.7 all five are seen from behind, so no faces of the arrested appear without the prompt having to say so."
+   ]
+  },
+  {
+   "ask": "055-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": [
+    "Repair: dropped 'young' from both beats; the age is now stated only as the supplied age_display (about 26-29), merged into one noun phrase with the appearance_reference.",
+    "Same image kept: 7.2 stays a wide from behind with her silhouette centre-bottom; 7.4 stays a medium close with the officer's shoulder as a dark wedge at right."
+   ]
+  },
+  {
+   "ask": "056-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": [
+    "Repair: dropped 'young' (from appearance_reference) and kept only the supplied age_display, written as 'about 28 or 29'; image, place, people and composition unchanged."
+   ]
+  },
+  {
+   "ask": "057-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 100.011,
+   "notes": []
   }
  ],
  "vision_calls": []
