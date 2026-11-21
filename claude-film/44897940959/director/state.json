@@ -194,6 +194,79 @@
     "'No one believed' follows the film's own words ('They did not believe her') and the story promise ('a young woman nobody believed'). It refers to her German captors; the British doubt in Bilbao supports the same theme.",
     "The lopsided candidate uses 19, the spoken Abwehr count, not a total of 21 that is never said on screen. It undercounts and never inflates."
    ]
+  },
+  {
+   "ask": "020-montage",
+   "stage": "montage",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 90.01,
+   "notes": [
+    "Image 2 grounds f53 (about 118 people escorted, mostly airmen) in the escort itself. Its train is taken from the facts: airmen were escorted by railroad to Bayonne. So the middle beat shows cover kept in plain sight, and it does not repeat the mountain from image 1.",
+    "Image 3 gives only the year and no place, because f64 does not say where she was interrogated. The arrest on 15 January 1943 fixes the year."
+   ]
+  },
+  {
+   "ask": "021-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 28.003,
+   "notes": [
+    "Dropped 'Her name was' to fit 2.1s: about 8 syllables, down from 13 in 3.2s. Kept the name and the code name, which the dossier supports (s1: 'called D\u00e9d\u00e9e and Postman'; s47: Donald Darling gave her the code name 'Postman').",
+    "It is a spoken title line with an appositive. A version with a verb ('Andr\u00e9e de Jongh was codenamed Postman.') would run about 2.25s, which is over budget."
+   ]
+  },
+  {
+   "ask": "022-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "023-character_registry",
+   "stage": "character_registry",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 30.003,
+   "notes": [
+    "Edith Cavell is included because the facts name her as de Jongh's heroine; she died in 1915 and should never be shown alongside de Jongh in a scene.",
+    "Her father is listed as \"Frederic\" because that is the only name the facts give him; I have not added a surname.",
+    "Merchiers and Sterckmans appear in the facts by surname only, so their names stay as written.",
+    "The facts spell Depp\u00e9 two ways (Depp\u00e8 in f20, Depp\u00e9 everywhere else); I used the majority spelling, Depp\u00e9, with the full name from f42."
+   ]
+  },
+  {
+   "ask": "024-character_registry",
+   "stage": "character_registry",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "Only 'Basque' is stated as heritage: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.",
+    "'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans) and 'British' (Cavell, Darling, Creswell, Cromar) are given only as nationality or service, so those people are left out. 'From Aberdeen' (Cromar) is a place of origin, not heritage."
+   ]
+  },
+  {
+   "ask": "025-character_registry",
+   "stage": "character_registry",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "The source states no lasting visible disability or condition for any listed person.",
+    "Andr\u00e9e de Jongh: 'thin and suffering from health problems that lasted for the rest of her life' (summer 1945). The thinness is a state on her release, not stated as lasting, and the lasting 'health problems' are not described as visible, so neither is registered. Pictures of her in summer 1945 can still show her thin, in the pink and white striped camp dress, as the facts say.",
+    "'frail young girl' and 'slight, young woman' describe her build, not a condition. Her gravely ill state on release in 1945 was a passing illness.",
+    "Florentino Goikoetxea was 'wounded and captured' in 1944. The source gives no lasting effect, so it is omitted."
+   ]
   }
  ],
  "vision_calls": []
