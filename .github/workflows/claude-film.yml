@@ -4,23 +4,16 @@ name: Claude film
 # pipeline as the weekly video. Nothing is published: finished files go to Azure
 # Blob storage for review, and links arrive by Telegram and email as usual.
 #
-#   research   the article, its fact ledger and a story dossier (GPT)
-#   writer     Claude (Opus) writes the narration and its Grip Short from the
-#              dossier (a submitted idea is a draft it rewrites); every line is fact-checked;
-#              at most two repairs
-#   film run   the regular pipeline, in the background, with DIRECTOR_DIR set: the
-#              decisions Claude owns are written as asks and wait for answers
-#   director   Claude (Opus) answers shot cards, motion, edit plan, final cut and the
-#              Short's pictures
-#   reviewer   Claude (Sonnet) reviews the pictures: contact sheet plus flagged ones
-#   effects    a new custom shot that passes its checks joins the library on main;
-#              any change to existing code goes to a branch for the owner to review
+#   research   collect the article; Sonnet builds the ledger and dossier
+#   writer     Opus writes the narration and its Grip Short
+#   film run   every text decision is a director ask to its assigned Claude tier
+#   sessions   Opus directs, Sonnet reviews and Haiku handles mechanical asks.
+#              They are started before research, then wait through the whole film.
+#   effects    new validated JSON recipes join the library on main; a proposed Python
+#              effect is checked statically and opened as a review PR, never main
 #
-# Only Claude makes Claude's decisions: GPT does the mechanical work (reading the
-# article, research extraction, fact-check helpers, images), never a director's or
-# writer's choice. An ask that Claude does not answer waits; the whole job closes
-# within 3 hours (the film run stops itself at DIRECTOR_DEADLINE, 2h45m in, and
-# reports why).
+# Only Claude Code sessions answer text asks. OpenAI is used for vision and images.
+# An unanswered ask never falls back to a text API.
 #
 # Logs: every 5 minutes and at the end, status.md, the run log, the director's
 # events and answers, the writer's files and each Claude session's transcript go to
@@ -94,7 +87,9 @@ env:
   PYTHONUNBUFFERED: '1'
   TARGET_FOLDER: /tmp/video-output
   WORK: work
-  # The director's Bash waits up to ten minutes for the next ask.
+  # Preserve the old film ask window for slow stages and subscription resets.
+  # Research and writer helpers share this window, capped by DIRECTOR_DEADLINE.
+  DIRECTOR_WAIT_SECONDS: ${{ vars.DIRECTOR_WAIT_SECONDS || '10800' }}
   BASH_DEFAULT_TIMEOUT_MS: '600000'
   BASH_MAX_TIMEOUT_MS: '900000'
 
@@ -167,7 +162,7 @@ jobs:
         with:
           repository: SathiyarajS/video-creator
           ref: ${{ inputs.code_ref || 'main' }}
-          # A write deploy key: a new effect that passes its checks is committed back.
+          # A write deploy key: a new validated JSON recipe can be committed back.
           ssh-key: ${{ secrets.VIDEO_CREATOR_WRITE_KEY || secrets.VIDEO_CREATOR_DEPLOY_KEY }}
 
       - name: Set up Python 3.11
@@ -190,7 +185,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           mkdir -p work/logs
@@ -250,7 +244,9 @@ jobs:
           TARGET_FOLDER: /tmp/video-tests
         run: |
           python -m compileall -q code
-          for t in test_story_contracts test_director test_effects_library test_ship_logs; do
+          for t in test_story_contracts test_director test_effects_library test_ship_logs \
+            test_directed_factcheck_gate test_combined_claude_shots test_phase0_smoke test_tier_worker; do
+            test -f "tests/$t.py"
             python -m unittest discover -s tests -p "$t.py"
           done
 
@@ -272,11 +268,60 @@ jobs:
           echo "issue=$ISSUE_NUMBER" >> "$GITHUB_OUTPUT"
           echo "::notice title=Idea::Directing the film from issue #$ISSUE_NUMBER"
 
+      - name: Install Claude Code for OAuth-only tier sessions
+        id: install_claude
+        run: |
+          # Pin the official native release used by the Claude Code base action.
+          curl --fail --silent --show-error --location https://claude.ai/install.sh \
+            | bash -s -- 2.1.325
+          test -x "$HOME/.local/bin/claude"
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+          echo "executable=$HOME/.local/bin/claude" >> "$GITHUB_OUTPUT"
+
+      - name: Start the Opus, Sonnet and Haiku workers
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          DIRECTOR_TIER_OVERRIDES: ${{ vars.DIRECTOR_TIER_OVERRIDES }}
+        run: |
+          : "${CLAUDE_CODE_OAUTH_TOKEN:?Claude Code OAuth is required; no API fallback}"
+          if [[ "$DIRECTOR_TIER_OVERRIDES" == *$'\n'* ||
+                "$DIRECTOR_TIER_OVERRIDES" == *$'\r'* ]]; then
+            echo "::error title=Claude worker::DIRECTOR_TIER_OVERRIDES must be one line"
+            exit 1
+          fi
+          python -m code.claude_film.tier_worker --help >/dev/null ||
+            { echo 'This workflow requires a code_ref with the tier worker.'; exit 1; }
+          director="$GITHUB_WORKSPACE/work/director"
+          mkdir -p "$director" work/logs
+          {
+            echo "DIRECTOR_DIR=$director"
+            echo "DIRECTOR_TEXT_ONLY=1"
+            printf 'DIRECTOR_TIER_OVERRIDES=%s\n' "$DIRECTOR_TIER_OVERRIDES"
+          } >> "$GITHUB_ENV"
+          launch() {
+            local tier="$1" model="$2" effort="$3"
+            # Idle workers consume no turns; a fresh OAuth context handles each ask.
+            # A quota notice pauses all workers until reset, within job/ask bounds.
+            nohup setsid python -m code.claude_film.tier_worker --tier "$tier" \
+              --model "$model" --effort "$effort" --dir "$director" \
+              --deadline "$DIRECTOR_DEADLINE" --log "work/session-$tier.jsonl" \
+              > "work/session-$tier.stdout" 2> "work/session-$tier.stderr" < /dev/null &
+            echo "$!" > "work/$tier.pid"
+          }
+          launch opus claude-opus-5-5 high
+          launch sonnet claude-sonnet-5-5 medium
+          launch haiku claude-haiku-5-5 low
+          sleep 2
+          for tier in opus sonnet haiku; do
+            kill -0 "$(cat "work/$tier.pid")" 2>/dev/null ||
+              { echo "::error title=Claude worker::$tier exited during startup"; exit 1; }
+          done
+          echo "Claude Code OAuth tier workers started."
+
       - name: Research the subject
         env:
           PERSON_OVERRIDE: ${{ inputs.person_override }}
           IDEA: ${{ steps.idea.outputs.issue && '/tmp/video-output/idea.md' || '' }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
           AZURE_STORAGE_ACCOUNT_KEY: ${{ secrets.AZURE_STORAGE_ACCOUNT_KEY }}
           AZURE_STORAGE_CONTAINER_NAME: ${{ secrets.AZURE_STORAGE_CONTAINER_NAME }}
@@ -288,6 +333,8 @@ jobs:
           LEDGER_MODEL: ${{ vars.LEDGER_MODEL }}
           NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
         run: |
+          SECONDS=0
+          trap 'printf "Research preparation: %s s\n" "$SECONDS" >> "$GITHUB_STEP_SUMMARY"' EXIT
           mkdir -p "$WORK"
           if [ -n "$IDEA" ]; then
             python -m code.stages research --work "$WORK" --idea-file "$IDEA"
@@ -296,8 +343,7 @@ jobs:
           else
             # An event named by hand still comes from its row (the pick honours
             # PERSON_OVERRIDE): the row's about line is THE STORY the film tells.
-            # The roster's pick is screened first (one GPT call): an unsuitable one is
-            # skipped with its reason before any Claude session starts.
+            # The running tier sessions screen the roster pick and prepare research.
             python -m code.stages pick --work "$WORK" --judge
             name=$(python -c "import json; print(json.load(open('$WORK/subject.json'))['name'])")
             about=$(python -c "import json; print(json.load(open('$WORK/subject.json')).get('about',''))")
@@ -313,11 +359,11 @@ jobs:
         id: writer
         uses: anthropics/claude-code-action@v1
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
           CLAUDE_CODE_EFFORT_LEVEL: high
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          path_to_claude_code_executable: ${{ steps.install_claude.outputs.executable }}
           github_token: ${{ github.token }}
           prompt: |
             Use the film-writer skill: read .claude/skills/film-writer/SKILL.md and follow it
@@ -327,8 +373,7 @@ jobs:
           claude_args: |
             --model claude-opus-5-5
             --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Bash(python -m code.stages:*)"
-
+            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Bash(python -m code.stages:*)" --disallowedTools "Write(work/director/**),Edit(work/director/**)"
 
       - name: Report the writer session
         if: ${{ always() && steps.writer.outputs.execution_file != '' }}
@@ -384,6 +429,8 @@ jobs:
               sys.exit(why)
           if missing or check is None:
               stop(f'The writer did not finish: missing {missing or "the fact check"}')
+          if check.get('sentence_check') != 'done':
+              stop('The Claude sentence check did not complete; a settled file cannot replace it')
           if not check.get('clean') and not (work / 'settled.json').is_file():
               stop('Lines are still flagged and were not settled')
           print(f"{len(idea['scenes'])} scenes, fact check round {check['round']}, clean={check['clean']}")
@@ -415,11 +462,7 @@ jobs:
       - name: Start the film run (waits on the director)
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         env:
-          DIRECTOR_DIR: ${{ github.workspace }}/work/director
           IDEA_JSON: ${{ github.workspace }}/work/idea.json
-          DIRECTOR_STAGES: ${{ vars.DIRECTOR_STAGES }}
-          # No stand-in: an ask waits for Claude until DIRECTOR_DEADLINE (set above).
-          DIRECTOR_WAIT_SECONDS: ${{ vars.DIRECTOR_WAIT_SECONDS || '10800' }}
           BUILD_TEASER_SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
           YOUTUBE_RETENTION_DAYS: '14'
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -436,7 +479,6 @@ jobs:
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AZURE_STORAGE_ALLOW_PUBLIC: ${{ vars.AZURE_STORAGE_ALLOW_PUBLIC }}
           PIPELINE: ${{ vars.PIPELINE || 'v2' }}
           ANIMATIONS: ${{ vars.ANIMATIONS }}
@@ -465,205 +507,6 @@ jobs:
           echo $! > work/run.pid
           echo "Film run started (pid $(cat work/run.pid))"
 
-      - name: Director (Claude Opus) directs the film
-        id: director
-        if: ${{ steps.verdict.outputs.stop != 'true' }}
-        continue-on-error: true      # an ask left unanswered is picked up by the session below
-        uses: anthropics/claude-code-action@v1
-        env:
-          CLAUDE_CODE_EFFORT_LEVEL: high
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ github.token }}
-          prompt: |
-            Use the film-director skill: read .claude/skills/film-director/SKILL.md and follow
-            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals,short_cut.
-            The director folder is work/director. Stop when `next` says other_stage or run_ended.
-          claude_args: |
-            --model claude-opus-5-5
-            --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
-
-
-      - name: Report the director session
-        if: ${{ always() && steps.director.outputs.execution_file != '' }}
-        continue-on-error: true
-        run: |
-          mkdir -p work/logs
-          cp "${{ steps.director.outputs.execution_file }}" work/logs/session-director.json || true
-          python -m code.report_session "${{ steps.director.outputs.execution_file }}" director | tee work/logs/session-director.txt
-      - name: Reviewer (Claude Sonnet) reviews the pictures
-        id: reviewer
-        if: ${{ steps.verdict.outputs.stop != 'true' }}
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ github.token }}
-          prompt: |
-            Use the picture-reviewer skill: read .claude/skills/picture-reviewer/SKILL.md and
-            follow it. The director folder is work/director.
-          claude_args: |
-            --model claude-sonnet-5-5
-            --max-turns 60
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Bash(python -m code.claude_film.director:*)"
-
-
-      - name: Report the reviewer session
-        if: ${{ always() && steps.reviewer.outputs.execution_file != '' }}
-        continue-on-error: true
-        run: |
-          mkdir -p work/logs
-          cp "${{ steps.reviewer.outputs.execution_file }}" work/logs/session-reviewer.json || true
-          python -m code.report_session "${{ steps.reviewer.outputs.execution_file }}" reviewer | tee work/logs/session-reviewer.txt
-      - name: Director (Claude Opus) finishes the cut
-        id: director_finish
-        if: ${{ steps.verdict.outputs.stop != 'true' }}
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        env:
-          CLAUDE_CODE_EFFORT_LEVEL: high
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ github.token }}
-          prompt: |
-            Use the film-director skill: read .claude/skills/film-director/SKILL.md and follow
-            it. Your stages: shot_cards,visual_director,animation_plan,visual_editor,edit_plan,final_cut,short_visuals,short_cut.
-            The director folder is work/director; earlier asks are already answered. Stop
-            when `next` says other_stage or run_ended.
-          claude_args: |
-            --model claude-opus-5-5
-            --max-turns 120
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
-
-
-      - name: Report the director finish session
-        if: ${{ always() && steps.director_finish.outputs.execution_file != '' }}
-        continue-on-error: true
-        run: |
-          mkdir -p work/logs
-          cp "${{ steps.director_finish.outputs.execution_file }}" work/logs/session-director_finish.json || true
-          python -m code.report_session "${{ steps.director_finish.outputs.execution_file }}" director_finish | tee work/logs/session-director_finish.txt
-      # A session can end early (a usage limit, its turn limit): if an ask then waits
-      # two minutes with nobody answering, one more Opus session takes every stage.
-      - name: Check whether an ask is left unanswered
-        id: unanswered
-        if: ${{ steps.verdict.outputs.stop != 'true' }}
-        run: |
-          pid=$(cat work/run.pid)
-          needed=false
-          while kill -0 "$pid" 2>/dev/null && [ "$(date +%s)" -lt "$DIRECTOR_DEADLINE" ]; do
-            age=$(python - <<'PY'
-          import json, pathlib, time
-          folder = pathlib.Path('work/director')
-          done = {p.stem for p in (folder / 'answers').glob('*.json')}
-          ages = [time.time() - json.loads(p.read_text()).get('asked_at', time.time())
-                  for p in (folder / 'asks').glob('*.json') if p.stem not in done]
-          print(int(max(ages)) if ages else -1)
-          PY
-            )
-            if [ "$age" -ge 120 ]; then needed=true; break; fi
-            sleep 20
-          done
-          echo "needed=$needed" >> "$GITHUB_OUTPUT"
-          echo "An ask left unanswered: $needed"
-          [ "$needed" = true ] && echo "::warning title=Director::An ask waited unanswered; starting one more Opus session" || true
-
-      - name: Director (Claude Opus) answers what is still waiting
-        id: director_more
-        if: ${{ steps.unanswered.outputs.needed == 'true' }}
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        env:
-          CLAUDE_CODE_EFFORT_LEVEL: high
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ github.token }}
-          prompt: |
-            The film run in work/director has asks nobody answered. Answer every waiting ask,
-            of any stage: for picture_review follow .claude/skills/picture-reviewer/SKILL.md, for
-            every other stage follow .claude/skills/film-director/SKILL.md. Call
-            `python -m code.claude_film.director next --dir work/director` without --only, and stop when it
-            says run_ended.
-          claude_args: |
-            --model claude-opus-5-5
-            --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
-
-      - name: Report the last director session
-        if: ${{ always() && steps.director_more.outputs.execution_file != '' }}
-        continue-on-error: true
-        run: |
-          cp "${{ steps.director_more.outputs.execution_file }}" work/logs/session-director_more.json || true
-          python -m code.report_session "${{ steps.director_more.outputs.execution_file }}" director_more | tee work/logs/session-director_more.txt
-
-      # A session that hit the Claude plan's usage limit says when it resets ("resets
-      # 8:10pm (UTC)"). If an ask is still waiting and the reset comes before the
-      # director deadline, wait for it and start one more Opus session.
-      - name: Wait for Claude's usage to reset, if an ask is still waiting
-        id: reset_wait
-        if: ${{ steps.verdict.outputs.stop != 'true' }}
-        run: |
-          pid=$(cat work/run.pid)
-          wait=$(python - <<'PY'
-          import json, os, pathlib, re, time
-          from datetime import datetime, timedelta, timezone
-          folder = pathlib.Path('work/director')
-          done = {p.stem for p in (folder / 'answers').glob('*.json')}
-          if not [p for p in (folder / 'asks').glob('*.json') if p.stem not in done]:
-              print(-1); raise SystemExit
-          now = datetime.now(timezone.utc)
-          reset = None
-          for path in sorted(pathlib.Path('work/logs').glob('session-*.txt')):
-              for h, m, ap in re.findall(r'resets (\d{1,2})(?::(\d{2}))?\s*([ap]m)\s*\(UTC\)', path.read_text(), re.I):
-                  hour = int(h) % 12 + (12 if ap.lower() == 'pm' else 0)
-                  at = now.replace(hour=hour, minute=int(m or 0), second=0, microsecond=0)
-                  if at < now - timedelta(minutes=5):
-                      at += timedelta(days=1)
-                  reset = at if reset is None or at > reset else reset
-          deadline = float(os.environ['DIRECTOR_DEADLINE'])
-          start = (reset + timedelta(seconds=90)).timestamp() if reset else time.time()
-          print(int(max(0, start - time.time())) if start < deadline - 600 else -1)
-          PY
-          )
-          echo "Seconds to wait before one more session: $wait (-1: none)"
-          go=false
-          if [ "$wait" -ge 0 ]; then
-            echo "::notice title=Director::An ask is waiting; one more Opus session in ${wait}s (after the usage reset)"
-            end=$(( $(date +%s) + wait ))
-            while [ "$(date +%s)" -lt "$end" ] && kill -0 "$pid" 2>/dev/null; do sleep 20; done
-            kill -0 "$pid" 2>/dev/null && go=true
-          fi
-          echo "go=$go" >> "$GITHUB_OUTPUT"
-
-      - name: Director (Claude Opus) answers after the usage reset
-        id: director_reset
-        if: ${{ steps.reset_wait.outputs.go == 'true' }}
-        continue-on-error: true
-        uses: anthropics/claude-code-action@v1
-        env:
-          CLAUDE_CODE_EFFORT_LEVEL: high
-        with:
-          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          github_token: ${{ github.token }}
-          prompt: |
-            The film run in work/director has asks nobody answered. Answer every waiting ask,
-            of any stage: for picture_review follow .claude/skills/picture-reviewer/SKILL.md, for
-            every other stage follow .claude/skills/film-director/SKILL.md. Call
-            `python -m code.claude_film.director next --dir work/director` without --only, and stop when it
-            says run_ended. Write answers with relative paths (work/director/...).
-          claude_args: |
-            --model claude-opus-5-5
-            --max-turns 150
-            --allowedTools "Read,Glob,Grep,Write(work/**),Write(/${{ github.workspace }}/work/**),Edit(work/**),Edit(/${{ github.workspace }}/work/**),Write(code/custom_shots/**),Edit(code/custom_shots/**),Bash(python -m code.claude_film.director:*),Bash(python -m code.effects_library:*)"
-
-      - name: Report the session after the reset
-        if: ${{ always() && steps.director_reset.outputs.execution_file != '' }}
-        continue-on-error: true
-        run: |
-          cp "${{ steps.director_reset.outputs.execution_file }}" work/logs/session-director_reset.json || true
-          python -m code.report_session "${{ steps.director_reset.outputs.execution_file }}" director_reset | tee work/logs/session-director_reset.txt
-
       - name: Wait for the film run
         if: ${{ steps.verdict.outputs.stop != 'true' }}
         timeout-minutes: 175
@@ -687,40 +530,165 @@ jobs:
             exit 1
           fi
 
-      - name: Keep new effects in the library
+      - name: Stop tier sessions and archive result records
         if: ${{ always() }}
+        run: |
+          if [ ! -d work/director ]; then exit 0; fi
+          touch work/director/workers.done
+          # Briefly wait for sessions to see the terminal marker and close their logs.
+          end=$(( $(date +%s) + 30 ))
+          while [ "$(date +%s)" -lt "$end" ]; do
+            live=false
+            for tier in opus sonnet haiku; do
+              [ ! -s "work/$tier.pid" ] || ! kill -0 "$(cat "work/$tier.pid")" 2>/dev/null || live=true
+            done
+            [ "$live" = true ] || break
+            sleep 2
+          done
+          for tier in opus sonnet haiku; do
+            [ ! -s "work/$tier.pid" ] || kill -- "-$(cat "work/$tier.pid")" 2>/dev/null || true
+            [ ! -s "work/session-$tier.jsonl" ] || python - "$tier" <<'PY'
+          import json, pathlib, sys
+          tier = sys.argv[1]
+          work = pathlib.Path('work')
+          messages = []
+          for line in (work / f'session-{tier}.jsonl').read_text(errors='replace').splitlines():
+              try:
+                  messages.append(json.loads(line))
+              except ValueError:
+                  pass  # A stopped session may end with a partial line.
+          (work / 'logs' / f'session-{tier}.json').write_text(json.dumps(messages), encoding='utf-8')
+          PY
+            if [ -s "work/logs/session-$tier.json" ]; then
+              python -m code.report_session "work/logs/session-$tier.json" "$tier" | tee "work/logs/session-$tier.txt"
+            fi
+          done
+
+      - name: Keep validated declarative recipes in the library
+        if: ${{ success() && steps.verdict.outputs.stop != 'true' }}
         env:
           TARGET_FOLDER: /tmp/video-tests
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
         run: |
+          # Never stage model-written Python, binaries or tracked modifications.
+          # The model and its shell cannot use git; only this deterministic gate can publish.
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=New recipes::Not keeping recipes from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=New recipes::Tracked files changed; no generated changes will be kept"
+            exit 0
+          fi
+          validate_file() {
+            python - "$1" <<'PY_RECIPE'
+          import sys
+          from pathlib import Path
+          from code.effect_recipes import BUILTINS, _read
+          from code.effects_library import REVIEWED_PYTHON
+          path = Path(sys.argv[1])
+          if path.stem in BUILTINS or path.stem in REVIEWED_PYTHON:
+              raise SystemExit("Recipe name is reserved")
+          try:
+              _read(path)
+          except (OSError, ValueError) as exc:
+              raise SystemExit(str(exc))
+          PY_RECIPE
+          }
+          candidates=()
+          while IFS= read -r -d '' p; do
+            if [[ "$p" =~ ^code/custom_effect_recipes/[a-z][a-z0-9_]{2,49}[.]json$ &&
+                  -f "$p" && ! -L "$p" ]]; then
+              name=$(basename "$p" .json)
+              if validate_file "$p" && python -m code.effects_library check "$name"; then
+                candidates+=("$p")
+              else
+                echo "::warning title=New recipes::Rejected $name"
+              fi
+            fi
+          done < <(git ls-files -z --others --exclude-standard -- code/custom_effect_recipes/)
+          if [ "${#candidates[@]}" -eq 0 ]; then exit 0; fi
+          test -f tests/test_effect_recipes.py
+          python -m unittest discover -s tests -p 'test_effect_recipes.py'
           git config user.name "claude-director[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          new=$(git ls-files --others --exclude-standard code/custom_shots | grep '\.py$' || true)
-          changed=$(git diff --name-only)
-          if [ -n "$new" ]; then
-            if python -m code.effects_library check && \
-               python -m unittest discover -s tests -p 'test_effects_library.py'; then
-              git add $new
-              git commit -m "Add custom shots from a directed film: $(echo $new | xargs -n1 basename | tr '\n' ' ')"
-              if git push origin HEAD:main; then
-                echo "::notice title=New effects::Added to the library: $new"
-              else
-                echo "::warning title=New effects::Could not push to main (run from another ref?): $new"
-              fi
-            else
-              echo "::warning title=New effects::Checks failed; not kept: $new"
+          git add -- "${candidates[@]}"
+          git diff --cached --check
+          git commit -m "Add validated effects recipes from Claude Film"
+          if git push origin HEAD:main; then
+            echo "::notice title=New recipes::Added ${#candidates[@]} checked recipes"
+          else
+            echo "::warning title=New recipes::Could not fast-forward main; generated recipes were not published"
+          fi
+
+      - name: Propose new Python effects for review
+        if: ${{ success() && steps.verdict.outputs.stop != 'true' }}
+        env:
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+          RUN_ID: ${{ github.run_id }}
+          # Optional: a token that may open pull requests on video-creator. Without it
+          # the branch is pushed and a link to open the PR goes to the run summary.
+          GH_TOKEN: ${{ secrets.VIDEO_CREATOR_PR_TOKEN }}
+        run: |
+          # The film never imported or ran a proposal. This step only reads it (static
+          # checks), then puts it on its own branch for a person to review; never main.
+          if [ ! -d work/effect-proposals ]; then exit 0; fi
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=Effect proposals::Not proposing effects from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=Effect proposals::Tracked files changed; no proposal will be pushed"
+            exit 0
+          fi
+          git config user.name "claude-director[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          start=$(git rev-parse HEAD)
+          # Later steps run code from this checkout: always come back to it, so the
+          # draft pin on the proposal branch is never loaded here.
+          trap 'git checkout -q --force "$start"' EXIT
+          for dir in work/effect-proposals/*/; do
+            dir=${dir%/}
+            name=$(basename "$dir")
+            if [[ ! "$name" =~ ^[a-z][a-z0-9_]{2,39}$ || -L "$dir" || ! -d "$dir" ]]; then
+              echo "::warning title=Effect proposals::Skipped $name"
+              continue
             fi
-          fi
-          if [ -n "$changed" ]; then
-            branch="director/run-${{ github.run_id }}"
-            git checkout -b "$branch"
-            git add $changed
-            git commit -m "Changes proposed by a directed film (review before merging)"
-            git push origin "$branch"
-            echo "::notice title=Proposed changes::Review branch $branch in video-creator: $changed"
-          fi
-          if [ -s work/director/proposals.md ]; then
-            { echo '## Director proposals'; cat work/director/proposals.md; } >> "$GITHUB_STEP_SUMMARY"
-          fi
+            if ! python -m code.effect_proposals check "$dir"; then
+              echo "::warning title=Effect proposals::$name failed its static checks; not proposed"
+              continue
+            fi
+            body=$(mktemp)
+            python -m code.effect_proposals describe "$dir" > "$body"
+            branch="effects/${name}-run-${RUN_ID}"
+            git fetch -q origin main
+            git checkout -q --force -B "$branch" FETCH_HEAD
+            mapfile -t staged < <(python -m code.effect_proposals stage "$dir" .)
+            if [ "${#staged[@]}" -ne 3 ]; then
+              echo "::warning title=Effect proposals::Could not stage $name"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git add -- "${staged[@]}"
+            git diff --cached --check
+            git commit -q -m "Propose $name, a Python effect from Claude film run $RUN_ID (review before merging)"
+            if ! git push -q origin "HEAD:refs/heads/$branch"; then
+              echo "::warning title=Effect proposals::Could not push $branch"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git checkout -q --force "$start"
+            url=""
+            if [ -n "$GH_TOKEN" ]; then
+              url=$(gh api repos/SathiyarajS/video-creator/pulls -f title="New effect for review: $name" \
+                      -f head="$branch" -f base=main -F draft=true -F body=@"$body" --jq .html_url) || url=""
+            fi
+            if [ -z "$url" ]; then
+              url="https://github.com/SathiyarajS/video-creator/compare/main...${branch}?expand=1"
+            fi
+            echo "::notice title=Effect proposals::Review $name: $url"
+            { echo "## New effect for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
+          done
 
       - name: Report the idea's result on its issue
         if: ${{ always() && steps.idea.outputs.issue }}
@@ -754,7 +722,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           kill "$(cat /tmp/shipper.pid 2>/dev/null)" 2>/dev/null || true
