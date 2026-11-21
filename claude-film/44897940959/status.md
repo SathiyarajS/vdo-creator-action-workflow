@@ -1,10 +1,10 @@
-# Run status at 2026-11-21 13:28:35 UTC
+# Run status at 2026-11-21 13:33:39 UTC
 
-- Job running for 2h16m
-- Director deadline in 28m20s
+- Job running for 2h21m
+- Director deadline in 23m16s
 - Film run: running
-- Director: running, 62 asks answered
-- Waiting asks: 063-edit_decisions (waiting 0m18s)
+- Director: running, 63 asks answered
+- Waiting asks: 064-final_cut (waiting 2m27s)
 
 ## Steps
 **film**: in_progress 
@@ -45,8 +45,6 @@
 
 ## Last director events
 ```
-2026-11-21 13:11:07Z ask 047-prompt_writer answered after 262s; notes: ['6.7: the counted-people rule asks for visible faces, but the card requires the five arrested seen from behind, so they stay back-turned and clearly separated so the edit can still mark each one.', "6.4, 6.6, 6.7: Frantxia Usandizanga has no gender or age on record, so the prompts give neither and use only the supplied 'a Basque person'.", "6.2: the card's main_person mode puts the named walkers in frame, so they are introduced once each while every figure stays seen from behind."]
-2026-11-21 13:11:47Z ask 048-prompt_writer answered after 264s; notes: ["Ages for Andrée use the supplied age_display (about 26-29) rather than the card's '26', per the age rule.", "7.3: Frederic has no supplied age, gender or appearance fields, so the continuity wardrobe's 'older' is dropped; only clothing and the arrival suitcase from the 5.2 continuity profile are kept for the callback.", '7.5 is an object card, so the distant figure is left unnamed.']
 2026-11-21 13:12:19Z ask 049-prompt_writer answered after 252s; notes: ["8.2: the card allows four or five airmen; five makes the room feel more crowded than it can hide, which is the card's tension.", "8.5: the age is written from age_display 'about 28-29', and the gender comes from the appearance_reference 'A slight young woman' in one noun phrase. Her expression is left out and the feeling is carried by her body, the blanket and the open space."]
 2026-11-21 13:12:19Z ask 050-prompt_writer written (15429 chars, 0 attachments); waiting
 2026-11-21 13:13:01Z ask 050-prompt_writer answered after 42s; notes: ["All three prompts trimmed to roughly 50-60 content words for the compiler's safe range.", "1.1 uses only the supplied age_display (about 24-25) and drops the word 'young'; 1.4 has no age_display or life_stage, so it states no age.", "1.2's companions have no recorded gender, so they are called escapers, not men; exactly three, spaced apart with faces visible for later marking."]
@@ -75,14 +73,12 @@
 2026-11-21 13:26:39Z ask 062-picture_review written (18783 chars, 13 attachments); waiting
 2026-11-21 13:27:01Z ask 062-picture_review answered after 22s
 2026-11-21 13:28:16Z ask 063-edit_decisions written (111789 chars, 0 attachments); waiting
+2026-11-21 13:31:10Z ask 063-edit_decisions answered after 174s; notes: ["Restraint by design: one ARRESTED stamp in the whole film, for Andree's own arrest. The other arrest and imprisonment stamps are left off so they don't become routine.", "I declined the archive image for 2.2 because it shows her later, with medals pinned on, which doesn't fit 1940 Brussels. I also declined the 2.3 photo wall because it would have covered the verified 1941 portrait on 2.4.", "No quote typography on 4.4: the f95 quotation is longer than what the narrator speaks, so it can't match word for word. A full-shot text recipe would show the words before they are spoken.", "I skipped the '16' callout on 5.5 because it would hide the stated uncertainty of 'sixteen to twenty-four'.", 'No author_bounded_recipe or python_effect: the offered library covers every treatment this film needs.']
+2026-11-21 13:31:12Z ask 064-final_cut written (26528 chars, 2 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-21 13:26:21,639 INFO Face detected at (607,170) 278x278
-2026-11-21 13:26:21,736 INFO Face detected at (540,177) 247x247
-2026-11-21 13:26:21,849 INFO Face detected at (492,102) 122x122
-2026-11-21 13:26:21,944 INFO Face detected at (255,325) 211x211
 2026-11-21 13:26:22,042 INFO Face detected at (334,215) 322x322
 2026-11-21 13:26:22,143 INFO Face detected at (578,251) 182x182
 2026-11-21 13:26:22,357 INFO Face detected at (1040,242) 140x140
@@ -139,4 +135,8 @@
 2026-11-21 13:28:14,153 INFO No face detected; falling back to upper-third framing
 2026-11-21 13:28:15,559 INFO Face detected at (1040,242) 140x140
 2026-11-21 13:28:16,905 INFO Director: ask 063-edit_decisions written (111789 chars, 0 attachments); waiting
+2026-11-21 13:31:10,924 INFO Director: ask 063-edit_decisions answered after 174s; notes: ["Restraint by design: one ARRESTED stamp in the whole film, for Andree's own arrest. The other arrest and imprisonment stamps are left off so they don't become routine.", "I declined the archive image for 2.2 because it shows her later, with medals pinned on, which doesn't fit 1940 Brussels. I also declined the 2.3 photo wall because it would have covered the verified 1941 portrait on 2.4.", "No quote typography on 4.4: the f95 quotation is longer than what the narrator speaks, so it can't match word for word. A full-shot text recipe would show the words before they are spoken.", "I skipped the '16' callout on 5.5 because it would hide the stated uncertainty of 'sixteen to twenty-four'.", 'No author_bounded_recipe or python_effect: the offered library covers every treatment this film needs.']
+2026-11-21 13:31:11,790 INFO Animation place 'France, She': no such article
+2026-11-21 13:31:12,388 INFO Rejected 1 selected animation/graphic choices
+2026-11-21 13:31:12,402 INFO Director: ask 064-final_cut written (26528 chars, 2 attachments); waiting
 ```
