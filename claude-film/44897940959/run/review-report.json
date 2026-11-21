@@ -1,0 +1,1067 @@
+{
+  "run_id": "20261121T113402Z-9bc5fe3cd3c4",
+  "warnings": [
+    "Idea note (scene 2): 'left behind at Dunkirk' is not in the facts (they say captured or wounded Allied troops); it does not contradict them, so it is left as written.",
+    "Idea note (scene 2): tells a claim the source records as doubted (f17, f18, f20, f22) with no attribution",
+    "Idea note (scene 3): tells a claim the source records as doubted (f23, f24) with no attribution",
+    "Idea note (scene 5): tells a claim the source records as doubted (f42, f43, f44, f46) with no attribution",
+    "Idea note (short 2): tells a claim the source records as doubted (f46) with no attribution",
+    "Idea hook still has 18 words for a 15-word montage; the intro timing step will fit it",
+    "v2 shot planner unavailable (combined Claude shot prompts unavailable for ['1.1', '1.5', '2.2', '2.3', '2.6', '3.6', '4.6', '5.1', '5.3', '5.5', '5.6', '5.7', '6.1', '6.2', '6.7', '6.8', '7.3', '7.5', '7.6', '7.7', '8.7', '8.8']); visuals planned with v1",
+    "visual direction repair requested: 1.3: continuity profile 'continuity_02' joins separate places ('a steep mountain footpath in the Basque Pyrenees between France and Spain, 1941'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 6.2: continuity profile 'continuity_20' joins separate places ('a country road in the French Basque Country from Saint-Jean-de-Luz to the village of Urrugne, January 1943, in rain'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 6.3: continuity profile 'continuity_20' joins separate places ('a country road in the French Basque Country from Saint-Jean-de-Luz to the village of Urrugne, January 1943, in rain'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 8.1: continuity profile 'continuity_02' joins separate places ('a steep mountain footpath in the Basque Pyrenees between France and Spain, 1941'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 8.2: continuity profile 'continuity_26' joins separate places ('a safe-house room on the Comet Line in occupied Belgium or France, 1943-44'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "1.1: compiled prompt has 120 words, outside the safe range 55-110",
+    "1.1: content prompt states an age no resolved character supplied: ['young woman']",
+    "1.2: compiled prompt has 111 words, outside the safe range 55-110",
+    "1.4: compiled prompt has 120 words, outside the safe range 55-110",
+    "2.1: compiled prompt has 108 words; preferred range is 65-105",
+    "2.2: content prompt states an age no resolved character supplied: ['young woman']",
+    "2.3: compiled prompt has 109 words; preferred range is 65-105",
+    "2.4: content prompt states an age no resolved character supplied: ['young woman']",
+    "2.5: compiled prompt has 109 words; preferred range is 65-105",
+    "3.2: compiled prompt has 106 words; preferred range is 65-105",
+    "4.1: compiled prompt has 111 words, outside the safe range 55-110",
+    "4.1: content prompt states an age no resolved character supplied: ['young woman']",
+    "4.3: content prompt states an age no resolved character supplied: ['young woman']",
+    "4.5: content prompt states an age no resolved character supplied: ['young woman']",
+    "5.1: content prompt states an age no resolved character supplied: ['young woman']",
+    "5.2: compiled prompt has 111 words, outside the safe range 55-110",
+    "5.2: content prompt states an age no resolved character supplied: ['young woman']",
+    "5.3: compiled prompt has 115 words, outside the safe range 55-110",
+    "5.4: compiled prompt has 112 words, outside the safe range 55-110",
+    "5.4: content prompt states an age no resolved character supplied: ['young woman']",
+    "6.1: content prompt states an age no resolved character supplied: ['young woman']",
+    "6.2: compiled prompt has 118 words, outside the safe range 55-110",
+    "6.2: content prompt states an age no resolved character supplied: ['young woman']",
+    "6.4: compiled prompt has 106 words; preferred range is 65-105",
+    "6.6: compiled prompt has 127 words, outside the safe range 55-110",
+    "6.6: content prompt states an age no resolved character supplied: ['young woman']",
+    "6.7: compiled prompt has 108 words; preferred range is 65-105",
+    "6.7: content prompt states an age no resolved character supplied: ['young woman']",
+    "7.2: content prompt states an age no resolved character supplied: ['young woman']",
+    "7.4: content prompt states an age no resolved character supplied: ['young woman']",
+    "8.2: compiled prompt has 107 words; preferred range is 65-105",
+    "8.5: content prompt states an age no resolved character supplied: ['young woman']",
+    "Pyrenean mountain-file images recur five times: montage.1, 1.3, 3.2, with 4.4 reusing 3.2 and 8.1 reusing 1.3. The reuses are declared callbacks and acceptable, but the motif is heavy across the film.",
+    "Paris apartment hallway appears three times (5.2, 7.3 reusing 5.2, 8.3). These are deliberate callbacks. 7.3 reuses the father's 1942 arrival to illustrate 1943 suspicion; it is acceptable as a callback but only loosely shows the line.",
+    "6.1 reuses the 5.3 asset: 5.3 shows two airmen in 1942 with a German soldier in the corridor, while 6.1's narration is about three airmen in January 1943. Acceptable as a callback, but the held image does not match the count or the date.",
+    "6.2 and 6.3 are consecutive beats on the same rain-soaked Urrugne road. 6.3 is a closer picture of the guide, who is already leading the group in 6.2. Kept as a warning because 6.3 introduces a new named person, but the two are close to one picture.",
+    "Many beats stage the principal figure back-turned or small: 1.1, 1.4, 2.5, 3.1, 3.2, 3.5, 5.1, 5.2, 6.2, 6.7, 7.2 and 8.2. Face-forward staging is rarer, so variety exists, but the back-turned pattern is frequent.",
+    "4.1 carries event_time '2025' (the currency-conversion year in the fact), so Andrée's age_display was dropped for that beat. The prompt correctly states no age, but the metadata is wrong for a 1941 scene.",
+    "3.6 stages a 'German-run prison, 1941' with a field-grey guard. The facts only say Deppé was arrested by Germans and imprisoned, not where or by whom the prison was run. This is contextual staging, so it is not escalated.",
+    "montage.3 names the interrogators 'Abwehr officers'. Its own fact says only 'the Germans'; the Abwehr appears in f63 later in the film. This is true to the film and not visually distinguishable, so it is left as is.",
+    "Emotional intensity runs from 2 to 5 with real variation. No flat contour is flagged.",
+    "4.5: compiled prompt has 107 words; preferred range is 65-105",
+    "Outro duration 31.4s outside preferred 14–26s",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 2.4: File:Andrée De Jongh vers 1941.jpg (shows: A black-and-white portrait photograph of a woman with dark, wavy hair, wearing a dark jacket over a light blouse.). Check it matches the narration before publishing.",
+    "Archive image at beat 3.1: File:Elvire De Greef vers 1940.jpg (shows: A black-and-white portrait photograph of a woman holding a Boston terrier.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'a young woman' across scenes 1, 2",
+    "narration repeats 'the british consulate' across scenes 2, 4",
+    "narration repeats 'over the pyrenees' across scenes 2, 4",
+    "narration repeats 'she was twenty' across scenes 3, 5",
+    "narration repeats 'to the british' across scenes 4, 6",
+    "narration repeats 'her father was' across scenes 8, 9",
+    "narration repeats 'a young woman' across scenes 1, 2",
+    "narration repeats 'the british consulate' across scenes 2, 4",
+    "narration repeats 'over the pyrenees' across scenes 2, 4",
+    "narration repeats 'she was twenty' across scenes 3, 5",
+    "narration repeats 'to the british' across scenes 4, 6",
+    "narration repeats 'her father was' across scenes 8, 9"
+  ],
+  "first_scene_seconds": 9.933333333333334,
+  "average_shot_seconds": 5.75,
+  "generated_images": 51,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/984cdca5b5714f5e8f39db20ff88096a38db3e7327dc2d5ad52a3dc18235ee71.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of Andrée de Jongh, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: a slight young woman. Andrée de Jongh is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: She was interrogated 19 times by the Abwehr and twice by the Gestapo. Although she admitted being the leader of the Comet Line to protect her father who was under suspicion, the Germans did not believe that this slight, young woman was more than a minor helper in the Comet Line. Their underestimation of de Jongh's importance in the Comet Line probably saved her from execution.. Express defiance through upright posture, a steady natural expression and firm directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across Andrée de Jongh's life: rain-swept Pyrenees mountain path; 1940s steam train at a station platform; airmen in flight jackets walking single file; dim prison corridor. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only Andrée de Jongh is in sharp focus. No empty, plain or black areas. Visual concept: Andrée at 26 in January 1943, slight and composed, meeting the viewer's eye with quiet defiance. Behind her, the escape line blurs: rain on the mountains, the night train south, airmen in single file, a prison corridor.. Details: Chest-up portrait of a slight young Belgian woman, aged 26, in a plain dark 1940s wool coat, hair pinned back, calm steady gaze straight into the lens, quiet defiant composure, sharp focus, placed on the right of frame. Behind her, a soft hazy montage: a rain-swept Pyrenees mountain path, a 1940s steam train at a station platform, airmen in flight jackets walking single file, a dim prison corridor, dissolving into one another, darker on the left.. camera: chest-up, eye level, slight three-quarter turn. lighting: cold rainy grey with one warm lamp on her face. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Civilian_Bravery_Awards_during_the_Second_World_War_HU55451.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, eye level, slight three-quarter turn",
+      "lighting": "cold rainy grey with one warm lamp on her face",
+      "reason": "A calm face that looks capable of leading makes the disbelief feel absurd and dangerous",
+      "life_elements": [
+        "rain-swept Pyrenees mountain path",
+        "1940s steam train at a station platform",
+        "airmen in flight jackets walking single file",
+        "dim prison corridor"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [
+      {
+        "beat_id": "1.3.1",
+        "template": "journey_map",
+        "why": "journey does not fit this shot with readable route moves"
+      }
+    ],
+    "resolved": [
+      {
+        "beat_id": "4.2.2",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "6.2",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 2
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 310.5,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.004,
+        "notes": []
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.007,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 62.008,
+        "notes": []
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "009-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 66.007,
+        "notes": []
+      },
+      {
+        "ask": "010-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.004,
+        "notes": []
+      },
+      {
+        "ask": "011-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "012-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 234.024,
+        "notes": [
+          "Title, thumbnail, hook and reveal are left alone. The title is 75 characters, the hook falls in its first 55, and '100+' and 'over a hundred' are supported by the 118 escorted (f3, f53). The 16-24 round-trip range keeps the disagreement between sources visible.",
+          "The pinned question borrowed her interrogation and her father. The replacement keeps the theme (owning a dangerous truth to protect someone) without any detail of her life."
+        ]
+      },
+      {
+        "ask": "013-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 56.006,
+        "notes": []
+      },
+      {
+        "ask": "014-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.006,
+        "notes": []
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 56.007,
+        "notes": []
+      },
+      {
+        "ask": "016-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.006,
+        "notes": []
+      },
+      {
+        "ask": "017-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": []
+      },
+      {
+        "ask": "018-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 50.006,
+        "notes": [
+          "Payoff is scene 7: the doubt that met her at the Bilbao consulate in scene 1 comes back as the Germans' disbelief, and this time it saves her life. Scene 8 is the aftermath that resolves it.",
+          "physical_description uses only f64's 'slight, young woman'; no other appearance facts exist.",
+          "Montage in story order: safe houses and false papers in Brussels (f18), escorting airmen by train and over the Pyrenees (f46), the arrest in Urrugne (f60).",
+          "The central question leaves out the 700+ figure on purpose: f67 credits it to the line under Greindl and d'Ursel after her arrest, not to her personally."
+        ]
+      },
+      {
+        "ask": "019-poster",
+        "stage": "poster",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 110.013,
+        "notes": [
+          "Age check: born 30 November 1916, so she is 26 in January 1943 (arrest and interrogations) and 24 in August 1941 (Bilbao). Use the portrait for identity only, not a later-life look.",
+          "'No one believed' follows the film's own words ('They did not believe her') and the story promise ('a young woman nobody believed'). It refers to her German captors; the British doubt in Bilbao supports the same theme.",
+          "The lopsided candidate uses 19, the spoken Abwehr count, not a total of 21 that is never said on screen. It undercounts and never inflates."
+        ]
+      },
+      {
+        "ask": "020-montage",
+        "stage": "montage",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 90.01,
+        "notes": [
+          "Image 2 grounds f53 (about 118 people escorted, mostly airmen) in the escort itself. Its train is taken from the facts: airmen were escorted by railroad to Bayonne. So the middle beat shows cover kept in plain sight, and it does not repeat the mountain from image 1.",
+          "Image 3 gives only the year and no place, because f64 does not say where she was interrogated. The arrest on 15 January 1943 fixes the year."
+        ]
+      },
+      {
+        "ask": "021-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 28.003,
+        "notes": [
+          "Dropped 'Her name was' to fit 2.1s: about 8 syllables, down from 13 in 3.2s. Kept the name and the code name, which the dossier supports (s1: 'called Dédée and Postman'; s47: Donald Darling gave her the code name 'Postman').",
+          "It is a spoken title line with an appositive. A version with a verb ('Andrée de Jongh was codenamed Postman.') would run about 2.25s, which is over budget."
+        ]
+      },
+      {
+        "ask": "022-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "023-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 30.003,
+        "notes": [
+          "Edith Cavell is included because the facts name her as de Jongh's heroine; she died in 1915 and should never be shown alongside de Jongh in a scene.",
+          "Her father is listed as \"Frederic\" because that is the only name the facts give him; I have not added a surname.",
+          "Merchiers and Sterckmans appear in the facts by surname only, so their names stay as written.",
+          "The facts spell Deppé two ways (Deppè in f20, Deppé everywhere else); I used the majority spelling, Deppé, with the full name from f42."
+        ]
+      },
+      {
+        "ask": "024-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "Only 'Basque' is stated as heritage: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.",
+          "'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans) and 'British' (Cavell, Darling, Creswell, Cromar) are given only as nationality or service, so those people are left out. 'From Aberdeen' (Cromar) is a place of origin, not heritage."
+        ]
+      },
+      {
+        "ask": "025-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "The source states no lasting visible disability or condition for any listed person.",
+          "Andrée de Jongh: 'thin and suffering from health problems that lasted for the rest of her life' (summer 1945). The thinness is a state on her release, not stated as lasting, and the lasting 'health problems' are not described as visible, so neither is registered. Pictures of her in summer 1945 can still show her thin, in the pink and white striped camp dress, as the facts say.",
+          "'frail young girl' and 'slight, young woman' describe her build, not a condition. Her gravely ill state on release in 1945 was a passing illness.",
+          "Florentino Goikoetxea was 'wounded and captured' in 1944. The source gives no lasting effect, so it is omitted."
+        ]
+      },
+      {
+        "ask": "026-shot_cards",
+        "stage": "shot_cards",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 1042.112,
+        "notes": [
+          "4.6 runs to 23 words (about 9 s), over the ~20-word guide, so that her quotation is never cut mid-clause; the edit can hold it with a slow move.",
+          "1.3/1.4 split the journey sentence at its list comma: the train through occupied territory (f34) and the walk over the Pyrenees each get their own picture.",
+          "3.6, 3.10 and 3.11 are deliberate returns to 1.1, 1.4 and 1.2: the August 1941 journey and arrival the film opened on. Each earlier picture is reused only once. 8.4 and 8.6 recall the father's window and the prison corridor as loss.",
+          "The registry gives no gender for Deppe, de Bliqui, Cromar, Merchiers, Sterckmans, Frederic or Frantxia. They appear as backs, hands, small figures or by role (father; the facts' 'Basque woman'), and no appearance is invented for them.",
+          "1.3 and 2.1 are reconstructions of 'occupied' and 'overran' based on the narration. 2.4 places Cavell in an illustrative ward because the fact gives only her profession, and her execution is never shown; 2.5 shows the Tir national empty.",
+          "6.9 shows the farm worker only at work, with nothing of informing in the picture, so the 'probably' stays visible. 8.5 shows Frantxia's death only as an empty bunk.",
+          "7.2 shows Ravensbruck alone, because one frame cannot hold two camps. The facts do not name the camp in 8.7, so it shows no insignia.",
+          "8.8 holds 8.7 for 'But she was alive.': stillness for the payoff, not a new image."
+        ]
+      },
+      {
+        "ask": "027-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 108.013,
+        "notes": [
+          "5.6 and 5.9 now share continuity_49, a single mountain-footpath world. The old profile was flagged only because its wording 'between France and Spain' read as two places; the border appears in supported_setting instead.",
+          "5.9 age widened to 24-26: f52 covers 1941 and 1942, and she was born in 1916.",
+          "6.2 and 6.3 now share continuity_50, one rainy road near Urrugne, in place of the 'from ... to ...' wording that read as two places. 6.3's lighting changed from hard_side to soft so it matches the steady rain and the profile.",
+          "8.3: f70 is the only fact for this beat and it carries both the arrest (June 1943) and the execution (March 1944), and the narration names no year to narrow it. The picture stays the arrest, but it is now marked representative_period / contextual_environment: one continuous stretch from arrest through captivity to execution. The facts give Paris but not the building, so the stairwell is a representative setting, not a literal record. Overlay 'June 1943' stays as sourced."
+        ]
+      },
+      {
+        "ask": "028-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 3234.354,
+        "notes": [
+          "Ages are stated only where the beat supplies age_display; beats without one (1.3-1.6, 3.10, 4.1-4.7, 5.5) describe her as 'a slight woman', dropping 'young' from the appearance reference so no age is implied.",
+          "4.1's event_time reads 2025, which is plainly wrong; its prompt follows the card's supported_setting of August 1941.",
+          "7.1 is an environment card, so the prisoner under guard stays unnamed.",
+          "8.8 repeats 8.7's frame without the soldier, because its card lists only her; the ideal is to reuse 8.7's picture for the closing push-in."
+        ]
+      },
+      {
+        "ask": "029-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 12.003,
+        "notes": []
+      },
+      {
+        "ask": "030-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 22.004,
+        "notes": []
+      },
+      {
+        "ask": "031-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 30.005,
+        "notes": []
+      },
+      {
+        "ask": "032-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 42.006,
+        "notes": []
+      },
+      {
+        "ask": "033-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 52.007,
+        "notes": []
+      },
+      {
+        "ask": "034-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 62.01,
+        "notes": []
+      },
+      {
+        "ask": "035-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 60.008,
+        "notes": []
+      },
+      {
+        "ask": "036-beat_slicer",
+        "stage": "beat_slicer",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 60.008,
+        "notes": []
+      },
+      {
+        "ask": "037-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 28.003,
+        "notes": [
+          "Her father is named only as 'Frederic' in the facts, so the name is kept as written and no surname is added.",
+          "Merchiers and Sterckmans appear only by surname (f34), so they are given as written.",
+          "Arnold Deppé is spelled 'Deppè' once in f20 and 'Deppé' everywhere else; the majority spelling is used.",
+          "Edith Cavell is included as her stated heroine (f10). She is not a participant in the 1940s scenes."
+        ]
+      },
+      {
+        "ask": "038-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "Only 'Basque' is stated as an ethnicity: 'her favorite Basque guide Florentino Goikoetxea' and 'Frantxia Usandizanga, a Basque woman'.",
+          "Left out: 'Belgian' (de Jongh, Dezitter, Dupuich, Merchiers, Sterckmans), 'British' (Cavell, Darling, Creswell) and 'from Aberdeen' (Cromar). These are nationality or place of origin, not heritage.",
+          "Left out: Deppé, de Bliqui, de Greef and Frederic, because the source gives no heritage for them."
+        ]
+      },
+      {
+        "ask": "039-character_registry",
+        "stage": "character_registry",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "No listed person has a lasting, visible physical disability stated in the source.",
+          "Andrée de Jongh: 'health problems that lasted for the rest of her life' is lasting but the source does not say how it shows; 'thin' (summer 1945) and 'gravely ill and undernourished' (April 1945) describe the post-camp moment, not a lasting condition. Pictures of 1945 may show her thin, but this is not a registry condition.",
+          "Florentino Goikoetxea was 'wounded and captured' in 1944; the source gives no lasting effect, so he is omitted.",
+          "Usandizanga's death and Frédéric de Jongh's execution are causes of death, so they are excluded."
+        ]
+      },
+      {
+        "ask": "040-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 544.057,
+        "notes": [
+          "Five callbacks, each source image reused only once: 3.7 goes back to 1.2 (her three men arrive in the opening scene), 4.4 to 3.2 (the team's work under the officials' quote), 6.1 to 5.3 (the same train south, 'once more'), 7.3 to 5.2 (the father she is shielding) and 8.1 to 1.3 (the route goes on without her). Callback cards cite only facts from their own scene.",
+          "The registry gives no gender for de Bliqui, Deppe, Dupuich, Cromar, Merchiers, Sterckmans, Frederic or Usandizanga, so their roles avoid gendered words. They appear as back-turned figures, hands or distant shapes, or by name. The narration and f57 do call Frantxia 'a Basque woman' and Frederic 'her father', so a later stage may use those words.",
+          "6.8 is about a betrayal the facts only call probable, so the doubt stays visible: a far, unidentifiable farm worker in the fields, never shown with soldiers or money.",
+          "Only two beats are rated 5: the arrest at the farmhouse (6.7) and her liberation (8.5). The protagonist's face is required on at most two images per scene, and never on two new images in a row.",
+          "2.3 shows Cavell doing the work she was executed for rather than the execution. 3.6 shows Deppe's imprisonment as an empty prison corridor. 8.3 shows the father's death as his coat on a hook. 8.4 shows the camp, not the killing."
+        ]
+      },
+      {
+        "ask": "041-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 72.008,
+        "notes": [
+          "1.3 and 8.1 share new profile continuity_30: 8.1 is a deliberate reuse_asset callback of the 1.3 crossing picture, so it is the same physical place; the profile's period 1941-44 covers both the 1941 crossing and the line continuing after her arrest.",
+          "6.2 and 6.3 share continuity_31, one road outside Urrugne; the station at Saint-Jean-de-Luz is kept out of the frame.",
+          "8.2's place is not given by the facts, so continuity_32 names one safe-house room without assigning it to a country."
+        ]
+      },
+      {
+        "ask": "042-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 38.006,
+        "notes": [
+          "1.1 uses the supplied age_display (about 24-25) and appearance_reference as one noun phrase; the date and place come from the card's supported_setting.",
+          "1.2 has no gender, age or appearance for Cromar, Merchiers or Sterckmans, so the prompt calls them only escapers by name, with no age, gender or role words. It also leaves out the soldier role, so no uniform is suggested.",
+          "1.3 is an environment card, so no named person appears; the four figures are anonymous dots, as the card asks.",
+          "1.4 has no age_display or life_stage for Andrée, so 'young' is taken out of her appearance_reference ('a slight woman') to follow the no-implied-age rule."
+        ]
+      },
+      {
+        "ask": "043-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 82.012,
+        "notes": [
+          "2.1: no age_display or life_stage was supplied for Andrée de Jongh on this beat, so the prompt gives no age, and the word 'young' is left out of her appearance_reference.",
+          "2.4 and 2.5: Henri de Bliqui and Arnold Deppé have no gender, age or appearance fields, so they are named only as a sleeve and hand, or as a distant back-turned figure."
+        ]
+      },
+      {
+        "ask": "044-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 134.018,
+        "notes": [
+          "3.2 is an environment card, so no one is named; the walkers number thirteen, the card's count, which matches the resolved characters (de Jongh, Deppé, Dupuich and ten escapers).",
+          "3.5: the counted-people rule asks for visible faces, but this card's must_not_show rules out faces, so the seven are shown from behind, kept distinct and spaced so each can still be marked.",
+          "3.3 and 3.7: no gender or age was supplied for Dupuich, Cromar, Merchiers or Sterckmans, so none is stated; Cromar's soldier role is left out because the wardrobe for this beat is civilian travelling clothes.",
+          "3.7: 'as in 1.2' could not be resolved from this ask, so the framing follows the card's centre_right anchor and continuity_01, and no consulate staff are added because the card does not allow them."
+        ]
+      },
+      {
+        "ask": "045-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 168.022,
+        "notes": [
+          "No age_display or life_stage was supplied; I used twenty-four because the card's must_show and role_in_beat both give it (\"a slight young woman of 24\", \"aged 24\").",
+          "Donald Darling has no age or appearance fields, so the prompt states neither and describes only his suit and the action.",
+          "4.3 and 4.4 are object/environment cards, so nobody is named in them; 4.3 shows hands only, as the card requires.",
+          "4.4's composition hook says 'as in 3.2'. I don't have 3.2's picture, so I followed focal_anchor 'top' and the continuity_08 profile: the file climbs toward the ridge at the top of the frame."
+        ]
+      },
+      {
+        "ask": "046-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 216.029,
+        "notes": [
+          "5.3: this beat supplies no age_display or life_stage for Andrée de Jongh, so I left out the card's 'of 25' and the 'young' in her appearance_reference, and kept only 'a slight woman'. Her age comes through from the beats on either side.",
+          "5.3: I wrote 'two men in borrowed civilian jackets' instead of 'airmen' so the image model doesn't draw flight gear. Both are counted, set apart and have visible faces so a later edit can mark them.",
+          "5.1: I left the word 'Paris' out of the prompt so the model doesn't reach for landmarks; the Haussmann facades place the city.",
+          "5.2: Frederic de Jongh's age is not given, so I didn't describe him as old, even though the continuity wardrobe says 'older'."
+        ]
+      },
+      {
+        "ask": "047-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 262.035,
+        "notes": [
+          "6.7: the counted-people rule asks for visible faces, but the card requires the five arrested seen from behind, so they stay back-turned and clearly separated so the edit can still mark each one.",
+          "6.4, 6.6, 6.7: Frantxia Usandizanga has no gender or age on record, so the prompts give neither and use only the supplied 'a Basque person'.",
+          "6.2: the card's main_person mode puts the named walkers in frame, so they are introduced once each while every figure stays seen from behind."
+        ]
+      },
+      {
+        "ask": "048-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 264.035,
+        "notes": [
+          "Ages for Andrée use the supplied age_display (about 26-29) rather than the card's '26', per the age rule.",
+          "7.3: Frederic has no supplied age, gender or appearance fields, so the continuity wardrobe's 'older' is dropped; only clothing and the arrival suitcase from the 5.2 continuity profile are kept for the callback.",
+          "7.5 is an object card, so the distant figure is left unnamed."
+        ]
+      },
+      {
+        "ask": "049-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 252.032,
+        "notes": [
+          "8.2: the card allows four or five airmen; five makes the room feel more crowded than it can hide, which is the card's tension.",
+          "8.5: the age is written from age_display 'about 28-29', and the gender comes from the appearance_reference 'A slight young woman' in one noun phrase. Her expression is left out and the feeling is carried by her body, the blanket and the open space."
+        ]
+      },
+      {
+        "ask": "050-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 42.004,
+        "notes": [
+          "All three prompts trimmed to roughly 50-60 content words for the compiler's safe range.",
+          "1.1 uses only the supplied age_display (about 24-25) and drops the word 'young'; 1.4 has no age_display or life_stage, so it states no age.",
+          "1.2's companions have no recorded gender, so they are called escapers, not men; exactly three, spaced apart with faces visible for later marking."
+        ]
+      },
+      {
+        "ask": "051-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 34.004,
+        "notes": [
+          "Repair: dropped 'young' everywhere and stated Andrée de Jongh's age only from her supplied age_display (about 23-25 for 2.2, about 24-25 for 2.4), written as prose.",
+          "2.2: the soldier is described only by the borrowed civilian jacket, so no uniform is named; the frame holds her hands and forearms, so her face stays out without being mentioned.",
+          "2.4: the co-founders were given no gender or age, so they appear only as a named sleeve and hand at each edge, with nothing else said about them."
+        ]
+      },
+      {
+        "ask": "052-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 34.004,
+        "notes": [
+          "Removed 'young' everywhere: no age_display or life_stage was supplied, so I kept only 'slight' from the appearance reference and did not state the age from role_in_beat.",
+          "4.1 trimmed to about 55 content words so the compiled prompt stays inside the safe range.",
+          "4.3 is an object card, so it shows only unnamed hands, no faces and no named person."
+        ]
+      },
+      {
+        "ask": "053-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 54.006,
+        "notes": [
+          "Dropped 'young' everywhere: the checker counts it as an unsupplied life-stage word. Ages appear only as the exact age_display values.",
+          "5.3 gives no age for Andrée because that beat supplies no age_display or life_stage.",
+          "5.2 gives no age or gender noun for Frederic, since neither was supplied. The card's own 'her father' carries the relationship.",
+          "5.3 and 5.4 call the airmen 'men in civilian clothes' so the image model does not draw flight gear. Each prompt is cut to about 55-60 content words."
+        ]
+      },
+      {
+        "ask": "054-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 52.006,
+        "notes": [
+          "Repair: 'young' removed everywhere; de Jongh's age is given only from her supplied age_display (about 26-27), and Frantxia Usandizanga, who has no age or gender on file, gets none.",
+          "6.2 and 6.6 cut to under 60 content words, with the same event, place, people and composition.",
+          "6.2 and 6.7 show five people each, as counted; in 6.7 all five are seen from behind, so no faces of the arrested appear without the prompt having to say so."
+        ]
+      },
+      {
+        "ask": "055-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": [
+          "Repair: dropped 'young' from both beats; the age is now stated only as the supplied age_display (about 26-29), merged into one noun phrase with the appearance_reference.",
+          "Same image kept: 7.2 stays a wide from behind with her silhouette centre-bottom; 7.4 stays a medium close with the officer's shoulder as a dark wedge at right."
+        ]
+      },
+      {
+        "ask": "056-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": [
+          "Repair: dropped 'young' (from appearance_reference) and kept only the supplied age_display, written as 'about 28 or 29'; image, place, people and composition unchanged."
+        ]
+      },
+      {
+        "ask": "057-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 100.011,
+        "notes": []
+      },
+      {
+        "ask": "058-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 162.017,
+        "notes": [
+          "4.5 leaves the consulate office: she walks out of its door into the Bilbao street (continuity_10), her face visible, alone. That is a new place, a new action and no officials, so it no longer repeats 4.1. The street was seen before only as an empty facade in 3.4.",
+          "4.1 stays the scene's single look inside the inner office, face-on and close. I added 'a second official across the desk' to must_not_show so it reads differently from 1.4, which is shot over her shoulder at two diplomats.",
+          "7.2 is kept as the single interrogation-room shot in the scene body (montage.3 previews it), wide and from behind.",
+          "7.4 moves to her Fresnes cell (new continuity_33, built on f62): she is alone, with no officer, table or lamp. Her face carries 'she told them the truth' without returning to the room.",
+          "7.5 is the object-only shot the reviewer suggested, in a different place (new continuity_34): a thin folder beside thick dossiers, with no people and no readable text. It is interpretive and stands for their underestimation (f64, f65). The doubt stays in the narration's 'probably'.",
+          "7.5's supported_subjects is empty because no person appears. Andrée is no longer drawn as a blur, since object-only is the point of the shot."
+        ]
+      },
+      {
+        "ask": "059-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 30.003,
+        "notes": [
+          "4.3 is an object card, so no one is named: only the two hands, as the card asks.",
+          "4.4 is an environment callback, so the walkers stay unnamed and are kept small under the ridge, with the path near the top as the focal anchor asks.",
+          "4.2 states no age for Darling because none is supplied."
+        ]
+      },
+      {
+        "ask": "060-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": [
+          "7.2 and 7.4 use the supplied age_display (about 26-29) rather than the card's 'aged 26', following the rule to state ages only as supplied.",
+          "7.3: Frederic has no supplied age, so the continuity profile's 'older' is dropped; the suitcase comes from the profile's key objects as the callback to his arrival.",
+          "7.2 leaves out the optional typist to keep the frame at one woman against two officers. 7.5 leaves out the optional rubber stamp because it would likely draw insignia or lettering."
+        ]
+      },
+      {
+        "ask": "061-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.011,
+        "notes": [
+          "Title follows the 'one vs. many' shape: 'Two Governments' = the British and the Belgian government in exile whose control she rejected (facts s45/s46).",
+          "Title avoids repeating the thumbnail's 'nobody believed'; the description carries the disbelief and the pinned question closes it.",
+          "Chapter names avoid the reveal word 'Postman' and use only names, places and years from each chapter's narration."
+        ]
+      },
+      {
+        "ask": "062-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "063-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 174.019,
+        "notes": [
+          "Restraint by design: one ARRESTED stamp in the whole film, for Andree's own arrest. The other arrest and imprisonment stamps are left off so they don't become routine.",
+          "I declined the archive image for 2.2 because it shows her later, with medals pinned on, which doesn't fit 1940 Brussels. I also declined the 2.3 photo wall because it would have covered the verified 1941 portrait on 2.4.",
+          "No quote typography on 4.4: the f95 quotation is longer than what the narrator speaks, so it can't match word for word. A full-shot text recipe would show the words before they are spoken.",
+          "I skipped the '16' callout on 5.5 because it would hide the stated uncertainty of 'sixteen to twenty-four'.",
+          "No author_bounded_recipe or python_effect: the offered library covers every treatment this film needs."
+        ]
+      },
+      {
+        "ask": "064-final_cut",
+        "stage": "final_cut",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 152.016,
+        "notes": []
+      },
+      {
+        "ask": "065-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.003,
+        "notes": []
+      },
+      {
+        "ask": "066-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": []
+      },
+      {
+        "ask": "067-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.004,
+        "notes": []
+      },
+      {
+        "ask": "068-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 30.015,
+        "notes": [
+          "The episode's suggested micro_payoff ('sixteen to twenty-four round trips') isn't what this submitted Short delivers, and 'sixteen' isn't in the supplied facts. I used the Short's actual result: f65 (probably saved her from execution, with 'probably' kept) plus f90 (survived the war).",
+          "Beat 2 rests on f2 (she organised and led the Comet Line) and f46 (trekked airmen across the Pyrenees to Spain). No source beat carries f2, so only 5.4, which carries f46, is cited.",
+          "Beat 3: 'January 1943' and 'ten German soldiers' come from f60. 'Basque safe house' comes from f60's source context (Frantxia Usandizanga's safe house in the French Basque Country).",
+          "Beat 6 cites f90 for 'She survived the war'. No source beat carries it; it is in the allowed facts. Ending is closure because the result is the last beat."
+        ]
+      },
+      {
+        "ask": "069-short_visuals",
+        "stage": "short_visuals",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 168.06,
+        "notes": [
+          "short.2.1: the inherited card showed a car on the Spanish side; the line says she walked airmen over the Pyrenees, so the picture is the climb itself (f46 'trekked with them across the Pyrenees').",
+          "short.3.1/3.2: one event split in two real beats rather than one view held twice. 'In January 1943,' gets the soldiers reaching the safe house; the arrest line gets the room, with her face visible because the line is about her.",
+          "short.4.1: the inherited card put Frederic in a Paris apartment. The facts place his duties in Belgium and do not document where he was, so the setting stays unnamed and no age is given for him.",
+          "short.4.2/4.3: the inherited cards were swapped against their lines. 'To shield him' now gets the cell (her choice), and 'she admitted she was the leader' gets the interrogation.",
+          "The interrogation room appears three times (1.1 hook close-up, 4.3 profile, 5.1 the captors' view). Each one is a different view chosen for its own line, because this Short is about that room.",
+          "short.6.1: the facts do not describe how she survived or how she was freed, so the loop shot does not show 1945 or the camps. It stays in her 1943 imprisonment: a close, lit face that echoes the hook's close-up so the Short loops cleanly. 'Probably' stays in the narration."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.599,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.696,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.328,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.702,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.415,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.732,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.398,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.893,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.751,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.327,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.373,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.888,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.472,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.529,
+        "success": true
+      }
+    ],
+    "answered": 69,
+    "unanswered": []
+  },
+  "elapsed_seconds": 7590.993119273,
+  "peak_rss_mib": 1907.11328125,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}

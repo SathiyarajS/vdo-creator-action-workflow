@@ -1,0 +1,1945 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Andrée de Jongh",
+  "narration": "She told her captors the truth. They didn't believe her. Andrée de Jongh led an escape line that walked Allied airmen over the Pyrenees into Spain. In January 1943, ten German soldiers arrested her in a Basque safe house. Her father was under suspicion. To shield him, she admitted she was the leader. But her captors saw a slight young woman, and decided she was a minor helper at most. That mistake probably saved her from execution. She survived the war.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.4"
+      ],
+      "narration": "She told her captors the truth. They didn't believe her.",
+      "source_narration": "She told her captors the truth. They didn't believe her.",
+      "audio_start": 0.03966666666666668,
+      "audio_end": 3.5986666666666665,
+      "actual_seconds": 3.5589999999999997,
+      "estimated_seconds": 3.5589999999999997,
+      "short_role": "hook",
+      "emphasis_word": "truth",
+      "beat": {
+        "n": 1,
+        "narration": "She told her captors the truth. They didn't believe her.",
+        "fact_ids": [
+          "f64"
+        ],
+        "source_beat_ids": [
+          "7.4"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "truth",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 56
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.4"
+      ],
+      "narration": "Andrée de Jongh led an escape line that walked Allied airmen over the Pyrenees into Spain.",
+      "source_narration": "Andrée de Jongh led an escape line that walked Allied airmen over the Pyrenees into Spain.",
+      "audio_start": 3.9596666666666667,
+      "audio_end": 9.118666666666666,
+      "actual_seconds": 5.158999999999999,
+      "estimated_seconds": 5.158999999999999,
+      "short_role": "context",
+      "emphasis_word": "Pyrenees",
+      "beat": {
+        "n": 2,
+        "narration": "Andrée de Jongh led an escape line that walked Allied airmen over the Pyrenees into Spain.",
+        "fact_ids": [
+          "f2",
+          "f46"
+        ],
+        "source_beat_ids": [
+          "5.4"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "Pyrenees",
+        "caption_treatment": "standard",
+        "start_char": 57,
+        "end_char": 147
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "6.7"
+      ],
+      "narration": "In January 1943, ten German soldiers arrested her in a Basque safe house.",
+      "source_narration": "In January 1943, ten German soldiers arrested her in a Basque safe house.",
+      "audio_start": 9.178666666666667,
+      "audio_end": 15.898666666666665,
+      "actual_seconds": 6.719999999999999,
+      "estimated_seconds": 6.719999999999999,
+      "short_role": "pressure",
+      "emphasis_word": "arrested",
+      "beat": {
+        "n": 3,
+        "narration": "In January 1943, ten German soldiers arrested her in a Basque safe house.",
+        "fact_ids": [
+          "f60"
+        ],
+        "source_beat_ids": [
+          "6.7"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "arrested",
+        "caption_treatment": "standard",
+        "start_char": 148,
+        "end_char": 221
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.3",
+        "7.4"
+      ],
+      "narration": "Her father was under suspicion. To shield him, she admitted she was the leader.",
+      "source_narration": "Her father was under suspicion. To shield him, she admitted she was the leader.",
+      "audio_start": 16.138666666666666,
+      "audio_end": 22.13866666666667,
+      "actual_seconds": 6.0000000000000036,
+      "estimated_seconds": 6.0000000000000036,
+      "short_role": "action",
+      "emphasis_word": "leader",
+      "beat": {
+        "n": 4,
+        "narration": "Her father was under suspicion. To shield him, she admitted she was the leader.",
+        "fact_ids": [
+          "f64"
+        ],
+        "source_beat_ids": [
+          "7.3",
+          "7.4"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "leader",
+        "caption_treatment": "standard",
+        "start_char": 222,
+        "end_char": 301
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.5"
+      ],
+      "narration": "But her captors saw a slight young woman, and decided she was a minor helper at most.",
+      "source_narration": "But her captors saw a slight young woman, and decided she was a minor helper at most.",
+      "audio_start": 22.337666666666667,
+      "audio_end": 28.578666666666667,
+      "actual_seconds": 6.241,
+      "estimated_seconds": 6.241,
+      "short_role": "pressure",
+      "emphasis_word": "minor",
+      "beat": {
+        "n": 5,
+        "narration": "But her captors saw a slight young woman, and decided she was a minor helper at most.",
+        "fact_ids": [
+          "f64"
+        ],
+        "source_beat_ids": [
+          "7.5"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "minor",
+        "caption_treatment": "standard",
+        "start_char": 302,
+        "end_char": 387
+      }
+    },
+    {
+      "order": 5,
+      "global_beat_id": "short.6",
+      "source_beat_id": "short.6",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.5"
+      ],
+      "narration": "That mistake probably saved her from execution. She survived the war.",
+      "source_narration": "That mistake probably saved her from execution. She survived the war.",
+      "audio_start": 28.578666666666667,
+      "audio_end": 32.97855555555556,
+      "actual_seconds": 4.399888888888892,
+      "estimated_seconds": 4.399888888888892,
+      "short_role": "micro_payoff",
+      "emphasis_word": "saved",
+      "beat": {
+        "n": 6,
+        "narration": "That mistake probably saved her from execution. She survived the war.",
+        "fact_ids": [
+          "f65",
+          "f90"
+        ],
+        "source_beat_ids": [
+          "7.5"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "saved",
+        "caption_treatment": "impact",
+        "start_char": 388,
+        "end_char": 457
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.4"
+      ],
+      "longform_beat_id": "7.4",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/35f9fc8e40b627f8be444d66511adf989a57e25d4a302d150a91ac47c6324078.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "she sits across a bare table from a German interrogator, face calm and direct, having told him she leads the line; his pen lies unused on a blank sheet",
+        "supported_setting": "a bare interrogation room, 1943 (exact place not documented)",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, a prisoner under interrogation, composed, face to camera"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a German interrogator, seen only as an out-of-focus shoulder and hand in the foreground"
+          }
+        ],
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, her face clear and close",
+          "an interrogator's out-of-focus sleeve and hand in the foreground",
+          "a pen laid down beside a blank sheet"
+        ],
+        "must_not_show": [
+          "insignia or symbols",
+          "readable text on the paper",
+          "bruises or violence",
+          "tears",
+          "a hanging lamp or torture imagery",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_33",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "She told her captors the truth. They didn't believe her.",
+      "start_char": 0,
+      "end_char": 56,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "her steadiness and straight gaze in a room built to shrink her",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical close-up of a slight, thin Belgian woman of 26 in a worn dark 1943 cardigan, seated at a bare wooden table in a grey interrogation room, her face calm and direct, looking straight across the table. In the soft-focus foreground, a German interrogator's grey sleeve and hand rest beside a blank sheet of paper, his pen laid down unused. Cold side light from a window. No insignia, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.5589999999999997,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.03966666666666668,
+      "source_audio_end": 3.5986666666666665,
+      "emphasis_word": "truth",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.4",
+        "fact_ids": [
+          "f64",
+          "f62"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_33",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, a prisoner alone in her cell, upright and composed"
+          }
+        ],
+        "supported_action": "she sits upright alone on the edge of a narrow plank bed, hands in her lap, looking straight ahead toward the closed door",
+        "supported_setting": "a single cell in Fresnes prison near Paris, 1943",
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, her face visible",
+          "a narrow whitewashed cell",
+          "a heavy closed cell door with a spy-hole"
+        ],
+        "may_stage": [
+          "a small high barred window",
+          "a tin bowl on a shelf",
+          "a folded grey blanket"
+        ],
+        "must_not_show": [
+          "any officer or guard",
+          "an interrogation table or hanging lamp",
+          "bruises or violence",
+          "tears",
+          "anything from a later era"
+        ],
+        "visual_tension": "her steadiness and straight gaze in a room built to shrink her",
+        "visual_change": "from her father's doorway to her alone in a cell: no interrogators, only her face and the shut door",
+        "composition_hook": "a shaft of light from the high window falls on her face centre-left; the dark iron door fills the right edge",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f62"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-29",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, a prisoner under interrogation, composed, face to camera"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a German interrogator, seen only as an out-of-focus shoulder and hand in the foreground"
+        }
+      ],
+      "film_visual_prompt": "Andrée de Jongh, a slight, thin young woman of about twenty-six to twenty-nine in worn 1943 civilian clothes, sits upright alone on the edge of a narrow plank bed in a whitewashed Fresnes cell, hands in her lap, gaze level on the door. A shaft of cold light from a small high barred window lights her face centre-left; a heavy iron-bound door with a spy-hole fills the dark right edge. Medium-close view. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/35f9fc8e40b627f8be444d66511adf989a57e25d4a302d150a91ac47c6324078.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f23864dd047aad180450bbf6ab3b77d83caa0759a4e2ad8ee437165d35b36f6d.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical close-up of a slight, thin Belgian woman of 26 in a worn dark 1943 cardigan, seated at a bare wooden table in a grey interrogation room, her face calm and direct, looking straight across the table. In the soft-focus foreground, a German interrogator's grey sleeve and hand rest beside a blank sheet of paper, his pen laid down unused. Cold side light from a window. No insignia, no text, no logos. Must show: a slight, thin young woman of 26 in worn 1943 civilian clothes, her face clear and close; an interrogator's out-of-focus sleeve and hand in the foreground; a pen laid down beside a blank sheet. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.4"
+      ],
+      "longform_beat_id": "5.4",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/77067512202664d96a6b17498bfe9791836b92f7cb93db7814a790fc0d475a63.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "she leads a small file of Allied airmen up a steep mountain path over the Pyrenees toward Spain, turning back to check on them",
+        "supported_setting": "a steep path in the Pyrenees on the way into Spain, 1941-1942",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged about 25, leading the climb at the front"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Allied airmen in plain civilian coats, climbing in single file behind her"
+          }
+        ],
+        "must_show": [
+          "a slight young woman of about 25 at the front of the file, face visible",
+          "airmen in plain 1940s civilian clothes climbing behind her",
+          "a steep rocky mountain path with high ridges above"
+        ],
+        "must_not_show": [
+          "aircraft",
+          "German soldiers",
+          "military uniforms on the airmen",
+          "a car or road",
+          "snow-free summer meadows with tourists or anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f2",
+          "f46"
+        ],
+        "event_fact_ids": [
+          "f2",
+          "f46"
+        ]
+      },
+      "continuity_id": "continuity_18",
+      "fact_ids": [
+        "f2",
+        "f46"
+      ],
+      "narration_excerpt": "Andrée de Jongh led an escape line that walked Allied airmen over the Pyrenees into Spain.",
+      "start_char": 57,
+      "end_char": 147,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the men going one way to safety, she the other way back into danger",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical view up a steep, rocky Pyrenees mountain path at grey dawn. A slight of about 25 in a plain dark 1940s skirt, sweater and short coat leads the way, turning back to look at four Allied airmen in shabby civilian coats and caps climbing in single file behind her. Pine scrub, drifting mist and high ridges rise above them. Faces visible, no aircraft, no soldiers, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "gentle_drift",
+      "repeats_previous_master": false,
+      "zoom_from": 1.035,
+      "zoom_to": 1.035,
+      "duration": 5.158999999999999,
+      "timeline_start": 3.5589999999999997,
+      "source_audio_start": 3.9596666666666667,
+      "source_audio_end": 9.118666666666666,
+      "emphasis_word": "Pyrenees",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "offered_sfx_hint": "footsteps",
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.4",
+        "fact_ids": [
+          "f46",
+          "f49",
+          "f50"
+        ],
+        "event_fact_ids": [
+          "f49"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_18",
+        "visual_job": "show_capability",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 25, already turning back toward the mountains, a small figure"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "airmen climbing into a British diplomatic car"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a British diplomat holding the car door"
+          }
+        ],
+        "supported_action": "airmen climb into a dark British car while she walks away from it, back toward the mountains",
+        "supported_setting": "a road on the Spanish side of the Pyrenees, 1942",
+        "must_show": [
+          "a large dark 1940s saloon car",
+          "airmen getting in",
+          "a small woman walking away toward the mountains"
+        ],
+        "may_stage": [
+          "stone walls",
+          "scrub on the hillside"
+        ],
+        "must_not_show": [
+          "Gibraltar",
+          "aircraft",
+          "German soldiers",
+          "a handshake ceremony"
+        ],
+        "visual_tension": "the men going one way to safety, she the other way back into danger",
+        "visual_change": "from a cramped compartment to an open Spanish road",
+        "composition_hook": "the car at right, her figure walking left toward the mountain wall that fills the background",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged about 25, leading the climb at the front"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "Allied airmen in plain civilian coats, climbing in single file behind her"
+        }
+      ],
+      "film_visual_prompt": "A dusty Spanish road below the Pyrenees, 1942, with stone walls and scrub. At right, men in worn civilian clothes climb into a large dark 1940s saloon car while a British diplomat holds its door. At left, Andrée de Jongh, a slight woman of about 25-27, walks away, small, toward the mountain wall filling the background. Andrée de Jongh (A slight young woman). Wide view. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/77067512202664d96a6b17498bfe9791836b92f7cb93db7814a790fc0d475a63.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/afdfa99a430e08faf99b4ff4bb2a63c60532a3185ee5cfec867e8930aa0bd65d.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical view up a steep, rocky Pyrenees mountain path at grey dawn. A slight of about 25 in a plain dark 1940s skirt, sweater and short coat leads the way, turning back to look at four Allied airmen in shabby civilian coats and caps climbing in single file behind her. Pine scrub, drifting mist and high ridges rise above them. Faces visible, no aircraft, no soldiers, no text, no logos. Must show: a slight young woman of about 25 at the front of the file, face visible; airmen in plain 1940s civilian clothes climbing behind her; a steep rocky mountain path with high ridges above. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed",
+      "selected_sfx": "footsteps"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "6.7"
+      ],
+      "longform_beat_id": "6.7",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/113d0d82a55f24e54a64490dc2a8f8278a16ac740637bb52bf746086cea6b01f.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a squad of German soldiers, seen from behind, crosses the wet farmyard toward the closed door of the safe house",
+        "supported_setting": "the exterior of Frantxia Usandizanga's Basque farmhouse near Urrugne, the grey morning of 15 January 1943",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "German soldiers approaching the house, seen from behind, faces unseen"
+          }
+        ],
+        "must_show": [
+          "a whitewashed Basque farmhouse with dark timber beams and a heavy closed door",
+          "German soldiers in field-grey greatcoats and steel helmets, from behind",
+          "a wet, grey winter morning"
+        ],
+        "must_not_show": [
+          "shooting",
+          "the people inside",
+          "the guide",
+          "insignia or symbols",
+          "a town or city street",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1943,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f60"
+        ],
+        "event_fact_ids": [
+          "f60"
+        ]
+      },
+      "continuity_id": "continuity_23",
+      "fact_ids": [
+        "f60"
+      ],
+      "narration_excerpt": "In January 1943,",
+      "start_char": 148,
+      "end_char": 164,
+      "subject_class": "people",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "loss",
+      "emotional_evidence": "the doorway jammed with uniforms, the five small and cornered",
+      "focal_anchor": "top",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical view of a whitewashed Basque farmhouse with dark timber beams and a heavy wooden door near Urrugne on a grey, wet January morning in 1943, green hills and low cloud behind. A squad of German soldiers in field-grey greatcoats and steel helmets, rifles in hand, seen from behind, crosses the muddy yard toward the closed door. Quiet, cold light. No insignia, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.5599999999999987,
+      "timeline_start": 8.717999999999998,
+      "source_audio_start": 9.178666666666667,
+      "source_audio_end": 11.738666666666665,
+      "emphasis_word": "arrested",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "film_visual_card": {
+        "beat_id": "6.7",
+        "fact_ids": [
+          "f60"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_23",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "ten German soldiers filling the doorway and room"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, back to camera, standing among the arrested"
+          },
+          {
+            "character_id": "char_015",
+            "role_in_beat": "Frantxia Usandizanga, arrested with them, back to camera"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the three airmen, hands raised"
+          }
+        ],
+        "supported_action": "German soldiers crowd in through the farmhouse door, rifles levelled, as the five inside stand with backs to camera",
+        "supported_setting": "the main room of the Basque farmhouse near Urrugne, the morning of 15 January 1943",
+        "must_show": [
+          "German soldiers in field-grey greatcoats and helmets filling the doorway",
+          "five people standing with their backs to camera",
+          "the same beamed room and cold hearth"
+        ],
+        "may_stage": [
+          "an overturned bench",
+          "rifles"
+        ],
+        "must_not_show": [
+          "shooting",
+          "blood",
+          "the guide",
+          "faces of the arrested",
+          "anything from a later era"
+        ],
+        "visual_tension": "the doorway jammed with uniforms, the five small and cornered",
+        "visual_change": "the quiet room of 6.6 broken open; the camera now faces the door",
+        "composition_hook": "low angle from behind the five: the dark backs in foreground, field grey crowding the bright doorway at top",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "top",
+        "visual_emotion": "loss",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "15 January 1943",
+          "type": "date"
+        },
+        "coverage": "new",
+        "event_fact_ids": [
+          "f60"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "German soldiers approaching the house, seen from behind, faces unseen"
+        }
+      ],
+      "film_visual_prompt": "Low angle from behind five people in damp coats in a beamed farmhouse room, their dark backs filling the foreground: Andrée de Jongh, a slight woman of about twenty-six; Frantxia Usandizanga, a Basque person; three men, hands raised. German soldiers in field-grey greatcoats and steel helmets crowd the bright doorway at top, rifles levelled. A cold stone hearth, an overturned bench. Andrée de Jongh (A slight young woman). Wide view. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/113d0d82a55f24e54a64490dc2a8f8278a16ac740637bb52bf746086cea6b01f.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/1b4103d7b86984233fee6c6a75aa439d995e1dec0515c42c442bd47d80716f0e.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Vertical view of a whitewashed Basque farmhouse with dark timber beams and a heavy wooden door near Urrugne on a grey, wet January morning in 1943, green hills and low cloud behind. A squad of German soldiers in field-grey greatcoats and steel helmets, rifles in hand, seen from behind, crosses the muddy yard toward the closed door. Quiet, cold light. No insignia, no text, no logos. Must show: a whitewashed Basque farmhouse with dark timber beams and a heavy closed door; German soldiers in field-grey greatcoats and steel helmets, from behind; a wet, grey winter morning. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "6.7"
+      ],
+      "longform_beat_id": "6.7",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/113d0d82a55f24e54a64490dc2a8f8278a16ac740637bb52bf746086cea6b01f.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/113d0d82a55f24e54a64490dc2a8f8278a16ac740637bb52bf746086cea6b01f.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "German soldiers fill the doorway with rifles levelled as she stands upright facing them; the three airmen raise their hands and Usandizanga stands by the hearth",
+        "supported_setting": "the beamed main room of the Basque safe house near Urrugne, the morning of 15 January 1943",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, being arrested, upright and composed, in profile"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "German soldiers filling the doorway"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the three airmen, hands raised, at the frame edges"
+          },
+          {
+            "character_id": "char_015",
+            "role_in_beat": "Frantxia Usandizanga, arrested with them, by the cold hearth, unobtrusive"
+          }
+        ],
+        "must_show": [
+          "a slight young woman of 26 in plain dark 1940s clothes standing in the centre, face in profile",
+          "German soldiers in field-grey greatcoats and steel helmets filling the doorway",
+          "a beamed farmhouse room with a cold hearth"
+        ],
+        "must_not_show": [
+          "shooting",
+          "blood",
+          "the guide",
+          "insignia or symbols",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1943,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f60"
+        ],
+        "event_fact_ids": [
+          "f60"
+        ]
+      },
+      "continuity_id": "continuity_23",
+      "fact_ids": [
+        "f60"
+      ],
+      "narration_excerpt": "ten German soldiers arrested her in a Basque safe house.",
+      "start_char": 165,
+      "end_char": 221,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "loss",
+      "emotional_evidence": "the doorway jammed with uniforms, the five small and cornered",
+      "focal_anchor": "top",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Inside a Basque farmhouse's beamed main room on a cold January morning, 1943. German soldiers in field-grey greatcoats and steel helmets fill the open doorway, rifles levelled. In the centre, a slight of 26 in plain dark 1940s clothes stands upright facing them, her face in composed profile. At the frame edges, three young men in civilian coats raise their hands and a Basque woman stands by the cold hearth. No shooting, no insignia, no text. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.16,
+      "timeline_start": 11.277999999999997,
+      "source_audio_start": 11.738666666666665,
+      "source_audio_end": 15.898666666666665,
+      "emphasis_word": "arrested",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "6.7",
+        "fact_ids": [
+          "f60"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_23",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "ten German soldiers filling the doorway and room"
+          },
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, back to camera, standing among the arrested"
+          },
+          {
+            "character_id": "char_015",
+            "role_in_beat": "Frantxia Usandizanga, arrested with them, back to camera"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the three airmen, hands raised"
+          }
+        ],
+        "supported_action": "German soldiers crowd in through the farmhouse door, rifles levelled, as the five inside stand with backs to camera",
+        "supported_setting": "the main room of the Basque farmhouse near Urrugne, the morning of 15 January 1943",
+        "must_show": [
+          "German soldiers in field-grey greatcoats and helmets filling the doorway",
+          "five people standing with their backs to camera",
+          "the same beamed room and cold hearth"
+        ],
+        "may_stage": [
+          "an overturned bench",
+          "rifles"
+        ],
+        "must_not_show": [
+          "shooting",
+          "blood",
+          "the guide",
+          "faces of the arrested",
+          "anything from a later era"
+        ],
+        "visual_tension": "the doorway jammed with uniforms, the five small and cornered",
+        "visual_change": "the quiet room of 6.6 broken open; the camera now faces the door",
+        "composition_hook": "low angle from behind the five: the dark backs in foreground, field grey crowding the bright doorway at top",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "top",
+        "visual_emotion": "loss",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "15 January 1943",
+          "type": "date"
+        },
+        "coverage": "new",
+        "event_fact_ids": [
+          "f60"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, being arrested, upright and composed, in profile"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "German soldiers filling the doorway"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "the three airmen, hands raised, at the frame edges"
+        },
+        {
+          "character_id": "char_015",
+          "name": "Frantxia Usandizanga",
+          "role_summary": "Basque woman whose safe house sheltered her; arrested with her on 15 January 1943",
+          "appearance_reference": "a Basque person",
+          "role_in_beat": "Frantxia Usandizanga, arrested with them, by the cold hearth, unobtrusive"
+        }
+      ],
+      "film_visual_prompt": "Low angle from behind five people in damp coats in a beamed farmhouse room, their dark backs filling the foreground: Andrée de Jongh, a slight woman of about twenty-six; Frantxia Usandizanga, a Basque person; three men, hands raised. German soldiers in field-grey greatcoats and steel helmets crowd the bright doorway at top, rifles levelled. A cold stone hearth, an overturned bench. Andrée de Jongh (A slight young woman). Wide view. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/dded10ef5e3030a234239eca419e0c4dccb409047564161adff2c609ccfd81b7.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Inside a Basque farmhouse's beamed main room on a cold January morning, 1943. German soldiers in field-grey greatcoats and steel helmets fill the open doorway, rifles levelled. In the centre, a slight of 26 in plain dark 1940s clothes stands upright facing them, her face in composed profile. At the frame edges, three young men in civilian coats raise their hands and a Basque woman stands by the cold hearth. No shooting, no insignia, no text. Must show: a slight young woman of 26 in plain dark 1940s clothes standing in the centre, face in profile; German soldiers in field-grey greatcoats and steel helmets filling the doorway; a beamed farmhouse room with a cold hearth. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.3",
+        "7.4"
+      ],
+      "longform_beat_id": "7.3",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/028f2e445ca969c8965418c4ed83a368442f32cf7f324674bb75f09ff3b61b89.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "her father stands alone, half hidden beside a curtain at his window, glancing down at the street, a man under suspicion",
+        "supported_setting": "a modest wartime home, 1943 (place not documented)",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_012",
+            "role_in_beat": "Frederic de Jongh, her father, under suspicion, alone and watchful"
+          }
+        ],
+        "must_show": [
+          "a middle-aged man in a dark 1940s suit, his face visible",
+          "a lace-curtained window",
+          "a plain, modest 1940s interior"
+        ],
+        "must_not_show": [
+          "German soldiers",
+          "an arrest",
+          "his daughter",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_16",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "Her father was under suspicion.",
+      "start_char": 222,
+      "end_char": 253,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the man at risk, seen through her choice",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A Belgian father in a dark 1940s three-piece suit stands half hidden beside a lace curtain at the window of a modest wartime home, glancing down at the street below, his face grave and watchful. Muted grey daylight, faded wallpaper, a plain wooden chair. One man alone, no soldiers, no arrest, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.400000000000002,
+      "timeline_start": 15.437999999999995,
+      "source_audio_start": 16.138666666666666,
+      "source_audio_end": 18.538666666666668,
+      "emphasis_word": "leader",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.3",
+        "fact_ids": [
+          "f64"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_16",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_012",
+            "role_in_beat": "Frederic de Jongh, her father, under suspicion"
+          }
+        ],
+        "supported_action": "her father at the Paris apartment door, the man she is shielding",
+        "supported_setting": "the de Jonghs' Paris apartment",
+        "must_show": [
+          "her father in the doorway"
+        ],
+        "may_stage": [
+          "the hallway"
+        ],
+        "must_not_show": [
+          "German soldiers",
+          "an arrest"
+        ],
+        "visual_tension": "the man at risk, seen through her choice",
+        "visual_change": "the film returns to the father's arrival: what she is protecting",
+        "composition_hook": "as in 5.2",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "5.2",
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_012",
+          "name": "Frederic",
+          "role_summary": "her father; took over some of her leadership duties in Belgium",
+          "role_in_beat": "Frederic de Jongh, her father, under suspicion, alone and watchful"
+        }
+      ],
+      "film_visual_prompt": "Frederic de Jongh stands centred in the tall double doorway of a modest Paris apartment, in a worn three-piece suit and overcoat and 1942 civilian dress, a single worn suitcase at his feet. Behind him a small hallway with a coat hook; before him parquet floor and faded wallpaper, soft light from a tall window falling across him. Medium view. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/028f2e445ca969c8965418c4ed83a368442f32cf7f324674bb75f09ff3b61b89.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/cd6e1b01dfe893b3a65bde5fa43b1468104ca3e87f83eb9bae1367d036bc834e.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A Belgian father in a dark 1940s three-piece suit stands half hidden beside a lace curtain at the window of a modest wartime home, glancing down at the street below, his face grave and watchful. Muted grey daylight, faded wallpaper, a plain wooden chair. One man alone, no soldiers, no arrest, no text, no logos. Must show: a middle-aged man in a dark 1940s suit, his face visible; a lace-curtained window; a plain, modest 1940s interior. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.3",
+        "7.4"
+      ],
+      "longform_beat_id": "7.4",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/35f9fc8e40b627f8be444d66511adf989a57e25d4a302d150a91ac47c6324078.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "she sits upright alone on the edge of a narrow plank bed, hands folded in her lap, looking straight at the closed cell door",
+        "supported_setting": "a single cell in Fresnes prison near Paris, 1943",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, a prisoner alone in her cell, upright and resolved"
+          }
+        ],
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, her face visible",
+          "a narrow whitewashed cell",
+          "a heavy closed cell door with a spy-hole"
+        ],
+        "must_not_show": [
+          "any officer or guard",
+          "an interrogation table or hanging lamp",
+          "bruises or violence",
+          "tears",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_33",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "To shield him,",
+      "start_char": 254,
+      "end_char": 268,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "her steadiness and straight gaze in a room built to shrink her",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A narrow whitewashed prison cell in Fresnes, 1943. A slight, thin of 26 in worn dark civilian clothes sits upright alone on the edge of a narrow plank bed, hands folded in her lap, looking straight ahead at the heavy closed cell door with its small spy-hole. Her face is visible, calm and resolved. Cold, pale light from a high small window. No guards, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.2399999999999984,
+      "timeline_start": 17.838,
+      "source_audio_start": 18.538666666666668,
+      "source_audio_end": 19.778666666666666,
+      "emphasis_word": "leader",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.4",
+        "fact_ids": [
+          "f64",
+          "f62"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_33",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, a prisoner alone in her cell, upright and composed"
+          }
+        ],
+        "supported_action": "she sits upright alone on the edge of a narrow plank bed, hands in her lap, looking straight ahead toward the closed door",
+        "supported_setting": "a single cell in Fresnes prison near Paris, 1943",
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, her face visible",
+          "a narrow whitewashed cell",
+          "a heavy closed cell door with a spy-hole"
+        ],
+        "may_stage": [
+          "a small high barred window",
+          "a tin bowl on a shelf",
+          "a folded grey blanket"
+        ],
+        "must_not_show": [
+          "any officer or guard",
+          "an interrogation table or hanging lamp",
+          "bruises or violence",
+          "tears",
+          "anything from a later era"
+        ],
+        "visual_tension": "her steadiness and straight gaze in a room built to shrink her",
+        "visual_change": "from her father's doorway to her alone in a cell: no interrogators, only her face and the shut door",
+        "composition_hook": "a shaft of light from the high window falls on her face centre-left; the dark iron door fills the right edge",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f62"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-29",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, a prisoner alone in her cell, upright and resolved"
+        }
+      ],
+      "film_visual_prompt": "Andrée de Jongh, a slight, thin young woman of about twenty-six to twenty-nine in worn 1943 civilian clothes, sits upright alone on the edge of a narrow plank bed in a whitewashed Fresnes cell, hands in her lap, gaze level on the door. A shaft of cold light from a small high barred window lights her face centre-left; a heavy iron-bound door with a spy-hole fills the dark right edge. Medium-close view. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/35f9fc8e40b627f8be444d66511adf989a57e25d4a302d150a91ac47c6324078.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/eedd974ab3db06d8438bbf3a33b70192bf4bd45fd726334fcb72202400b764dd.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A narrow whitewashed prison cell in Fresnes, 1943. A slight, thin of 26 in worn dark civilian clothes sits upright alone on the edge of a narrow plank bed, hands folded in her lap, looking straight ahead at the heavy closed cell door with its small spy-hole. Her face is visible, calm and resolved. Cold, pale light from a high small window. No guards, no text, no logos. Must show: a slight, thin young woman of 26 in worn 1943 civilian clothes, her face visible; a narrow whitewashed cell; a heavy closed cell door with a spy-hole. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.3",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.3",
+        "7.4"
+      ],
+      "longform_beat_id": "7.3",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/028f2e445ca969c8965418c4ed83a368442f32cf7f324674bb75f09ff3b61b89.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "she sits upright at the interrogation table, one hand flat on it, speaking steadily as she admits she is the leader; the interrogator listens opposite",
+        "supported_setting": "a bare interrogation room, 1943 (exact place not documented)",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, under interrogation, speaking, in profile"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a German interrogator at the frame edge, face in shadow"
+          }
+        ],
+        "must_show": [
+          "a slight young woman of 26 in a worn dark cardigan, in profile, speaking",
+          "a plain wooden table between her and the interrogator",
+          "the interrogator partly seen at the edge, face in shadow"
+        ],
+        "must_not_show": [
+          "her father",
+          "insignia or symbols",
+          "readable text",
+          "bruises or violence",
+          "tears",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_16",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "she admitted she was the leader.",
+      "start_char": 269,
+      "end_char": 301,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the man at risk, seen through her choice",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A bare grey interrogation room, 1943. In profile, a slight of 26 in a worn dark cardigan sits upright at a plain wooden table, one hand flat on its surface, speaking steadily across it. Opposite her, at the edge of the frame, a German interrogator in a grey jacket listens, his face in shadow. Hard side light from a tall window. No violence, no insignia, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.360000000000003,
+      "timeline_start": 19.077999999999996,
+      "source_audio_start": 19.778666666666666,
+      "source_audio_end": 22.13866666666667,
+      "emphasis_word": "leader",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.3",
+        "fact_ids": [
+          "f64"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_16",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_012",
+            "role_in_beat": "Frederic de Jongh, her father, under suspicion"
+          }
+        ],
+        "supported_action": "her father at the Paris apartment door, the man she is shielding",
+        "supported_setting": "the de Jonghs' Paris apartment",
+        "must_show": [
+          "her father in the doorway"
+        ],
+        "may_stage": [
+          "the hallway"
+        ],
+        "must_not_show": [
+          "German soldiers",
+          "an arrest"
+        ],
+        "visual_tension": "the man at risk, seen through her choice",
+        "visual_change": "the film returns to the father's arrival: what she is protecting",
+        "composition_hook": "as in 5.2",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "5.2",
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-29",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, under interrogation, speaking, in profile"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a German interrogator at the frame edge, face in shadow"
+        }
+      ],
+      "film_visual_prompt": "Frederic de Jongh stands centred in the tall double doorway of a modest Paris apartment, in a worn three-piece suit and overcoat and 1942 civilian dress, a single worn suitcase at his feet. Behind him a small hallway with a coat hook; before him parquet floor and faded wallpaper, soft light from a tall window falling across him. Medium view. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/028f2e445ca969c8965418c4ed83a368442f32cf7f324674bb75f09ff3b61b89.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/c39d694d6cf72793eebb1acf8efab49c9241f18232f1ef53a01f2c408a3c05de.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A bare grey interrogation room, 1943. In profile, a slight of 26 in a worn dark cardigan sits upright at a plain wooden table, one hand flat on its surface, speaking steadily across it. Opposite her, at the edge of the frame, a German interrogator in a grey jacket listens, his face in shadow. Hard side light from a tall window. No violence, no insignia, no text, no logos. Must show: a slight young woman of 26 in a worn dark cardigan, in profile, speaking; a plain wooden table between her and the interrogator; the interrogator partly seen at the edge, face in shadow. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 641015282,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.5"
+      ],
+      "longform_beat_id": "7.5",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "seen from behind her interrogators' desk, she sits small and upright on a hard chair across the bare room: what her captors saw",
+        "supported_setting": "a bare interrogation room, 1943 (exact place not documented)",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, slight and small in the frame, looking back at her captors"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "her German captors, only their dark out-of-focus shoulders at the frame edges"
+          }
+        ],
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, small in the centre of the frame, face visible",
+          "two out-of-focus shoulders of interrogators in the foreground",
+          "a large bare room around her"
+        ],
+        "must_not_show": [
+          "the interrogators' faces",
+          "insignia or symbols",
+          "readable text",
+          "bruises or violence",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_34",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "But her captors saw a slight young woman,",
+      "start_char": 302,
+      "end_char": 343,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the thinness of her file against the weight of the others: their mistake, made physical",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Seen from behind two German interrogators seated at a broad desk, their grey-jacketed shoulders dark and out of focus at the frame edges. Across the bare room, small in the centre, a slight, thin of 26 in worn dark civilian clothes sits upright on a hard wooden chair, hands in her lap, looking back at them. High grey walls, cold window light. No insignia, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.1610000000000014,
+      "timeline_start": 21.438,
+      "source_audio_start": 22.337666666666667,
+      "source_audio_end": 25.49866666666667,
+      "emphasis_word": "minor",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.5",
+        "fact_ids": [
+          "f64",
+          "f65"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_34",
+        "visual_job": "show_consequence",
+        "supported_subjects": [],
+        "supported_action": "a single thin, near-empty folder lies on a desk beside a tall stack of thick, bulging dossiers, in the pool of a desk lamp",
+        "supported_setting": "a German military intelligence office, 1943 (place not documented)",
+        "must_show": [
+          "one thin folder lying flat",
+          "a tall stack of thick dossiers beside it",
+          "a desk lamp's pool of light on the desk"
+        ],
+        "may_stage": [
+          "an inked rubber stamp and pad",
+          "a wire filing tray",
+          "a fountain pen laid across the thin folder"
+        ],
+        "must_not_show": [
+          "any person or hand",
+          "readable text, names or labels on any file",
+          "insignia or symbols",
+          "an execution, gallows or firing squad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the thinness of her file against the weight of the others: their mistake, made physical",
+        "visual_change": "from her face in the cell to an empty office desk: no people at all, the verdict as an object",
+        "composition_hook": "the thin folder low and centred in the light, the dark stack of dossiers towering at right",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "bottom",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-29",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, slight and small in the frame, looking back at her captors"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "her German captors, only their dark out-of-focus shoulders at the frame edges"
+        }
+      ],
+      "film_visual_prompt": "On a heavy dark wooden desk, one thin, near-empty folder lies flat, low and centred in the pool of a shaded desk lamp, a fountain pen laid across it. At right a tall stack of thick, bulging card-bound dossiers towers up into the shadow. A wire filing tray sits at the edge of the light; a plain plastered wall behind. Close view. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/a44b69832dda34cd4c56713bb765219eaf84e354f225d83fbe59849f3eea374c.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Seen from behind two German interrogators seated at a broad desk, their grey-jacketed shoulders dark and out of focus at the frame edges. Across the bare room, small in the centre, a slight, thin of 26 in worn dark civilian clothes sits upright on a hard wooden chair, hands in her lap, looking back at them. High grey walls, cold window light. No insignia, no text, no logos. Must show: a slight, thin young woman of 26 in worn 1943 civilian clothes, small in the centre of the frame, face visible; two out-of-focus shoulders of interrogators in the foreground; a large bare room around her. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.2",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.5"
+      ],
+      "longform_beat_id": "7.5",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a single thin, near-empty folder lies alone in a desk lamp's light beside a tall stack of thick, bulging dossiers",
+        "supported_setting": "a German military intelligence office, 1943 (place not documented)",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "one thin folder lying flat in the lamp light",
+          "a tall stack of thick dossiers beside it",
+          "a desk lamp's pool of light on a dark desk"
+        ],
+        "must_not_show": [
+          "any person or hand",
+          "readable text, names or labels on any file",
+          "insignia or symbols",
+          "an execution, gallows or firing squad",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1943,
+          "end_year": 1945,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64"
+        ],
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "continuity_id": "continuity_34",
+      "fact_ids": [
+        "f64"
+      ],
+      "narration_excerpt": "and decided she was a minor helper at most.",
+      "start_char": 344,
+      "end_char": 387,
+      "subject_class": "object",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the thinness of her file against the weight of the others: their mistake, made physical",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Close vertical still life on a dark wooden office desk, 1943. A single thin, nearly empty buff folder lies flat and alone in the warm pool of a green-shaded desk lamp, while beside it a tall stack of thick, bulging dossiers tied with string rises into shadow. Dust drifts in the light; a dark wood-panelled wall behind. No people, no hands, no readable labels, no insignia, no text. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.0799999999999983,
+      "timeline_start": 24.599,
+      "source_audio_start": 25.49866666666667,
+      "source_audio_end": 28.578666666666667,
+      "emphasis_word": "minor",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.5",
+        "fact_ids": [
+          "f64",
+          "f65"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_34",
+        "visual_job": "show_consequence",
+        "supported_subjects": [],
+        "supported_action": "a single thin, near-empty folder lies on a desk beside a tall stack of thick, bulging dossiers, in the pool of a desk lamp",
+        "supported_setting": "a German military intelligence office, 1943 (place not documented)",
+        "must_show": [
+          "one thin folder lying flat",
+          "a tall stack of thick dossiers beside it",
+          "a desk lamp's pool of light on the desk"
+        ],
+        "may_stage": [
+          "an inked rubber stamp and pad",
+          "a wire filing tray",
+          "a fountain pen laid across the thin folder"
+        ],
+        "must_not_show": [
+          "any person or hand",
+          "readable text, names or labels on any file",
+          "insignia or symbols",
+          "an execution, gallows or firing squad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the thinness of her file against the weight of the others: their mistake, made physical",
+        "visual_change": "from her face in the cell to an empty office desk: no people at all, the verdict as an object",
+        "composition_hook": "the thin folder low and centred in the light, the dark stack of dossiers towering at right",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "bottom",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "On a heavy dark wooden desk, one thin, near-empty folder lies flat, low and centred in the pool of a shaded desk lamp, a fountain pen laid across it. At right a tall stack of thick, bulging card-bound dossiers towers up into the shadow. A wire filing tray sits at the edge of the light; a plain plastered wall behind. Close view. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/dcdd977404a908a20ea25e583a3155ddaf0a015c1aad00ea33e6e11a9124f130.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. Close vertical still life on a dark wooden office desk, 1943. A single thin, nearly empty buff folder lies flat and alone in the warm pool of a green-shaded desk lamp, while beside it a tall stack of thick, bulging dossiers tied with string rises into shadow. Dust drifts in the light; a dark wood-panelled wall behind. No people, no hands, no readable labels, no insignia, no text. Must show: one thin folder lying flat in the lamp light; a tall stack of thick dossiers beside it; a desk lamp's pool of light on a dark desk. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 390494131,
+      "image_review": "passed",
+      "director_retake": "An empty desk with a lamp and a stack of files is too small and dark to read on a phone, and nobody in it is deciding anything. Go closer: a German officer's hand tossing one thin, unlabelled file aside on the desk, so it reads as dismissal at a glance. No legible writing on the file."
+    },
+    {
+      "shot_id": "short.6.1",
+      "source_beat_id": "short.6",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.5"
+      ],
+      "longform_beat_id": "7.5",
+      "source_asset_id": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "she stands alone beneath the small high window of her cell, face lifted into a shaft of pale morning light, upright and enduring",
+        "supported_setting": "a prison cell, 1943, during her imprisonment (illustrative)",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Andree de Jongh, aged 26, a prisoner, alive and enduring"
+          }
+        ],
+        "must_show": [
+          "a slight, thin young woman of 26 in worn 1943 civilian clothes, her face close and clearly lit",
+          "a small high barred window with pale light falling on her",
+          "bare whitewashed walls"
+        ],
+        "must_not_show": [
+          "guards or soldiers",
+          "an execution, gallows or firing squad",
+          "concentration camp imagery or liberation scenes",
+          "bruises or violence",
+          "tears",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 1943,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f65",
+          "f90"
+        ],
+        "event_fact_ids": [
+          "f65",
+          "f90"
+        ]
+      },
+      "continuity_id": "continuity_34",
+      "fact_ids": [
+        "f65",
+        "f90"
+      ],
+      "narration_excerpt": "That mistake probably saved her from execution. She survived the war.",
+      "start_char": 388,
+      "end_char": 457,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the thinness of her file against the weight of the others: their mistake, made physical",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A narrow whitewashed prison cell, 1943. Close vertical portrait of a slight, thin of 26 in worn dark civilian clothes standing beneath a small high barred window, her face lifted into a shaft of pale morning light, calm, upright and enduring. Bare walls and the edge of a plank bed behind her. Quiet and still. No guards, no camp, no violence, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "source asset reuse cap exceeded",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 4.399888888888892,
+      "timeline_start": 27.679,
+      "source_audio_start": 28.578666666666667,
+      "source_audio_end": 32.97855555555556,
+      "emphasis_word": "saved",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.5",
+        "fact_ids": [
+          "f64",
+          "f65"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_34",
+        "visual_job": "show_consequence",
+        "supported_subjects": [],
+        "supported_action": "a single thin, near-empty folder lies on a desk beside a tall stack of thick, bulging dossiers, in the pool of a desk lamp",
+        "supported_setting": "a German military intelligence office, 1943 (place not documented)",
+        "must_show": [
+          "one thin folder lying flat",
+          "a tall stack of thick dossiers beside it",
+          "a desk lamp's pool of light on the desk"
+        ],
+        "may_stage": [
+          "an inked rubber stamp and pad",
+          "a wire filing tray",
+          "a fountain pen laid across the thin folder"
+        ],
+        "must_not_show": [
+          "any person or hand",
+          "readable text, names or labels on any file",
+          "insignia or symbols",
+          "an execution, gallows or firing squad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the thinness of her file against the weight of the others: their mistake, made physical",
+        "visual_change": "from her face in the cell to an empty office desk: no people at all, the verdict as an object",
+        "composition_hook": "the thin folder low and centred in the light, the dark stack of dossiers towering at right",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "bottom",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "coverage": "new",
+        "event_fact_ids": [
+          "f64"
+        ]
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Andrée de Jongh",
+          "role_summary": "documentary subject: Belgian resistance member who organised the Comet Line, escorting Allied airmen over the Pyrenees to safety, and survived Nazi concentration camps (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "appearance_reference": "A slight young woman.",
+          "role_in_beat": "Andree de Jongh, aged 26, a prisoner, alive and enduring"
+        }
+      ],
+      "film_visual_prompt": "On a heavy dark wooden desk, one thin, near-empty folder lies flat, low and centred in the pool of a shaded desk lamp, a fountain pen laid across it. At right a tall stack of thick, bulging card-bound dossiers towers up into the shadow. A wire filing tray sits at the edge of the light; a plain plastered wall behind. Close view. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/f620217cf84ffaa47ee23424120867e673df128ff1bc6ee8b1b699233eed2074.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261121T113402Z-9bc5fe3cd3c4/images/e7df990ce6d84794e2c3710e3fc76ef9387f7076e974b5c7f42cd6e92ed2eaaa.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes. A narrow whitewashed prison cell, 1943. Close vertical portrait of a slight, thin of 26 in worn dark civilian clothes standing beneath a small high barred window, her face lifted into a shaft of pale morning light, calm, upright and enduring. Bare walls and the edge of a plank bed behind her. Quiet and still. No guards, no camp, no violence, no text, no logos. Must show: a slight, thin young woman of 26 in worn 1943 civilian clothes, her face close and clearly lit; a small high barred window with pale light falling on her; bare whitewashed walls. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1238812115,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 32.079,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "The Germans' mistake about who she was probably saved Andrée de Jongh from execution, and she survived the war.",
+  "larger_curiosity": "",
+  "word_count": 82,
+  "episode": {
+    "source_scene_index": 5,
+    "scene_title": "The road south",
+    "source_beat_ids": [
+      "5.3",
+      "5.4",
+      "6.7",
+      "7.3",
+      "7.4",
+      "7.5"
+    ],
+    "allowed_fact_ids": [
+      "f103",
+      "f46",
+      "f49",
+      "f50",
+      "f60",
+      "f64",
+      "f62",
+      "f65",
+      "f2",
+      "f90"
+    ],
+    "micro_payoff": "Between sixteen and twenty-four round trips: she walks them over and turns back to do it again.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 8
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 10,
+    "unchecked": [],
+    "failed": [],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 1,
+    "retakes": [
+      {
+        "shot_id": "short.5.2",
+        "note": "An empty desk with a lamp and a stack of files is too small and dark to read on a phone, and nobody in it is deciding anything. Go closer: a German officer's hand tossing one thin, unlabelled file aside on the desk, so it reads as dismissal at a glance. No legible writing on the file."
+      }
+    ],
+    "applied": [
+      {
+        "shot_id": "short.2.1",
+        "camera": "drift",
+        "foley": "footsteps",
+        "reason": "This shot is the walk over the Pyrenees. The footsteps foley offered here puts the march into the sound, and a slow upward drift follows the climb toward the peaks."
+      },
+      {
+        "shot_id": "short.3.1",
+        "transition": "push",
+        "reason": "The soldiers walk up to the Basque house, and the next picture shows them at its open door from inside. A push carries that approach straight into the arrest, so the one beat plays as one move."
+      },
+      {
+        "shot_id": "short.6.1",
+        "camera": "hold",
+        "reason": "This is the payoff and the loop shot. Holding still on her face in the light lets 'She survived the war' land quietly, and it hands back cleanly to the hook's still face at the table."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "19",
+    "7",
+    "700",
+    "8000"
+  ],
+  "story": {
+    "micro_payoff": "The Germans' mistake about who she was probably saved Andrée de Jongh from execution, and she survived the war.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261121T113402Z-9bc5fe3cd3c4_short_01",
+  "source_video_id": "20261121T113402Z-9bc5fe3cd3c4",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
