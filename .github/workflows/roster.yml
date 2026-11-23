@@ -55,6 +55,10 @@ jobs:
         run: |
           python -m code.roster_export roster.csv | tee /tmp/roster.txt
           { echo '## Roster'; echo '```'; cat /tmp/roster.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # The whole export in the log too, between markers, for a review session to read.
+          echo '----- ROSTER CSV -----'
+          cat roster.csv
+          echo '----- END ROSTER CSV -----'
 
       - name: Keep the export
         if: ${{ inputs.action == 'export' }}
