@@ -1,0 +1,76 @@
+name: Roster
+
+# Review the roster: export the NamesBank (people and events) with what has been
+# made, or write reviewed story scores back onto it. Export is read only. Scores
+# are a dry run unless "write" is ticked. New subjects go through "Add subjects".
+# Nothing is made, uploaded or published.
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'export (read only) or scores (merge story scores from a CSV)'
+        required: true
+        type: choice
+        options: [export, scores]
+        default: export
+      file:
+        description: 'For scores: the CSV in video-creator (name, story_score, story_type, reason)'
+        required: false
+        type: string
+        default: ''
+      write:
+        description: 'For scores: write them (unticked: report only)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  roster:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the pipeline code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: main
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the packages
+        run: pip install azure-data-tables==12.6.0 python-dotenv==1.2.2 requests
+
+      - name: Export the roster
+        if: ${{ inputs.action == 'export' }}
+        env:
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+        run: |
+          python -m code.roster_export roster.csv | tee /tmp/roster.txt
+          { echo '## Roster'; echo '```'; cat /tmp/roster.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the export
+        if: ${{ inputs.action == 'export' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: roster
+          path: roster.csv
+          retention-days: 7
+
+      - name: Merge story scores
+        if: ${{ inputs.action == 'scores' }}
+        env:
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          # Inputs arrive through the environment, never inside the command.
+          FILE: ${{ inputs.file }}
+          WRITE: ${{ inputs.write && '--write' || '' }}
+        run: |
+          python -m code.mark_names "$FILE" $WRITE | tee /tmp/scores.txt
+          { echo '## Story scores'; echo '```'; tail -200 /tmp/scores.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
