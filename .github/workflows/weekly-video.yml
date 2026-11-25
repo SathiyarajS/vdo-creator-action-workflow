@@ -23,6 +23,12 @@ on:
         required: true
         type: boolean
         default: true
+      short_style:
+        description: 'The Short''s look: classic (film pictures) or story (flat colours, years, maps, cards)'
+        required: false
+        type: choice
+        options: [classic, story]
+        default: classic
       shorts_only:
         description: 'Shorts only: build the Short for a finished film (needs the subject name below)'
         required: false
@@ -77,6 +83,8 @@ env:
   # A person (default) or a historic event (code/subject_kind.py): the dispatch input,
   # or an idea issue that also carries the "event" label.
   SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || 'person' }}
+  # The Short's look (code/story_short.py); scheduled runs keep the classic one.
+  SHORT_STYLE: ${{ inputs.short_style || 'classic' }}
   # Only the roster's top stories (story_score 5, approved 23 Nov) are picked
   # automatically; set the variable MIN_STORY_SCORE to widen it.
   MIN_STORY_SCORE: ${{ vars.MIN_STORY_SCORE || '5' }}

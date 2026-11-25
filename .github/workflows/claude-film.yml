@@ -58,6 +58,12 @@ on:
         required: true
         type: boolean
         default: true
+      short_style:
+        description: 'The Short''s look: classic (film pictures) or story (flat colours, years, maps, cards)'
+        required: false
+        type: choice
+        options: [classic, story]
+        default: classic
       attempt:
         description: 'Which subject of this Saturday this is (set by the workflow itself)'
         required: false
@@ -80,6 +86,8 @@ env:
   # issue that also carries the "event" label. A scheduled film takes the roster's next person or event (auto); an issue is a person
   # unless labelled event.
   SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || (github.event_name == 'issues' && 'person') || 'auto' }}
+  # The Short's look (code/story_short.py); scheduled runs keep the classic one.
+  SHORT_STYLE: ${{ inputs.short_style || 'classic' }}
   # Only the roster's top stories (story_score 5, approved 23 Nov) are picked
   # automatically; set the variable MIN_STORY_SCORE to widen it.
   MIN_STORY_SCORE: ${{ vars.MIN_STORY_SCORE || '5' }}
@@ -417,7 +425,8 @@ jobs:
             echo "stop=true" >> "$GITHUB_OUTPUT"
             if [ "$ATTEMPT" -lt 3 ]; then
               gh workflow run claude-film.yml --repo "${{ github.repository }}" --ref main \
-                -f attempt=$((ATTEMPT + 1)) -f code_ref="$CODE_REF" -f build_teaser_short="$SHORT"
+                -f attempt=$((ATTEMPT + 1)) -f code_ref="$CODE_REF" -f build_teaser_short="$SHORT" \
+                -f short_style="$SHORT_STYLE"
               echo "::notice title=Next subject::Started again for the next subject (attempt $((ATTEMPT + 1)) of 3)"
             else
               echo "::warning title=No subject::Three subjects in a row were not good; none was made"
