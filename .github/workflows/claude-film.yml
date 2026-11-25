@@ -216,6 +216,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r code/requirements.txt
           [ ! -f code/requirements-nodeps.txt ] || pip install --no-deps -r code/requirements-nodeps.txt   # moviepy, without its Pillow cap
+          # Headless Chromium draws the HTML card layers (explainer cards, story moments,
+          # chapters). Without it the film still renders: cards are left out or drawn plainly.
+          python -m playwright install --with-deps chromium \
+            || echo "::warning::Chromium not installed; HTML card layers will be left out"
 
       # The explainer graphics (photo walls, dated cards, annotations, spotlight,
       # depth) need three small vision models; without them the stage switches off.
