@@ -1,0 +1,241 @@
+{
+  "enabled": true,
+  "candidates": 21,
+  "proposed": [
+    {
+      "beat": "2.14",
+      "title": "File:US Navy Seabees assigned to NMCB-5 volunteer in Marshall Islands (6872694).jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: islands, marshall, navy"
+    },
+    {
+      "beat": "2.13",
+      "title": "File:US Navy Seabees assigned to NMCB-5 volunteer in Marshall Islands (6797717).jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: islands, marshall, navy"
+    },
+    {
+      "beat": "1.6",
+      "title": "File:Van Williams and Bruce Lee in The Green Hornet 1966.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: green, hornet"
+    },
+    {
+      "beat": "3.5",
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: mutsuhiro, watanabe"
+    },
+    {
+      "beat": "3.11",
+      "title": "File:Generals run 5K to honor service members 160521-A-AU937-903.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: service, zamperini"
+    },
+    {
+      "beat": "1.3",
+      "title": "File:Louis Zamperini with his son Luke during the Wingman Day event.JPG",
+      "why": "Words in the narration or cited facts also occur in the file metadata: event"
+    },
+    {
+      "beat": "3.8",
+      "title": "File:Green Hornet and Kato in the Black Beauty.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: black"
+    },
+    {
+      "beat": "5.1",
+      "title": "File:Inspiring Company (16415065492).jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: angeles, told, zamperini"
+    },
+    {
+      "beat": "3.4",
+      "title": "File:Louis Zamperini 1953.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: runner, zamperini"
+    },
+    {
+      "beat": "2.1",
+      "title": "File:Louis Zamperini at the Edwards AFB, Dec. 10, 2012.JPG",
+      "why": "Words in the narration or cited facts also occur in the file metadata: zamperini"
+    },
+    {
+      "beat": "3.2",
+      "title": "File:ZamperiniAndSuperMan.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: through, zamperini"
+    }
+  ],
+  "placed": [
+    {
+      "beat": "3.5",
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "path": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/media/archive-1.jpg",
+      "shows": "A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.",
+      "narration": "At the last two camps, his chief tormentor was a guard named Mutsuhiro Watanabe, known as the Bird.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "2.14",
+      "title": "File:US Navy Seabees assigned to NMCB-5 volunteer in Marshall Islands (6872694).jpg",
+      "verdict": {
+        "shows": "Two people rake a sandy playground beside a blue slide, with palm trees in the background.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "This is a modern scene of people maintaining a playground, not an image of Louis Zamperini or his arrival at the Marshall Islands during the war."
+      }
+    },
+    {
+      "beat": "2.13",
+      "title": "File:US Navy Seabees assigned to NMCB-5 volunteer in Marshall Islands (6797717).jpg",
+      "verdict": {
+        "shows": "Several people work on a sandy volleyball court beside a net and palm trees, with one person pouring sand from a shovel.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The image shows a modern volleyball-court cleanup, not Louis Zamperini or two men surviving with little food or water."
+      }
+    },
+    {
+      "beat": "1.6",
+      "title": "File:Van Williams and Bruce Lee in The Green Hornet 1966.jpg",
+      "verdict": {
+        "shows": "A black-and-white publicity photograph shows two masked men in costumes, one aiming a pistol toward the camera and the other striking a martial-arts pose.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows characters from a television program, not Louis Zamperini or a bomber called Green Hornet."
+      }
+    },
+    {
+      "beat": "3.11",
+      "title": "File:Generals run 5K to honor service members 160521-A-AU937-903.jpg",
+      "verdict": {
+        "shows": "Three men wearing Army shirts run along a road during a 5K, with other runners and spectators nearby.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The image shows a modern Army 5K event, not Louis Zamperini or an event related to his status being changed to killed in action."
+      }
+    },
+    {
+      "beat": "1.3",
+      "title": "File:Louis Zamperini with his son Luke during the Wingman Day event.JPG",
+      "verdict": {
+        "shows": "Two older men stand on a stage before a large audience, which is applauding.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows a modern event with an older Louis Zamperini and another man, not Zamperini racing or appearing at the time of the Berlin Olympics."
+      }
+    },
+    {
+      "beat": "3.8",
+      "title": "File:Green Hornet and Kato in the Black Beauty.jpg",
+      "verdict": {
+        "shows": "A comic-book panel shows a masked driver at the wheel of a car, with two people visible in the back seat and speech bubbles above them.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "drawing",
+        "confidence": 0.99,
+        "reason": "The image is a 1949 comic-book illustration about the Green Hornet and Kato, not Louis Zamperini or prisoners writing Italian recipes."
+      }
+    },
+    {
+      "beat": "5.1",
+      "title": "File:Inspiring Company (16415065492).jpg",
+      "verdict": {
+        "shows": "A colorful Rose Parade float honoring Louis Zamperini is displayed inside a parade decorating facility, with a sculpted head, gold laurel leaves, stars, and photographs.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows a modern parade float honoring Louis Zamperini, not Cynthia attending a Billy Graham crusade."
+      }
+    },
+    {
+      "beat": "2.1",
+      "title": "File:Louis Zamperini at the Edwards AFB, Dec. 10, 2012.JPG",
+      "verdict": {
+        "shows": "A group of people pose on an airfield in front of three military aircraft.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows a modern group photo with aircraft, not the three men named in the narration; it is dated 2012, long after the events described."
+      }
+    },
+    {
+      "beat": "3.2",
+      "title": "File:ZamperiniAndSuperMan.jpg",
+      "verdict": {
+        "shows": "A man in a military uniform examines a jagged hole in the metal fuselage of an airplane.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows Louis Zamperini beside a damaged aircraft, not his movement between prison camps or any of the camps named in the narration."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 1,
+  "final_credits": [
+    {
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mutsuhiro_Watanabe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+      "artist": "Unknown author",
+      "description": "Mutsuhiro Watanabe in his WWII Japanese Army uniform",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 417,
+      "height": 409,
+      "date": "pre-1946",
+      "object_name": "Mutsuhiro Watanabe",
+      "story_term": "Mutsuhiro Watanabe",
+      "relevance_evidence": "File metadata names Mutsuhiro Watanabe, a place or event in the film, dated 1946",
+      "path": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/media/archive-1.jpg",
+      "source_dimensions": [
+        417,
+        409
+      ],
+      "match": {
+        "beat_id": "3.5",
+        "why": "Words in the narration or cited facts also occur in the file metadata: mutsuhiro, watanabe",
+        "shows": "A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.",
+        "reason": "The image appears to show Mutsuhiro Watanabe in a WWII-era Japanese Army uniform, the specific guard named in the narration.",
+        "confidence": 0.88
+      }
+    }
+  ]
+}

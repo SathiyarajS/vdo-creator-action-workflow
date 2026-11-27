@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 22:51:49 UTC
+# Run status at 2026-11-27 22:56:52 UTC
 
-- Job running for 20m25s
-- Director deadline in 2h24m
+- Job running for 25m28s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 29 asks answered
-- Waiting asks: 030-final_cut (waiting 1m13s)
+- Director: running, 30 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -46,7 +46,6 @@
 
 ## Last director events
 ```
-2026-11-27 22:34:54Z ask 015-character_registry answered after 0s
 2026-11-27 22:34:54Z ask 016-character_registry written (16909 chars, 0 attachments); answered from an earlier run (022-character_registry)
 2026-11-27 22:34:54Z ask 016-character_registry answered after 0s
 2026-11-27 22:34:54Z ask 017-shot_cards written (44797 chars, 0 attachments); answered from an earlier run (023-shot_cards)
@@ -76,12 +75,11 @@
 2026-11-27 22:50:15Z ask 029-edit_decisions written (9771 chars, 0 attachments); waiting
 2026-11-27 22:50:35Z ask 029-edit_decisions answered after 20s; notes: ['Repair: the earlier rejected proposal is gone, and only offered IDs are used.', 'planned_map shot with no map in its animation_ids, so I left it without one and the film makes its planned picture.', 'Left out the number_c16 callout on purpose: the weight of this moment is the absence of a record, not the count of camps.']
 2026-11-27 22:50:35Z ask 030-final_cut written (27903 chars, 2 attachments); waiting
+2026-11-27 22:55:41Z ask 030-final_cut answered after 306s; notes: ["Handovers are kept rare: one world_change (the repeated cell picture becomes the four camps) and one pull_back (torch in hand to the runner on the road). I considered and rejected a carry inside the raft list and a push_through into Cynthia at the crusade, because the pictures don't truly continue each other.", 'Retakes, four of four: 4-1#1 contradicts its words (a camp gate for the 1946 wedding), 6-1#3 shows a New York skyline in Tokyo, 6-1#4 has non-Japanese prisoners at a Japanese war-criminals prison, and 7-1#4 shows the wrong age and repeats the shot before.', "Out of retakes: 1-1#4 draws a twin-engine bomber, while Green Hornet was a four-engine B-24. To cover for it, I gave it a push into the open engine, which keeps 'the lemon' on the faulty engine and plays down the outline. Two more pictures would deserve a retake: in 3-1#9 Zamperini's parents look younger than they were in 1944, and the prisoners next to Zamperini in 3-1#7 look Asian rather than Allied POWs.", "The intro is a freeze opening plus a date strike on 27 MAY 1943: the crash day is when this life turned, and the film's ordeal starts there.", "Feeling moments get no graphics: McNamara's burial (dissolve plus score drop), 'She was pregnant' (static hold plus score drop), and 'Watanabe refused to see him' (now static). The 'Their son was alive' contrast is carried by the hard cut into the liberated prisoners at the gate; no meanwhile effect, because the next shot belongs to the next scene.", "The story moment on 7-1#1 and the pull_back landing on it fall at different times (the handover at the cut, the elements on 'eighty' and 'Nagano'). If the pipeline treats the story moment as owning that picture, keep the pull_back and drop the story moment."]
 ```
 
 ## End of the run log
 ```
-2026-11-27 22:47:51,748 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:52,855 INFO Face detected at (251,92) 158x158
 2026-11-27 22:47:53,878 INFO No face detected; falling back to upper-third framing
 2026-11-27 22:47:54,797 INFO Face detected at (749,178) 256x256
 2026-11-27 22:47:55,763 INFO No face detected; falling back to upper-third framing
@@ -140,4 +138,6 @@
 2026-11-27 22:50:15,236 INFO Director: ask 029-edit_decisions written (9771 chars, 0 attachments); waiting
 2026-11-27 22:50:35,239 INFO Director: ask 029-edit_decisions answered after 20s; notes: ['Repair: the earlier rejected proposal is gone, and only offered IDs are used.', 'planned_map shot with no map in its animation_ids, so I left it without one and the film makes its planned picture.', 'Left out the number_c16 callout on purpose: the weight of this moment is the absence of a record, not the count of camps.']
 2026-11-27 22:50:35,377 INFO Director: ask 030-final_cut written (27903 chars, 2 attachments); waiting
+2026-11-27 22:55:41,414 INFO Director: ask 030-final_cut answered after 306s; notes: ["Handovers are kept rare: one world_change (the repeated cell picture becomes the four camps) and one pull_back (torch in hand to the runner on the road). I considered and rejected a carry inside the raft list and a push_through into Cynthia at the crusade, because the pictures don't truly continue each other.", 'Retakes, four of four: 4-1#1 contradicts its words (a camp gate for the 1946 wedding), 6-1#3 shows a New York skyline in Tokyo, 6-1#4 has non-Japanese prisoners at a Japanese war-criminals prison, and 7-1#4 shows the wrong age and repeats the shot before.', "Out of retakes: 1-1#4 draws a twin-engine bomber, while Green Hornet was a four-engine B-24. To cover for it, I gave it a push into the open engine, which keeps 'the lemon' on the faulty engine and plays down the outline. Two more pictures would deserve a retake: in 3-1#9 Zamperini's parents look younger than they were in 1944, and the prisoners next to Zamperini in 3-1#7 look Asian rather than Allied POWs.", "The intro is a freeze opening plus a date strike on 27 MAY 1943: the crash day is when this life turned, and the film's ordeal starts there.", "Feeling moments get no graphics: McNamara's burial (dissolve plus score drop), 'She was pregnant' (static hold plus score drop), and 'Watanabe refused to see him' (now static). The 'Their son was alive' contrast is carried by the hard cut into the liberated prisoners at the gate; no meanwhile effect, because the next shot belongs to the next scene.", "The story moment on 7-1#1 and the pull_back landing on it fall at different times (the handover at the cut, the elements on 'eighty' and 'Nagano'). If the pipeline treats the story moment as owning that picture, keep the pull_back and drop the story moment."]
+2026-11-27 22:56:35,946 INFO Animation place 'Nagano': a disambiguation page
 ```
