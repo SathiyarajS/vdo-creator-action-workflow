@@ -1,9 +1,9 @@
-# Run status at 2026-11-27 07:49:14 UTC
+# Run status at 2026-11-27 07:54:17 UTC
 
-- Job running for 5m11s
-- Director deadline in 2h39m
-- Director: running, 5 asks answered
-- Waiting asks: 006-article_sweep (waiting 0m17s)
+- Job running for 10m14s
+- Director deadline in 2h34m
+- Director: running, 7 asks answered
+- Waiting asks: 008-repair (waiting 0m00s)
 
 ## Steps
 **film**: in_progress 
@@ -22,8 +22,8 @@
 - 13. Read the submitted idea: completed skipped (0s)
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (8s)
 - 15. Start the Opus, Sonnet and Haiku workers: completed success (3s)
-- 16. Research the subject: in_progress 
-- 17. Writer (Claude Opus) writes and checks the narration: pending 
+- 16. Research the subject: completed success (223s)
+- 17. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 18. Report the writer session: pending 
 - 19. Act on the writer's verdict: pending 
 - 20. Check the narration is ready: pending 
@@ -36,6 +36,7 @@
 - 27. Report the idea's result on its issue: pending 
 - 28. Ship the logs one last time: pending 
 - 29. Alert on a failure the run could not report itself: pending 
+- 56. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 57. Post Set up Python 3.11: pending 
 - 58. Post Check out the pipeline code: pending 
 **keepalive**: completed skipped
@@ -55,4 +56,10 @@
 2026-11-27 07:47:12Z ask 005-dossier written (240307 chars, 0 attachments); waiting
 2026-11-27 07:48:56Z ask 005-dossier answered after 104s
 2026-11-27 07:48:56Z ask 006-article_sweep written (18320 chars, 0 attachments); waiting
+2026-11-27 07:49:26Z ask 006-article_sweep answered after 30s
+2026-11-27 07:53:44Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 07:53:44Z ask 007-table_read written (6816 chars, 0 attachments); waiting
+2026-11-27 07:54:00Z ask 007-table_read answered after 16s
+2026-11-27 07:54:16Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 07:54:16Z ask 008-repair written (137411 chars, 0 attachments); waiting
 ```
