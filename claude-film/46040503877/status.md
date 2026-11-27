@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 17:57:05 UTC
+# Run status at 2026-11-27 18:02:09 UTC
 
-- Job running for 40m38s
-- Director deadline in 2h04m
+- Job running for 45m42s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 25 asks answered
-- Waiting asks: 026-visual_reviewer (waiting 0m17s)
+- Director: running, 26 asks answered
+- Waiting asks: 027-visual_director (waiting 3m09s)
 
 ## Steps
 **keepalive**: completed skipped
@@ -47,8 +47,6 @@
 
 ## Last director events
 ```
-2026-11-27 17:31:59Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
-2026-11-27 17:32:01Z ask 012-idea_check written (51449 chars, 0 attachments); waiting
 2026-11-27 17:32:19Z ask 012-idea_check answered after 18s
 2026-11-27 17:32:19Z ask 013-screenplay written (13631 chars, 0 attachments); waiting
 2026-11-27 17:32:57Z ask 013-screenplay answered after 38s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
@@ -77,6 +75,8 @@
 2026-11-27 17:56:14Z ask 025-shot_prompts written (19209 chars, 0 attachments); waiting
 2026-11-27 17:56:48Z ask 025-shot_prompts answered after 34s
 2026-11-27 17:56:48Z ask 026-visual_reviewer written (186301 chars, 0 attachments); waiting
+2026-11-27 17:59:00Z ask 026-visual_reviewer answered after 132s
+2026-11-27 17:59:00Z ask 027-visual_director written (75224 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -125,4 +125,6 @@
 2026-11-27 17:56:14,313 INFO Director: ask 025-shot_prompts written (19209 chars, 0 attachments); waiting
 2026-11-27 17:56:48,317 INFO Director: ask 025-shot_prompts answered after 34s
 2026-11-27 17:56:48,344 INFO Director: ask 026-visual_reviewer written (186301 chars, 0 attachments); waiting
+2026-11-27 17:59:00,359 INFO Director: ask 026-visual_reviewer answered after 132s
+2026-11-27 17:59:00,362 INFO Director: ask 027-visual_director written (75224 chars, 0 attachments); waiting
 ```
