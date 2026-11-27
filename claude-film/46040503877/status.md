@@ -1,9 +1,9 @@
-# Run status at 2026-11-27 17:21:39 UTC
+# Run status at 2026-11-27 17:26:43 UTC
 
-- Job running for 5m12s
-- Director deadline in 2h39m
-- Director: running, 6 asks answered
-- Waiting asks: none
+- Job running for 10m16s
+- Director deadline in 2h34m
+- Director: running, 7 asks answered
+- Waiting asks: 008-repair (waiting 0m41s)
 
 ## Steps
 **keepalive**: completed skipped
@@ -59,4 +59,9 @@
 2026-11-27 17:20:20Z ask 005-dossier answered after 32s
 2026-11-27 17:20:20Z ask 006-article_sweep written (18320 chars, 0 attachments); waiting
 2026-11-27 17:20:50Z ask 006-article_sweep answered after 30s
+2026-11-27 17:25:06Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
+2026-11-27 17:25:06Z ask 007-table_read written (6552 chars, 0 attachments); waiting
+2026-11-27 17:25:20Z ask 007-table_read answered after 14s
+2026-11-27 17:26:02Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
+2026-11-27 17:26:02Z ask 008-repair written (69740 chars, 0 attachments); waiting
 ```
