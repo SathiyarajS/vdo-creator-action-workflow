@@ -1,8 +1,9 @@
-# Run status at 2026-11-27 07:44:11 UTC
+# Run status at 2026-11-27 07:49:14 UTC
 
-- Job running for 0m08s
-- Director deadline in 2h44m
-- Waiting asks: none
+- Job running for 5m11s
+- Director deadline in 2h39m
+- Director: running, 5 asks answered
+- Waiting asks: 006-article_sweep (waiting 0m17s)
 
 ## Steps
 **film**: in_progress 
@@ -11,17 +12,17 @@
 - 3. Check out the pipeline code: completed success (4s)
 - 4. Set up Python 3.11: completed success (3s)
 - 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
-- 6. Install system dependencies and fonts: in_progress 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Save the scene vision models: pending 
-- 12. Offline regression gate before paid work: pending 
-- 13. Read the submitted idea: pending 
-- 14. Install Claude Code for OAuth-only tier sessions: pending 
-- 15. Start the Opus, Sonnet and Haiku workers: pending 
-- 16. Research the subject: pending 
+- 6. Install system dependencies and fonts: completed success (18s)
+- 7. Install Python dependencies: completed success (42s)
+- 8. Restore the scene vision models: completed success (5s)
+- 9. Download the scene vision models: completed skipped (0s)
+- 10. Check the scene vision models: completed success (0s)
+- 11. Save the scene vision models: completed skipped (0s)
+- 12. Offline regression gate before paid work: completed success (18s)
+- 13. Read the submitted idea: completed skipped (0s)
+- 14. Install Claude Code for OAuth-only tier sessions: completed success (8s)
+- 15. Start the Opus, Sonnet and Haiku workers: completed success (3s)
+- 16. Research the subject: in_progress 
 - 17. Writer (Claude Opus) writes and checks the narration: pending 
 - 18. Report the writer session: pending 
 - 19. Act on the writer's verdict: pending 
@@ -39,3 +40,19 @@
 - 58. Post Check out the pipeline code: pending 
 **keepalive**: completed skipped
 **route**: completed skipped
+
+## Last director events
+```
+2026-11-27 07:45:47Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 07:45:47Z ask 003-ledger written (12560 chars, 0 attachments); waiting
+2026-11-27 07:45:47Z ask 002-ledger written (17335 chars, 0 attachments); waiting
+2026-11-27 07:45:47Z ask 001-ledger written (16242 chars, 0 attachments); waiting
+2026-11-27 07:46:13Z ask 001-ledger answered after 26s
+2026-11-27 07:46:41Z ask 002-ledger answered after 54s
+2026-11-27 07:46:59Z ask 003-ledger answered after 72s
+2026-11-27 07:46:59Z ask 004-ledger written (10492 chars, 0 attachments); waiting
+2026-11-27 07:47:11Z ask 004-ledger answered after 12s
+2026-11-27 07:47:12Z ask 005-dossier written (240307 chars, 0 attachments); waiting
+2026-11-27 07:48:56Z ask 005-dossier answered after 104s
+2026-11-27 07:48:56Z ask 006-article_sweep written (18320 chars, 0 attachments); waiting
+```
