@@ -1,0 +1,71 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 30.003,
+   "notes": []
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 58.007,
+   "notes": []
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 74.007,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "005-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": []
+  },
+  {
+   "ask": "006-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 30.004,
+   "notes": []
+  }
+ ],
+ "vision_calls": []
+}
