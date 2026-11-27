@@ -1,0 +1,2385 @@
+{
+  "enabled": true,
+  "source": "model",
+  "editor": "edit_decisions",
+  "applied": [
+    {
+      "shot": "scene-1-1#0",
+      "chosen_by": "claude",
+      "reason": "The film opens mid-war; a MAY 1943 stamp (f71) answers 'when' over the picture. The split 4 MINUTES / 12 SECONDS callouts would each show half the time, so they stay off.",
+      "proposal_ids": [
+        "scene-1-1#0:stamp:1"
+      ]
+    },
+    {
+      "shot": "scene-1-1#6",
+      "chosen_by": "claude",
+      "reason": "'850 miles south of Oahu' is the first time the viewer needs to know where on Earth they are. A locator on Oahu shows how far out in open ocean the crash was.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-1-1#7",
+      "chosen_by": "claude",
+      "reason": "After 'eight ... were killed' the score drops under the cut, so 'Three came up alive' is heard with nothing under it. No graphic on the deaths.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-2-1#10",
+      "chosen_by": "claude",
+      "reason": "McNamara's burial at sea is grief: the score drops briefly, the picture stays still, and a dissolve into 'Then there were two men' lets time pass.",
+      "proposal_ids": [
+        "quiet-beat"
+      ],
+      "transition": "dissolve"
+    },
+    {
+      "shot": "scene-3-1#3",
+      "chosen_by": "claude",
+      "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face.",
+      "move": "push_in",
+      "proposal_ids": [
+        "scene-3-1#3:archive_image:0",
+        "scene-3-1#3:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-3-1#8",
+      "chosen_by": "claude",
+      "reason": "The status change was an official record, so the spoken phrase 'killed in action' (f87) is typed as a record strip. With the score dropped, the next line, 'Their son was alive', shows the record was wrong.",
+      "proposal_ids": [
+        "recipe_typed_record",
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-4-1#3",
+      "chosen_by": "claude",
+      "reason": "The hardest line in the film ('he was strangling Cynthia. She was pregnant.') gets silence, not a graphic.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-5-1#3",
+      "chosen_by": "claude",
+      "reason": "This is the turning point, and the first year on screen since the war, so a plain 1949 callout on the spoken year marks when it happened.",
+      "proposal_ids": [
+        "number_c20"
+      ]
+    },
+    {
+      "shot": "scene-5-1#4",
+      "chosen_by": "claude",
+      "reason": "A soft dissolve from the conversion into the forgiveness that follows from it.",
+      "transition": "dissolve"
+    },
+    {
+      "shot": "scene-7-1#0",
+      "chosen_by": "claude",
+      "reason": "The film jumps 48 years, so the JANUARY 1998 stamp on the spoken date tells the viewer when we are.",
+      "proposal_ids": [
+        "scene-7-1#0:stamp:0"
+      ]
+    },
+    {
+      "shot": "scene-7-1#1",
+      "chosen_by": "claude",
+      "reason": "A plain 80 YEARS callout beside the old runner, set against the young miler of the opening.",
+      "proposal_ids": [
+        "number_c24"
+      ]
+    },
+    {
+      "shot": "scene-7-1#6",
+      "chosen_by": "claude",
+      "reason": "'No reply ever came' is heard with no score under it. The silence is the unanswered letter, and the doubt stays open.",
+      "proposal_ids": [
+        "music-cue-silence"
+      ]
+    },
+    {
+      "shot": "scene-3-1#1",
+      "chosen_by": "claude",
+      "reason": "A line of loss that ends on a man the records never counted: a slow push in on the planned picture and a brief drop in the score let 'never registered as a prisoner of war' land in near-silence. No map is offered here, so the planned picture carries it, and a '4 CAMPS' callout would decorate the loss.",
+      "move": "push_in",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "shot": "scene-3-1#1",
+      "why": "Proposal was not offered for this shot."
+    }
+  ],
+  "proposal_receipts": [
+    {
+      "shot": "scene-1-1#0",
+      "id": "scene-1-1#0:stamp:1",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The film opens mid-war; a MAY 1943 stamp (f71) answers 'when' over the picture. The split 4 MINUTES / 12 SECONDS callouts would each show half the time, so they stay off."
+    },
+    {
+      "shot": "scene-1-1#6",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f73"
+        ],
+        "anchors": [
+          "Oahu"
+        ],
+        "map_style": "atlas"
+      },
+      "chosen_by": "claude",
+      "reason": "'850 miles south of Oahu' is the first time the viewer needs to know where on Earth they are. A locator on Oahu shows how far out in open ocean the crash was."
+    },
+    {
+      "shot": "scene-1-1#7",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "After 'eight ... were killed' the score drops under the cut, so 'Three came up alive' is heard with nothing under it. No graphic on the deaths."
+    },
+    {
+      "shot": "scene-2-1#10",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "McNamara's burial at sea is grief: the score drops briefly, the picture stays still, and a dissolve into 'Then there were two men' lets time pass."
+    },
+    {
+      "shot": "scene-3-1#3",
+      "id": "scene-3-1#3:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face."
+    },
+    {
+      "shot": "scene-3-1#3",
+      "id": "scene-3-1#3:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face."
+    },
+    {
+      "shot": "scene-3-1#8",
+      "id": "recipe_typed_record",
+      "kind": "recipe",
+      "wording": "killed in action",
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The status change was an official record, so the spoken phrase 'killed in action' (f87) is typed as a record strip. With the score dropped, the next line, 'Their son was alive', shows the record was wrong."
+    },
+    {
+      "shot": "scene-3-1#8",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The status change was an official record, so the spoken phrase 'killed in action' (f87) is typed as a record strip. With the score dropped, the next line, 'Their son was alive', shows the record was wrong."
+    },
+    {
+      "shot": "scene-4-1#3",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The hardest line in the film ('he was strangling Cynthia. She was pregnant.') gets silence, not a graphic."
+    },
+    {
+      "shot": "scene-5-1#3",
+      "id": "number_c20",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "This is the turning point, and the first year on screen since the war, so a plain 1949 callout on the spoken year marks when it happened."
+    },
+    {
+      "shot": "scene-7-1#0",
+      "id": "scene-7-1#0:stamp:0",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The film jumps 48 years, so the JANUARY 1998 stamp on the spoken date tells the viewer when we are."
+    },
+    {
+      "shot": "scene-7-1#1",
+      "id": "number_c24",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A plain 80 YEARS callout beside the old runner, set against the young miler of the opening."
+    },
+    {
+      "shot": "scene-7-1#6",
+      "id": "music-cue-silence",
+      "kind": "music",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'No reply ever came' is heard with no score under it. The silence is the unanswered letter, and the doubt stays open."
+    },
+    {
+      "shot": "scene-3-1#1",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A line of loss that ends on a man the records never counted: a slow push in on the planned picture and a brief drop in the score let 'never registered as a prisoner of war' land in near-silence. No map is offered here, so the planned picture carries it, and a '4 CAMPS' callout would decorate the loss."
+    }
+  ],
+  "proposal_ids": [
+    "scene-1-1#0:stamp:1",
+    "animate_place_locator",
+    "quiet-beat",
+    "quiet-beat",
+    "scene-3-1#3:archive_image:0",
+    "scene-3-1#3:archive_label:2",
+    "recipe_typed_record",
+    "quiet-beat",
+    "quiet-beat",
+    "number_c20",
+    "scene-7-1#0:stamp:0",
+    "number_c24",
+    "music-cue-silence",
+    "quiet-beat"
+  ],
+  "repair_rounds": 1,
+  "moving_cuts": 0,
+  "repeated_images_carried": 0,
+  "archive_choices": {
+    "applied": [
+      {
+        "shot": "scene-3-1#3",
+        "id": "scene-3-1#3:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face."
+      },
+      {
+        "shot": "scene-1-1#0",
+        "id": "scene-1-1#0:stamp:1",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The film opens mid-war; a MAY 1943 stamp (f71) answers 'when' over the picture. The split 4 MINUTES / 12 SECONDS callouts would each show half the time, so they stay off."
+      },
+      {
+        "shot": "scene-7-1#0",
+        "id": "scene-7-1#0:stamp:0",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The film jumps 48 years, so the JANUARY 1998 stamp on the spoken date tells the viewer when we are."
+      },
+      {
+        "shot": "scene-3-1#3",
+        "id": "scene-3-1#3:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face."
+      }
+    ],
+    "rejected": [],
+    "placed": [
+      {
+        "beat": "3.5",
+        "title": "File:Mutsuhiro Watanabe.jpg",
+        "path": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/media/archive-1.jpg",
+        "shows": "A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.",
+        "narration": "At the last two camps, his chief tormentor was a guard named Mutsuhiro Watanabe, known as the Bird.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "recipes": {
+    "applied": [
+      {
+        "shot": "scene-3-1#8",
+        "recipe": "typed_record",
+        "family": "text",
+        "chosen_by": "claude",
+        "reason": "The status change was an official record, so the spoken phrase 'killed in action' (f87) is typed as a record strip. With the score dropped, the next line, 'Their son was alive', shows the record was wrong."
+      }
+    ],
+    "refused": [],
+    "created": []
+  },
+  "explainer_walls": {
+    "applied": [],
+    "refused": []
+  },
+  "music_cue_changes": 1,
+  "held_pictures": {
+    "merged": [],
+    "refused": []
+  },
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-1-1#3",
+        "move": "drift_left",
+        "chosen_by": "claude",
+        "reason": "Five static holds in a row in the hook; a drift along the crew walking out to the bombers keeps the opening moving."
+      },
+      {
+        "shot": "scene-1-1#4",
+        "move": "push_in",
+        "chosen_by": "claude",
+        "reason": "Push towards the open engine on 'a lemon': the faulty engine is the point, and the tighter frame plays down the aircraft's outline."
+      },
+      {
+        "shot": "scene-1-1#5",
+        "move": "tilt_down",
+        "chosen_by": "claude",
+        "reason": "The smoking bomber over the sea: tilting down to the water as the words say 'brought it down into the ocean'."
+      },
+      {
+        "shot": "scene-1-1#7",
+        "move": "pull_out",
+        "chosen_by": "claude",
+        "reason": "Three heads in open water; pulling out on 'now they were the ones who were lost' leaves them small in the empty ocean."
+      },
+      {
+        "shot": "scene-2-1#0",
+        "move": "push_in",
+        "chosen_by": "claude",
+        "reason": "The previous shot now pulls out; this one pushes in as the three survivors are named, so the two moves don't repeat."
+      },
+      {
+        "shot": "scene-4-1#2",
+        "move": "push_in",
+        "chosen_by": "claude",
+        "reason": "A slow push into the sweating man in the nightmare builds dread before the held, still frame of the next shot."
+      },
+      {
+        "shot": "scene-4-1#4",
+        "move": "drift_right",
+        "chosen_by": "claude",
+        "reason": "He is slumped over the bottles on the left and Cynthia stands by the door on the right. The drift moves from him to her on 'set out to divorce him'."
+      },
+      {
+        "shot": "scene-6-1#3",
+        "move": "drift_left",
+        "chosen_by": "claude",
+        "reason": "The previous shot already tilts up on the same prison wall; a drift that follows the walking man avoids two tilt-ups in a row."
+      },
+      {
+        "shot": "scene-6-1#5",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Scene join from 1950 to January 1998: a soft dissolve carries the jump of nearly fifty years."
+      },
+      {
+        "shot": "scene-7-1#0",
+        "handover": {
+          "transition": "pull_back",
+          "at": [
+            0.515,
+            0.72
+          ]
+        },
+        "chosen_by": "claude",
+        "reason": "A close-up of an old hand gripping the torch pulls back to the aerial view of the road below the mountains, where the same torch is held up by the runner. It is the film's one pull_back."
+      },
+      {
+        "shot": "scene-7-1#3",
+        "move": "push_in",
+        "chosen_by": "claude",
+        "reason": "Push in on the face of the Bird as he is named again: the film's return to him at its peak."
+      },
+      {
+        "shot": "scene-7-1#4",
+        "move": "static",
+        "chosen_by": "claude",
+        "reason": "The writer asks for 'Watanabe refused to see him' to land on a held frame with no graphic."
+      },
+      {
+        "shot": "scene-7-1#5",
+        "transition": "dissolve",
+        "chosen_by": "claude",
+        "reason": "From the letter to the empty desk on 'No reply ever came': a dissolve lets the waiting pass in silence."
+      }
+    ],
+    "refused": [
+      {
+        "shot": "scene-3-1#0",
+        "move": null,
+        "transition": "world_change",
+        "at": [
+          0.3,
+          0.42
+        ],
+        "into": null,
+        "direction": null,
+        "custom": null,
+        "reason": "Two shots repeat one picture of him in the wooden cell. With world_change he stays in his corner while the cell around him changes, so the repeat becomes four camps passing.",
+        "remove_graphics": false,
+        "remove_choices": [],
+        "restyle_text": [],
+        "why": "a picture a graphic, archive or custom shot owns keeps its own cut"
+      }
+    ],
+    "retakes": [
+      {
+        "shot": "scene-4-1#1",
+        "note": "The picture contradicts its words. The words are his 1946 marriage to Cynthia Applewhite, but the picture repeats the prison-camp gate of the shot before. Show the 1946 wedding instead: Louis Zamperini, aged 29, in a 1940s suit, beside his young bride Cynthia, a woman in her early twenties in a 1940s American wedding dress, Los Angeles, 1946. No camp, no prisoners, no gate.",
+        "image": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/images/427d7eb17c2eff907156b269b48b4e0181bf37f0931d9dd01ca53fe4b2786a10.jpg"
+      },
+      {
+        "shot": "scene-6-1#3",
+        "note": "Wrong place and era: the background shows a New York skyline with an Empire State-like tower and modern high-rises. This is Tokyo in October 1950. Behind the prison wall, show only low Tokyo buildings of 1950, with no skyscrapers. Zamperini is aged 33, in a 1950 overcoat and hat. Frame it closer to the prison gate than the shot before, so the two neighbouring shots are not the same picture.",
+        "image": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/images/f743f5facd6a7a01d362a8afb79f4ccb01fe89b8e83ad5416693a21f9fcaa134.jpg"
+      },
+      {
+        "shot": "scene-6-1#4",
+        "note": "People who were not there: this Tokyo prison in 1950 held Japanese war criminals, but many of the men on the benches are not Japanese. Every prisoner must be a Japanese man, mostly middle-aged, in plain prison clothes, seated and listening, in 1950.",
+        "image": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/images/de75e765fef974c67f68f58d345888ee9ab97702efe3ef2486c4210b49fb4b07.jpg"
+      },
+      {
+        "shot": "scene-7-1#4",
+        "note": "Wrong age and a repeat. The words are set in 1998, when Watanabe was an old man, but the picture shows him again as a young soldier in wartime uniform at the camp, almost the same picture as the shot before. Show no uniform, no camp and no young face: the closed door of a Japanese house in winter, 1998, shut, with nobody coming out to meet him.",
+        "image": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/images/2ce450fc1f3ecee39c22ffe9758d7968c9aba1f5d878f64da8e96edc21e8ddba.jpg"
+      }
+    ],
+    "removed_choices": [
+      {
+        "shot": "scene-7-1#1",
+        "id": "graphic:2",
+        "kind": "graphic",
+        "reason": "The story moment now carries 'eighty years old' along with the Nagano pin. Removing the separate 80 YEARS callout keeps one graphic at a time."
+      }
+    ],
+    "intro": {
+      "applied": [
+        {
+          "reveal": "date_strike",
+          "date": "27 MAY 1943"
+        },
+        {
+          "opening": "freeze"
+        }
+      ],
+      "refused": []
+    },
+    "effects": {
+      "applied": [
+        {
+          "effect": "counter",
+          "scene": "scene-2-1",
+          "to": 47,
+          "unit": "DAY"
+        },
+        {
+          "effect": "story",
+          "shot": "scene-7-1#1",
+          "elements": [
+            "label"
+          ],
+          "dropped": [
+            "map: Nagano was not found on the map"
+          ]
+        }
+      ],
+      "refused": []
+    }
+  },
+  "planned_maps": {
+    "maps": [],
+    "pictures_made": [
+      "3.2"
+    ],
+    "failed": []
+  },
+  "explainer_cards": {
+    "placed": [],
+    "refused": []
+  },
+  "readability": {
+    "held": [],
+    "dropped_short": [],
+    "dropped_repeat": [],
+    "labels_cleared": []
+  },
+  "card_layers": {
+    "layers": 1,
+    "skipped": [],
+    "browser": true
+  },
+  "active_plan": {
+    "stage": "post_readability",
+    "scope": "main_timeline",
+    "render_verified": false,
+    "timing": "segment_local_seconds",
+    "items": [
+      {
+        "kind": "graphic",
+        "name": "name",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "channel_signature",
+        "reason": null,
+        "start": 7.65,
+        "end": 10.049999999999999,
+        "text": "LOUIS ZAMPERINI",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "hit_low",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 5.683
+      },
+      {
+        "kind": "music",
+        "name": "bgm_intro_name.wav",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 2.705
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.0500000000000003
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 0.0,
+        "end": 3.0500000000000003
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.0500000000000003,
+        "end": 5.05
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 3.0500000000000003,
+        "end": 5.05
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 5.05,
+        "end": 6.2
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 5.05,
+        "end": 6.2
+      },
+      {
+        "kind": "graphic",
+        "name": "opening",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "freeze",
+        "start": 5.05,
+        "end": 6.2
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.2,
+        "end": 10.2
+      },
+      {
+        "kind": "graphic",
+        "name": "split_frame",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": true,
+        "start": 6.2,
+        "end": 10.2
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The film opens mid-war; a MAY 1943 stamp (f71) answers 'when' over the picture. The split 4 MINUTES / 12 SECONDS callouts would each show half the time, so they stay off.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "MAY 1943",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 0.0,
+        "end": 7.07
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.07
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 7.07,
+        "end": 12.19
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.07,
+        "end": 12.19
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 12.19,
+        "end": 16.15
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.19,
+        "end": 16.15
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "claude",
+        "reason": "Five static holds in a row in the hook; a drift along the crew walking out to the bombers keeps the opening moving.",
+        "value": "drift_left",
+        "start": 16.15,
+        "end": 21.59
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.15,
+        "end": 21.59
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "claude",
+        "reason": "Push towards the open engine on 'a lemon': the faulty engine is the point, and the tighter frame plays down the aircraft's outline.",
+        "value": "push_in",
+        "start": 21.59,
+        "end": 26.59
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.59,
+        "end": 26.59
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "claude",
+        "reason": "The smoking bomber over the sea: tilting down to the water as the words say 'brought it down into the ocean'.",
+        "value": "tilt_down",
+        "start": 26.59,
+        "end": 31.886
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 26.59,
+        "end": 31.886
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 31.886,
+        "end": 37.624
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.886,
+        "end": 37.624
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "claude",
+        "reason": "'850 miles south of Oahu' is the first time the viewer needs to know where on Earth they are. A locator on Oahu shows how far out in open ocean the crash was.",
+        "value": "place_locator",
+        "start": 31.886,
+        "end": 37.624
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "claude",
+        "reason": "Three heads in open water; pulling out on 'now they were the ones who were lost' leaves them small in the empty ocean.",
+        "value": "pull_out",
+        "start": 37.624,
+        "end": 42.96666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.624,
+        "end": 42.96666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 37.624,
+        "end": 42.96666666666667
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 37.624,
+        "end": 38.224000000000004
+      },
+      {
+        "kind": "graphic",
+        "name": "counter",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 55.73,
+        "end": 67.4,
+        "text": "DAY",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "claude",
+        "reason": "The previous shot now pulls out; this one pushes in as the three survivors are named, so the two moves don't repeat.",
+        "value": "push_in",
+        "start": 0.0,
+        "end": 6.55
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.55
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.55,
+        "end": 11.27
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.55,
+        "end": 11.27
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 11.27,
+        "end": 15.33
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.27,
+        "end": 15.33
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 15.33,
+        "end": 19.21
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.33,
+        "end": 19.21
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 19.21,
+        "end": 23.65
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.21,
+        "end": 23.65
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 23.65,
+        "end": 29.369
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.65,
+        "end": 29.369
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 29.369,
+        "end": 37.09
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.369,
+        "end": 37.09
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 37.09,
+        "end": 40.21
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.09,
+        "end": 40.21
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 40.21,
+        "end": 46.094
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 40.21,
+        "end": 46.094
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 46.094,
+        "end": 50.89
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 46.094,
+        "end": 50.89
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 50.89,
+        "end": 55.53
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "claude",
+        "reason": "McNamara's burial at sea is grief: the score drops briefly, the picture stays still, and a dissolve into 'Then there were two men' lets time pass.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 50.89,
+        "end": 55.53
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 50.89,
+        "end": 55.53
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 50.89,
+        "end": 51.49
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 55.53,
+        "end": 60.37
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 55.53,
+        "end": 60.37
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 60.37,
+        "end": 67.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 60.37,
+        "end": 67.6
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face.",
+        "start": 15.68,
+        "end": 20.08,
+        "text": "MUTSUHIRO WATANABE",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "designed_text",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The status change was an official record, so the spoken phrase 'killed in action' (f87) is typed as a record strip. With the score dropped, the next line, 'Their son was alive', shows the record was wrong.",
+        "start": 39.199,
+        "end": 44.28,
+        "text": "killed in action",
+        "style": "typed_record"
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 0.0,
+        "end": 3.789
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.789
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "claude",
+        "reason": "A line of loss that ends on a man the records never counted: a slow push in on the planned picture and a brief drop in the score let 'never registered as a prisoner of war' land in near-silence. No map is offered here, so the planned picture carries it, and a '4 CAMPS' callout would decorate the loss.",
+        "value": "push_in",
+        "start": 3.789,
+        "end": 11.309
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.789,
+        "end": 11.309
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 3.789,
+        "end": 11.309
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 3.789,
+        "end": 4.389
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 11.309,
+        "end": 15.08
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.309,
+        "end": 15.08
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "claude",
+        "reason": "The tormentor is named here, so the viewer asks 'who'. Show the verified wartime photo of Watanabe in uniform with its archive caption, and push in slowly on his face.",
+        "value": "push_in",
+        "start": 15.08,
+        "end": 20.8
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.08,
+        "end": 20.8
+      },
+      {
+        "kind": "archive",
+        "name": "File:Mutsuhiro Watanabe.jpg",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+        "start": 15.08,
+        "end": 20.8
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 20.8,
+        "end": 24.8
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.8,
+        "end": 24.8
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 24.8,
+        "end": 29.24
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.8,
+        "end": 29.24
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 29.24,
+        "end": 33.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.24,
+        "end": 33.6
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 33.6,
+        "end": 39.199
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.6,
+        "end": 39.199
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 39.199,
+        "end": 44.28
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.199,
+        "end": 44.28
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 39.199,
+        "end": 44.28
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 39.199,
+        "end": 39.799
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 44.28,
+        "end": 49.7
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 44.28,
+        "end": 49.7
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 5.478
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 5.478
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 5.478,
+        "end": 9.95
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.478,
+        "end": 9.95
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "claude",
+        "reason": "A slow push into the sweating man in the nightmare builds dread before the held, still frame of the next shot.",
+        "value": "push_in",
+        "start": 9.95,
+        "end": 16.46
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.95,
+        "end": 16.46
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 16.46,
+        "end": 21.1
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.46,
+        "end": 21.1
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 16.46,
+        "end": 21.1
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 16.46,
+        "end": 17.060000000000002
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "claude",
+        "reason": "He is slumped over the bottles on the left and Cynthia stands by the door on the right. The drift moves from him to her on 'set out to divorce him'.",
+        "value": "drift_right",
+        "start": 21.1,
+        "end": 25.42
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.1,
+        "end": 25.42
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 25.42,
+        "end": 29.0
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.42,
+        "end": 29.0
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "This is the turning point, and the first year on screen since the war, so a plain 1949 callout on the spoken year marks when it happened.",
+        "start": 17.877,
+        "end": 19.839,
+        "text": "1949",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.988
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.988
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 4.988,
+        "end": 9.626
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.988,
+        "end": 9.626
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 9.626,
+        "end": 13.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.626,
+        "end": 13.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 13.43,
+        "end": 19.939
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 13.43,
+        "end": 19.939
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 19.939,
+        "end": 27.019
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "claude",
+        "reason": "A soft dissolve from the conversion into the forgiveness that follows from it.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 19.939,
+        "end": 27.019
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 27.019,
+        "end": 32.9
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 27.019,
+        "end": 32.9
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 6.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.43,
+        "end": 12.01
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.43,
+        "end": 12.01
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 12.01,
+        "end": 15.13
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.01,
+        "end": 15.13
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "claude",
+        "reason": "The previous shot already tilts up on the same prison wall; a drift that follows the walking man avoids two tilt-ups in a row.",
+        "value": "drift_left",
+        "start": 15.13,
+        "end": 21.369
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.13,
+        "end": 21.369
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 21.369,
+        "end": 25.5345
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.369,
+        "end": 25.5345
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 25.5345,
+        "end": 29.7
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "claude",
+        "reason": "Scene join from 1950 to January 1998: a soft dissolve carries the jump of nearly fifty years.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 25.5345,
+        "end": 29.7
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The film jumps 48 years, so the JANUARY 1998 stamp on the spoken date tells the viewer when we are.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "JANUARY 1998",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "whoosh_soft",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 5.65
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 6.15
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_cue",
+        "name": "silence",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 30.17
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_back",
+        "direction": null,
+        "duration": 1.3,
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "transition",
+        "name": "continuity",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "direction": null,
+        "duration": 1.3,
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 5.75,
+        "end": 12.95
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.75,
+        "end": 12.95
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 12.95,
+        "end": 16.71
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.95,
+        "end": 16.71
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "claude",
+        "reason": "Push in on the face of the Bird as he is named again: the film's return to him at its peak.",
+        "value": "push_in",
+        "start": 16.71,
+        "end": 21.28
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.71,
+        "end": 21.28
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "claude",
+        "reason": "The writer asks for 'Watanabe refused to see him' to land on a held frame with no graphic.",
+        "value": "static",
+        "start": 21.28,
+        "end": 25.85
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.28,
+        "end": 25.85
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 25.85,
+        "end": 30.17
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "claude",
+        "reason": "From the letter to the empty desk on 'No reply ever came': a dissolve lets the waiting pass in silence.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 25.85,
+        "end": 30.17
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 30.17,
+        "end": 33.9
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 30.17,
+        "end": 33.9
+      },
+      {
+        "kind": "music",
+        "name": "bgm_outro.wav",
+        "segment": "outro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 0,
+        "end": 8.5
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 8.5,
+        "end": 15.5
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "The man who would not see him had been forgiven anyway.",
+        "start": 8.5,
+        "end": 15.5
+      },
+      {
+        "kind": "graphic",
+        "name": "text_style",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "question",
+        "start": 8.5,
+        "end": 15.5
+      }
+    ]
+  }
+}

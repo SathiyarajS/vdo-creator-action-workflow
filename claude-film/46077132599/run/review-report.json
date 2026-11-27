@@ -1,0 +1,588 @@
+{
+  "run_id": "20261127T223318Z-81a79793cd05",
+  "warnings": [
+    "Idea hook still has 16 words for a 12-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 4.1: second face-led protagonist image in a row; show them by hands, back, silhouette or as a small figure (face_required false)",
+    "2.1: compiled prompt has 108 words; preferred range is 65-105",
+    "montage.1: replaced after visual review: States Zamperini's age (26) with no age supplied for this beat, gives the other two men gender and an abbreviated name with nothing supplied, and writes camera framing.",
+    "montage.2: replaced after visual review: States Zamperini is 'in his twenties' although no age is supplied for this beat; also writes camera and viewing-angle direction.",
+    "montage.3: replaced after visual review: Says 'aged about 80' where the supplied age is about 80-86, elderly; also writes shot framing and rim-light direction.",
+    "Emotional intensity sits mostly at 3-4 through the raft, camp and marriage sequences; there is little quiet relief between peaks.",
+    "Many beats are back views or high/low angles; faces are rarely shown, which suits the cards but is monotonous across the middle of the film.",
+    "Beats 1.5 and 1.6 share the same hardstand and B-24 but show different things (crew walking, the defective aircraft), so only a warning.",
+    "Raft interiors 2.2, 2.4 and 2.5 all use close hands in the raft with different objects; acceptable but close.",
+    "3.7 and 3.9 share the same barracks group; 3.9 differs by foregrounding Boyington. Keep them visually distinct.",
+    "6.5 and 6.6 are the same prison hall and prisoners; 6.6 differs by the bowed heads, so only a warning.",
+    "7.7, 7.8 and 7.9 stay at the same desk, but they show writing, the finished letter and the empty desk, so they are distinct phases.",
+    "4.5 and 4.6 carry event_time 2003 and elderly ages in their resolved data although the beats are about about 1946-48. The prose states no age, so no repair is needed, but the metadata disagrees.",
+    "6.7 and 6.8 place Watanabe's absence in a Tokyo prison corridor while f104 concerns the 1998 attempt to meet him; keep the empty-corridor image symbolic.",
+    "4.4 and 4.9 show the same clapboard house; 4.9 adds the man on the steps.",
+    "1.3: compiled prompt has 114 words, outside the safe range 55-110",
+    "3.4: compiled prompt has 107 words; preferred range is 65-105",
+    "7.4: protagonist face framing unverified after one repair (no face detected); review this shot before publishing",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 3.5: File:Mutsuhiro Watanabe.jpg (shows: A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'now he was' across scenes 2, 5",
+    "narration repeats 'on the raft' across scenes 3, 6",
+    "narration repeats 'one man was' across scenes 3, 7",
+    "narration repeats 'nightmares about strangling' across scenes 5, 6",
+    "narration repeats 'he had forgiven' across scenes 7, 8",
+    "narration repeats 'now he was' across scenes 2, 5",
+    "narration repeats 'on the raft' across scenes 3, 6",
+    "narration repeats 'one man was' across scenes 3, 7",
+    "narration repeats 'nightmares about strangling' across scenes 5, 6",
+    "narration repeats 'he had forgiven' across scenes 7, 8"
+  ],
+  "first_scene_seconds": 10.2,
+  "average_shot_seconds": 5.023655913978494,
+  "generated_images": 60,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261127T223318Z-81a79793cd05/images/9eef269b51fa5641495f3121363233aaddb62dcd193e903cc329167ae823f7f4.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of Louis Zamperini, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: . Louis Zamperini is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: He was taken to a total of four different prisoner-of-war camps in Japan, where he was tortured and beaten by Japanese military personnel—including Mutsuhiro Watanabe—because of Zamperini's status as a famous Olympic runner. While at Omori and Naoetsu, he was tormented by prison guard Mutsuhiro \"The Bird\" Watanabe, who was later included in General Douglas MacArthur's list of the forty most wanted war criminals in Japan. Following this, he forgave his captors, and his nightmares ceased. Nevertheless, Zamperini sent him a letter, stating that while he suffered great mistreatment from him, he had forgiven him.. Express resolve through purposeful posture, a steady natural expression and a clear directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across Louis Zamperini's life: 1936 Olympic stadium running track; B-24 bomber over the Pacific; small life raft with shark fins; wooden prison camp barracks; Olympic torch flame. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only Louis Zamperini is in sharp focus. No empty, plain or black areas. Visual concept: Zamperini at about 80, in 1998, calm and resolved, warm torch light on his face, the whole life dissolving behind him: Berlin track, bomber, raft among sharks, prison barracks, Olympic flame.. Details: Chest-up portrait of Louis Zamperini aged about 80 in 1998, silver hair, plain dark jacket, calm steady gaze just past camera, warm flame light on his face, placed right of frame. Behind him, edge to edge, a hazy dissolving montage in shallow focus: a 1936 Olympic stadium running track, a B-24 bomber over the Pacific, a small life raft on open ocean with shark fins, wooden prison camp barracks, an Olympic torch flame. Left side darker, lower contrast.. camera: chest-up, slightly low, three-quarter face. lighting: warm torch glow against cool ocean-blue haze. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low, three-quarter face",
+      "lighting": "warm torch glow against cool ocean-blue haze",
+      "reason": "The old, calm face makes the impossible act believable and asks how he got there",
+      "life_elements": [
+        "1936 Olympic stadium running track",
+        "B-24 bomber over the Pacific",
+        "small life raft with shark fins",
+        "wooden prison camp barracks",
+        "Olympic torch flame"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [],
+    "resolved": [
+      {
+        "beat_id": "1.7.2",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 1
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 311.46666666666664,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.001,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.001,
+        "notes": []
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "005-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "006-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "007-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "008-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": [
+          "payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.",
+          "physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.",
+          "Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.",
+          "Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold)."
+        ]
+      },
+      {
+        "ask": "009-poster",
+        "stage": "poster",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": [
+          "Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.",
+          "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.",
+          "No pill: the two lines carry the hook without context."
+        ]
+      },
+      {
+        "ask": "010-montage",
+        "stage": "montage",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": [
+          "Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).",
+          "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.",
+          "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."
+        ]
+      },
+      {
+        "ask": "011-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 26.004,
+        "notes": [
+          "Kept the full name and the nickname, which is the one detail that says who he was. That leaves one word for the verb, so 'Meet' makes it a complete sentence in 5 words and about 10 syllables, which fits 2.3s.",
+          "Dropped 'the' before the nickname to stay within 5 words. 'Louis Zamperini was the Torrance Tornado' would take 6."
+        ]
+      },
+      {
+        "ask": "012-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "013-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": [
+          "Cut 'and prison camps' to 'then prison' so the line runs shorter (about 0.3s less). It keeps 'Decades later', because that time gap is what gives the turn its weight.",
+          "13 words if 'forty-seven' counts as one. Nothing is added beyond the original hook, and the person is not named."
+        ]
+      },
+      {
+        "ask": "014-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "015-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "016-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "017-shot_cards",
+        "stage": "shot_cards",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.001,
+        "notes": [
+          "Scenes 1 and 2 stay on the ocean because the evidence keeps them there for 47 days. I broke the 'never four places of the same kind in a row' rule there and varied the shots instead: water level, sky, the raft floor, storm crest, overhead emptiness.",
+          "Scene 4 runs four home interiors in a row (4.5-4.8). The facts keep those years inside the house, so I changed rooms and staging and broke the run with the house exterior at 4.4 and 4.9.",
+          "'She was pregnant.' is only three words, so it shares one held frame with the strangling line (4.7), as the writer asked. The picture shows the instant after, not the act.",
+          "There are two callbacks instead of one: 5.9 returns to 3.4 (the guards he forgave) and 7.5-7.6 return to 3.6 (Watanabe). The writer asked that Watanabe's face be held and returned to at the peak. It is the only way to show him there without inventing a 1998 place for him.",
+          "MacArthur's list (3.6) is carried by a prisoner's-eye view of Watanabe rather than a still life of a document. That keeps scene 3's one object-record for the killed-in-action form (3.11).",
+          "'Lemon' is drawn as a defective bomber (open cowling, oil streaks), never as fruit. 'Married' is drawn as wedding bands at home, not a ceremony.",
+          "The registry gives no gender for Phillips, McNamara, Cynthia and Graham, so the prompts avoid gendered words for them beyond what the narration itself says.",
+          "The 24-word Green Hornet sentence is split at its comma (1.5/1.6) so neither picture holds past about 8 seconds.",
+          "In 7.3 the map marks Nagano only. The camp is not named in scene 7's facts."
+        ]
+      },
+      {
+        "ask": "018-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": [
+          "4.1 now shows him from behind as a small figure in the open gateway, so face_required is false and the face-led run is broken. I widened the shot from medium to wide so the open gate and the empty ground beyond carry the turn."
+        ]
+      },
+      {
+        "ask": "019-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "opus",
+        "session": "reused",
+        "answered": true,
+        "seconds": 0.0,
+        "notes": []
+      },
+      {
+        "ask": "020-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 72.009,
+        "notes": []
+      },
+      {
+        "ask": "021-visual_director",
+        "stage": "visual_director",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 234.028,
+        "notes": [
+          "1.1/1.2: 1.1 is now the runner himself, side-on at full effort. 1.2 is the empty, torn-up sand after the run, with no person in it, so the second beat shows a new stage (aftermath) and a new subject (the ground).",
+          "1.8/1.9: 1.8 is now a chart with Oahu at the top and the crash marker far south, so the distance can be seen. 1.9 drops to water level with no map-like overhead view: wreckage and an empty life vest against the horizon.",
+          "3.2: now a route chart through the four camps in the order of the facts. The facts only call Naoetsu 'northern Japan', and the chart claims nothing more precise.",
+          "3.4 keeps the yard confrontation. 3.5 moves Watanabe alone into a barracks doorway at Ōmori. 3.6 shows MacArthur's list only as an object, unreadable, with no handover or occasion staged. 3.13 moves to Ōfuna, where he was held, unregistered, during 1944, close on his living face.",
+          "5.1 stays the establishing crowd. 5.6 is now him face-on and still while the crowd files past, with no pulpit in view. 5.7 is Graham close at the pulpit, with no crowd. I dropped the looks_at/seen_by POV pair because the shots no longer form an eyeline.",
+          "7.2 is now the mountain valley with a tiny runner and flame. That sets Nagano without a crowd close-up. 7.4 is close on his aged face lit by the flame, with no spectators, so the contrast sits on the man himself.",
+          "Billy Graham's age in 5.7 ('about 30') is a role note for likeness only and never appears on screen."
+        ]
+      },
+      {
+        "ask": "022-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "023-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "024-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "025-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "026-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "Title leads with 47 days as the odds number per the shape rule; the name is last. At 75 characters it exceeds the ~70 target but stays under 80, and the first 55 carry the hook.",
+          "Title says 'a Letter to His Torturer' rather than 'forgave', so it complements the thumbnail text instead of repeating it."
+        ]
+      },
+      {
+        "ask": "027-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "028-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 90.012,
+        "notes": [
+          "Several offered date stamps don't match their lines, so they are left off: 1944 on capture (capture was 1943), 1946 on 'found alive' (that was 1945), 1949 on Cynthia's crusade (1949 was his), and OCTOBER 1950 on the Graham line (the Tokyo prison visit comes later).",
+          "Malformed or misleading callouts are left off: '24 BOMBERS' (B-24 is a model name), '30-THIRD', '40-SEVENTH', and the split 4 MINUTES / 12 SECONDS.",
+          "The 1953 archive photo of a smiling Zamperini is not used on 'beaten and tortured': it is from the wrong period and the wrong mood.",
+          "The photo wall is not used: its 2003 print dates the CBN interview, not the nightmares.",
+          "Verdict stamps (FAILED, IMPRISONED, REFUSED) are left off: they would decorate struggle and loss.",
+          "The handwritten note is not used for the letter: the narration paraphrases it, so writing it by hand would pass the paraphrase off as the letter's own words.",
+          "No Marshall Islands locator: it comes only 11 seconds before the planned camp journey map, which starts at Kwajalein Atoll in the Marshall Islands anyway.",
+          "The camp journey map gets empty fact_ids: the shot has no animation_fact_ids and no fact_refs, and both places are spoken in the narration."
+        ]
+      },
+      {
+        "ask": "029-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": [
+          "Repair: the earlier rejected proposal is gone, and only offered IDs are used.",
+          "planned_map shot with no map in its animation_ids, so I left it without one and the film makes its planned picture.",
+          "Left out the number_c16 callout on purpose: the weight of this moment is the absence of a record, not the count of camps."
+        ]
+      },
+      {
+        "ask": "030-final_cut",
+        "stage": "final_cut",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 306.037,
+        "notes": [
+          "Handovers are kept rare: one world_change (the repeated cell picture becomes the four camps) and one pull_back (torch in hand to the runner on the road). I considered and rejected a carry inside the raft list and a push_through into Cynthia at the crusade, because the pictures don't truly continue each other.",
+          "Retakes, four of four: 4-1#1 contradicts its words (a camp gate for the 1946 wedding), 6-1#3 shows a New York skyline in Tokyo, 6-1#4 has non-Japanese prisoners at a Japanese war-criminals prison, and 7-1#4 shows the wrong age and repeats the shot before.",
+          "Out of retakes: 1-1#4 draws a twin-engine bomber, while Green Hornet was a four-engine B-24. To cover for it, I gave it a push into the open engine, which keeps 'the lemon' on the faulty engine and plays down the outline. Two more pictures would deserve a retake: in 3-1#9 Zamperini's parents look younger than they were in 1944, and the prisoners next to Zamperini in 3-1#7 look Asian rather than Allied POWs.",
+          "The intro is a freeze opening plus a date strike on 27 MAY 1943: the crash day is when this life turned, and the film's ordeal starts there.",
+          "Feeling moments get no graphics: McNamara's burial (dissolve plus score drop), 'She was pregnant' (static hold plus score drop), and 'Watanabe refused to see him' (now static). The 'Their son was alive' contrast is carried by the hard cut into the liberated prisoners at the gate; no meanwhile effect, because the next shot belongs to the next scene.",
+          "The story moment on 7-1#1 and the pull_back landing on it fall at different times (the handover at the cut, the elements on 'eighty' and 'Nagano'). If the pipeline treats the story moment as owning that picture, keep the pull_back and drop the story moment."
+        ]
+      },
+      {
+        "ask": "031-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.005,
+        "notes": []
+      },
+      {
+        "ask": "032-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": []
+      },
+      {
+        "ask": "033-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 24.017,
+        "notes": [
+          "The episode's suggested payoff (condolence note, recipes) isn't in the fixed narration, so the payoff is the letter of forgiveness and the reply that never came.",
+          "f1 identifies him as an Olympic runner in beat 2. It has no source beat in this episode, so that beat's source_beat_ids list only the beats carrying f7 and f85.",
+          "Beat 3's '1949' rests on f96 (the year of the crusade). f98 says the forgiveness came after it; the narration is fixed, so I left it as written."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.064,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.65,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.054,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.205,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.551,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.796,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.285,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.875,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.225,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.869,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.524,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.34,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.603,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.251,
+        "success": true
+      }
+    ],
+    "answered": 33,
+    "unanswered": []
+  },
+  "elapsed_seconds": 1646.628434137,
+  "peak_rss_mib": 880.421875,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}

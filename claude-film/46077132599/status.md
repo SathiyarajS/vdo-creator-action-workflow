@@ -1,9 +1,9 @@
-# Run status at 2026-11-27 22:56:52 UTC
+# Run status at 2026-11-27 23:01:55 UTC
 
-- Job running for 25m28s
-- Director deadline in 2h19m
+- Job running for 30m31s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 30 asks answered
+- Director: running, 34 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -46,14 +46,6 @@
 
 ## Last director events
 ```
-2026-11-27 22:34:54Z ask 016-character_registry written (16909 chars, 0 attachments); answered from an earlier run (022-character_registry)
-2026-11-27 22:34:54Z ask 016-character_registry answered after 0s
-2026-11-27 22:34:54Z ask 017-shot_cards written (44797 chars, 0 attachments); answered from an earlier run (023-shot_cards)
-2026-11-27 22:34:54Z ask 017-shot_cards answered after 0s; notes: ["Scenes 1 and 2 stay on the ocean because the evidence keeps them there for 47 days. I broke the 'never four places of the same kind in a row' rule there and varied the shots instead: water level, sky, the raft floor, storm crest, overhead emptiness.", 'Scene 4 runs four home interiors in a row (4.5-4.8). The facts keep those years inside the house, so I changed rooms and staging and broke the run with the house exterior at 4.4 and 4.9.', "'She was pregnant.' is only three words, so it shares one held frame with the strangling line (4.7), as the writer asked. The picture shows the instant after, not the act.", "There are two callbacks instead of one: 5.9 returns to 3.4 (the guards he forgave) and 7.5-7.6 return to 3.6 (Watanabe). The writer asked that Watanabe's face be held and returned to at the peak. It is the only way to show him there without inventing a 1998 place for him.", "MacArthur's list (3.6) is carried by a prisoner's-eye view of Watanabe rather than a still life of a document. That keeps scene 3's one object-record for the killed-in-action form (3.11).", "'Lemon' is drawn as a defective bomber (open cowling, oil streaks), never as fruit. 'Married' is drawn as wedding bands at home, not a ceremony.", 'The registry gives no gender for Phillips, McNamara, Cynthia and Graham, so the prompts avoid gendered words for them beyond what the narration itself says.', 'The 24-word Green Hornet sentence is split at its comma (1.5/1.6) so neither picture holds past about 8 seconds.', "In 7.3 the map marks Nagano only. The camp is not named in scene 7's facts."]
-2026-11-27 22:34:54Z ask 018-visual_director written (18455 chars, 0 attachments); answered from an earlier run (024-visual_director)
-2026-11-27 22:34:54Z ask 018-visual_director answered after 0s; notes: ['4.1 now shows him from behind as a small figure in the open gateway, so face_required is false and the face-led run is broken. I widened the shot from medium to wide so the open gate and the empty ground beyond carry the turn.']
-2026-11-27 22:34:54Z ask 019-shot_prompts written (19209 chars, 0 attachments); answered from an earlier run (025-shot_prompts)
-2026-11-27 22:34:54Z ask 019-shot_prompts answered after 0s
 2026-11-27 22:34:54Z ask 020-visual_reviewer written (186262 chars, 0 attachments); waiting
 2026-11-27 22:36:06Z ask 020-visual_reviewer answered after 72s
 2026-11-27 22:36:06Z ask 021-visual_director written (76922 chars, 0 attachments); waiting
@@ -76,68 +68,76 @@
 2026-11-27 22:50:35Z ask 029-edit_decisions answered after 20s; notes: ['Repair: the earlier rejected proposal is gone, and only offered IDs are used.', 'planned_map shot with no map in its animation_ids, so I left it without one and the film makes its planned picture.', 'Left out the number_c16 callout on purpose: the weight of this moment is the absence of a record, not the count of camps.']
 2026-11-27 22:50:35Z ask 030-final_cut written (27903 chars, 2 attachments); waiting
 2026-11-27 22:55:41Z ask 030-final_cut answered after 306s; notes: ["Handovers are kept rare: one world_change (the repeated cell picture becomes the four camps) and one pull_back (torch in hand to the runner on the road). I considered and rejected a carry inside the raft list and a push_through into Cynthia at the crusade, because the pictures don't truly continue each other.", 'Retakes, four of four: 4-1#1 contradicts its words (a camp gate for the 1946 wedding), 6-1#3 shows a New York skyline in Tokyo, 6-1#4 has non-Japanese prisoners at a Japanese war-criminals prison, and 7-1#4 shows the wrong age and repeats the shot before.', "Out of retakes: 1-1#4 draws a twin-engine bomber, while Green Hornet was a four-engine B-24. To cover for it, I gave it a push into the open engine, which keeps 'the lemon' on the faulty engine and plays down the outline. Two more pictures would deserve a retake: in 3-1#9 Zamperini's parents look younger than they were in 1944, and the prisoners next to Zamperini in 3-1#7 look Asian rather than Allied POWs.", "The intro is a freeze opening plus a date strike on 27 MAY 1943: the crash day is when this life turned, and the film's ordeal starts there.", "Feeling moments get no graphics: McNamara's burial (dissolve plus score drop), 'She was pregnant' (static hold plus score drop), and 'Watanabe refused to see him' (now static). The 'Their son was alive' contrast is carried by the hard cut into the liberated prisoners at the gate; no meanwhile effect, because the next shot belongs to the next scene.", "The story moment on 7-1#1 and the pull_back landing on it fall at different times (the handover at the cut, the elements on 'eighty' and 'Nagano'). If the pipeline treats the story moment as owning that picture, keep the pull_back and drop the story moment."]
+2026-11-27 22:57:01Z ask 031-translations written (4131 chars, 0 attachments); waiting
+2026-11-27 22:57:43Z ask 031-translations answered after 42s
+2026-11-27 22:57:43Z ask 032-translations written (4163 chars, 0 attachments); waiting
+2026-11-27 22:58:23Z ask 032-translations answered after 40s
+2026-11-27 22:58:27Z ask 033-short written (39320 chars, 0 attachments); waiting
+2026-11-27 22:58:51Z ask 033-short answered after 24s; notes: ["The episode's suggested payoff (condolence note, recipes) isn't in the fixed narration, so the payoff is the letter of forgiveness and the reply that never came.", "f1 identifies him as an Olympic runner in beat 2. It has no source beat in this episode, so that beat's source_beat_ids list only the beats carrying f7 and f85.", "Beat 3's '1949' rests on f96 (the year of the crusade). f98 says the forgiveness came after it; the narration is fixed, so I left it as written."]
+2026-11-27 22:59:01Z ask 034-short_visuals written (80331 chars, 0 attachments); waiting
+2026-11-27 23:01:07Z ask 034-short_visuals answered after 126s; notes: ['short.2.2: the line names the Bird as his chief tormentor, so the guard is Watanabe (char_002, per f85/f7) rather than an unnamed guard.', 'short.3.2: replaced the inherited guards-in-the-yard card with a close on his clenched fists in bed; the line is about his nightmares, and showing captors would look like dream imagery or an invented scene. The closer view is because the words move to the strangling detail, not to make up an angle change.', 'short.3.3: the line says he forgave them, so he sits head bowed with open hands at the crusade, not standing back reluctantly. It is an illustrative scene, with no Graham, pulpit or banners.', "short.3.4: the inherited card showed a nightmare on 'the nightmares stopped', which contradicts the words. Now it is the same bedroom at dawn with him asleep in peace and his hands open, a deliberate callback to 3.1.", "short.4.2/4.3: swapped so the picture follows the words. 'near his old camp' shows the empty wartime camp; 'tried to see the Bird. The Bird refused.' returns to Watanabe's wartime image, held, with no staged refusal. Watanabe appears three times (hook, the Bird named, the refusal), and each time the words are about him.", 'short.5.2: the empty desk keeps the doubt visible (f107: unknown whether he read it; no reply), with no reply and no death imagery.']
 ```
 
 ## End of the run log
 ```
-2026-11-27 22:47:53,878 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:54,797 INFO Face detected at (749,178) 256x256
-2026-11-27 22:47:55,763 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:56,698 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:57,619 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:58,603 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:47:59,599 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:00,631 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:01,605 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:02,185 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:03,214 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:04,251 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:05,077 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:06,041 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:07,072 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:08,062 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:09,017 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:09,994 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:11,007 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:12,037 INFO Face detected at (552,222) 128x128
-2026-11-27 22:48:13,870 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:14,918 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:15,766 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:16,765 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:17,822 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:18,934 INFO Face detected at (982,122) 532x532
-2026-11-27 22:48:19,895 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:20,853 INFO Face detected at (945,260) 163x163
-2026-11-27 22:48:21,919 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:22,948 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:23,915 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:24,765 INFO Face detected at (1355,250) 123x123
-2026-11-27 22:48:25,657 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:26,647 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:27,673 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:28,621 INFO Face detected at (670,252) 379x379
-2026-11-27 22:48:29,635 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:30,659 INFO Face detected at (436,396) 177x177
-2026-11-27 22:48:31,495 INFO Face detected at (954,204) 385x385
-2026-11-27 22:48:32,442 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:33,399 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:34,262 INFO Face detected at (1163,191) 168x168
-2026-11-27 22:48:35,139 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:36,160 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:37,067 INFO Face detected at (346,331) 211x211
-2026-11-27 22:48:37,874 INFO Face detected at (782,240) 145x145
-2026-11-27 22:48:38,742 INFO Face detected at (1458,372) 153x153
-2026-11-27 22:48:39,702 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:40,699 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:41,545 INFO Face detected at (768,210) 341x341
-2026-11-27 22:48:42,475 INFO Face detected at (742,207) 354x354
-2026-11-27 22:48:43,394 INFO Face detected at (368,98) 124x124
-2026-11-27 22:48:44,412 INFO No face detected; falling back to upper-third framing
-2026-11-27 22:48:45,221 INFO Director: ask 028-edit_decisions written (130921 chars, 0 attachments); waiting
-2026-11-27 22:50:15,233 INFO Director: ask 028-edit_decisions answered after 90s; notes: ["Several offered date stamps don't match their lines, so they are left off: 1944 on capture (capture was 1943), 1946 on 'found alive' (that was 1945), 1949 on Cynthia's crusade (1949 was his), and OCTOBER 1950 on the Graham line (the Tokyo prison visit comes later).", "Malformed or misleading callouts are left off: '24 BOMBERS' (B-24 is a model name), '30-THIRD', '40-SEVENTH', and the split 4 MINUTES / 12 SECONDS.", "The 1953 archive photo of a smiling Zamperini is not used on 'beaten and tortured': it is from the wrong period and the wrong mood.", 'The photo wall is not used: its 2003 print dates the CBN interview, not the nightmares.', 'Verdict stamps (FAILED, IMPRISONED, REFUSED) are left off: they would decorate struggle and loss.', "The handwritten note is not used for the letter: the narration paraphrases it, so writing it by hand would pass the paraphrase off as the letter's own words.", 'No Marshall Islands locator: it comes only 11 seconds before the planned camp journey map, which starts at Kwajalein Atoll in the Marshall Islands anyway.', 'The camp journey map gets empty fact_ids: the shot has no animation_fact_ids and no fact_refs, and both places are spoken in the narration.']
-2026-11-27 22:50:15,236 INFO Director: ask 029-edit_decisions written (9771 chars, 0 attachments); waiting
-2026-11-27 22:50:35,239 INFO Director: ask 029-edit_decisions answered after 20s; notes: ['Repair: the earlier rejected proposal is gone, and only offered IDs are used.', 'planned_map shot with no map in its animation_ids, so I left it without one and the film makes its planned picture.', 'Left out the number_c16 callout on purpose: the weight of this moment is the absence of a record, not the count of camps.']
-2026-11-27 22:50:35,377 INFO Director: ask 030-final_cut written (27903 chars, 2 attachments); waiting
-2026-11-27 22:55:41,414 INFO Director: ask 030-final_cut answered after 306s; notes: ["Handovers are kept rare: one world_change (the repeated cell picture becomes the four camps) and one pull_back (torch in hand to the runner on the road). I considered and rejected a carry inside the raft list and a push_through into Cynthia at the crusade, because the pictures don't truly continue each other.", 'Retakes, four of four: 4-1#1 contradicts its words (a camp gate for the 1946 wedding), 6-1#3 shows a New York skyline in Tokyo, 6-1#4 has non-Japanese prisoners at a Japanese war-criminals prison, and 7-1#4 shows the wrong age and repeats the shot before.', "Out of retakes: 1-1#4 draws a twin-engine bomber, while Green Hornet was a four-engine B-24. To cover for it, I gave it a push into the open engine, which keeps 'the lemon' on the faulty engine and plays down the outline. Two more pictures would deserve a retake: in 3-1#9 Zamperini's parents look younger than they were in 1944, and the prisoners next to Zamperini in 3-1#7 look Asian rather than Allied POWs.", "The intro is a freeze opening plus a date strike on 27 MAY 1943: the crash day is when this life turned, and the film's ordeal starts there.", "Feeling moments get no graphics: McNamara's burial (dissolve plus score drop), 'She was pregnant' (static hold plus score drop), and 'Watanabe refused to see him' (now static). The 'Their son was alive' contrast is carried by the hard cut into the liberated prisoners at the gate; no meanwhile effect, because the next shot belongs to the next scene.", "The story moment on 7-1#1 and the pull_back landing on it fall at different times (the handover at the cut, the elements on 'eighty' and 'Nagano'). If the pipeline treats the story moment as owning that picture, keep the pull_back and drop the story moment."]
-2026-11-27 22:56:35,946 INFO Animation place 'Nagano': a disambiguation page
+2026-11-27 22:59:01,283 INFO Director: ask 034-short_visuals written (80331 chars, 0 attachments); waiting
+2026-11-27 22:59:01,694 - INFO - render_main.py:783 - Completed segment 1/9
+2026-11-27 22:59:01,695 - INFO - render_main.py:331 - Rendering segment 4/9: scene-3-1 (49.70s)
+2026-11-27 22:59:01,812 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:01,983 - INFO - face_placement.py:63 - Face detected at (552,222) 128x128
+2026-11-27 22:59:04,208 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:04,305 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:06,141 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:10,843 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:15,132 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:18,730 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:19,682 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:22,080 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:26,022 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:26,566 - INFO - render_main.py:783 - Completed segment 2/9
+2026-11-27 22:59:26,572 - INFO - render_main.py:331 - Rendering segment 5/9: scene-4-1 (29.00s)
+2026-11-27 22:59:26,898 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:27,001 - INFO - render_main.py:783 - Completed segment 3/9
+2026-11-27 22:59:27,005 - INFO - render_main.py:331 - Rendering segment 6/9: scene-5-1 (32.90s)
+2026-11-27 22:59:27,395 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:27,435 - INFO - face_placement.py:63 - Face detected at (982,122) 532x532
+2026-11-27 22:59:31,586 - INFO - face_placement.py:63 - Face detected at (639,120) 295x295
+2026-11-27 22:59:33,444 - INFO - face_placement.py:63 - Face detected at (670,252) 379x379
+2026-11-27 22:59:34,054 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:34,192 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:35,688 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:39,743 - INFO - face_placement.py:63 - Face detected at (436,396) 177x177
+2026-11-27 22:59:39,806 - INFO - face_placement.py:63 - Face detected at (1355,250) 123x123
+2026-11-27 22:59:42,250 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:43,406 - INFO - face_placement.py:63 - Face detected at (954,204) 385x385
+2026-11-27 22:59:45,698 - INFO - face_placement.py:63 - Face detected at (945,260) 163x163
+2026-11-27 22:59:47,173 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:48,988 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:50,607 - INFO - render_main.py:783 - Completed segment 4/9
+2026-11-27 22:59:50,610 - INFO - render_main.py:331 - Rendering segment 7/9: scene-6-1 (29.70s)
+2026-11-27 22:59:50,610 - INFO - render_main.py:345 - Cross-scene transition scene-6-1 left as a hard cut: ineligible boundary
+2026-11-27 22:59:50,862 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:51,957 - INFO - render_main.py:783 - Completed segment 5/9
+2026-11-27 22:59:51,960 - INFO - render_main.py:331 - Rendering segment 8/9: scene-7-1 (33.90s)
+2026-11-27 22:59:52,170 - INFO - face_placement.py:63 - Face detected at (1458,372) 153x153
+2026-11-27 22:59:54,248 - INFO - render_main.py:783 - Completed segment 6/9
+2026-11-27 22:59:54,256 - INFO - render_main.py:331 - Rendering segment 9/9: outro (15.50s)
+2026-11-27 22:59:54,716 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:55,246 - INFO - face_placement.py:63 - Face detected at (1163,191) 168x168
+2026-11-27 22:59:57,852 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 22:59:59,099 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 23:00:00,927 - INFO - face_placement.py:63 - Face detected at (853,502) 265x265
+2026-11-27 23:00:05,424 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 23:00:08,324 - INFO - face_placement.py:63 - Face detected at (782,240) 145x145
+2026-11-27 23:00:12,757 - INFO - render_main.py:783 - Completed segment 7/9
+2026-11-27 23:00:13,713 - INFO - render_main.py:783 - Completed segment 9/9
+2026-11-27 23:00:22,927 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 23:00:24,419 - INFO - face_placement.py:63 - Face detected at (768,210) 341x341
+2026-11-27 23:00:26,279 - INFO - face_placement.py:63 - Face detected at (1355,76) 347x347
+2026-11-27 23:00:27,265 - INFO - face_placement.py:63 - Face detected at (368,98) 124x124
+2026-11-27 23:00:28,054 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-27 23:00:30,253 - INFO - render_main.py:783 - Completed segment 8/9
+2026-11-27 23:00:45,794 INFO Main final assembly and verification: 15.40s
+::notice title=Film edit::Edit (edit_decisions, from model): 0 of ? spoken years/numbers shown, 0 punch-ins, 0 cut sounds, 0 moving cuts, 0 cut-ins, map style -%0AAnimations: 0 planned, 1 made (place_locator), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-27 23:01:07,320 INFO Director: ask 034-short_visuals answered after 126s; notes: ['short.2.2: the line names the Bird as his chief tormentor, so the guard is Watanabe (char_002, per f85/f7) rather than an unnamed guard.', 'short.3.2: replaced the inherited guards-in-the-yard card with a close on his clenched fists in bed; the line is about his nightmares, and showing captors would look like dream imagery or an invented scene. The closer view is because the words move to the strangling detail, not to make up an angle change.', 'short.3.3: the line says he forgave them, so he sits head bowed with open hands at the crusade, not standing back reluctantly. It is an illustrative scene, with no Graham, pulpit or banners.', "short.3.4: the inherited card showed a nightmare on 'the nightmares stopped', which contradicts the words. Now it is the same bedroom at dawn with him asleep in peace and his hands open, a deliberate callback to 3.1.", "short.4.2/4.3: swapped so the picture follows the words. 'near his old camp' shows the empty wartime camp; 'tried to see the Bird. The Bird refused.' returns to Watanabe's wartime image, held, with no staged refusal. Watanabe appears three times (hook, the Bird named, the refusal), and each time the words are about him.", 'short.5.2: the empty desk keeps the doubt visible (f107: unknown whether he read it; no reply), with no reply and no death imagery.']
 ```
