@@ -64,6 +64,10 @@ on:
         type: choice
         options: [classic, story]
         default: classic
+      reuse_run:
+        description: 'An earlier run of the same film to continue from (its run id): identical asks are answered from it, and its checked narration is reused when the facts match'
+        required: false
+        default: ''
       attempt:
         description: 'Which subject of this Saturday this is (set by the workflow itself)'
         required: false
@@ -294,6 +298,27 @@ jobs:
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
           echo "executable=$HOME/.local/bin/claude" >> "$GITHUB_OUTPUT"
 
+      - name: Fetch an earlier run's work to reuse
+        if: ${{ inputs.reuse_run != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REUSE_RUN: ${{ inputs.reuse_run }}
+        run: |
+          # The earlier run's answers, fingerprints and writer files (run-logs branch).
+          # Reuse is exact: only a word-for-word identical ask, or the same facts, reuse.
+          case "$REUSE_RUN" in (*[!0-9]*) echo "::error::reuse_run must be a run id"; exit 1;; esac
+          git clone --quiet --depth 1 --branch run-logs --filter=blob:none --sparse \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" /tmp/reuse-logs
+          git -C /tmp/reuse-logs sparse-checkout set "claude-film/$REUSE_RUN"
+          if [ ! -d "/tmp/reuse-logs/claude-film/$REUSE_RUN" ]; then
+            echo "::warning title=Nothing to reuse::No saved logs for run $REUSE_RUN; starting fresh"
+            exit 0
+          fi
+          mkdir -p "$WORK"
+          python -m code.claude_film.reuse fetch --logs "/tmp/reuse-logs/claude-film/$REUSE_RUN" --work "$WORK"
+          echo "REUSE_ANSWERS=$PWD/$WORK/reuse" >> "$GITHUB_ENV"
+          echo "::notice title=Reusing::Answers and narration from run $REUSE_RUN where they match exactly"
+
       - name: Start the Opus, Sonnet and Haiku workers
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -375,9 +400,19 @@ jobs:
               { echo "SUBJECT_FOCUS<<FOCUS_END"; echo "$focus"; echo "FOCUS_END"; } >> "$GITHUB_ENV"
             fi
           fi
+          # The writer reads the film's kind and focus from a file (its shell may not read
+          # environment variables), through `python -m code.stages overview`.
+          FILM_KIND="$SUBJECT_KIND" FILM_FOCUS="${focus:-}" python -c "import json, os; json.dump({'kind': os.environ['FILM_KIND'] if os.environ['FILM_KIND'] in ('person', 'event') else 'person', 'focus': os.environ['FILM_FOCUS']}, open(os.path.join(os.environ['WORK'], 'film.json'), 'w'), ensure_ascii=False)"
+
+      - name: Reuse the earlier narration when its facts match
+        id: reuse_writer
+        if: ${{ inputs.reuse_run != '' }}
+        run: |
+          python -m code.claude_film.reuse narration --work "$WORK" | tee -a "$GITHUB_OUTPUT"
 
       - name: Writer (Claude Opus) writes and checks the narration
         id: writer
+        if: ${{ steps.reuse_writer.outputs.reused != 'true' }}
         uses: anthropics/claude-code-action@v1
         env:
           UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
