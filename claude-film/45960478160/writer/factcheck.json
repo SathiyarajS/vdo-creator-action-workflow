@@ -1,0 +1,142 @@
+{
+ "round": 1,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 1",
+   "sentence": "At the Berlin Olympics he finished eighth in the 5,000 meters, with a last lap so fast that, as he told the story, Hitler shook his hand.",
+   "kind": "code",
+   "issue": "the name 'Berlin Olympics' is not in the article"
+  },
+  {
+   "part": "scene 1",
+   "sentence": "Shortly before this last mission, he ran a mile in under four minutes twelve seconds, on sand.",
+   "kind": "code",
+   "issue": "the name 'Shortly' is not in the article"
+  },
+  {
+   "part": "scene 2",
+   "sentence": "Three men came up alive: Zamperini, the pilot Russell Allen Phillips, and Francis McNamara.",
+   "kind": "code",
+   "issue": "the name 'Francis McNamara' is not in the article"
+  },
+  {
+   "part": "scene 3",
+   "sentence": "Think of that.",
+   "kind": "code",
+   "issue": "the name 'Think' is not in the article"
+  },
+  {
+   "part": "scene 8",
+   "sentence": "He carried the Olympic torch for one leg of the relay for the Winter Games in Nagano, not far from the camp where he had been held.",
+   "kind": "code",
+   "issue": "the name 'Winter Games' is not in the article"
+  },
+  {
+   "part": "short 5",
+   "sentence": "President Roosevelt sent his parents a condolence note.",
+   "kind": "code",
+   "issue": "the name 'President Roosevelt' is not in the article"
+  },
+  {
+   "part": "scene 6",
+   "sentence": "He could keep drinking, or he could go and listen.",
+   "kind": "overstated",
+   "issue": "Frames the choice as an either/or ultimatum; the source gives only that his wife and her friends encouraged him to attend.",
+   "evidence": "In 1949, at the encouragement of his wife and her Christian friends, Zamperini reluctantly agreed to attend a crusade."
+  },
+  {
+   "part": "scene 7",
+   "sentence": "But one guard was not among them.",
+   "kind": "overstated",
+   "issue": "Implies Watanabe was among the guards Zamperini approached and failed to convert; the source says only that Watanabe evaded prosecution and refused to see him in 1998.",
+   "evidence": "Watanabe, however, refused to see him."
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 902,
+  "seconds": 373,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 6,
+  "words": 89,
+  "seconds": 36,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "the 1943 crash and 47 days adrift",
+   "captivity as an unregistered prisoner, declared dead, tormented by Watanabe",
+   "the war at home: nightmares, drinking, a marriage ending",
+   "the 1949 crusade and forgiveness",
+   "forgiving the guards in Tokyo",
+   "the 1998 Nagano torch run, the refused meeting and the letter"
+  ],
+  "fact_ids": [
+   "f55",
+   "f56",
+   "f59",
+   "f68",
+   "f69",
+   "f71",
+   "f72",
+   "f73",
+   "f74",
+   "f75",
+   "f77",
+   "f78",
+   "f79",
+   "f80",
+   "f7",
+   "f81",
+   "f82",
+   "f83",
+   "f84",
+   "f85",
+   "f86",
+   "f111",
+   "f112",
+   "f87",
+   "f88",
+   "f89",
+   "f90",
+   "f93",
+   "f94",
+   "f95",
+   "f96",
+   "f97",
+   "f98",
+   "f99",
+   "f100",
+   "f101",
+   "f102",
+   "f103",
+   "f104",
+   "f105",
+   "f106",
+   "f113"
+  ],
+  "role": "",
+  "reason": "The forgiveness letter only means something after the raft, the camps and the war at home, so the film tells that one linked chain and leaves out childhood and the later honours.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}
