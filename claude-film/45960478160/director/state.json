@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "ended",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -263,6 +263,23 @@
     "7.6: the supplied age_display (about 79-85, elderly) belongs to 1998-2003, but this callback shows him in uniform at Omori. Stating that age would draw an old man in a wartime yard, so I left the age out, as the repair allows. The matching uniform, yard and composition carry continuity with 4.4.",
     "7.6 is set apart from 4.4 by dropping the stick and making the prisoners smaller and more distant, so he stands alone in the frame."
    ]
+  },
+  {
+   "ask": "025-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 136.014,
+   "notes": []
+  },
+  {
+   "ask": "026-visual_director",
+   "stage": "visual_director",
+   "tier": "opus",
+   "answered": false,
+   "seconds": 26.003,
+   "stopped": "Claude could not answer 026-visual_director: Claude could not start or resume before the ask deadline"
   }
  ],
  "vision_calls": []

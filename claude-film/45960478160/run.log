@@ -33,3 +33,7 @@
 2026-11-27 08:28:13,887 INFO Director: ask 024-shot_prompts written (18688 chars, 0 attachments); waiting
 2026-11-27 08:28:43,891 INFO Director: ask 024-shot_prompts answered after 30s; notes: ['4.4, 8.2, 8.5, 8.6: replaced the unsupported age wording with the exact supplied age_display in natural prose.', '7.6: the supplied age_display (about 79-85, elderly) belongs to 1998-2003, but this callback shows him in uniform at Omori. Stating that age would draw an old man in a wartime yard, so I left the age out, as the repair allows. The matching uniform, yard and composition carry continuity with 4.4.', '7.6 is set apart from 4.4 by dropping the stick and making the prisoners smaller and more distant, so he stands alone in the frame.']
 2026-11-27 08:28:43,919 INFO Director: ask 025-visual_reviewer written (219288 chars, 0 attachments); waiting
+2026-11-27 08:30:59,934 INFO Director: ask 025-visual_reviewer answered after 136s
+2026-11-27 08:30:59,937 INFO Director: ask 026-visual_director written (27217 chars, 0 attachments); waiting
+2026-11-27 08:31:25,939 INFO Director: STOP: Claude could not answer 026-visual_director: Claude could not start or resume before the ask deadline
+2026-11-27 08:31:27,959 ERROR Main-video job failed: Claude could not answer 026-visual_director: Claude could not start or resume before the ask deadline
