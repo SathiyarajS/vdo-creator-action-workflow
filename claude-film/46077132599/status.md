@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 22:41:43 UTC
+# Run status at 2026-11-27 22:46:46 UTC
 
-- Job running for 10m19s
-- Director deadline in 2h34m
+- Job running for 15m22s
+- Director deadline in 2h29m
 - Film run: running
-- Director: running, 25 asks answered
-- Waiting asks: none
+- Director: running, 26 asks answered
+- Waiting asks: 027-picture_review (waiting 0m06s)
 
 ## Steps
 **film**: in_progress 
@@ -46,9 +46,6 @@
 
 ## Last director events
 ```
-2026-11-27 22:33:45Z ask 011-narration written (445 chars, 0 attachments); waiting
-2026-11-27 22:34:11Z ask 011-narration answered after 26s; notes: ["Kept the full name and the nickname, which is the one detail that says who he was. That leaves one word for the verb, so 'Meet' makes it a complete sentence in 5 words and about 10 syllables, which fits 2.3s.", "Dropped 'the' before the nickname to stay within 5 words. 'Louis Zamperini was the Torrance Tornado' would take 6."]
-2026-11-27 22:34:12Z ask 012-narration written (532 chars, 0 attachments); waiting
 2026-11-27 22:34:26Z ask 012-narration answered after 14s
 2026-11-27 22:34:29Z ask 013-narration written (523 chars, 0 attachments); waiting
 2026-11-27 22:34:51Z ask 013-narration answered after 22s; notes: ["Cut 'and prison camps' to 'then prison' so the line runs shorter (about 0.3s less). It keeps 'Decades later', because that time gap is what gives the turn its weight.", "13 words if 'forty-seven' counts as one. Nothing is added beyond the original hook, and the person is not named."]
@@ -76,13 +73,13 @@
 2026-11-27 22:41:00Z ask 024-prompt_writer answered after 20s
 2026-11-27 22:41:00Z ask 025-prompt_writer written (19398 chars, 0 attachments); waiting
 2026-11-27 22:41:18Z ask 025-prompt_writer answered after 18s
+2026-11-27 22:41:55Z ask 026-metadata written (97243 chars, 0 attachments); waiting
+2026-11-27 22:42:13Z ask 026-metadata answered after 18s; notes: ['Title leads with 47 days as the odds number per the shape rule; the name is last. At 75 characters it exceeds the ~70 target but stays under 80, and the first 55 carry the hook.', "Title says 'a Letter to His Torturer' rather than 'forgave', so it complements the thumbnail text instead of repeating it."]
+2026-11-27 22:46:39Z ask 027-picture_review written (18345 chars, 8 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-27 22:33:18,390 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 01:16:24Z
-2026-11-27 22:33:18,970 INFO Run 20261127T223318Z-81a79793cd05: selected Louis Zamperini
-2026-11-27 22:33:19,302 INFO Verified Louis Zamperini -> Louis Zamperini via wikidata Q11762840
 2026-11-27 22:33:19,763 WARNING No free Commons portrait for Louis Zamperini (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
 2026-11-27 22:33:19,840 INFO No signature for the reveal: No free signature linked to the verified subject
 2026-11-27 22:33:19,840 INFO Verified source and portrait; generating grounded script
@@ -136,4 +133,11 @@
 2026-11-27 22:41:30,143 INFO Generated portrait for Louis Zamperini from the story's identity
 2026-11-27 22:41:30,144 WARNING Hook narration runs 7.20s, past the 5.3s planned name reveal
 2026-11-27 22:41:32,490 INFO Archive search: story terms ['Mutsuhiro Watanabe', 'Green Hornet', 'Russell Allen Phillips', 'Francis Pershing Mc', 'Marshall Islands']
+2026-11-27 22:41:55,915 INFO Director: ask 026-metadata written (97243 chars, 0 attachments); waiting
+2026-11-27 22:42:13,917 INFO Director: ask 026-metadata answered after 18s; notes: ['Title leads with 47 days as the odds number per the shape rule; the name is last. At 75 characters it exceeds the ~70 target but stays under 80, and the first 55 carry the hook.', "Title says 'a Letter to His Torturer' rather than 'forgave', so it complements the thumbnail text instead of repeating it."]
+2026-11-27 22:46:19,386 INFO Face detected at (251,92) 158x158
+2026-11-27 22:46:19,468 INFO Face detected at (954,204) 385x385
+2026-11-27 22:46:19,588 INFO No face detected; falling back to upper-third framing
+2026-11-27 22:46:31,185 INFO No face detected; falling back to upper-third framing
+2026-11-27 22:46:39,798 INFO Director: ask 027-picture_review written (18345 chars, 8 attachments); waiting
 ```

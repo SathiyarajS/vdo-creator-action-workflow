@@ -275,6 +275,18 @@
    "answered": true,
    "seconds": 18.002,
    "notes": []
+  },
+  {
+   "ask": "026-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "Title leads with 47 days as the odds number per the shape rule; the name is last. At 75 characters it exceeds the ~70 target but stays under 80, and the first 55 carry the hook.",
+    "Title says 'a Letter to His Torturer' rather than 'forgave', so it complements the thumbnail text instead of repeating it."
+   ]
   }
  ],
  "vision_calls": [
@@ -311,6 +323,55 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.551,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.796,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.285,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.875,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.225,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.869,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.524,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.34,
    "success": true
   }
  ]
