@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 18:02:09 UTC
+# Run status at 2026-11-27 18:04:18 UTC
 
-- Job running for 45m42s
-- Director deadline in 1h59m
-- Film run: running
-- Director: running, 26 asks answered
-- Waiting asks: 027-visual_director (waiting 3m09s)
+- Job running for 47m51s
+- Director deadline in 1h57m
+- Film run: not running
+- Director: ended, 31 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed skipped
@@ -47,15 +47,6 @@
 
 ## Last director events
 ```
-2026-11-27 17:32:19Z ask 012-idea_check answered after 18s
-2026-11-27 17:32:19Z ask 013-screenplay written (13631 chars, 0 attachments); waiting
-2026-11-27 17:32:57Z ask 013-screenplay answered after 38s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
-2026-11-27 17:32:57Z ask 014-poster written (113872 chars, 0 attachments); waiting
-2026-11-27 17:33:59Z ask 014-poster answered after 62s; notes: ["Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.", "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.", 'No pill: the two lines carry the hook without context.']
-2026-11-27 17:34:00Z ask 015-montage written (234347 chars, 0 attachments); waiting
-2026-11-27 17:35:26Z ask 015-montage answered after 86s; notes: ['Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).', "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.", "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."]
-2026-11-27 17:35:49Z ask 016-narration written (445 chars, 0 attachments); waiting
-2026-11-27 17:36:05Z ask 016-narration answered after 16s; notes: ["Kept the name and the nickname, which says who he was; cut 'His name was' and 'once known as'. Seven words, one complete sentence, nothing added."]
 2026-11-27 17:36:07Z ask 017-narration written (532 chars, 0 attachments); waiting
 2026-11-27 17:36:25Z ask 017-narration answered after 18s; notes: ["Dropped 'Then' and 'to' to fit the word limit: 14 words, or 15 if 'forty-seven' counts as two. Both halves are kept: what he survived, and the letter decades later.", "Nothing new is added. 'Wrote his torturer' is still a complete spoken sentence."]
 2026-11-27 17:36:27Z ask 018-narration written (532 chars, 0 attachments); waiting
@@ -77,6 +68,15 @@
 2026-11-27 17:56:48Z ask 026-visual_reviewer written (186301 chars, 0 attachments); waiting
 2026-11-27 17:59:00Z ask 026-visual_reviewer answered after 132s
 2026-11-27 17:59:00Z ask 027-visual_director written (75224 chars, 0 attachments); waiting
+2026-11-27 18:02:54Z ask 027-visual_director answered after 234s; notes: ["1.8 is now a map that holds Oahu and the crash point in one frame, with empty water between them. The narration's '850 miles' is the only number it may carry.", "1.9 leaves the water. It goes back to the Green Hornet's hardstand, now empty: the loss shown as absence, with no bodies and no mourning staged.", '3.2 is the route map of the four camps in order. All camp-yard imagery is taken out of it.', "3.4-3.6 now show three different subjects: a ground-level close of the prisoner's legs beside a guard's boots (the runner's body as the target), Watanabe alone in a barracks doorway, then MacArthur's list as an unreadable typed page.", '3.7 is now two men, with his hands shaping something in the air. 3.9 is Boyington alone, reading a scrap of paper in a band of light. The huddled ring is gone from both.', '5.6 sees him from the side, arms folded on an aisle chair. 5.7 looks up at Graham from beside the platform. Neither is a back-of-crowd view. 5.1 was not in this repair, so it stays as it was.', "7.1 is the snowy valley with a tiny point of flame. Only 7.2 shows the runner with the torch and the crowd. 7.4 is his legs at road level with the torch in his shadow, a deliberate rhyme with the prisoner's legs in 3.4."]
+2026-11-27 18:02:54Z ask 028-prompt_writer written (24758 chars, 0 attachments); waiting
+2026-11-27 18:03:12Z ask 028-prompt_writer answered after 18s
+2026-11-27 18:03:12Z ask 029-prompt_writer written (25272 chars, 0 attachments); waiting
+2026-11-27 18:03:30Z ask 029-prompt_writer answered after 18s
+2026-11-27 18:03:30Z ask 030-prompt_writer written (22573 chars, 0 attachments); waiting
+2026-11-27 18:03:52Z ask 030-prompt_writer answered after 22s
+2026-11-27 18:03:52Z ask 031-prompt_writer written (18969 chars, 0 attachments); waiting
+2026-11-27 18:04:10Z ask 031-prompt_writer answered after 18s
 ```
 
 ## End of the run log
@@ -127,4 +127,16 @@
 2026-11-27 17:56:48,344 INFO Director: ask 026-visual_reviewer written (186301 chars, 0 attachments); waiting
 2026-11-27 17:59:00,359 INFO Director: ask 026-visual_reviewer answered after 132s
 2026-11-27 17:59:00,362 INFO Director: ask 027-visual_director written (75224 chars, 0 attachments); waiting
+2026-11-27 18:02:54,386 INFO Director: ask 027-visual_director answered after 234s; notes: ["1.8 is now a map that holds Oahu and the crash point in one frame, with empty water between them. The narration's '850 miles' is the only number it may carry.", "1.9 leaves the water. It goes back to the Green Hornet's hardstand, now empty: the loss shown as absence, with no bodies and no mourning staged.", '3.2 is the route map of the four camps in order. All camp-yard imagery is taken out of it.', "3.4-3.6 now show three different subjects: a ground-level close of the prisoner's legs beside a guard's boots (the runner's body as the target), Watanabe alone in a barracks doorway, then MacArthur's list as an unreadable typed page.", '3.7 is now two men, with his hands shaping something in the air. 3.9 is Boyington alone, reading a scrap of paper in a band of light. The huddled ring is gone from both.', '5.6 sees him from the side, arms folded on an aisle chair. 5.7 looks up at Graham from beside the platform. Neither is a back-of-crowd view. 5.1 was not in this repair, so it stays as it was.', "7.1 is the snowy valley with a tiny point of flame. Only 7.2 shows the runner with the torch and the crowd. 7.4 is his legs at road level with the torch in his shadow, a deliberate rhyme with the prisoner's legs in 3.4."]
+2026-11-27 18:02:54,411 INFO Director: ask 028-prompt_writer written (24758 chars, 0 attachments); waiting
+2026-11-27 18:03:12,414 INFO Director: ask 028-prompt_writer answered after 18s
+2026-11-27 18:03:12,417 INFO Director: ask 029-prompt_writer written (25272 chars, 0 attachments); waiting
+2026-11-27 18:03:30,419 INFO Director: ask 029-prompt_writer answered after 18s
+2026-11-27 18:03:30,422 INFO Director: ask 030-prompt_writer written (22573 chars, 0 attachments); waiting
+2026-11-27 18:03:52,424 INFO Director: ask 030-prompt_writer answered after 22s
+2026-11-27 18:03:52,427 INFO Director: ask 031-prompt_writer written (18969 chars, 0 attachments); waiting
+2026-11-27 18:04:10,429 INFO Director: ask 031-prompt_writer answered after 18s
+2026-11-27 18:04:10,471 INFO Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+::notice title=Film story::Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+2026-11-27 18:04:14,228 ERROR Main-video job failed: gpt-image-2 failed (429): You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
 ```
