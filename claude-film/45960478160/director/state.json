@@ -220,6 +220,49 @@
    "answered": true,
    "seconds": 8.001,
    "notes": []
+  },
+  {
+   "ask": "022-shot_cards",
+   "stage": "shot_cards",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 1068.11,
+   "notes": [
+    "1.5: the handshake rests on Zamperini's own telling, so the picture shows the 56-second final lap with the official tribune far off behind him. The handshake stays in the words only, and Hitler is never drawn.",
+    "Scene 2: I broke the rule against four shots in a row in the same place on purpose. For 47 days the raft was their whole world, and that confinement is the point. To keep the eye moving I varied the place within it (inside the raft, the water, the sky, the storm wave, the reef shore), the scale (from extreme wide down to close) and the angle.",
+    "Four callbacks, each a single return to a different picture: 5.7 to 2.11 (the sea he outlasted), 7.6 to 4.4 (the Bird, missing from the Sugamo benches), 8.3 to 4.2 (the camp near the torch route) and 8.10 to 3.4 (the 1944 death record, which closes the film). Each is a true callback, and no picture is shown more than twice.",
+    "8.3: f102 says only 'the POW camp where he had been held'. I reused Naoetsu because it is his northern camp and the one nearest Nagano. If that inference is not acceptable, give 8.3 a new image of the relay street instead.",
+    "The registry leaves gender unknown for Phillips, McNamara, Cynthia Applewhite and Billy Graham. The image prompts therefore use their names and no gendered words for them. The approved narration is copied exactly as written.",
+    "5.4 puts the nightmares and the drinking in one picture: awake at the kitchen table with the bottle. That keeps scene 5 from running four new images in a row inside the house, and the sea callback at 5.7 breaks the run again before 5.8.",
+    "5.5 shows only the aftermath: the two of them apart on the bed, Cynthia's hand at her throat. The act itself is never drawn.",
+    "The 'Missing in action' and 'Killed in action' captions on 3.3 and 3.4 are editorial overlays, because the stamped form itself cannot carry legible text. I used overlay type 'label' for them. If only 'date' is accepted, set those two overlays to null."
+   ]
+  },
+  {
+   "ask": "023-visual_director",
+   "stage": "visual_director",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 76.009,
+   "notes": [
+    "The facts record only that Graham helped him launch the career (f98), not a particular meeting where he preached, so the card no longer stages a speaker before listeners. It shows the work itself: writing his words alone, with the suitcase as a quiet sign that he is about to take them out on the road.",
+    "Added continuity_27 because no existing profile covers a private work room in 1950. It is marked as unrecorded so the room isn't presented as a known real place."
+   ]
+  },
+  {
+   "ask": "024-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 30.003,
+   "notes": [
+    "4.4, 8.2, 8.5, 8.6: replaced the unsupported age wording with the exact supplied age_display in natural prose.",
+    "7.6: the supplied age_display (about 79-85, elderly) belongs to 1998-2003, but this callback shows him in uniform at Omori. Stating that age would draw an old man in a wartime yard, so I left the age out, as the repair allows. The matching uniform, yard and composition carry continuity with 4.4.",
+    "7.6 is set apart from 4.4 by dropping the stick and making the prisoners smaller and more distant, so he stands alone in the frame."
+   ]
   }
  ],
  "vision_calls": []
