@@ -1,9 +1,10 @@
-# Run status at 2026-11-27 07:59:21 UTC
+# Run status at 2026-11-27 08:04:24 UTC
 
-- Job running for 15m18s
-- Director deadline in 2h29m
-- Director: running, 9 asks answered
-- Waiting asks: 010-fact_check (waiting 0m03s)
+- Job running for 20m21s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 14 asks answered
+- Waiting asks: 015-screenplay (waiting 0m32s)
 
 ## Steps
 **film**: in_progress 
@@ -23,13 +24,13 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (8s)
 - 15. Start the Opus, Sonnet and Haiku workers: completed success (3s)
 - 16. Research the subject: completed success (223s)
-- 17. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 18. Report the writer session: pending 
-- 19. Act on the writer's verdict: pending 
-- 20. Check the narration is ready: pending 
-- 21. Post the idea's changes on its issue: pending 
-- 22. Start the film run (waits on the director): pending 
-- 23. Wait for the film run: pending 
+- 17. Writer (Claude Opus) writes and checks the narration: completed success (836s)
+- 18. Report the writer session: completed success (0s)
+- 19. Act on the writer's verdict: completed success (0s)
+- 20. Check the narration is ready: completed success (1s)
+- 21. Post the idea's changes on its issue: completed skipped (0s)
+- 22. Start the film run (waits on the director): completed success (0s)
+- 23. Wait for the film run: in_progress 
 - 24. Stop tier sessions and archive result records: pending 
 - 25. Keep validated declarative recipes in the library: pending 
 - 26. Propose new Python effects for review: pending 
@@ -44,14 +45,6 @@
 
 ## Last director events
 ```
-2026-11-27 07:45:47Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
-2026-11-27 07:45:47Z ask 003-ledger written (12560 chars, 0 attachments); waiting
-2026-11-27 07:45:47Z ask 002-ledger written (17335 chars, 0 attachments); waiting
-2026-11-27 07:45:47Z ask 001-ledger written (16242 chars, 0 attachments); waiting
-2026-11-27 07:46:13Z ask 001-ledger answered after 26s
-2026-11-27 07:46:41Z ask 002-ledger answered after 54s
-2026-11-27 07:46:59Z ask 003-ledger answered after 72s
-2026-11-27 07:46:59Z ask 004-ledger written (10492 chars, 0 attachments); waiting
 2026-11-27 07:47:11Z ask 004-ledger answered after 12s
 2026-11-27 07:47:12Z ask 005-dossier written (240307 chars, 0 attachments); waiting
 2026-11-27 07:48:56Z ask 005-dossier answered after 104s
@@ -68,4 +61,31 @@
 2026-11-27 07:58:57Z ask 009-fact_check answered after 56s
 2026-11-27 07:59:17Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
 2026-11-27 07:59:17Z ask 010-fact_check written (120564 chars, 0 attachments); waiting
+2026-11-27 08:00:11Z ask 010-fact_check answered after 54s
+2026-11-27 08:00:23Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 08:00:23Z ask 011-fact_check written (120521 chars, 0 attachments); waiting
+2026-11-27 08:01:13Z ask 011-fact_check answered after 50s
+2026-11-27 08:01:19Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 08:01:19Z ask 012-settle written (16588 chars, 0 attachments); waiting
+2026-11-27 08:01:29Z ask 012-settle answered after 10s
+2026-11-27 08:01:47Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 08:01:47Z ask 013-fact_check written (120509 chars, 0 attachments); waiting
+2026-11-27 08:02:41Z ask 013-fact_check answered after 54s
+2026-11-27 08:03:25Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 08:03:27Z ask 014-idea_check written (50982 chars, 0 attachments); waiting
+2026-11-27 08:03:51Z ask 014-idea_check answered after 24s
+2026-11-27 08:03:51Z ask 015-screenplay written (13901 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-11-27 08:03:25,863 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
+2026-11-27 08:03:26,634 INFO Run 20261127T080325Z-ae8b23016438: selected Louis Zamperini
+2026-11-27 08:03:27,058 INFO Verified Louis Zamperini -> Louis Zamperini via wikidata Q11762840
+2026-11-27 08:03:27,636 WARNING No free Commons portrait for Louis Zamperini (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-11-27 08:03:27,719 INFO No signature for the reveal: No free signature linked to the verified subject
+2026-11-27 08:03:27,720 INFO Verified source and portrait; generating grounded script
+2026-11-27 08:03:27,723 INFO Director: ask 014-idea_check written (50982 chars, 0 attachments); waiting
+2026-11-27 08:03:51,725 INFO Director: ask 014-idea_check answered after 24s
+2026-11-27 08:03:51,746 INFO Director: ask 015-screenplay written (13901 chars, 0 attachments); waiting
 ```

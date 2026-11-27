@@ -97,6 +97,51 @@
    "answered": true,
    "seconds": 56.007,
    "notes": []
+  },
+  {
+   "ask": "010-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.006,
+   "notes": []
+  },
+  {
+   "ask": "011-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 50.006,
+   "notes": []
+  },
+  {
+   "ask": "012-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "013-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.007,
+   "notes": []
+  },
+  {
+   "ask": "014-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 24.003,
+   "notes": []
   }
  ],
  "vision_calls": []

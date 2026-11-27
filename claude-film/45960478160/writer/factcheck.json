@@ -1,63 +1,12 @@
 {
- "round": 1,
+ "round": 4,
  "max_rounds": 3,
- "flagged": [
-  {
-   "part": "scene 1",
-   "sentence": "At the Berlin Olympics he finished eighth in the 5,000 meters, with a last lap so fast that, as he told the story, Hitler shook his hand.",
-   "kind": "code",
-   "issue": "the name 'Berlin Olympics' is not in the article"
-  },
-  {
-   "part": "scene 1",
-   "sentence": "Shortly before this last mission, he ran a mile in under four minutes twelve seconds, on sand.",
-   "kind": "code",
-   "issue": "the name 'Shortly' is not in the article"
-  },
-  {
-   "part": "scene 2",
-   "sentence": "Three men came up alive: Zamperini, the pilot Russell Allen Phillips, and Francis McNamara.",
-   "kind": "code",
-   "issue": "the name 'Francis McNamara' is not in the article"
-  },
-  {
-   "part": "scene 3",
-   "sentence": "Think of that.",
-   "kind": "code",
-   "issue": "the name 'Think' is not in the article"
-  },
-  {
-   "part": "scene 8",
-   "sentence": "He carried the Olympic torch for one leg of the relay for the Winter Games in Nagano, not far from the camp where he had been held.",
-   "kind": "code",
-   "issue": "the name 'Winter Games' is not in the article"
-  },
-  {
-   "part": "short 5",
-   "sentence": "President Roosevelt sent his parents a condolence note.",
-   "kind": "code",
-   "issue": "the name 'President Roosevelt' is not in the article"
-  },
-  {
-   "part": "scene 6",
-   "sentence": "He could keep drinking, or he could go and listen.",
-   "kind": "overstated",
-   "issue": "Frames the choice as an either/or ultimatum; the source gives only that his wife and her friends encouraged him to attend.",
-   "evidence": "In 1949, at the encouragement of his wife and her Christian friends, Zamperini reluctantly agreed to attend a crusade."
-  },
-  {
-   "part": "scene 7",
-   "sentence": "But one guard was not among them.",
-   "kind": "overstated",
-   "issue": "Implies Watanabe was among the guards Zamperini approached and failed to convert; the source says only that Watanabe evaded prosecution and refused to see him in 1998.",
-   "evidence": "Watanabe, however, refused to see him."
-  }
- ],
+ "flagged": [],
  "sentence_check": "done",
- "clean": false,
+ "clean": true,
  "length": {
-  "words": 902,
-  "seconds": 373,
+  "words": 880,
+  "seconds": 364,
   "target_words": [
    720,
    870
@@ -71,7 +20,7 @@
  },
  "short_length": {
   "beats": 6,
-  "words": 89,
+  "words": 91,
   "seconds": 36,
   "target_seconds": [
    30.0,
@@ -138,5 +87,5 @@
   "source": "writer",
   "widened": []
  },
- "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
 }
