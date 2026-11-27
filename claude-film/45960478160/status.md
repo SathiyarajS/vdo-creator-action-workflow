@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 08:04:24 UTC
+# Run status at 2026-11-27 08:09:27 UTC
 
-- Job running for 20m21s
-- Director deadline in 2h24m
+- Job running for 25m24s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 14 asks answered
-- Waiting asks: 015-screenplay (waiting 0m32s)
+- Director: running, 21 asks answered
+- Waiting asks: 022-shot_cards (waiting 0m17s)
 
 ## Steps
 **film**: in_progress 
@@ -45,20 +45,6 @@
 
 ## Last director events
 ```
-2026-11-27 07:47:11Z ask 004-ledger answered after 12s
-2026-11-27 07:47:12Z ask 005-dossier written (240307 chars, 0 attachments); waiting
-2026-11-27 07:48:56Z ask 005-dossier answered after 104s
-2026-11-27 07:48:56Z ask 006-article_sweep written (18320 chars, 0 attachments); waiting
-2026-11-27 07:49:26Z ask 006-article_sweep answered after 30s
-2026-11-27 07:53:44Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
-2026-11-27 07:53:44Z ask 007-table_read written (6816 chars, 0 attachments); waiting
-2026-11-27 07:54:00Z ask 007-table_read answered after 16s
-2026-11-27 07:54:16Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
-2026-11-27 07:54:16Z ask 008-repair written (137411 chars, 0 attachments); waiting
-2026-11-27 07:57:14Z ask 008-repair answered after 178s; notes: ["Description edit: 'two years' is a span the narration never states. He was also listed as missing in action first, and as killed in action only a year and a day after he disappeared (f86), so not for the whole captivity.", "Pinned question replaced: the original ('refused even to see you') borrowed Watanabe's refusal. The new question keeps the theme of forgiveness without any detail of this life.", 'Title and thumbnail are left as they are: both match the hook (f102-f104) and the forgiveness letter (f105). Watanabe is among those f7 names as torturing him.', "Kept 'Zamperini lived on' and the line about his death at 97 as a callback to the killed-in-action thread planted in scene 3 (f110, f113), not a résumé ending."]
-2026-11-27 07:58:01Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
-2026-11-27 07:58:01Z ask 009-fact_check written (120601 chars, 0 attachments); waiting
-2026-11-27 07:58:57Z ask 009-fact_check answered after 56s
 2026-11-27 07:59:17Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 10:29:03Z
 2026-11-27 07:59:17Z ask 010-fact_check written (120564 chars, 0 attachments); waiting
 2026-11-27 08:00:11Z ask 010-fact_check answered after 54s
@@ -75,6 +61,20 @@
 2026-11-27 08:03:27Z ask 014-idea_check written (50982 chars, 0 attachments); waiting
 2026-11-27 08:03:51Z ask 014-idea_check answered after 24s
 2026-11-27 08:03:51Z ask 015-screenplay written (13901 chars, 0 attachments); waiting
+2026-11-27 08:04:51Z ask 015-screenplay answered after 60s; notes: ['physical_description left empty: no fact describes how Zamperini looks.', 'Montage in story order: f56 is the 1936 Berlin handshake (early concrete moment), f71 is the sub-4:12 mile in May 1943 (demonstrated capability), f72 is the Green Hornet crash on May 27, 1943 (consequential threshold).', "Scene 7's prison is called only 'a prison in Tokyo' because the narration never names it.", 'Scene 8 keeps the doubt visible: it is unknown whether Watanabe ever read the letter.', 'Ages for picture planners: born 1917 by the facts (80 in January 1998, 97 in July 2014). That makes him about 19 in Berlin, 26 at the crash, 29 at the 1946 wedding, 32 at the 1949 crusade, 33 in Tokyo in 1950 and 80 in Nagano.']
+2026-11-27 08:04:51Z ask 016-poster written (114501 chars, 0 attachments); waiting
+2026-11-27 08:06:37Z ask 016-poster answered after 106s; notes: ['Age is set at about 33 (around 1950, the years of the 1949 conversion and the October 1950 Sugamo visit), not 80. The hook is about the act of forgiving, and a face from this period is easier to recognise than the 1998 face.', 'No pill: the hook reads without a badge.', 'Life elements avoid invented detail. There is no snow at the camp, no medals, and no picture of the guard.']
+2026-11-27 08:06:38Z ask 017-montage written (230367 chars, 0 attachments); waiting
+2026-11-27 08:08:00Z ask 017-montage answered after 82s; notes: ['Image 1 is placed on the relay route, not pinned to Nagano city: f102 says only that the leg was for the Nagano Games and near the former POW camp, so the camp is not named or shown.', "Watanabe is never shown. The facts give nothing about how he looked in 1998, and the hook is about Zamperini's attempt and the refusal. The closed gate in image 3 stands for that refusal, as the 'present the impossible' rule allows.", 'There is no letter or paper prop in image 2, because the letter (f105) comes after the refusal and must not be pulled forward into the attempt.', "Age 80 is taken from f102 and the spoken hook ('At eighty'). Images 2 and 3 follow f103's 'while there', so they sit in Japan in winter 1998."]
+2026-11-27 08:08:26Z ask 018-narration written (445 chars, 0 attachments); waiting
+2026-11-27 08:08:38Z ask 018-narration answered after 12s
+2026-11-27 08:08:40Z ask 019-character_registry written (12952 chars, 0 attachments); waiting
+2026-11-27 08:08:52Z ask 019-character_registry answered after 12s
+2026-11-27 08:08:53Z ask 020-character_registry written (16480 chars, 0 attachments); waiting
+2026-11-27 08:09:01Z ask 020-character_registry answered after 8s
+2026-11-27 08:09:01Z ask 021-character_registry written (16950 chars, 0 attachments); waiting
+2026-11-27 08:09:09Z ask 021-character_registry answered after 8s
+2026-11-27 08:09:09Z ask 022-shot_cards written (44424 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -88,4 +88,23 @@
 2026-11-27 08:03:27,723 INFO Director: ask 014-idea_check written (50982 chars, 0 attachments); waiting
 2026-11-27 08:03:51,725 INFO Director: ask 014-idea_check answered after 24s
 2026-11-27 08:03:51,746 INFO Director: ask 015-screenplay written (13901 chars, 0 attachments); waiting
+2026-11-27 08:04:51,752 INFO Director: ask 015-screenplay answered after 60s; notes: ['physical_description left empty: no fact describes how Zamperini looks.', 'Montage in story order: f56 is the 1936 Berlin handshake (early concrete moment), f71 is the sub-4:12 mile in May 1943 (demonstrated capability), f72 is the Green Hornet crash on May 27, 1943 (consequential threshold).', "Scene 7's prison is called only 'a prison in Tokyo' because the narration never names it.", 'Scene 8 keeps the doubt visible: it is unknown whether Watanabe ever read the letter.', 'Ages for picture planners: born 1917 by the facts (80 in January 1998, 97 in July 2014). That makes him about 19 in Berlin, 26 at the crash, 29 at the 1946 wedding, 32 at the 1949 crusade, 33 in Tokyo in 1950 and 80 in Nagano.']
+2026-11-27 08:04:51,756 INFO Story scope: event_sequence (writer) -- the 1943 crash and 47 days adrift; captivity as an unregistered prisoner, declared dead, tormented by Watanabe; the war at home: nightmares, drinking, a marriage ending; the 1949 crusade and forgiveness; forgiving the guards in Tokyo; the 1998 Nagano torch run, the refused meeting and the letter -- The forgiveness letter only means something after the raft, the camps and the war at home, so the film tells that one linked chain and leaves out childhood and the later honours.
+2026-11-27 08:04:51,918 INFO Director: ask 016-poster written (114501 chars, 0 attachments); waiting
+2026-11-27 08:06:37,928 INFO Director: ask 016-poster answered after 106s; notes: ['Age is set at about 33 (around 1950, the years of the 1949 conversion and the October 1950 Sugamo visit), not 80. The hook is about the act of forgiving, and a face from this period is easier to recognise than the 1998 face.', 'No pill: the hook reads without a badge.', 'Life elements avoid invented detail. There is no snow at the camp, no medals, and no picture of the guard.']
+2026-11-27 08:06:38,799 INFO Director: ask 017-montage written (230367 chars, 0 attachments); waiting
+2026-11-27 08:08:00,807 INFO Director: ask 017-montage answered after 82s; notes: ['Image 1 is placed on the relay route, not pinned to Nagano city: f102 says only that the leg was for the Nagano Games and near the former POW camp, so the camp is not named or shown.', "Watanabe is never shown. The facts give nothing about how he looked in 1998, and the hook is about Zamperini's attempt and the refusal. The closed gate in image 3 stands for that refusal, as the 'present the impossible' rule allows.", 'There is no letter or paper prop in image 2, because the letter (f105) comes after the refusal and must not be pulled forward into the attempt.', "Age 80 is taken from f102 and the spoken hook ('At eighty'). Images 2 and 3 follow f103's 'while there', so they sit in Japan in winter 1998."]
+2026-11-27 08:08:00,814 INFO Length plan: 116 ledger facts -> 880 words, 300-360s
+2026-11-27 08:08:20,015 INFO Estimated timings for 8 untimed word(s): the war over he was losing his marriage
+2026-11-27 08:08:21,881 INFO Estimated timings for 4 untimed word(s): and never wrote back
+2026-11-27 08:08:26,616 INFO Director: ask 018-narration written (445 chars, 0 attachments); waiting
+2026-11-27 08:08:38,618 INFO Director: ask 018-narration answered after 12s
+2026-11-27 08:08:38,619 INFO Name reveal ran 4.10s; using 'His name was Louis Zamperini, the Torrance Tornado.'
+2026-11-27 08:08:40,864 INFO Director: ask 019-character_registry written (12952 chars, 0 attachments); waiting
+2026-11-27 08:08:52,866 INFO Director: ask 019-character_registry answered after 12s
+2026-11-27 08:08:53,679 INFO Director: ask 020-character_registry written (16480 chars, 0 attachments); waiting
+2026-11-27 08:09:01,680 INFO Director: ask 020-character_registry answered after 8s
+2026-11-27 08:09:01,684 INFO Director: ask 021-character_registry written (16950 chars, 0 attachments); waiting
+2026-11-27 08:09:09,685 INFO Director: ask 021-character_registry answered after 8s
+2026-11-27 08:09:09,689 INFO Director: ask 022-shot_cards written (44424 chars, 0 attachments); waiting
 ```
