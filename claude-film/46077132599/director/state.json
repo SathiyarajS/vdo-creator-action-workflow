@@ -1,0 +1,228 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.001,
+   "notes": []
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.001,
+   "notes": []
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "005-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "006-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "007-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "008-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": [
+    "payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.",
+    "physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.",
+    "Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.",
+    "Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold)."
+   ]
+  },
+  {
+   "ask": "009-poster",
+   "stage": "poster",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": [
+    "Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.",
+    "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.",
+    "No pill: the two lines carry the hook without context."
+   ]
+  },
+  {
+   "ask": "010-montage",
+   "stage": "montage",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": [
+    "Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).",
+    "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.",
+    "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."
+   ]
+  },
+  {
+   "ask": "011-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 26.004,
+   "notes": [
+    "Kept the full name and the nickname, which is the one detail that says who he was. That leaves one word for the verb, so 'Meet' makes it a complete sentence in 5 words and about 10 syllables, which fits 2.3s.",
+    "Dropped 'the' before the nickname to stay within 5 words. 'Louis Zamperini was the Torrance Tornado' would take 6."
+   ]
+  },
+  {
+   "ask": "012-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
+  },
+  {
+   "ask": "013-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": [
+    "Cut 'and prison camps' to 'then prison' so the line runs shorter (about 0.3s less). It keeps 'Decades later', because that time gap is what gives the turn its weight.",
+    "13 words if 'forty-seven' counts as one. Nothing is added beyond the original hook, and the person is not named."
+   ]
+  },
+  {
+   "ask": "014-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "015-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "016-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "017-shot_cards",
+   "stage": "shot_cards",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.001,
+   "notes": [
+    "Scenes 1 and 2 stay on the ocean because the evidence keeps them there for 47 days. I broke the 'never four places of the same kind in a row' rule there and varied the shots instead: water level, sky, the raft floor, storm crest, overhead emptiness.",
+    "Scene 4 runs four home interiors in a row (4.5-4.8). The facts keep those years inside the house, so I changed rooms and staging and broke the run with the house exterior at 4.4 and 4.9.",
+    "'She was pregnant.' is only three words, so it shares one held frame with the strangling line (4.7), as the writer asked. The picture shows the instant after, not the act.",
+    "There are two callbacks instead of one: 5.9 returns to 3.4 (the guards he forgave) and 7.5-7.6 return to 3.6 (Watanabe). The writer asked that Watanabe's face be held and returned to at the peak. It is the only way to show him there without inventing a 1998 place for him.",
+    "MacArthur's list (3.6) is carried by a prisoner's-eye view of Watanabe rather than a still life of a document. That keeps scene 3's one object-record for the killed-in-action form (3.11).",
+    "'Lemon' is drawn as a defective bomber (open cowling, oil streaks), never as fruit. 'Married' is drawn as wedding bands at home, not a ceremony.",
+    "The registry gives no gender for Phillips, McNamara, Cynthia and Graham, so the prompts avoid gendered words for them beyond what the narration itself says.",
+    "The 24-word Green Hornet sentence is split at its comma (1.5/1.6) so neither picture holds past about 8 seconds.",
+    "In 7.3 the map marks Nagano only. The camp is not named in scene 7's facts."
+   ]
+  },
+  {
+   "ask": "018-visual_director",
+   "stage": "visual_director",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": [
+    "4.1 now shows him from behind as a small figure in the open gateway, so face_required is false and the face-led run is broken. I widened the shot from medium to wide so the open gate and the empty ground beyond carry the turn."
+   ]
+  },
+  {
+   "ask": "019-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "opus",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "020-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 72.009,
+   "notes": []
+  }
+ ],
+ "vision_calls": []
+}
