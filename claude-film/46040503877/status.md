@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 17:36:50 UTC
+# Run status at 2026-11-27 17:41:54 UTC
 
-- Job running for 20m23s
-- Director deadline in 2h24m
+- Job running for 25m27s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 18 asks answered
-- Waiting asks: 019-narration (waiting 0m06s)
+- Director: running, 22 asks answered
+- Waiting asks: 023-shot_cards (waiting 4m32s)
 
 ## Steps
 **keepalive**: completed skipped
@@ -47,14 +47,6 @@
 
 ## Last director events
 ```
-2026-11-27 17:25:06Z ask 007-table_read written (6552 chars, 0 attachments); waiting
-2026-11-27 17:25:20Z ask 007-table_read answered after 14s
-2026-11-27 17:26:02Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
-2026-11-27 17:26:02Z ask 008-repair written (69740 chars, 0 attachments); waiting
-2026-11-27 17:27:54Z ask 008-repair answered after 112s; notes: ["Left the hook and title alone. The hook can't be edited in this pass, and changing only the title would break its match with the spoken hook.", 'Made no optional cuts in scenes 6 and 7. Each sentence there carries a distinct, sourced step toward the letter.']
-2026-11-27 17:28:21Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
-2026-11-27 17:28:21Z ask 009-fact_check written (41281 chars, 0 attachments); waiting
-2026-11-27 17:29:07Z ask 009-fact_check answered after 46s
 2026-11-27 17:29:34Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
 2026-11-27 17:29:34Z ask 010-fact_check written (41277 chars, 0 attachments); waiting
 2026-11-27 17:30:20Z ask 010-fact_check answered after 46s
@@ -77,6 +69,14 @@
 2026-11-27 17:36:27Z ask 018-narration written (532 chars, 0 attachments); waiting
 2026-11-27 17:36:41Z ask 018-narration answered after 14s; notes: ["Trimmed only 'Then,' to reach 15 words; both halves and every fact stay as spoken, and the person is not named."]
 2026-11-27 17:36:43Z ask 019-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:59Z ask 019-narration answered after 16s
+2026-11-27 17:36:59Z ask 020-character_registry written (12646 chars, 0 attachments); waiting
+2026-11-27 17:37:09Z ask 020-character_registry answered after 10s
+2026-11-27 17:37:10Z ask 021-character_registry written (16439 chars, 0 attachments); waiting
+2026-11-27 17:37:16Z ask 021-character_registry answered after 6s
+2026-11-27 17:37:16Z ask 022-character_registry written (16909 chars, 0 attachments); waiting
+2026-11-27 17:37:22Z ask 022-character_registry answered after 6s
+2026-11-27 17:37:22Z ask 023-shot_cards written (44797 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -110,4 +110,12 @@
 2026-11-27 17:36:43,670 INFO Estimated timings for 2 untimed word(s): his torturer
 2026-11-27 17:36:43,751 WARNING Shorter hook 'He survived forty-seven days adrift and prison camps. Decades later, he wrote to his torturer.' ran 6.85s, not shorter than 6.60s; trying another
 2026-11-27 17:36:43,752 INFO Director: ask 019-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:59,754 INFO Director: ask 019-narration answered after 16s
+2026-11-27 17:36:59,772 INFO Director: ask 020-character_registry written (12646 chars, 0 attachments); waiting
+2026-11-27 17:37:09,773 INFO Director: ask 020-character_registry answered after 10s
+2026-11-27 17:37:10,117 INFO Director: ask 021-character_registry written (16439 chars, 0 attachments); waiting
+2026-11-27 17:37:16,118 INFO Director: ask 021-character_registry answered after 6s
+2026-11-27 17:37:16,122 INFO Director: ask 022-character_registry written (16909 chars, 0 attachments); waiting
+2026-11-27 17:37:22,123 INFO Director: ask 022-character_registry answered after 6s
+2026-11-27 17:37:22,127 INFO Director: ask 023-shot_cards written (44797 chars, 0 attachments); waiting
 ```
