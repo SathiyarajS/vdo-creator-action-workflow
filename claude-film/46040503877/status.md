@@ -1,9 +1,10 @@
-# Run status at 2026-11-27 17:31:47 UTC
+# Run status at 2026-11-27 17:36:50 UTC
 
-- Job running for 15m20s
-- Director deadline in 2h29m
-- Director: running, 11 asks answered
-- Waiting asks: none
+- Job running for 20m23s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 18 asks answered
+- Waiting asks: 019-narration (waiting 0m06s)
 
 ## Steps
 **keepalive**: completed skipped
@@ -26,13 +27,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (3s)
 - 17. Research the subject: completed success (151s)
 - 18. Reuse the earlier narration when its facts match: completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (666s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -46,20 +47,6 @@
 
 ## Last director events
 ```
-2026-11-27 17:18:23Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
-2026-11-27 17:18:23Z ask 002-ledger written (17335 chars, 0 attachments); waiting
-2026-11-27 17:18:23Z ask 001-ledger written (16242 chars, 0 attachments); waiting
-2026-11-27 17:18:23Z ask 003-ledger written (12560 chars, 0 attachments); waiting
-2026-11-27 17:18:53Z ask 001-ledger answered after 30s
-2026-11-27 17:19:21Z ask 002-ledger answered after 58s
-2026-11-27 17:19:37Z ask 003-ledger answered after 74s
-2026-11-27 17:19:37Z ask 004-ledger written (10003 chars, 0 attachments); waiting
-2026-11-27 17:19:47Z ask 004-ledger answered after 10s
-2026-11-27 17:19:48Z ask 005-dossier written (57776 chars, 0 attachments); waiting
-2026-11-27 17:20:20Z ask 005-dossier answered after 32s
-2026-11-27 17:20:20Z ask 006-article_sweep written (18320 chars, 0 attachments); waiting
-2026-11-27 17:20:50Z ask 006-article_sweep answered after 30s
-2026-11-27 17:25:06Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
 2026-11-27 17:25:06Z ask 007-table_read written (6552 chars, 0 attachments); waiting
 2026-11-27 17:25:20Z ask 007-table_read answered after 14s
 2026-11-27 17:26:02Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
@@ -74,4 +61,53 @@
 2026-11-27 17:30:31Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
 2026-11-27 17:30:31Z ask 011-fact_check written (41226 chars, 0 attachments); waiting
 2026-11-27 17:31:15Z ask 011-fact_check answered after 44s
+2026-11-27 17:31:59Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
+2026-11-27 17:32:01Z ask 012-idea_check written (51449 chars, 0 attachments); waiting
+2026-11-27 17:32:19Z ask 012-idea_check answered after 18s
+2026-11-27 17:32:19Z ask 013-screenplay written (13631 chars, 0 attachments); waiting
+2026-11-27 17:32:57Z ask 013-screenplay answered after 38s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
+2026-11-27 17:32:57Z ask 014-poster written (113872 chars, 0 attachments); waiting
+2026-11-27 17:33:59Z ask 014-poster answered after 62s; notes: ["Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.", "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.", 'No pill: the two lines carry the hook without context.']
+2026-11-27 17:34:00Z ask 015-montage written (234347 chars, 0 attachments); waiting
+2026-11-27 17:35:26Z ask 015-montage answered after 86s; notes: ['Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).', "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.", "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."]
+2026-11-27 17:35:49Z ask 016-narration written (445 chars, 0 attachments); waiting
+2026-11-27 17:36:05Z ask 016-narration answered after 16s; notes: ["Kept the name and the nickname, which says who he was; cut 'His name was' and 'once known as'. Seven words, one complete sentence, nothing added."]
+2026-11-27 17:36:07Z ask 017-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:25Z ask 017-narration answered after 18s; notes: ["Dropped 'Then' and 'to' to fit the word limit: 14 words, or 15 if 'forty-seven' counts as two. Both halves are kept: what he survived, and the letter decades later.", "Nothing new is added. 'Wrote his torturer' is still a complete spoken sentence."]
+2026-11-27 17:36:27Z ask 018-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:41Z ask 018-narration answered after 14s; notes: ["Trimmed only 'Then,' to reach 15 words; both halves and every fact stay as spoken, and the person is not named."]
+2026-11-27 17:36:43Z ask 019-narration written (532 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-11-27 17:31:59,063 INFO Director: run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-27 20:01:27Z
+2026-11-27 17:31:59,959 INFO Run 20261127T173159Z-6c1aa2a40358: selected Louis Zamperini
+2026-11-27 17:32:00,358 INFO Verified Louis Zamperini -> Louis Zamperini via wikidata Q11762840
+2026-11-27 17:32:00,958 WARNING No free Commons portrait for Louis Zamperini (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-11-27 17:32:01,037 INFO No signature for the reveal: No free signature linked to the verified subject
+2026-11-27 17:32:01,038 INFO Verified source and portrait; generating grounded script
+2026-11-27 17:32:01,041 INFO Director: ask 012-idea_check written (51449 chars, 0 attachments); waiting
+2026-11-27 17:32:19,044 INFO Director: ask 012-idea_check answered after 18s
+2026-11-27 17:32:19,059 INFO Director: ask 013-screenplay written (13631 chars, 0 attachments); waiting
+2026-11-27 17:32:57,064 INFO Director: ask 013-screenplay answered after 38s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
+2026-11-27 17:32:57,068 INFO Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+2026-11-27 17:32:57,208 INFO Director: ask 014-poster written (113872 chars, 0 attachments); waiting
+2026-11-27 17:33:59,215 INFO Director: ask 014-poster answered after 62s; notes: ["Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.", "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.", 'No pill: the two lines carry the hook without context.']
+2026-11-27 17:34:00,114 INFO Director: ask 015-montage written (234347 chars, 0 attachments); waiting
+2026-11-27 17:35:26,123 INFO Director: ask 015-montage answered after 86s; notes: ['Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).', "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.", "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."]
+2026-11-27 17:35:26,128 INFO Length plan: 118 ledger facts -> 872 words, 300-360s
+2026-11-27 17:35:29,272 INFO Estimated timings for 6 untimed word(s): later he wrote to his torturer
+2026-11-27 17:35:43,908 INFO Estimated timings for 4 untimed word(s): country first mourned him
+2026-11-27 17:35:49,122 INFO Director: ask 016-narration written (445 chars, 0 attachments); waiting
+2026-11-27 17:36:05,124 INFO Director: ask 016-narration answered after 16s; notes: ["Kept the name and the nickname, which says who he was; cut 'His name was' and 'once known as'. Seven words, one complete sentence, nothing added."]
+2026-11-27 17:36:05,125 INFO Name reveal ran 4.10s; using 'He was Louis Zamperini, the Torrance Tornado.'
+2026-11-27 17:36:07,023 INFO Director: ask 017-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:25,026 INFO Director: ask 017-narration answered after 18s; notes: ["Dropped 'Then' and 'to' to fit the word limit: 14 words, or 15 if 'forty-seven' counts as two. Both halves are kept: what he survived, and the letter decades later.", "Nothing new is added. 'Wrote his torturer' is still a complete spoken sentence."]
+2026-11-27 17:36:27,538 WARNING Shorter hook 'He survived forty-seven days adrift and prison camps. Decades later, he wrote his torturer.' ran 6.70s, not shorter than 6.60s; trying another
+2026-11-27 17:36:27,539 INFO Director: ask 018-narration written (532 chars, 0 attachments); waiting
+2026-11-27 17:36:41,540 INFO Director: ask 018-narration answered after 14s; notes: ["Trimmed only 'Then,' to reach 15 words; both halves and every fact stay as spoken, and the person is not named."]
+2026-11-27 17:36:43,670 INFO Estimated timings for 2 untimed word(s): his torturer
+2026-11-27 17:36:43,751 WARNING Shorter hook 'He survived forty-seven days adrift and prison camps. Decades later, he wrote to his torturer.' ran 6.85s, not shorter than 6.60s; trying another
+2026-11-27 17:36:43,752 INFO Director: ask 019-narration written (532 chars, 0 attachments); waiting
 ```

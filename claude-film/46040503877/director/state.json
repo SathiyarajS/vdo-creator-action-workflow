@@ -113,6 +113,89 @@
    "answered": true,
    "seconds": 44.005,
    "notes": []
+  },
+  {
+   "ask": "012-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
+  },
+  {
+   "ask": "013-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 38.004,
+   "notes": [
+    "payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.",
+    "physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.",
+    "Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.",
+    "Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold)."
+   ]
+  },
+  {
+   "ask": "014-poster",
+   "stage": "poster",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 62.007,
+   "notes": [
+    "Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.",
+    "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.",
+    "No pill: the two lines carry the hook without context."
+   ]
+  },
+  {
+   "ask": "015-montage",
+   "stage": "montage",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 86.009,
+   "notes": [
+    "Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).",
+    "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.",
+    "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."
+   ]
+  },
+  {
+   "ask": "016-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Kept the name and the nickname, which says who he was; cut 'His name was' and 'once known as'. Seven words, one complete sentence, nothing added."
+   ]
+  },
+  {
+   "ask": "017-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "Dropped 'Then' and 'to' to fit the word limit: 14 words, or 15 if 'forty-seven' counts as two. Both halves are kept: what he survived, and the letter decades later.",
+    "Nothing new is added. 'Wrote his torturer' is still a complete spoken sentence."
+   ]
+  },
+  {
+   "ask": "018-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": [
+    "Trimmed only 'Then,' to reach 15 words; both halves and every fact stay as spoken, and the person is not named."
+   ]
   }
  ],
  "vision_calls": []
