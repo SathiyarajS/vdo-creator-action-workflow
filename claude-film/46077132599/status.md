@@ -1,10 +1,10 @@
-# Run status at 2026-11-27 22:36:39 UTC
+# Run status at 2026-11-27 22:41:43 UTC
 
-- Job running for 5m15s
-- Director deadline in 2h39m
+- Job running for 10m19s
+- Director deadline in 2h34m
 - Film run: running
-- Director: running, 20 asks answered
-- Waiting asks: 021-visual_director (waiting 0m33s)
+- Director: running, 25 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -46,15 +46,6 @@
 
 ## Last director events
 ```
-2026-11-27 22:33:18Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 01:16:24Z
-2026-11-27 22:33:19Z ask 007-idea_check written (51449 chars, 0 attachments); answered from an earlier run (012-idea_check)
-2026-11-27 22:33:19Z ask 007-idea_check answered after 0s
-2026-11-27 22:33:19Z ask 008-screenplay written (13631 chars, 0 attachments); answered from an earlier run (013-screenplay)
-2026-11-27 22:33:19Z ask 008-screenplay answered after 0s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
-2026-11-27 22:33:20Z ask 009-poster written (113872 chars, 0 attachments); answered from an earlier run (014-poster)
-2026-11-27 22:33:20Z ask 009-poster answered after 0s; notes: ["Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.", "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.", 'No pill: the two lines carry the hook without context.']
-2026-11-27 22:33:21Z ask 010-montage written (234347 chars, 0 attachments); answered from an earlier run (015-montage)
-2026-11-27 22:33:21Z ask 010-montage answered after 0s; notes: ['Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).', "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.", "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."]
 2026-11-27 22:33:45Z ask 011-narration written (445 chars, 0 attachments); waiting
 2026-11-27 22:34:11Z ask 011-narration answered after 26s; notes: ["Kept the full name and the nickname, which is the one detail that says who he was. That leaves one word for the verb, so 'Meet' makes it a complete sentence in 5 words and about 10 syllables, which fits 2.3s.", "Dropped 'the' before the nickname to stay within 5 words. 'Louis Zamperini was the Torrance Tornado' would take 6."]
 2026-11-27 22:34:12Z ask 012-narration written (532 chars, 0 attachments); waiting
@@ -76,6 +67,15 @@
 2026-11-27 22:34:54Z ask 020-visual_reviewer written (186262 chars, 0 attachments); waiting
 2026-11-27 22:36:06Z ask 020-visual_reviewer answered after 72s
 2026-11-27 22:36:06Z ask 021-visual_director written (76922 chars, 0 attachments); waiting
+2026-11-27 22:40:00Z ask 021-visual_director answered after 234s; notes: ['1.1/1.2: 1.1 is now the runner himself, side-on at full effort. 1.2 is the empty, torn-up sand after the run, with no person in it, so the second beat shows a new stage (aftermath) and a new subject (the ground).', '1.8/1.9: 1.8 is now a chart with Oahu at the top and the crash marker far south, so the distance can be seen. 1.9 drops to water level with no map-like overhead view: wreckage and an empty life vest against the horizon.', "3.2: now a route chart through the four camps in the order of the facts. The facts only call Naoetsu 'northern Japan', and the chart claims nothing more precise.", "3.4 keeps the yard confrontation. 3.5 moves Watanabe alone into a barracks doorway at Ōmori. 3.6 shows MacArthur's list only as an object, unreadable, with no handover or occasion staged. 3.13 moves to Ōfuna, where he was held, unregistered, during 1944, close on his living face.", '5.1 stays the establishing crowd. 5.6 is now him face-on and still while the crowd files past, with no pulpit in view. 5.7 is Graham close at the pulpit, with no crowd. I dropped the looks_at/seen_by POV pair because the shots no longer form an eyeline.', '7.2 is now the mountain valley with a tiny runner and flame. That sets Nagano without a crowd close-up. 7.4 is close on his aged face lit by the flame, with no spectators, so the contrast sits on the man himself.', "Billy Graham's age in 5.7 ('about 30') is a role note for likeness only and never appears on screen."]
+2026-11-27 22:40:00Z ask 022-prompt_writer written (24550 chars, 0 attachments); waiting
+2026-11-27 22:40:18Z ask 022-prompt_writer answered after 18s
+2026-11-27 22:40:18Z ask 023-prompt_writer written (25393 chars, 0 attachments); waiting
+2026-11-27 22:40:40Z ask 023-prompt_writer answered after 22s
+2026-11-27 22:40:40Z ask 024-prompt_writer written (22641 chars, 0 attachments); waiting
+2026-11-27 22:41:00Z ask 024-prompt_writer answered after 20s
+2026-11-27 22:41:00Z ask 025-prompt_writer written (19398 chars, 0 attachments); waiting
+2026-11-27 22:41:18Z ask 025-prompt_writer answered after 18s
 ```
 
 ## End of the run log
@@ -122,4 +122,18 @@
 2026-11-27 22:34:54,159 INFO Director: ask 020-visual_reviewer written (186262 chars, 0 attachments); waiting
 2026-11-27 22:36:06,169 INFO Director: ask 020-visual_reviewer answered after 72s
 2026-11-27 22:36:06,172 INFO Director: ask 021-visual_director written (76922 chars, 0 attachments); waiting
+2026-11-27 22:40:00,201 INFO Director: ask 021-visual_director answered after 234s; notes: ['1.1/1.2: 1.1 is now the runner himself, side-on at full effort. 1.2 is the empty, torn-up sand after the run, with no person in it, so the second beat shows a new stage (aftermath) and a new subject (the ground).', '1.8/1.9: 1.8 is now a chart with Oahu at the top and the crash marker far south, so the distance can be seen. 1.9 drops to water level with no map-like overhead view: wreckage and an empty life vest against the horizon.', "3.2: now a route chart through the four camps in the order of the facts. The facts only call Naoetsu 'northern Japan', and the chart claims nothing more precise.", "3.4 keeps the yard confrontation. 3.5 moves Watanabe alone into a barracks doorway at Ōmori. 3.6 shows MacArthur's list only as an object, unreadable, with no handover or occasion staged. 3.13 moves to Ōfuna, where he was held, unregistered, during 1944, close on his living face.", '5.1 stays the establishing crowd. 5.6 is now him face-on and still while the crowd files past, with no pulpit in view. 5.7 is Graham close at the pulpit, with no crowd. I dropped the looks_at/seen_by POV pair because the shots no longer form an eyeline.', '7.2 is now the mountain valley with a tiny runner and flame. That sets Nagano without a crowd close-up. 7.4 is close on his aged face lit by the flame, with no spectators, so the contrast sits on the man himself.', "Billy Graham's age in 5.7 ('about 30') is a role note for likeness only and never appears on screen."]
+2026-11-27 22:40:00,224 INFO Director: ask 022-prompt_writer written (24550 chars, 0 attachments); waiting
+2026-11-27 22:40:18,226 INFO Director: ask 022-prompt_writer answered after 18s
+2026-11-27 22:40:18,229 INFO Director: ask 023-prompt_writer written (25393 chars, 0 attachments); waiting
+2026-11-27 22:40:40,232 INFO Director: ask 023-prompt_writer answered after 22s
+2026-11-27 22:40:40,235 INFO Director: ask 024-prompt_writer written (22641 chars, 0 attachments); waiting
+2026-11-27 22:41:00,237 INFO Director: ask 024-prompt_writer answered after 20s
+2026-11-27 22:41:00,240 INFO Director: ask 025-prompt_writer written (19398 chars, 0 attachments); waiting
+2026-11-27 22:41:18,242 INFO Director: ask 025-prompt_writer answered after 18s
+2026-11-27 22:41:18,280 INFO Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+::notice title=Film story::Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+2026-11-27 22:41:30,143 INFO Generated portrait for Louis Zamperini from the story's identity
+2026-11-27 22:41:30,144 WARNING Hook narration runs 7.20s, past the 5.3s planned name reveal
+2026-11-27 22:41:32,490 INFO Archive search: story terms ['Mutsuhiro Watanabe', 'Green Hornet', 'Russell Allen Phillips', 'Francis Pershing Mc', 'Marshall Islands']
 ```

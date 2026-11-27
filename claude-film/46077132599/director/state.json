@@ -222,7 +222,96 @@
    "answered": true,
    "seconds": 72.009,
    "notes": []
+  },
+  {
+   "ask": "021-visual_director",
+   "stage": "visual_director",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 234.028,
+   "notes": [
+    "1.1/1.2: 1.1 is now the runner himself, side-on at full effort. 1.2 is the empty, torn-up sand after the run, with no person in it, so the second beat shows a new stage (aftermath) and a new subject (the ground).",
+    "1.8/1.9: 1.8 is now a chart with Oahu at the top and the crash marker far south, so the distance can be seen. 1.9 drops to water level with no map-like overhead view: wreckage and an empty life vest against the horizon.",
+    "3.2: now a route chart through the four camps in the order of the facts. The facts only call Naoetsu 'northern Japan', and the chart claims nothing more precise.",
+    "3.4 keeps the yard confrontation. 3.5 moves Watanabe alone into a barracks doorway at \u014cmori. 3.6 shows MacArthur's list only as an object, unreadable, with no handover or occasion staged. 3.13 moves to \u014cfuna, where he was held, unregistered, during 1944, close on his living face.",
+    "5.1 stays the establishing crowd. 5.6 is now him face-on and still while the crowd files past, with no pulpit in view. 5.7 is Graham close at the pulpit, with no crowd. I dropped the looks_at/seen_by POV pair because the shots no longer form an eyeline.",
+    "7.2 is now the mountain valley with a tiny runner and flame. That sets Nagano without a crowd close-up. 7.4 is close on his aged face lit by the flame, with no spectators, so the contrast sits on the man himself.",
+    "Billy Graham's age in 5.7 ('about 30') is a role note for likeness only and never appears on screen."
+   ]
+  },
+  {
+   "ask": "022-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
+  },
+  {
+   "ask": "023-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
+  },
+  {
+   "ask": "024-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
+  },
+  {
+   "ask": "025-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.064,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.65,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.054,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.205,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.551,
+   "success": true
+  }
+ ]
 }
