@@ -22,7 +22,9 @@
     "7.4: protagonist face framing unverified after one repair (no face detected); review this shot before publishing",
     "Human review required: source receipts do not establish factual entailment.",
     "Verify existing music license and attribution before publishing.",
-    "Archive image at beat 3.5: File:Mutsuhiro Watanabe.jpg (shows: A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.). Check it matches the narration before publishing."
+    "Archive image at beat 3.5: File:Mutsuhiro Watanabe.jpg (shows: A black-and-white photograph of a man wearing a Japanese military uniform and cap, standing in front of a window.). Check it matches the narration before publishing.",
+    "Grip images failed: short.2.1",
+    "Grip images unchecked: short.4.1"
   ],
   "style_notes": [
     "narration repeats 'now he was' across scenes 2, 5",
@@ -476,6 +478,35 @@
           "f1 identifies him as an Olympic runner in beat 2. It has no source beat in this episode, so that beat's source_beat_ids list only the beats carrying f7 and f85.",
           "Beat 3's '1949' rests on f96 (the year of the crusade). f98 says the forgiveness came after it; the narration is fixed, so I left it as written."
         ]
+      },
+      {
+        "ask": "034-short_visuals",
+        "stage": "short_visuals",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 126.038,
+        "notes": [
+          "short.2.2: the line names the Bird as his chief tormentor, so the guard is Watanabe (char_002, per f85/f7) rather than an unnamed guard.",
+          "short.3.2: replaced the inherited guards-in-the-yard card with a close on his clenched fists in bed; the line is about his nightmares, and showing captors would look like dream imagery or an invented scene. The closer view is because the words move to the strangling detail, not to make up an angle change.",
+          "short.3.3: the line says he forgave them, so he sits head bowed with open hands at the crusade, not standing back reluctantly. It is an illustrative scene, with no Graham, pulpit or banners.",
+          "short.3.4: the inherited card showed a nightmare on 'the nightmares stopped', which contradicts the words. Now it is the same bedroom at dawn with him asleep in peace and his hands open, a deliberate callback to 3.1.",
+          "short.4.2/4.3: swapped so the picture follows the words. 'near his old camp' shows the empty wartime camp; 'tried to see the Bird. The Bird refused.' returns to Watanabe's wartime image, held, with no staged refusal. Watanabe appears three times (hook, the Bird named, the refusal), and each time the words are about him.",
+          "short.5.2: the empty desk keeps the doubt visible (f107: unknown whether he read it; no reply), with no reply and no death imagery."
+        ]
+      },
+      {
+        "ask": "035-short_cut",
+        "stage": "short_cut",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "The hook stays plain: no flash_reveal. The guard's face is already a strong first second.",
+          "No animations were offered and none are needed. Every cut stays a hard cut to match the Short's pace.",
+          "short.3.1 and short.3.2 are close in look but act as a 0.72s establish and a cut-in on the same nightmare, so both are kept."
+        ]
       }
     ],
     "vision_calls": [
@@ -576,13 +607,86 @@
         "provider": "openai",
         "seconds": 2.251,
         "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.02,
+        "success": true
+      },
+      {
+        "stage": "dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.02,
+        "success": true
       }
     ],
-    "answered": 33,
+    "answered": 35,
     "unanswered": []
   },
-  "elapsed_seconds": 1646.628434137,
+  "elapsed_seconds": 1965.892,
   "peak_rss_mib": 880.421875,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 97,
+  "short_story_warnings": [
+    "Grip images failed: short.2.1",
+    "Grip images unchecked: short.4.1"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 33.796,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 84,
+        "cached": 0,
+        "billable": 84,
+        "usd": 0.4032000000000008,
+        "unpriced": 0
+      }
+    ],
+    "images": 84,
+    "billable_images": 84,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.4032,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 18.047,
+    "scene_images": 275.286,
+    "picture_review": 74.493,
+    "final_cut": 360.582,
+    "main_render": 138.026,
+    "short_teaser_build": 457.226,
+    "kit_pack": 0.055
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2610,
+      "chapter_count": 8,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2823,
+      "chapter_count": 8,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }

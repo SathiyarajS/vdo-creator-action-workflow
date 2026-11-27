@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "ended",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -390,6 +390,19 @@
     "short.4.2/4.3: swapped so the picture follows the words. 'near his old camp' shows the empty wartime camp; 'tried to see the Bird. The Bird refused.' returns to Watanabe's wartime image, held, with no staged refusal. Watanabe appears three times (hook, the Bird named, the refusal), and each time the words are about him.",
     "short.5.2: the empty desk keeps the doubt visible (f107: unknown whether he read it; no reply), with no reply and no death imagery."
    ]
+  },
+  {
+   "ask": "035-short_cut",
+   "stage": "short_cut",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": [
+    "The hook stays plain: no flash_reveal. The guard's face is already a strong first second.",
+    "No animations were offered and none are needed. Every cut stays a hard cut to match the Short's pace.",
+    "short.3.1 and short.3.2 are close in look but act as a 0.72s establish and a cut-in on the same nightmare, so both are kept."
+   ]
   }
  ],
  "vision_calls": [
@@ -489,6 +502,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.251,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.02,
+   "success": true
+  },
+  {
+   "stage": "dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.02,
    "success": true
   }
  ]
