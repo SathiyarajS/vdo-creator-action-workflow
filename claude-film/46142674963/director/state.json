@@ -1,0 +1,118 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-suitability",
+   "stage": "suitability",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "No taste rule was broken; this is a suitability answer only."
+   ]
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 26.003,
+   "notes": [
+    "Compound sentences (s23, s36, s37, s38, s39, s40) are split into separate atomic facts."
+   ]
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.007,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 76.008,
+   "notes": []
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 72.008,
+   "notes": [
+    "Pure description sentences s148, s150 and s151 skipped, per the brief."
+   ]
+  },
+  {
+   "ask": "006-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 70.008,
+   "notes": []
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 70.006,
+   "notes": []
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 70.007,
+   "notes": []
+  },
+  {
+   "ask": "009-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.005,
+   "notes": [
+    "Returned no facts because the three source sentences are catalogue headings, not events of the life. Nothing was invented."
+   ]
+  },
+  {
+   "ask": "010-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Extraction only; kept to sentences that state an event or reaction, and left out reference-list titles."
+   ]
+  }
+ ],
+ "vision_calls": []
+}
