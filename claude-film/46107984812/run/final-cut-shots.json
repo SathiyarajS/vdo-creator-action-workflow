@@ -1,0 +1,1426 @@
+[
+ {
+  "shot": "scene-1-1#0",
+  "start": 9.63,
+  "seconds": 4.09,
+  "beat_id": "1.1.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/7aa913594484d1fc2b484c19f30e4d9e37c78f36460f6a5f226bf7c47b306d80.jpg",
+  "words": "Before his last mission, he ran a mile in under",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   },
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "MAY 1943"
+   }
+  ]
+ },
+ {
+  "shot": "scene-1-1#1",
+  "start": 13.72,
+  "seconds": 4.74,
+  "beat_id": "1.1.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/897385c7de383ee988011de014c62cb1db59ad6e10d8f67bfa139cf35210a622.jpg",
+  "words": "four minutes and twelve seconds. He ran it in sand.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:2",
+    "kind": "graphic",
+    "label": "12 SECONDS"
+   }
+  ]
+ },
+ {
+  "shot": "scene-1-1#2",
+  "start": 18.46,
+  "seconds": 7.96,
+  "beat_id": "1.3",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/14e372b7f4fec3a046f246b81245097c8ab84cb618617636d3b6f71d68855aa3.jpg",
+  "words": "Running had made him famous. He had raced for his country at the Olympics in Berlin.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-1-1#3",
+  "start": 26.42,
+  "seconds": 4.64,
+  "beat_id": "1.4",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-1.jpg",
+  "words": "Now he was a bombardier on B-24 bombers in the Pacific.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": true,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "archive",
+    "kind": "archive",
+    "label": "File:ZamperiniAndSuperMan.jpg"
+   }
+  ]
+ },
+ {
+  "shot": "scene-1-1#4",
+  "start": 31.06,
+  "seconds": 4.61,
+  "beat_id": "1.5",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/bb8188ad434f70573f7728576dd05aedafe13ba2d858f99c5e401678182f8312.jpg",
+  "words": "He and some of his old crewmates were sent to search for a lost plane and its crew,",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-1-1#5",
+  "start": 35.67,
+  "seconds": 5.16,
+  "beat_id": "1.6",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/56840dce036bed424d6b62af238d987885f3c7e4fd1567104d80c9248b61aab0.jpg",
+  "words": "in a bomber called Green Hornet. Pilots knew it as a lemon.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-1-1#6",
+  "start": 40.83,
+  "seconds": 5.79,
+  "beat_id": "1.7.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/f28e13cb61292e966ad8982102381e6767012fc9b57828f4864dbaaf8b339107.jpg",
+  "words": "On May 27th, 1943, mechanical trouble brought it down into the ocean,",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   },
+   {
+    "id": "graphic:3",
+    "kind": "graphic",
+    "label": "May 27th, 1943",
+    "text_styles": [
+     "handwritten_note",
+     "quote_on_ink",
+     "title_on_black"
+    ]
+   }
+  ]
+ },
+ {
+  "shot": "scene-1-1#7",
+  "start": 46.63,
+  "seconds": 6.56,
+  "beat_id": "1.7.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/43134cc54e8e3226490edc3ec8137427c86a99f93e7933bc148b1919c507481a.jpg",
+  "words": "850 miles south of Oahu. Eight of the eleven men aboard were killed.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "animation"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "overlay:animation",
+    "kind": "native_animation",
+    "label": "place_locator"
+   }
+  ]
+ },
+ {
+  "shot": "scene-1-1#8",
+  "start": 53.18,
+  "seconds": 3.75,
+  "beat_id": "1.10",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/d417a78dcba668cd993d16438baad1ebf36fe84538a5bc5f1961761168fb78ec.jpg",
+  "words": "Three came up alive. Now they were the ones who were lost.",
+  "move": "pull_out",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut",
+   "dissolve",
+   "push",
+   "whip",
+   "zoom_through"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "score_drop",
+    "kind": "score_drop",
+    "label": "Brief selected score drop"
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#0",
+  "start": 56.93,
+  "seconds": 6.51,
+  "beat_id": "2.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/a8b727765a2875508339c51d3781cf027c1d3b9acffc57f25e83bfc13a95737e.jpg",
+  "words": "The three were Zamperini, the pilot Russell Allen Phillips, and Francis Pershing McNamara.",
+  "move": "drift_right",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#1",
+  "start": 63.44,
+  "seconds": 4.36,
+  "beat_id": "2.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/32240360fa6ca7d398050d921d35c54dced85240e5aa87c73944cddcd9b1dbb2.jpg",
+  "words": "They had two small rafts and the few tools they could salvage.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "insert",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#2",
+  "start": 67.8,
+  "seconds": 4.06,
+  "beat_id": "2.3",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/8d1c36c83e7bf73aad441cd7b6cccdf0a4fd022da09baf0f25105743cd62645a.jpg",
+  "words": "On the first night, McNamara ate all of their emergency rations.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#3",
+  "start": 71.86,
+  "seconds": 8.0,
+  "beat_id": "2.4",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/91028dec4bfcbc65fd94072cd9c160f0024c95d4f47164963138f24aab1df57d.jpg",
+  "words": "So they lived on what the sea gave them: rainwater, small fish eaten raw, birds that landed on the raft.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#4",
+  "start": 79.86,
+  "seconds": 5.72,
+  "beat_id": "2.5",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/be755850e0de8464c727765115256455e84a2f0a6a0a31838f5c554fca178415.jpg",
+  "words": "They caught two albatrosses, ate one, and used pieces of it as bait.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#5",
+  "start": 85.58,
+  "seconds": 3.61,
+  "beat_id": "2.6.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/c29864ea33de102a8d7434d26f7c3ee70996bef42ae7d3c9022bd697ca952dae.jpg",
+  "words": "The sharks kept coming, and McNamara fought one",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#6",
+  "start": 89.2,
+  "seconds": 4.59,
+  "beat_id": "2.6.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/b569497ea8c0aae5a9a97d12e3e5cf19455aacbdaa70efb372b9d51406439182.jpg",
+  "words": "off with an oar. A storm nearly capsized them.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#7",
+  "start": 93.78,
+  "seconds": 3.07,
+  "beat_id": "2.8",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/37da0b6a99078b34f26d2667f6dc4675645338077bed4ba71612e292945316d2.jpg",
+  "words": "They tried to signal a search plane, and failed.",
+  "move": "tilt_up",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#8",
+  "start": 96.85,
+  "seconds": 6.0,
+  "beat_id": "2.9.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/e9fef9f9127591c17a59c58735d97b4b1f9df509c5e6a5de6d49cc7817bb63e7.jpg",
+  "words": "But a Japanese bomber found them, strafed them again and again, and punctured the raft.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   },
+   {
+    "id": "sound:1",
+    "kind": "sound",
+    "label": "hit_low at 39.920s"
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#9",
+  "start": 102.85,
+  "seconds": 4.6,
+  "beat_id": "2.9.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/d69c97197afffd26574a20de191524d7689d38cb4187157fb5b056d3f4801221.jpg",
+  "words": "Not one man was hit. On the thirty-third day, McNamara died.",
+  "move": "static",
+  "transition_out": "dissolve",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#10",
+  "start": 107.45,
+  "seconds": 4.04,
+  "beat_id": "2.12",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/b725763d4a4977ca2a5b364c20bd1c40f20a469a3a29aa2e711ea10e3612d67a.jpg",
+  "words": "Zamperini and Phillips wrapped his body and pushed it over the side.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "score_drop",
+    "kind": "score_drop",
+    "label": "Brief selected score drop"
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#11",
+  "start": 111.49,
+  "seconds": 5.04,
+  "beat_id": "2.13",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/ede25bf10ceabc26fe74ab2223f4dd858cc3b8c973cdc6193144fd06431cde08.jpg",
+  "words": "Then there were two men, with fourteen more days to go, and little food or water.",
+  "move": "pull_out",
+  "transition_out": "dissolve",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-2-1#12",
+  "start": 116.53,
+  "seconds": 3.58,
+  "beat_id": "2.14.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/6567b9607224beac8989e83b2657d5ab6676e01549377e1213e291901921ad00.jpg",
+  "words": "On the forty-seventh day, they reached the Marshall Islands,",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "On the forty-seventh day",
+    "text_styles": [
+     "handwritten_note",
+     "quote_on_ink",
+     "title_on_black"
+    ]
+   }
+  ]
+ },
+ {
+  "shot": "scene-2-1#13",
+  "start": 120.11,
+  "seconds": 4.09,
+  "beat_id": "2.14.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/e90db41b04d633b07e58e467af1c4e21769fbc1fb8d85b3563b4d8700a1b2945.jpg",
+  "words": "then held by Japan. They were taken prisoner at once.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "struggle",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut",
+   "dissolve",
+   "push",
+   "whip",
+   "zoom_through"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-3-1#0",
+  "start": 124.2,
+  "seconds": 7.89,
+  "beat_id": "3.1.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/8e4029668aacef751b434fb1409be4a4e91aa51884be230363c0227c41f5a759.jpg",
+  "words": "Capture did not end the ordeal. It began a new one. He was moved through four camps, from Kwajalein Atoll to Naoetsu in the north of Japan,",
+  "move": "pull_out",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-3-1#1",
+  "start": 132.09,
+  "seconds": 6.29,
+  "beat_id": "3.1.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/88cdbecd4bba5b7e0226bb027f68217f814cd0b8df1247943304519e3831e8c0.jpg",
+  "words": "and he was never registered as a prisoner of war. He was beaten and tortured, because he was a famous Olympic runner.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:2",
+    "kind": "graphic",
+    "label": "never registered as a prisoner of war",
+    "text_styles": [
+     "handwritten_note",
+     "quote_on_ink",
+     "title_on_black"
+    ]
+   }
+  ]
+ },
+ {
+  "shot": "scene-3-1#2",
+  "start": 138.38,
+  "seconds": 5.84,
+  "beat_id": "3.4",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+  "words": "At the last two camps, his chief tormentor was a guard named Mutsuhiro Watanabe, known as the Bird.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": true,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "archive",
+    "kind": "archive",
+    "label": "File:Mutsuhiro Watanabe.jpg"
+   },
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "MUTSUHIRO WATANABE"
+   }
+  ]
+ },
+ {
+  "shot": "scene-3-1#3",
+  "start": 144.22,
+  "seconds": 4.12,
+  "beat_id": "3.5.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/c796aded2e23d21c478790e6c941b421a35e3d37c0c6b9a3b47aa8fc67cbae5c.jpg",
+  "words": "General Douglas MacArthur would later put him on his list of the forty",
+  "move": "tilt_down",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-3-1#4",
+  "start": 148.34,
+  "seconds": 4.53,
+  "beat_id": "3.5.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/12bb76245da5ac3704d0d2a0f03b8af8af76b7028b2c00b16bea01454c614709.jpg",
+  "words": "most wanted war criminals in Japan. Even there, Zamperini found something to give.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   }
+  ]
+ },
+ {
+  "shot": "scene-3-1#5",
+  "start": 152.87,
+  "seconds": 4.44,
+  "beat_id": "3.7",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/9e7ad6e78ef9f3b8731e996118b3f9a510370d389a2b3109b98a2e33713e4751.jpg",
+  "words": "He wrote out Italian recipes, to keep the other prisoners' minds off the food.",
+  "move": "tilt_down",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "insert",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-3-1#6",
+  "start": 157.31,
+  "seconds": 5.68,
+  "beat_id": "3.8",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/c33b91517ab5b4332db94d53bc9e58f731fe5bf0f9e98ce8678734b33670d043.jpg",
+  "words": "A fellow prisoner, Pappy Boyington, remembered it in his book. At home, he had simply vanished.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "reaction",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-3-1#7",
+  "start": 162.99,
+  "seconds": 4.94,
+  "beat_id": "3.10",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/457ddce6cbe446959d9718dce4183554676c902effcfd5a50b740c1fee387932.jpg",
+  "words": "A year and a day after he disappeared, his status was changed to killed in action.",
+  "move": "tilt_down",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:3",
+    "kind": "graphic",
+    "label": "killed in action",
+    "text_styles": [
+     "handwritten_note",
+     "quote_on_ink",
+     "title_on_black"
+    ]
+   }
+  ]
+ },
+ {
+  "shot": "scene-3-1#8",
+  "start": 167.93,
+  "seconds": 4.87,
+  "beat_id": "3.11",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/5fcace41d2fae23f39dd860560ec355ee125d98c8ec3a340d841b5afe3c7a0b2.jpg",
+  "words": "President Franklin D. Roosevelt sent his parents a condolence note. Their son was alive.",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut",
+   "dissolve",
+   "push",
+   "whip",
+   "zoom_through"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-4-1#0",
+  "start": 172.8,
+  "seconds": 7.87,
+  "beat_id": "4.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/524db8cd3ece192b90211b88e827ff710cf030919ed5ebdf04438bd21c0c18b0.jpg",
+  "words": "He was found alive only when the war ended. He came home to a hero's welcome, and in 1946 he married Cynthia Applewhite.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "1946"
+   }
+  ]
+ },
+ {
+  "shot": "scene-4-1#1",
+  "start": 180.67,
+  "seconds": 3.51,
+  "beat_id": "4.4.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/5003ed9e4bdfd8e8c08328d3b41c81ee7d013d3b61581919c612fe968f3602cd.jpg",
+  "words": "But the war came home with him. As he later told it,",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-4-1#2",
+  "start": 184.18,
+  "seconds": 5.11,
+  "beat_id": "4.4.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/c16abb5a6f22598207a6739c447de4dbabf636f35c0365419e59d7b04eba3d38.jpg",
+  "words": "he had nightmares about strangling his former captors, and he began drinking heavily, trying to forget.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [
+   "explainer"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "explainer:effects:1",
+    "kind": "explainer_item",
+    "label": "depth"
+   }
+  ]
+ },
+ {
+  "shot": "scene-4-1#3",
+  "start": 189.29,
+  "seconds": 5.0,
+  "beat_id": "4.6",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/00108ab7d95c31cfa72eefab34b8af12622fd5c043395489de5544d5dd4308e4.jpg",
+  "words": "Once, without meaning to, he was strangling Cynthia. She was pregnant.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "score_drop",
+    "kind": "score_drop",
+    "label": "Brief selected score drop"
+   }
+  ]
+ },
+ {
+  "shot": "scene-4-1#4",
+  "start": 194.29,
+  "seconds": 4.2,
+  "beat_id": "4.7",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/b9e3dec966ea07121c6fe7d4c3003506fab77021ae6501afd3811873f50bd294.jpg",
+  "words": "The drinking became an addiction, and Cynthia set out to divorce him.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-4-1#5",
+  "start": 198.49,
+  "seconds": 3.91,
+  "beat_id": "4.8",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/71bd9f7c34d0347d1d82647d880823aa44f2c766895e82c8a4997d32d31a5d69.jpg",
+  "words": "He had outlasted the sea and the camps. Now he was losing his wife.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "loss",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut",
+   "dissolve",
+   "push",
+   "whip",
+   "zoom_through"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-5-1#0",
+  "start": 202.4,
+  "seconds": 5.25,
+  "beat_id": "5.1.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/2e8a853a9d97ef1a3fe51ae1e1bf49384fa49cb52a53c19be38831f14d044b62.jpg",
+  "words": "Cynthia went first. She attended one of Billy Graham's evangelistic crusades in Los Angeles,",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-5-1#1",
+  "start": 207.65,
+  "seconds": 4.62,
+  "beat_id": "5.1.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/3ee1c2777d342849a14e445d1ec42d0d61e647de25bd2041cca8cc69913f455c.jpg",
+  "words": "became a born-again Christian, and told her husband she no longer wanted a divorce.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-5-1#2",
+  "start": 212.28,
+  "seconds": 3.75,
+  "beat_id": "5.1.3",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/2cf153543b3a8047013222f7bae76b5004ff6cf3ab4a3f93f49f1c55dea70407.jpg",
+  "words": "Then she and her Christian friends urged him to go too.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-5-1#3",
+  "start": 216.03,
+  "seconds": 6.8,
+  "beat_id": "5.4",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/f8a947dce822dc5d0c1158e8af91e93a8b5c129ccf80578a15c35d17d844e58c.jpg",
+  "words": "He could go on as he was, drinking to forget. Or he could go. In 1949, reluctantly, he went.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "1949"
+   }
+  ]
+ },
+ {
+  "shot": "scene-5-1#4",
+  "start": 222.83,
+  "seconds": 7.16,
+  "beat_id": "5.6",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/ed80856d143a6a9b0fb69af4cc72655045b89a4c7bdf990a9f99fcf99e553240.jpg",
+  "words": "Graham's preaching reminded him of the prayers he had made on the raft and in the camps. And Zamperini committed his life to Christ.",
+  "move": "tilt_up",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-5-1#5",
+  "start": 229.99,
+  "seconds": 6.18,
+  "beat_id": "5.8",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/1a5bd0d16d1bd1c5bded20dd1056985c1e0cbf8c7adb685da173b8823985314e.jpg",
+  "words": "Then he forgave his captors. The guards who had beaten him. And the nightmares about strangling them stopped.",
+  "move": "pull_out",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "growth",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "overlay:look_style",
+    "kind": "shot_graphic",
+    "label": "look_style"
+   }
+  ]
+ },
+ {
+  "shot": "scene-6-1#0",
+  "start": 236.17,
+  "seconds": 6.51,
+  "beat_id": "6.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-3.jpg",
+  "words": "Graham helped him start a new life as an evangelist. But Zamperini did more than preach forgiveness.",
+  "move": "drift_right",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "resolve",
+  "archive_picture": true,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "archive",
+    "kind": "archive",
+    "label": "File:Louis Zamperini 1953.jpg"
+   },
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "LOUIS ZAMPERINI"
+   }
+  ]
+ },
+ {
+  "shot": "scene-6-1#1",
+  "start": 242.68,
+  "seconds": 4.98,
+  "beat_id": "6.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/d7575ed511279c1aa25407e792a17d875f9d787ddfd543a3e3699d188dce09db.jpg",
+  "words": "He went to see many of the guards from his prison days, to tell them he had forgiven them.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "resolve",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-6-1#2",
+  "start": 247.66,
+  "seconds": 6.32,
+  "beat_id": "6.3.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/d42233df644eb191fdb69fa67d68a57622f741d87d41b36f2d3ae614c1409891.jpg",
+  "words": "In October 1950, five years after the camps, he visited a Tokyo prison that held many war criminals,",
+  "move": "tilt_up",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "resolve",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:2",
+    "kind": "graphic",
+    "label": "1950"
+   }
+  ]
+ },
+ {
+  "shot": "scene-6-1#3",
+  "start": 253.98,
+  "seconds": 5.24,
+  "beat_id": "6.3.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/807e357ea9b1121bea3fa44b854c7a401887371ef05ced1d8d85ecab7dc33e31.jpg",
+  "words": "and told them he forgave them. Some, he later said, became Christians in response.",
+  "move": "tilt_up",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "resolve",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-6-1#4",
+  "start": 259.22,
+  "seconds": 5.45,
+  "beat_id": "6.6",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/8c086e2fb29a2a203aa8674a3a1acb7bd28086f6365f654cab50955ba3512b92.jpg",
+  "words": "But one man was not there to hear it. The Bird had evaded prosecution as a war criminal.",
+  "move": "pull_out",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "resolve",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut",
+   "dissolve",
+   "push",
+   "whip",
+   "zoom_through"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "score_drop",
+    "kind": "score_drop",
+    "label": "Brief selected score drop"
+   }
+  ]
+ },
+ {
+  "shot": "scene-7-1#0",
+  "start": 264.67,
+  "seconds": 4.39,
+  "beat_id": "7.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/66a58053216be72951e85f2574878bbf99387c2c0a15677ba3a8000b5212f38c.jpg",
+  "words": "In January 1998, he came back to Japan with a torch in his hand.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "scene_music",
+    "kind": "scene_music",
+    "label": "bgm_main_climax.wav"
+   },
+   {
+    "id": "graphic:1",
+    "kind": "graphic",
+    "label": "JANUARY 1998"
+   }
+  ]
+ },
+ {
+  "shot": "scene-7-1#1",
+  "start": 269.06,
+  "seconds": 3.67,
+  "beat_id": "7.2.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/221f767c3d93db7e6b503313505e1871881154d25e9a70fa434d1942751634ec.jpg",
+  "words": "He was eighty years old, running a leg of the Olympic torch relay for",
+  "move": "drift_left",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "graphic:2",
+    "kind": "graphic",
+    "label": "80 YEARS"
+   }
+  ]
+ },
+ {
+  "shot": "scene-7-1#2",
+  "start": 272.73,
+  "seconds": 4.47,
+  "beat_id": "7.2.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/38a702cd5fb4619e6f1564f577a8ec1cd989a78640718c8a8bb862509d739e52.jpg",
+  "words": "the Winter Olympics in Nagano, not far from the camp where he had been held.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [
+   "animation"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "overlay:animation",
+    "kind": "native_animation",
+    "label": "place_locator"
+   }
+  ]
+ },
+ {
+  "shot": "scene-7-1#3",
+  "start": 277.2,
+  "seconds": 3.8,
+  "beat_id": "7.4",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/78a500642515140c2f84c9c694baebf51268b92fbb131a9c4a84fca62dbd4a92.jpg",
+  "words": "The runner they had beaten for being a runner was carrying the Olympic flame.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "insert",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-7-1#4",
+  "start": 281.0,
+  "seconds": 4.03,
+  "beat_id": "7.5.1",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/83fc144017a09f248969787cae818170d16dc402d21119b9bbea58ae12f3f599.jpg",
+  "words": "While he was there, he tried to meet Mutsuhiro Watanabe. The Bird.",
+  "move": "static",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [
+   "animation"
+  ],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "overlay:animation",
+    "kind": "native_animation",
+    "label": "visual_callback"
+   },
+   {
+    "id": "music_cue:1",
+    "kind": "music_cue",
+    "label": "default at 16.330s"
+   }
+  ]
+ },
+ {
+  "shot": "scene-7-1#5",
+  "start": 285.02,
+  "seconds": 4.12,
+  "beat_id": "7.5.2",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/fd77d74d92ebceb08ed0b6539fe4b16bec5f433b4dab2e573b7989585ae334b0.jpg",
+  "words": "Watanabe refused to see him. So Zamperini wrote to him instead.",
+  "move": "static",
+  "transition_out": "dissolve",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "new",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-7-1#6",
+  "start": 289.15,
+  "seconds": 4.96,
+  "beat_id": "7.8",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/040cf7cbad17e9e051435588b929d5e9f9af59ffeff1ba052a077f8453237747.jpg",
+  "words": "He had suffered great mistreatment from him, the letter said, and he had forgiven him.",
+  "move": "push_in",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "insert",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": []
+ },
+ {
+  "shot": "scene-7-1#7",
+  "start": 294.11,
+  "seconds": 4.13,
+  "beat_id": "7.9",
+  "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/5ef1048ee5c665150c6c72d1e422d979fbf9b41dcf873d707ab0225d222e4878.jpg",
+  "words": "No reply ever came. No one knows whether Watanabe even read it.",
+  "move": "pull_out",
+  "transition_out": "cut",
+  "cut_in": false,
+  "owned_by": null,
+  "coverage": "time",
+  "emotion": "wisdom",
+  "archive_picture": false,
+  "graphics": [],
+  "direction": null,
+  "transitions_at_scene_join": [
+   "cut"
+  ],
+  "recipe_transition": null,
+  "wall_group": null,
+  "removable_choices": [
+   {
+    "id": "music_cue:2",
+    "kind": "music_cue",
+    "label": "silence at 29.440s"
+   }
+  ]
+ }
+]
