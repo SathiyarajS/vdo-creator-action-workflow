@@ -387,7 +387,207 @@
    "answered": true,
    "seconds": 22.003,
    "notes": []
+  },
+  {
+   "ask": "035-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 120.015,
+   "notes": []
+  },
+  {
+   "ask": "036-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 102.013,
+   "notes": [
+    "1.6 now shows the untouched vessel with a hand held back, a different image from the pouring in 1.5, which becomes a wide yard view.",
+    "5.6 is an object shot of the packed bundle with no people, so it differs from 5.5's couple in the room.",
+    "5.7 no longer puts the couple at Pandharpur: the fact says only that he refused to let her go.",
+    "4.11 shows the yielding at the long table with no cell or bedside scene, which the facts do not describe.",
+    "6.8, 6.10 and 6.11 move off the speaker at the lectern: a shared classroom, the rough draft beneath the bound draft, and the listening hall.",
+    "7.5, 7.7 and 7.8 get separate subjects: the road in, the couple with the monk (f210), and close seated rows."
+   ]
+  },
+  {
+   "ask": "037-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": []
+  },
+  {
+   "ask": "038-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
+  },
+  {
+   "ask": "039-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
+  },
+  {
+   "ask": "040-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
+  },
+  {
+   "ask": "041-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": []
+  },
+  {
+   "ask": "042-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.",
+    "The New York clip is from 1905, not 1913, but it shows the same city and a similar period."
+   ]
+  },
+  {
+   "ask": "043-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": [
+    "Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.",
+    "Title is 71 characters including the name; the hook is in the first 55."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.954,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.355,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.722,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.039,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.229,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.374,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.634,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.659,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.098,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.254,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.811,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.794,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.777,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.432,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.294,
+   "success": true
+  }
+ ]
 }

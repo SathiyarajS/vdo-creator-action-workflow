@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 12:37:54 UTC
+# Run status at 2026-11-28 12:42:59 UTC
 
-- Job running for 35m35s
-- Director deadline in 2h09m
+- Job running for 40m40s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 34 asks answered
-- Waiting asks: 035-visual_reviewer (waiting 1m57s)
+- Director: running, 43 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed success
@@ -53,23 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:21:50Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:21:50Z ask 022-fact_check written (76117 chars, 0 attachments); waiting
-2026-11-28 12:22:54Z ask 022-fact_check answered after 64s; notes: ["Only one flag: 'every day' with the gunny sack is not in the source; the rest follows the facts or the article."]
-2026-11-28 12:23:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:23:01Z ask 023-settle written (42615 chars, 0 attachments); waiting
-2026-11-28 12:23:09Z ask 023-settle answered after 8s
-2026-11-28 12:23:43Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:23:46Z ask 024-idea_check written (126737 chars, 0 attachments); waiting
-2026-11-28 12:24:12Z ask 024-idea_check answered after 26s; notes: ['Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).', 'No doubt markers were needed: the facts record no disputed claims.']
-2026-11-28 12:24:12Z ask 025-screenplay written (18315 chars, 0 attachments); waiting
-2026-11-28 12:24:48Z ask 025-screenplay answered after 36s; notes: ['Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.', 'physical_description left empty: no fact describes how he looks.', 'Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).', "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."]
-2026-11-28 12:24:49Z ask 026-poster written (186812 chars, 0 attachments); waiting
-2026-11-28 12:25:27Z ask 026-poster answered after 38s; notes: ["Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.", "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."]
-2026-11-28 12:25:29Z ask 027-montage written (621476 chars, 0 attachments); waiting
-2026-11-28 12:26:07Z ask 027-montage answered after 38s; notes: ["Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.", 'Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.', 'Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident.']
-2026-11-28 12:26:37Z ask 028-narration written (450 chars, 0 attachments); waiting
-2026-11-28 12:26:49Z ask 028-narration answered after 12s
 2026-11-28 12:26:51Z ask 029-character_registry written (12760 chars, 0 attachments); waiting
 2026-11-28 12:27:03Z ask 029-character_registry answered after 12s
 2026-11-28 12:27:04Z ask 030-character_registry written (20725 chars, 0 attachments); waiting
@@ -83,6 +66,23 @@
 2026-11-28 12:35:34Z ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
 2026-11-28 12:35:56Z ask 034-shot_prompts answered after 22s
 2026-11-28 12:35:56Z ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
+2026-11-28 12:37:56Z ask 035-visual_reviewer answered after 120s
+2026-11-28 12:37:56Z ask 036-visual_director written (79166 chars, 0 attachments); waiting
+2026-11-28 12:39:38Z ask 036-visual_director answered after 102s; notes: ['1.6 now shows the untouched vessel with a hand held back, a different image from the pouring in 1.5, which becomes a wide yard view.', "5.6 is an object shot of the packed bundle with no people, so it differs from 5.5's couple in the room.", '5.7 no longer puts the couple at Pandharpur: the fact says only that he refused to let her go.', '4.11 shows the yielding at the long table with no cell or bedside scene, which the facts do not describe.', '6.8, 6.10 and 6.11 move off the speaker at the lectern: a shared classroom, the rough draft beneath the bound draft, and the listening hall.', '7.5, 7.7 and 7.8 get separate subjects: the road in, the couple with the monk (f210), and close seated rows.']
+2026-11-28 12:39:39Z ask 037-prompt_writer written (20246 chars, 0 attachments); waiting
+2026-11-28 12:39:59Z ask 037-prompt_writer answered after 20s
+2026-11-28 12:39:59Z ask 038-prompt_writer written (24919 chars, 0 attachments); waiting
+2026-11-28 12:40:21Z ask 038-prompt_writer answered after 22s
+2026-11-28 12:40:21Z ask 039-prompt_writer written (21558 chars, 0 attachments); waiting
+2026-11-28 12:40:43Z ask 039-prompt_writer answered after 22s
+2026-11-28 12:40:43Z ask 040-prompt_writer written (22170 chars, 0 attachments); waiting
+2026-11-28 12:41:05Z ask 040-prompt_writer answered after 22s
+2026-11-28 12:41:05Z ask 041-prompt_writer written (19802 chars, 0 attachments); waiting
+2026-11-28 12:41:25Z ask 041-prompt_writer answered after 20s
+2026-11-28 12:41:39Z ask 042-archive_match written (24118 chars, 0 attachments); waiting
+2026-11-28 12:41:55Z ask 042-archive_match answered after 16s; notes: ['Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.', 'The New York clip is from 1905, not 1913, but it shows the same city and a similar period.']
+2026-11-28 12:42:01Z ask 043-metadata written (136722 chars, 0 attachments); waiting
+2026-11-28 12:42:21Z ask 043-metadata answered after 20s; notes: ["Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.", 'Title is 71 characters including the name; the hook is in the first 55.']
 ```
 
 ## End of the run log
@@ -121,4 +121,26 @@
 2026-11-28 12:35:34,922 INFO Director: ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
 2026-11-28 12:35:56,925 INFO Director: ask 034-shot_prompts answered after 22s
 2026-11-28 12:35:56,955 INFO Director: ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
+2026-11-28 12:37:56,970 INFO Director: ask 035-visual_reviewer answered after 120s
+2026-11-28 12:37:56,975 INFO Director: ask 036-visual_director written (79166 chars, 0 attachments); waiting
+2026-11-28 12:39:38,988 INFO Director: ask 036-visual_director answered after 102s; notes: ['1.6 now shows the untouched vessel with a hand held back, a different image from the pouring in 1.5, which becomes a wide yard view.', "5.6 is an object shot of the packed bundle with no people, so it differs from 5.5's couple in the room.", '5.7 no longer puts the couple at Pandharpur: the fact says only that he refused to let her go.', '4.11 shows the yielding at the long table with no cell or bedside scene, which the facts do not describe.', '6.8, 6.10 and 6.11 move off the speaker at the lectern: a shared classroom, the rough draft beneath the bound draft, and the listening hall.', '7.5, 7.7 and 7.8 get separate subjects: the road in, the couple with the monk (f210), and close seated rows.']
+2026-11-28 12:39:39,026 INFO Director: ask 037-prompt_writer written (20246 chars, 0 attachments); waiting
+2026-11-28 12:39:59,029 INFO Director: ask 037-prompt_writer answered after 20s
+2026-11-28 12:39:59,033 INFO Director: ask 038-prompt_writer written (24919 chars, 0 attachments); waiting
+2026-11-28 12:40:21,036 INFO Director: ask 038-prompt_writer answered after 22s
+2026-11-28 12:40:21,041 INFO Director: ask 039-prompt_writer written (21558 chars, 0 attachments); waiting
+2026-11-28 12:40:43,044 INFO Director: ask 039-prompt_writer answered after 22s
+2026-11-28 12:40:43,048 INFO Director: ask 040-prompt_writer written (22170 chars, 0 attachments); waiting
+2026-11-28 12:41:05,050 INFO Director: ask 040-prompt_writer answered after 22s
+2026-11-28 12:41:05,054 INFO Director: ask 041-prompt_writer written (19802 chars, 0 attachments); waiting
+2026-11-28 12:41:25,057 INFO Director: ask 041-prompt_writer answered after 20s
+2026-11-28 12:41:25,119 INFO Story scope: life_arc (writer) -- barred from the water at school; degrees abroad, and the water jug at a Bombay college; the marches for water and temple entry; the Poona Pact during Gandhi's fast; the vow to leave Hinduism; chairing the drafting of the Constitution; the conversion at Nagpur and his death -- The change the film is about, from a boy barred from the water to the man who chaired the drafting of a law abolishing untouchability, only lands across the phases of his life.
+::notice title=Film story::Story scope: life_arc (writer) -- barred from the water at school; degrees abroad, and the water jug at a Bombay college; the marches for water and temple entry; the Poona Pact during Gandhi's fast; the vow to leave Hinduism; chairing the drafting of the Constitution; the conversion at Nagpur and his death -- The change the film is about, from a boy barred from the water to the man who chaired the drafting of a law abolishing untouchability, only lands across the phases of his life.
+2026-11-28 12:41:25,150 WARNING Hook narration runs 6.90s, past the 5.3s planned name reveal
+2026-11-28 12:41:25,158 WARNING Beat 7.1 runs 7.7s and has no usable split point; holding the frame
+2026-11-28 12:41:29,341 INFO Archive search: story terms ['Elphinstone High School', 'Columbia University', 'New York', 'Kalaram Temple', 'Mahatma Gandhi']
+2026-11-28 12:41:39,305 INFO Director: ask 042-archive_match written (24118 chars, 0 attachments); waiting
+2026-11-28 12:41:55,308 INFO Director: ask 042-archive_match answered after 16s; notes: ['Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.', 'The New York clip is from 1905, not 1913, but it shows the same city and a similar period.']
+2026-11-28 12:42:01,207 INFO Director: ask 043-metadata written (136722 chars, 0 attachments); waiting
+2026-11-28 12:42:21,210 INFO Director: ask 043-metadata answered after 20s; notes: ["Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.", 'Title is 71 characters including the name; the hook is in the first 55.']
 ```
