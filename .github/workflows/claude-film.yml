@@ -747,6 +747,72 @@ jobs:
             { echo "## New effect for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
           done
 
+      - name: Propose kept HTML animations for review
+        if: ${{ success() && steps.verdict.outputs.stop != 'true' }}
+        env:
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+          RUN_ID: ${{ github.run_id }}
+          GH_TOKEN: ${{ secrets.VIDEO_CREATOR_PR_TOKEN }}
+        run: |
+          # Pages the film drew for its own shots, kept by the final-cut review. They ran
+          # only inside that film; this step re-checks each (static, never run) and puts it
+          # on its own branch as a draft PR so later films can use it by name. Never main.
+          if [ ! -d work/motion-proposals ]; then exit 0; fi
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=Motion proposals::Not proposing from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=Motion proposals::Tracked files changed; nothing will be pushed"
+            exit 0
+          fi
+          git config user.name "claude-director[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          start=$(git rev-parse HEAD)
+          trap 'git checkout -q --force "$start"' EXIT
+          for dir in work/motion-proposals/*/; do
+            dir=${dir%/}
+            name=$(basename "$dir")
+            if [[ ! "$name" =~ ^[a-z][a-z0-9_]{2,39}$ || -L "$dir" || ! -d "$dir" ]]; then
+              echo "::warning title=Motion proposals::Skipped $name"
+              continue
+            fi
+            if ! python -m code.motion_proposals check "$dir"; then
+              echo "::warning title=Motion proposals::$name failed its static checks; not proposed"
+              continue
+            fi
+            body=$(mktemp)
+            python -m code.motion_proposals describe "$dir" > "$body"
+            branch="motion/${name}-run-${RUN_ID}"
+            git fetch -q origin main
+            git checkout -q --force -B "$branch" FETCH_HEAD
+            mapfile -t staged < <(python -m code.motion_proposals stage "$dir" .)
+            if [ "${#staged[@]}" -ne 2 ]; then
+              echo "::warning title=Motion proposals::Could not stage $name"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git add -- "${staged[@]}"
+            git diff --cached --check
+            git commit -q -m "Propose $name, an HTML animation from Claude film run $RUN_ID (review before merging)"
+            if ! git push -q origin "HEAD:refs/heads/$branch"; then
+              echo "::warning title=Motion proposals::Could not push $branch"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git checkout -q --force "$start"
+            url=""
+            if [ -n "$GH_TOKEN" ]; then
+              url=$(gh api repos/SathiyarajS/video-creator/pulls -f title="New animation for review: $name" \
+                      -f head="$branch" -f base=main -F draft=true -F body=@"$body" --jq .html_url) || url=""
+            fi
+            if [ -z "$url" ]; then
+              url="https://github.com/SathiyarajS/video-creator/compare/main...${branch}?expand=1"
+            fi
+            echo "::notice title=Motion proposals::Review $name: $url"
+            { echo "## New animation for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
+          done
+
       - name: Report the idea's result on its issue
         if: ${{ always() && steps.idea.outputs.issue }}
         env:
