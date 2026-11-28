@@ -237,6 +237,117 @@
     "Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.",
     "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."
    ]
+  },
+  {
+   "ask": "022-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 64.008,
+   "notes": [
+    "Only one flag: 'every day' with the gunny sack is not in the source; the rest follows the facts or the article."
+   ]
+  },
+  {
+   "ask": "023-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": []
+  },
+  {
+   "ask": "024-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 26.003,
+   "notes": [
+    "Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).",
+    "No doubt markers were needed: the facts record no disputed claims."
+   ]
+  },
+  {
+   "ask": "025-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 36.004,
+   "notes": [
+    "Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.",
+    "physical_description left empty: no fact describes how he looks.",
+    "Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).",
+    "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."
+   ]
+  },
+  {
+   "ask": "026-poster",
+   "stage": "poster",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 38.004,
+   "notes": [
+    "Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.",
+    "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."
+   ]
+  },
+  {
+   "ask": "027-montage",
+   "stage": "montage",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 38.004,
+   "notes": [
+    "Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.",
+    "Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.",
+    "Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident."
+   ]
+  },
+  {
+   "ask": "028-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": []
+  },
+  {
+   "ask": "029-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
+  },
+  {
+   "ask": "030-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."
+   ]
+  },
+  {
+   "ask": "031-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."
+   ]
   }
  ],
  "vision_calls": []

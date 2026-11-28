@@ -1,20 +1,13 @@
 {
- "round": 2,
+ "round": 3,
  "max_rounds": 3,
  "flagged": [
   {
-   "part": "scene 2",
-   "sentence": "But other professors objected to him sharing their drinking-water jug.",
-   "kind": "unsupported",
-   "issue": "The source says he shared a jug with the students, not that it was the professors' jug.",
-   "evidence": "Although he was successful with the students, other professors objected to his sharing a drinking-water jug with them."
-  },
-  {
-   "part": "short 4",
-   "sentence": "Other professors objected to him sharing their drinking-water jug.",
-   "kind": "unsupported",
-   "issue": "The source says he shared a jug with the students, not that it was the professors' jug.",
-   "evidence": "Although he was successful with the students, other professors objected to his sharing a drinking-water jug with them."
+   "part": "scene 1",
+   "sentence": "He sat on a gunny sack, and every day he had to carry it home.",
+   "kind": "overstated",
+   "issue": "The source says he had to take the sack home with him; it does not say every day.",
+   "evidence": "He was required to sit on a gunny sack which he had to take home with him."
   }
  ],
  "sentence_check": "done",
@@ -77,5 +70,5 @@
   "source": "writer",
   "widened": []
  },
- "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ "next": "run settle: the last round is used; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
 }

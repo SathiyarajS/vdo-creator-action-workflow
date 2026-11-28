@@ -1,9 +1,10 @@
-# Run status at 2026-11-28 12:22:42 UTC
+# Run status at 2026-11-28 12:27:45 UTC
 
-- Job running for 20m23s
-- Director deadline in 2h24m
-- Director: running, 21 asks answered
-- Waiting asks: 022-fact_check (waiting 0m51s)
+- Job running for 25m26s
+- Director deadline in 2h19m
+- Film run: running
+- Director: running, 31 asks answered
+- Waiting asks: 032-shot_cards (waiting 0m24s)
 
 ## Steps
 **keepalive**: completed success
@@ -31,13 +32,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (409s)
 - 18. Reuse the earlier narration when its facts match: completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (779s)
+- 20. Report the writer session: completed success (1s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -52,28 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:07:29Z ask 011-ledger written (4132 chars, 0 attachments); waiting
-2026-11-28 12:07:39Z ask 011-ledger answered after 10s; notes: ['Extraction only; no story selection or invented detail.']
-2026-11-28 12:07:39Z ask 012-ledger written (4182 chars, 0 attachments); waiting
-2026-11-28 12:07:51Z ask 012-ledger answered after 12s; notes: ["Split s1 into the demand (f1) and MacDonald's acceptance in 1932 (f2); the year qualifies only the acceptance.", 's2 is kept as written. No cause, date or later outcome is added.']
-2026-11-28 12:07:51Z ask 013-ledger written (4112 chars, 0 attachments); waiting
-2026-11-28 12:08:03Z ask 013-ledger answered after 12s; notes: ['Skipped s2 and s4 because they are about the other man, not Ambedkar.']
-2026-11-28 12:08:03Z ask 014-dossier written (163186 chars, 0 attachments); waiting
-2026-11-28 12:09:17Z ask 014-dossier answered after 74s; notes: ['Ordered list places overview and posthumous facts where they fit the life, and groups undated economics and ideas facts at the end; several facts (f46, f161) mix dates, so order is approximate there.', "Contested list includes internal inconsistencies of the article (conversion date, Sikhism reasons, Ramabai's age) so the writer can show doubt rather than pick one."]
-2026-11-28 12:09:17Z ask 015-article_sweep written (53880 chars, 0 attachments); waiting
-2026-11-28 12:10:41Z ask 015-article_sweep answered after 84s
-2026-11-28 12:11:59Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:11:59Z ask 016-ask_source written (42233 chars, 0 attachments); waiting
-2026-11-28 12:12:11Z ask 016-ask_source answered after 12s; notes: ['Answer rests only on the article. The article names the abolition of untouchability and the outlawing of all forms of discrimination, but does not say caste discrimination explicitly in that sentence.']
-2026-11-28 12:12:12Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:12:12Z ask 017-ask_source written (42232 chars, 0 attachments); waiting
-2026-11-28 12:12:22Z ask 017-ask_source answered after 10s; notes: ['The article gives no reason for the Baroda resignation, so the answer says so rather than guessing.']
-2026-11-28 12:14:49Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:14:49Z ask 018-table_read written (7254 chars, 0 attachments); waiting
-2026-11-28 12:15:13Z ask 018-table_read answered after 24s
-2026-11-28 12:16:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:16:16Z ask 019-repair written (134446 chars, 0 attachments); waiting
-2026-11-28 12:19:00Z ask 019-repair answered after 164s; notes: ['No hook candidates were offered, and the hook already introduces the promised contradiction (no water at school, the constitution decades later) with a marked time gap, so hook_choice and reveal_fix stay null.', "The title and thumbnail are accurate ('helped write' fits chairing the drafting committee), so the only packaging edit is to the description: 1935 to October 1956 is more than twenty years, matching scene 6.", "The closing callback to the thirsty boy, followed by 'educate, agitate, organise', finishes the thread the opening planted, so I left it alone.", "The pinned question borrowed Poona and Gandhi's fast. The replacement keeps its theme (giving up a hard-won gain under pressure) as a question any viewer can answer.", 'No optional cuts: every sentence in scenes 6 and 7 carries an essential event, a setup for a later payoff (the Rau draft, the 1954 illness), or the ending.']
 2026-11-28 12:19:32Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
 2026-11-28 12:19:32Z ask 020-fact_check written (76110 chars, 0 attachments); waiting
 2026-11-28 12:20:22Z ask 020-fact_check answered after 50s; notes: ['Every sentence checked against the facts and article; none found unsupported, overstated or contradicted.', "Minor looseness left as supported: 'every day' carrying the sack (source: 'had to take home with him'); 'built a house' (source: 'oversaw the construction'); the reservation line omits Other Backward Class."]
@@ -82,4 +61,57 @@
 2026-11-28 12:21:35Z ask 021-fact_check answered after 54s; notes: ["Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.", "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."]
 2026-11-28 12:21:50Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
 2026-11-28 12:21:50Z ask 022-fact_check written (76117 chars, 0 attachments); waiting
+2026-11-28 12:22:54Z ask 022-fact_check answered after 64s; notes: ["Only one flag: 'every day' with the gunny sack is not in the source; the rest follows the facts or the article."]
+2026-11-28 12:23:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:23:01Z ask 023-settle written (42615 chars, 0 attachments); waiting
+2026-11-28 12:23:09Z ask 023-settle answered after 8s
+2026-11-28 12:23:43Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:23:46Z ask 024-idea_check written (126737 chars, 0 attachments); waiting
+2026-11-28 12:24:12Z ask 024-idea_check answered after 26s; notes: ['Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).', 'No doubt markers were needed: the facts record no disputed claims.']
+2026-11-28 12:24:12Z ask 025-screenplay written (18315 chars, 0 attachments); waiting
+2026-11-28 12:24:48Z ask 025-screenplay answered after 36s; notes: ['Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.', 'physical_description left empty: no fact describes how he looks.', 'Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).', "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."]
+2026-11-28 12:24:49Z ask 026-poster written (186812 chars, 0 attachments); waiting
+2026-11-28 12:25:27Z ask 026-poster answered after 38s; notes: ["Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.", "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."]
+2026-11-28 12:25:29Z ask 027-montage written (621476 chars, 0 attachments); waiting
+2026-11-28 12:26:07Z ask 027-montage answered after 38s; notes: ["Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.", 'Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.', 'Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident.']
+2026-11-28 12:26:37Z ask 028-narration written (450 chars, 0 attachments); waiting
+2026-11-28 12:26:49Z ask 028-narration answered after 12s
+2026-11-28 12:26:51Z ask 029-character_registry written (12760 chars, 0 attachments); waiting
+2026-11-28 12:27:03Z ask 029-character_registry answered after 12s
+2026-11-28 12:27:04Z ask 030-character_registry written (20725 chars, 0 attachments); waiting
+2026-11-28 12:27:12Z ask 030-character_registry answered after 8s; notes: ["Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."]
+2026-11-28 12:27:12Z ask 031-character_registry written (21195 chars, 0 attachments); waiting
+2026-11-28 12:27:20Z ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
+2026-11-28 12:27:20Z ask 032-shot_cards written (55461 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-11-28 12:23:43,904 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:23:45,478 INFO Run 20261128T122343Z-b01719799fe3: selected B. R. Ambedkar
+2026-11-28 12:23:45,997 INFO Verified B. R. Ambedkar -> B. R. Ambedkar via wikidata Q231690
+2026-11-28 12:23:46,777 INFO No signature for the reveal: No free signature linked to the verified subject
+2026-11-28 12:23:46,777 INFO Verified source and portrait; generating grounded script
+2026-11-28 12:23:46,783 INFO Director: ask 024-idea_check written (126737 chars, 0 attachments); waiting
+2026-11-28 12:24:12,786 INFO Director: ask 024-idea_check answered after 26s; notes: ['Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).', 'No doubt markers were needed: the facts record no disputed claims.']
+2026-11-28 12:24:12,829 INFO Director: ask 025-screenplay written (18315 chars, 0 attachments); waiting
+2026-11-28 12:24:48,834 INFO Director: ask 025-screenplay answered after 36s; notes: ['Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.', 'physical_description left empty: no fact describes how he looks.', 'Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).', "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."]
+2026-11-28 12:24:48,844 INFO Story scope: life_arc (writer) -- barred from the water at school; degrees abroad, and the water jug at a Bombay college; the marches for water and temple entry; the Poona Pact during Gandhi's fast; the vow to leave Hinduism; chairing the drafting of the Constitution; the conversion at Nagpur and his death -- The change the film is about, from a boy barred from the water to the man who chaired the drafting of a law abolishing untouchability, only lands across the phases of his life.
+2026-11-28 12:24:49,161 INFO Director: ask 026-poster written (186812 chars, 0 attachments); waiting
+2026-11-28 12:25:27,166 INFO Director: ask 026-poster answered after 38s; notes: ["Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.", "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."]
+2026-11-28 12:25:29,547 INFO Director: ask 027-montage written (621476 chars, 0 attachments); waiting
+2026-11-28 12:26:07,551 INFO Director: ask 027-montage answered after 38s; notes: ["Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.", 'Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.', 'Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident.']
+2026-11-28 12:26:07,559 INFO Length plan: 299 ledger facts -> 1066 words, 300-360s
+2026-11-28 12:26:11,692 INFO Estimated timings for 6 untimed word(s): he helped write a nation's constitution
+2026-11-28 12:26:37,254 INFO Director: ask 028-narration written (450 chars, 0 attachments); waiting
+2026-11-28 12:26:49,256 INFO Director: ask 028-narration answered after 12s
+2026-11-28 12:26:49,258 INFO Name reveal ran 5.40s; using 'Bhimrao Ambedkar was honoured as Babasaheb.'
+2026-11-28 12:26:51,321 WARNING Submitted narration runs 381.7s, outside the 300-360s target; keeping it
+2026-11-28 12:26:51,337 INFO Director: ask 029-character_registry written (12760 chars, 0 attachments); waiting
+2026-11-28 12:27:03,338 INFO Director: ask 029-character_registry answered after 12s
+2026-11-28 12:27:04,761 INFO Director: ask 030-character_registry written (20725 chars, 0 attachments); waiting
+2026-11-28 12:27:12,762 INFO Director: ask 030-character_registry answered after 8s; notes: ["Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."]
+2026-11-28 12:27:12,769 INFO Director: ask 031-character_registry written (21195 chars, 0 attachments); waiting
+2026-11-28 12:27:20,770 INFO Director: ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
+2026-11-28 12:27:20,777 INFO Director: ask 032-shot_cards written (55461 chars, 0 attachments); waiting
 ```
