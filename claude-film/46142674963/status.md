@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 14:24:18 UTC
+# Run status at 2026-11-28 14:29:23 UTC
 
-- Job running for 2h21m
-- Director deadline in 23m00s
+- Job running for 2h27m
+- Director deadline in 17m55s
 - Film run: running
-- Director: running, 48 asks answered
-- Waiting asks: 049-translations (waiting 0m43s)
+- Director: running, 52 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed success
@@ -53,13 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:35:56Z ask 034-shot_prompts answered after 22s
-2026-11-28 12:35:56Z ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
-2026-11-28 12:37:56Z ask 035-visual_reviewer answered after 120s
-2026-11-28 12:37:56Z ask 036-visual_director written (79166 chars, 0 attachments); waiting
-2026-11-28 12:39:38Z ask 036-visual_director answered after 102s; notes: ['1.6 now shows the untouched vessel with a hand held back, a different image from the pouring in 1.5, which becomes a wide yard view.', "5.6 is an object shot of the packed bundle with no people, so it differs from 5.5's couple in the room.", '5.7 no longer puts the couple at Pandharpur: the fact says only that he refused to let her go.', '4.11 shows the yielding at the long table with no cell or bedside scene, which the facts do not describe.', '6.8, 6.10 and 6.11 move off the speaker at the lectern: a shared classroom, the rough draft beneath the bound draft, and the listening hall.', '7.5, 7.7 and 7.8 get separate subjects: the road in, the couple with the monk (f210), and close seated rows.']
-2026-11-28 12:39:39Z ask 037-prompt_writer written (20246 chars, 0 attachments); waiting
-2026-11-28 12:39:59Z ask 037-prompt_writer answered after 20s
 2026-11-28 12:39:59Z ask 038-prompt_writer written (24919 chars, 0 attachments); waiting
 2026-11-28 12:40:21Z ask 038-prompt_writer answered after 22s
 2026-11-28 12:40:21Z ask 039-prompt_writer written (21558 chars, 0 attachments); waiting
@@ -83,68 +76,75 @@
 2026-11-28 14:22:51Z ask 048-translations written (4437 chars, 0 attachments); waiting
 2026-11-28 14:23:35Z ask 048-translations answered after 44s
 2026-11-28 14:23:35Z ask 049-translations written (4469 chars, 0 attachments); waiting
+2026-11-28 14:24:21Z ask 049-translations answered after 46s
+2026-11-28 14:24:22Z ask 050-short written (151667 chars, 0 attachments); waiting
+2026-11-28 14:24:52Z ask 050-short answered after 30s; notes: ['Closure: the payoff is the last beat, so it lands the water-to-constitution arc without a loop bridge.', "Beat 4 also cites f48 / 2.6 because 'came home' rests on his return to India after the scholarship ended.", "Beat 5: 'It abolished untouchability' is carried by source beat 6.7 (cited f1, f138). The abolition wording itself is in the source context of f142 (s148), not in the f1/f138 sentences, so a checker may want to confirm that grounding.", "The person is named only in the payoff beat (fixed words). The earlier beats say 'he', which is acceptable because the hook uses no familiar role that would need resolving."]
+2026-11-28 14:25:05Z ask 051-short_visuals written (69006 chars, 0 attachments); waiting
+2026-11-28 14:25:57Z ask 051-short_visuals answered after 52s; notes: ['short.3.1 and 3.2 depart from the inherited cards: the lines name Columbia and London, so the pictures show the student at Columbia (f39) and in London (f53) rather than the Baroda ruler.', "short.4.2: the line is 'Other professors', so the picture shows two disapproving professors (f60), not the 1917 ship.", "short.5.2: no fact in this shot supports 'abolished untouchability', so the picture shows only the chairman with the draft; the boy-on-sack contrast was dropped.", 'short.1.1: the boy drinks from a stream with nothing touching him, matching f20.', "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."]
+2026-11-28 14:28:36Z ask 052-short_cut written (1803 chars, 2 attachments); waiting
+2026-11-28 14:28:46Z ask 052-short_cut answered after 10s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain).']
 ```
 
 ## End of the run log
 ```
-2026-11-28 12:48:17,214 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:18,437 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:19,479 INFO Face detected at (375,237) 165x165
-2026-11-28 12:48:20,906 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:21,987 INFO Face detected at (857,163) 239x239
-2026-11-28 12:48:23,252 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:24,506 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:25,735 INFO Face detected at (623,291) 174x174
-2026-11-28 12:48:27,083 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:28,382 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:29,729 INFO Face detected at (1239,353) 120x120
-2026-11-28 12:48:31,074 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:32,263 INFO Face detected at (805,14) 160x160
-2026-11-28 12:48:33,642 INFO Face detected at (1355,473) 134x134
-2026-11-28 12:48:35,021 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:36,440 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:37,755 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:39,127 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:40,267 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:41,473 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:42,622 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:43,783 INFO Face detected at (783,161) 383x383
-2026-11-28 12:48:44,963 INFO Face detected at (753,108) 144x144
-2026-11-28 12:48:46,459 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:47,680 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:48,905 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:50,080 INFO Face detected at (819,216) 359x359
-2026-11-28 12:48:51,334 INFO Face detected at (765,169) 489x489
-2026-11-28 12:48:52,320 INFO Face detected at (731,104) 255x255
-2026-11-28 12:48:53,545 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:54,818 INFO Face detected at (1651,310) 149x149
-2026-11-28 12:48:56,013 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:57,161 INFO Face detected at (562,124) 190x190
-2026-11-28 12:48:58,510 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:59,859 INFO Face detected at (1408,308) 428x428
-2026-11-28 12:49:01,231 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:02,556 INFO Face detected at (128,153) 442x442
-2026-11-28 12:49:03,955 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:05,232 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:06,521 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:07,835 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:09,054 INFO Face detected at (777,438) 238x238
-2026-11-28 12:49:10,260 INFO Face detected at (856,261) 145x145
-2026-11-28 12:49:11,233 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:12,527 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:13,858 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:15,150 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:16,546 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:49:17,743 INFO Director: ask 045-edit_decisions written (163232 chars, 0 attachments); waiting
-2026-11-28 14:22:00,405 INFO Director: ask 045-edit_decisions answered after 5563s; notes: ['Graphics only on spoken dates, numbers and verified items; grief shots and the weighing climax shots are left plain.']
-2026-11-28 14:22:00,410 INFO Director: ask 046-edit_decisions written (8958 chars, 0 attachments); waiting
-2026-11-28 14:22:08,411 INFO Director: ask 046-edit_decisions answered after 8s; notes: ['scene-2-1#3: no map animation is offered for this planned_map shot, so the rejected proposal is dropped and the shot keeps the house camera and its planned picture.']
-2026-11-28 14:22:08,439 INFO Director: ask 047-final_cut written (42113 chars, 2 attachments); waiting
-2026-11-28 14:22:18,441 INFO Director: ask 047-final_cut answered after 10s; notes: ['Kept the cut as planned: no move, transition, handover, retake or effect changes. I did not open the shot pictures or the shots file, so no picture was checked for age or era.', "Kept all three explainer cards and today's intro."]
-2026-11-28 14:22:51,339 INFO Description chapters: 8
-2026-11-28 14:22:51,458 INFO Face detected at (726,100) 375x375
-2026-11-28 14:22:51,545 INFO Thumbnail written to /tmp/video-output/runs/20261128T122343Z-b01719799fe3/thumbnail.jpg (left text)
-2026-11-28 14:22:51,552 INFO Director: ask 048-translations written (4437 chars, 0 attachments); waiting
-2026-11-28 14:23:35,557 INFO Director: ask 048-translations answered after 44s
-2026-11-28 14:23:35,561 INFO Director: ask 049-translations written (4469 chars, 0 attachments); waiting
+2026-11-28 14:25:36,001 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:38,060 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:42,627 - INFO - face_placement.py:63 - Face detected at (375,237) 165x165
+2026-11-28 14:25:44,068 - INFO - face_placement.py:63 - Face detected at (1239,353) 120x120
+2026-11-28 14:25:46,837 - INFO - render_main.py:783 - Completed segment 3/9
+2026-11-28 14:25:46,841 - INFO - render_main.py:331 - Rendering segment 6/9: scene-5-1 (51.17s)
+2026-11-28 14:25:47,313 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:47,547 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:48,082 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:51,496 - INFO - face_placement.py:63 - Face detected at (805,14) 160x160
+2026-11-28 14:25:53,546 - INFO - render_main.py:783 - Completed segment 4/9
+2026-11-28 14:25:53,550 - INFO - render_main.py:331 - Rendering segment 7/9: scene-6-1 (64.80s)
+2026-11-28 14:25:53,903 - INFO - face_placement.py:63 - Face detected at (819,216) 359x359
+2026-11-28 14:25:57,122 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:25:57,282 - INFO - face_placement.py:63 - Face detected at (1355,473) 134x134
+2026-11-28 14:25:57,369 INFO Director: ask 051-short_visuals answered after 52s; notes: ['short.3.1 and 3.2 depart from the inherited cards: the lines name Columbia and London, so the pictures show the student at Columbia (f39) and in London (f53) rather than the Baroda ruler.', "short.4.2: the line is 'Other professors', so the picture shows two disapproving professors (f60), not the 1917 ship.", "short.5.2: no fact in this shot supports 'abolished untouchability', so the picture shows only the chairman with the draft; the boy-on-sack contrast was dropped.", 'short.1.1: the boy drinks from a stream with nothing touching him, matching f20.', "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."]
+2026-11-28 14:26:01,944 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:02,998 - INFO - face_placement.py:63 - Face detected at (765,169) 489x489
+2026-11-28 14:26:03,769 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:05,111 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:07,640 - INFO - face_placement.py:63 - Face detected at (731,104) 255x255
+2026-11-28 14:26:09,069 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:13,023 - INFO - render_main.py:783 - Completed segment 5/9
+2026-11-28 14:26:13,032 - INFO - render_main.py:331 - Rendering segment 8/9: scene-7-1 (47.80s)
+2026-11-28 14:26:13,638 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:13,766 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:15,095 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:17,617 - INFO - face_placement.py:63 - Face detected at (1651,310) 149x149
+2026-11-28 14:26:19,391 - INFO - face_placement.py:63 - Face detected at (783,161) 383x383
+2026-11-28 14:26:21,925 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:22,607 - INFO - face_placement.py:63 - Face detected at (753,108) 144x144
+2026-11-28 14:26:25,570 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:27,016 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:29,857 - INFO - face_placement.py:63 - Face detected at (777,438) 238x238
+2026-11-28 14:26:33,073 - INFO - face_placement.py:63 - Face detected at (856,261) 145x145
+2026-11-28 14:26:34,551 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:35,937 - INFO - face_placement.py:63 - Face detected at (562,124) 190x190
+2026-11-28 14:26:36,269 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:37,385 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:43,157 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:43,915 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:44,043 - INFO - render_main.py:783 - Completed segment 6/9
+2026-11-28 14:26:44,062 - INFO - render_main.py:331 - Rendering segment 9/9: outro (13.10s)
+2026-11-28 14:26:44,728 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:47,806 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:48,472 - INFO - face_placement.py:63 - Face detected at (1408,308) 428x428
+2026-11-28 14:26:54,521 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:26:56,837 - INFO - face_placement.py:63 - Face detected at (128,153) 442x442
+2026-11-28 14:26:57,327 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:27:03,885 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:27:05,518 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:27:07,147 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 14:27:13,101 - INFO - render_main.py:783 - Completed segment 9/9
+2026-11-28 14:27:13,306 - INFO - render_main.py:783 - Completed segment 8/9
+2026-11-28 14:27:14,000 - INFO - render_main.py:783 - Completed segment 7/9
+2026-11-28 14:27:37,554 INFO Main final assembly and verification: 23.40s
+::notice title=Film edit::Edit (edit_decisions, from model): 19 shots given choices, 0 text recipes, 6 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 1 refused (1 repair rounds)%0AAnimations: 0 planned, 0 made (none), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-28 14:28:36,242 INFO Director: ask 052-short_cut written (1803 chars, 2 attachments); waiting
+2026-11-28 14:28:46,244 INFO Director: ask 052-short_cut answered after 10s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain).']
+2026-11-28 14:28:50,348 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
 ```

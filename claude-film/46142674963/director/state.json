@@ -533,6 +533,56 @@
    "answered": true,
    "seconds": 44.005,
    "notes": []
+  },
+  {
+   "ask": "049-translations",
+   "stage": "translations",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 46.005,
+   "notes": []
+  },
+  {
+   "ask": "050-short",
+   "stage": "short",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 30.017,
+   "notes": [
+    "Closure: the payoff is the last beat, so it lands the water-to-constitution arc without a loop bridge.",
+    "Beat 4 also cites f48 / 2.6 because 'came home' rests on his return to India after the scholarship ended.",
+    "Beat 5: 'It abolished untouchability' is carried by source beat 6.7 (cited f1, f138). The abolition wording itself is in the source context of f142 (s148), not in the f1/f138 sentences, so a checker may want to confirm that grounding.",
+    "The person is named only in the payoff beat (fixed words). The earlier beats say 'he', which is acceptable because the hook uses no familiar role that would need resolving."
+   ]
+  },
+  {
+   "ask": "051-short_visuals",
+   "stage": "short_visuals",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.023,
+   "notes": [
+    "short.3.1 and 3.2 depart from the inherited cards: the lines name Columbia and London, so the pictures show the student at Columbia (f39) and in London (f53) rather than the Baroda ruler.",
+    "short.4.2: the line is 'Other professors', so the picture shows two disapproving professors (f60), not the 1917 ship.",
+    "short.5.2: no fact in this shot supports 'abolished untouchability', so the picture shows only the chairman with the draft; the boy-on-sack contrast was dropped.",
+    "short.1.1: the boy drinks from a stream with nothing touching him, matching f20.",
+    "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."
+   ]
+  },
+  {
+   "ask": "052-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.002,
+   "notes": [
+    "Pictures match their words and read well on a phone, so no retakes.",
+    "No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain)."
+   ]
   }
  ],
  "vision_calls": [
@@ -646,6 +696,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 4.819,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 5.377,
    "success": true
   }
  ]

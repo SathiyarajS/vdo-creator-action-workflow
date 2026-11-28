@@ -1,0 +1,817 @@
+{
+  "run_id": "20261128T122343Z-b01719799fe3",
+  "warnings": [
+    "Idea quote in scene 5: 'He was born a Hindu, but he would not die a Hindu.' -> '\"I was born a Hindu but will not die one.\"'",
+    "Idea note (scene 6): Facts do not state what the constitution abolished, or that adoption was the next day. Both are consistent with the record and were left as written.",
+    "Idea note (scene 5): tells a claim the source records as doubted (f98, f99) with no attribution",
+    "Idea note (scene 7): tells a claim the source records as doubted (f115, f116) with no attribution",
+    "Idea hook still has 16 words for a 13-word montage; the intro timing step will fit it",
+    "Submitted thumbnail text kept as 'NOT ALLOWED TO TOUCH WATER' despite: text exceeds thumbnail panel at minimum readable size",
+    "visual direction repair requested: 5.9: cites separate dated events [1935, 2008] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 6.1: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 6.13: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 7.7: stages 'dais', which realizes an event the facts only record as a result or status. The facts establish the outcome, not the visible occasion. Replace it with a supported, ordinary moment: the work, the place, the aftermath, or the document as an object.",
+    "visual direction repair requested: 1.2: continuity profile 'continuity_02' joins separate places ('village schoolroom and its open veranda, 1890s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 1.3: continuity profile 'continuity_02' joins separate places ('village schoolroom and its open veranda, 1890s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 6.7: continuity profile 'continuity_02' joins separate places ('village schoolroom and its open veranda, 1890s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "1.2: compiled prompt has 107 words; preferred range is 65-105",
+    "4.8 and 4.9 (Ambedkar alone at a table with a closed folder, then close overhead on his hands and the folder) and 6.5 and 6.6 (the committee table, then an overhead of hands on the draft) are the same place with a changed crop. They carry different ideas (choice, collaborative drafting), so they are kept as warnings, but watch them.",
+    "Overhead hands-on-desk shots recur: 4.9, 5.10, 6.6, 7.2, 7.9. Vary the framing so it does not become a tic.",
+    "The gap-of-empty-ground motif recurs: 1.1, 2.2, 2.9, 2.15, 5.7. It is powerful but repetitive. 2.9 and 2.15 are both a man in a dark suit alone in a Bombay crowd with a clear ring around him.",
+    "Speaker before a crowd under a cloth awning with bamboo poles appears at 3.3, 5.8 and (reused) 6.1. These are different events at different places, but the compositions are close.",
+    "3.9, 3.10 and 3.11 all show the Nashik procession. They show different things (the whole column, the band and scouts, the marchers' faces), so they are fine, but 3.9 and 3.11 are close.",
+    "4.3 (community listening on mats in a hall) and 4.5 (men in clusters on mats in a columned hall) are two beats apart in a similar world. They differ in subject (a community weighing a power, a divided crowd), but keep their compositions distinct.",
+    "6.13 (Council House colonnade) and 7.1 (long sandstone colonnade) are adjacent, similar government-stone settings. They differ in subject and scale.",
+    "Bedroom/iron bed appears at 5.3, 7.4 and 7.10. The 7.4 and 7.10 pair is close, though one shows a sick man and the other an empty room.",
+    "montage.1 and montage.3 preview pictures that 1.5 and 1.3 later repeat. Treat this as a deliberate echo of the hook, not a defect.",
+    "4.1 puts a sealed envelope in a Bombay study in 1932. The facts do not establish Bombay or any envelope. It is permitted staging but thin. 3.5 shows men drawing water as the visible result, though the fact states only the fight for the right.",
+    "6.4 stages a Gandhi and Nehru meeting from the single fact that Gandhi recommended Ambedkar's name. It is acceptable only as a quiet staging of that recommendation.",
+    "Resolved-character data looks unreliable: Pandita Ramabai is listed as Ambedkar's wife (a different historical person from his wife Ramabai), and several age_display values are implausible (the schoolboy at about 0-3, Gandhi at about 21-25, Nehru at about 1-5). The prompts avoid stating these ages and never name the wife, which is correct. Keep it that way.",
+    "Many main_person prompts do not introduce Ambedkar by name and age (they say \"a man in a dark suit\"). This avoids unsupported ages and is accepted, but consistency of his appearance across beats depends on the pipeline's character references.",
+    "The emotional contour sits mostly at 2-4 with peaks only at 3.12 and 7.8. Early school beats (1.1-1.8) and the closing beats are consistently sombre. It works, but there are no lighter or triumphant releases before the late Nagpur beats.",
+    "Framing is varied (many back views, objects, environments), so there is no problem with close, face-forward staging.",
+    "1.1: compiled prompt has 116 words, outside the safe range 55-110",
+    "1.2: compiled prompt has 108 words; preferred range is 65-105",
+    "1.3: compiled prompt has 112 words, outside the safe range 55-110",
+    "1.5: compiled prompt has 113 words, outside the safe range 55-110",
+    "4.10: compiled prompt has 109 words; preferred range is 65-105",
+    "4.11: compiled prompt has 107 words; preferred range is 65-105",
+    "5.5: compiled prompt has 110 words; preferred range is 65-105",
+    "6.5: compiled prompt has 106 words; preferred range is 65-105",
+    "6.7: compiled prompt has 106 words; preferred range is 65-105",
+    "whole-film visual-world review: setting_mode 'exterior_place' runs for 10 consecutive beats; compare the sequence with the narration",
+    "Outro duration 13.1s outside preferred 14–26s",
+    "text exceeds thumbnail panel at minimum readable size",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 2.2: File:The David Sassoon Building for Elphinstone High School, Bombay.jpg (shows: A black-and-white engraving of a large Victorian school building, with trees, people, horse-drawn carriages, and a statue in the foreground.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'at school he' across scenes 1, 2",
+    "narration repeats 'was born a' across scenes 2, 6",
+    "narration repeats 'when the peon' across scenes 2, 9",
+    "narration repeats 'where he was' across scenes 3, 5",
+    "narration repeats 'the ruler of' across scenes 3, 4",
+    "narration repeats 'think of that' across scenes 3, 8",
+    "narration repeats 'it he said' across scenes 5, 7",
+    "narration repeats 'at school he' across scenes 1, 2",
+    "narration repeats 'was born a' across scenes 2, 6",
+    "narration repeats 'when the peon' across scenes 2, 9",
+    "narration repeats 'where he was' across scenes 3, 5",
+    "narration repeats 'the ruler of' across scenes 3, 4",
+    "narration repeats 'think of that' across scenes 3, 8",
+    "narration repeats 'it he said' across scenes 5, 7"
+  ],
+  "first_scene_seconds": 9.9,
+  "average_shot_seconds": 4.795416666666667,
+  "generated_images": 78,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261128T122343Z-b01719799fe3/images/be38b99e7f1a3914e2f825268d241179e9d75f077a1ee50b6a4782689572a067.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of B. R. Ambedkar, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: . B. R. Ambedkar is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: Bhimrao Ramji Ambedkar (14 April 1891 – 6 December 1956) was an Indian jurist, economist, social reformer and politician who chaired the committee that drafted the Constitution of India based on the debates of the Constituent Assembly of India and the first draft of Sir Benegal Narsing Rau. When they needed to drink water, someone from a higher caste had to pour that water from a height as they were not allowed to touch either the water or the vessel that contained it. This task was usually performed for the young Ambedkar by the school peon, and if the peon was not available then he had to go without water; he described the situation later in his writings as \"No peon, No Water\". Upon India's independence on 15 August 1947, the new prime minister Jawaharlal Nehru invited Ambedkar to serve as the Dominion of India's Law Minister; two weeks later, he was appointed Chairman of the Drafting Committee of the Constitution for the future Republic of India.. Express resolve through purposeful posture, a steady natural expression and a clear directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across B. R. Ambedkar's life: clay water pot and gunny sack; crowd at a town water tank; tall library shelves of books; domed assembly hall. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only B. R. Ambedkar is in sharp focus. No empty, plain or black areas. Visual concept: A resolute middle-aged Ambedkar in the foreground, the blurred life behind him running from a schoolyard water pot to the Assembly hall.. Details: Chest-up portrait of B. R. Ambedkar in his fifties, dark three-piece suit, round glasses, steady resolute gaze slightly off camera, face large and sharp on the right. Behind him a hazy layered montage: a clay water pot and gunny sack, a crowd at a town water tank, towering library shelves, a domed assembly hall, all soft focus and dissolving together.. camera: chest-up, slightly low angle, face on right third. lighting: warm window light on the face, cool teal haze behind, darker on the text side. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Dr._Bhimrao_Ambedkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle, face on right third",
+      "lighting": "warm window light on the face, cool teal haze behind, darker on the text side",
+      "reason": "The pot and tank behind a composed, grown man make the water-to-constitution contrast visible at a glance.",
+      "life_elements": [
+        "clay water pot and gunny sack",
+        "crowd at a town water tank",
+        "tall library shelves of books",
+        "domed assembly hall"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [],
+    "resolved": [],
+    "resolved_count": 0
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 383.6333333333334,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "No taste rule was broken; this is a suitability answer only."
+        ]
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.003,
+        "notes": [
+          "Compound sentences (s23, s36, s37, s38, s39, s40) are split into separate atomic facts."
+        ]
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.007,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 76.008,
+        "notes": []
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 72.008,
+        "notes": [
+          "Pure description sentences s148, s150 and s151 skipped, per the brief."
+        ]
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 70.008,
+        "notes": []
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 70.006,
+        "notes": []
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 70.007,
+        "notes": []
+      },
+      {
+        "ask": "009-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.005,
+        "notes": [
+          "Returned no facts because the three source sentences are catalogue headings, not events of the life. Nothing was invented."
+        ]
+      },
+      {
+        "ask": "010-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "Extraction only; kept to sentences that state an event or reaction, and left out reference-list titles."
+        ]
+      },
+      {
+        "ask": "011-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Extraction only; no story selection or invented detail."
+        ]
+      },
+      {
+        "ask": "012-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "Split s1 into the demand (f1) and MacDonald's acceptance in 1932 (f2); the year qualifies only the acceptance.",
+          "s2 is kept as written. No cause, date or later outcome is added."
+        ]
+      },
+      {
+        "ask": "013-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "Skipped s2 and s4 because they are about the other man, not Ambedkar."
+        ]
+      },
+      {
+        "ask": "014-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 74.01,
+        "notes": [
+          "Ordered list places overview and posthumous facts where they fit the life, and groups undated economics and ideas facts at the end; several facts (f46, f161) mix dates, so order is approximate there.",
+          "Contested list includes internal inconsistencies of the article (conversion date, Sikhism reasons, Ramabai's age) so the writer can show doubt rather than pick one."
+        ]
+      },
+      {
+        "ask": "015-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 84.01,
+        "notes": []
+      },
+      {
+        "ask": "016-ask_source",
+        "stage": "ask_source",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "Answer rests only on the article. The article names the abolition of untouchability and the outlawing of all forms of discrimination, but does not say caste discrimination explicitly in that sentence."
+        ]
+      },
+      {
+        "ask": "017-ask_source",
+        "stage": "ask_source",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "The article gives no reason for the Baroda resignation, so the answer says so rather than guessing."
+        ]
+      },
+      {
+        "ask": "018-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": []
+      },
+      {
+        "ask": "019-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 164.019,
+        "notes": [
+          "No hook candidates were offered, and the hook already introduces the promised contradiction (no water at school, the constitution decades later) with a marked time gap, so hook_choice and reveal_fix stay null.",
+          "The title and thumbnail are accurate ('helped write' fits chairing the drafting committee), so the only packaging edit is to the description: 1935 to October 1956 is more than twenty years, matching scene 6.",
+          "The closing callback to the thirsty boy, followed by 'educate, agitate, organise', finishes the thread the opening planted, so I left it alone.",
+          "The pinned question borrowed Poona and Gandhi's fast. The replacement keeps its theme (giving up a hard-won gain under pressure) as a question any viewer can answer.",
+          "No optional cuts: every sentence in scenes 6 and 7 carries an essential event, a setup for a later payoff (the Rau draft, the 1954 illness), or the ending."
+        ]
+      },
+      {
+        "ask": "020-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 50.006,
+        "notes": [
+          "Every sentence checked against the facts and article; none found unsupported, overstated or contradicted.",
+          "Minor looseness left as supported: 'every day' carrying the sack (source: 'had to take home with him'); 'built a house' (source: 'oversaw the construction'); the reservation line omits Other Backward Class."
+        ]
+      },
+      {
+        "ask": "021-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.007,
+        "notes": [
+          "Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.",
+          "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."
+        ]
+      },
+      {
+        "ask": "022-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 64.008,
+        "notes": [
+          "Only one flag: 'every day' with the gunny sack is not in the source; the rest follows the facts or the article."
+        ]
+      },
+      {
+        "ask": "023-settle",
+        "stage": "settle",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": []
+      },
+      {
+        "ask": "024-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.003,
+        "notes": [
+          "Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).",
+          "No doubt markers were needed: the facts record no disputed claims."
+        ]
+      },
+      {
+        "ask": "025-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 36.004,
+        "notes": [
+          "Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.",
+          "physical_description left empty: no fact describes how he looks.",
+          "Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).",
+          "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."
+        ]
+      },
+      {
+        "ask": "026-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.004,
+        "notes": [
+          "Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.",
+          "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."
+        ]
+      },
+      {
+        "ask": "027-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.004,
+        "notes": [
+          "Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.",
+          "Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.",
+          "Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident."
+        ]
+      },
+      {
+        "ask": "028-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "029-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "030-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."
+        ]
+      },
+      {
+        "ask": "031-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."
+        ]
+      },
+      {
+        "ask": "032-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 458.053,
+        "notes": [
+          "Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.",
+          "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.",
+          "2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.",
+          "Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).",
+          "6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images."
+        ]
+      },
+      {
+        "ask": "033-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 36.004,
+        "notes": [
+          "5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.",
+          "6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.",
+          "6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.",
+          "7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.",
+          "1.2/1.3/6.7: new single-place veranda profile continuity_55."
+        ]
+      },
+      {
+        "ask": "034-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "035-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 120.015,
+        "notes": []
+      },
+      {
+        "ask": "036-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 102.013,
+        "notes": [
+          "1.6 now shows the untouched vessel with a hand held back, a different image from the pouring in 1.5, which becomes a wide yard view.",
+          "5.6 is an object shot of the packed bundle with no people, so it differs from 5.5's couple in the room.",
+          "5.7 no longer puts the couple at Pandharpur: the fact says only that he refused to let her go.",
+          "4.11 shows the yielding at the long table with no cell or bedside scene, which the facts do not describe.",
+          "6.8, 6.10 and 6.11 move off the speaker at the lectern: a shared classroom, the rough draft beneath the bound draft, and the listening hall.",
+          "7.5, 7.7 and 7.8 get separate subjects: the road in, the couple with the monk (f210), and close seated rows."
+        ]
+      },
+      {
+        "ask": "037-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": []
+      },
+      {
+        "ask": "038-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "039-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "040-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "041-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": []
+      },
+      {
+        "ask": "042-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.",
+          "The New York clip is from 1905, not 1913, but it shows the same city and a similar period."
+        ]
+      },
+      {
+        "ask": "043-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": [
+          "Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.",
+          "Title is 71 characters including the name; the hook is in the first 55."
+        ]
+      },
+      {
+        "ask": "044-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "045-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 5562.662,
+        "notes": [
+          "Graphics only on spoken dates, numbers and verified items; grief shots and the weighing climax shots are left plain."
+        ]
+      },
+      {
+        "ask": "046-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "scene-2-1#3: no map animation is offered for this planned_map shot, so the rejected proposal is dropped and the shot keeps the house camera and its planned picture."
+        ]
+      },
+      {
+        "ask": "047-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Kept the cut as planned: no move, transition, handover, retake or effect changes. I did not open the shot pictures or the shots file, so no picture was checked for age or era.",
+          "Kept all three explainer cards and today's intro."
+        ]
+      },
+      {
+        "ask": "048-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.005,
+        "notes": []
+      },
+      {
+        "ask": "049-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 46.005,
+        "notes": []
+      },
+      {
+        "ask": "050-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 30.017,
+        "notes": [
+          "Closure: the payoff is the last beat, so it lands the water-to-constitution arc without a loop bridge.",
+          "Beat 4 also cites f48 / 2.6 because 'came home' rests on his return to India after the scholarship ended.",
+          "Beat 5: 'It abolished untouchability' is carried by source beat 6.7 (cited f1, f138). The abolition wording itself is in the source context of f142 (s148), not in the f1/f138 sentences, so a checker may want to confirm that grounding.",
+          "The person is named only in the payoff beat (fixed words). The earlier beats say 'he', which is acceptable because the hook uses no familiar role that would need resolving."
+        ]
+      },
+      {
+        "ask": "051-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.023,
+        "notes": [
+          "short.3.1 and 3.2 depart from the inherited cards: the lines name Columbia and London, so the pictures show the student at Columbia (f39) and in London (f53) rather than the Baroda ruler.",
+          "short.4.2: the line is 'Other professors', so the picture shows two disapproving professors (f60), not the 1917 ship.",
+          "short.5.2: no fact in this shot supports 'abolished untouchability', so the picture shows only the chairman with the draft; the boy-on-sack contrast was dropped.",
+          "short.1.1: the boy drinks from a stream with nothing touching him, matching f20.",
+          "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.954,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.355,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.722,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.039,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.229,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.374,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.634,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.659,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.098,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.254,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.811,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.794,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.777,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.432,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.294,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.819,
+        "success": true
+      }
+    ],
+    "answered": 51,
+    "unanswered": []
+  },
+  "elapsed_seconds": 7431.821980241,
+  "peak_rss_mib": 915.7421875,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}
