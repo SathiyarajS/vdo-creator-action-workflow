@@ -275,6 +275,15 @@
    "answered": true,
    "seconds": 16.002,
    "notes": []
+  },
+  {
+   "ask": "026-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -444,6 +453,27 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.602,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.375,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.614,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.439,
    "success": true
   }
  ]
