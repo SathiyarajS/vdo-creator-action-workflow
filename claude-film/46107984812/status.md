@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 04:52:35 UTC
+# Run status at 2026-11-28 04:57:38 UTC
 
-- Job running for 20m28s
-- Director deadline in 2h24m
+- Job running for 25m31s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 17 asks answered
-- Waiting asks: 018-shot_prompts (waiting 0m28s)
+- Director: running, 25 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -46,21 +46,6 @@
 
 ## Last director events
 ```
-2026-11-28 04:33:49Z ask 004-ledger written (10003 chars, 0 attachments); answered from an earlier run (004-ledger)
-2026-11-28 04:33:49Z ask 004-ledger answered after 0s
-2026-11-28 04:33:52Z ask 005-dossier written (57776 chars, 0 attachments); answered from an earlier run (005-dossier)
-2026-11-28 04:33:52Z ask 005-dossier answered after 0s
-2026-11-28 04:33:52Z ask 006-article_sweep written (18320 chars, 0 attachments); answered from an earlier run (006-article_sweep)
-2026-11-28 04:33:52Z ask 006-article_sweep answered after 0s
-2026-11-28 04:33:54Z run started; stages animation_plan,edit_plan,final_cut,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 07:17:07Z
-2026-11-28 04:33:57Z ask 007-idea_check written (51449 chars, 0 attachments); answered from an earlier run (007-idea_check)
-2026-11-28 04:33:57Z ask 007-idea_check answered after 0s
-2026-11-28 04:33:57Z ask 008-screenplay written (13631 chars, 0 attachments); answered from an earlier run (008-screenplay)
-2026-11-28 04:33:57Z ask 008-screenplay answered after 0s; notes: ['payoff_scene 7: the forgiveness turns in scene 5, but the film peaks when the runner beaten for being a runner carries the Olympic flame and offers forgiveness to the Bird himself.', 'physical_description left empty: no fact describes how he looks. Ages (80 in 1998) belong in the shot cards, not here.', 'Scene 7 keeps its doubt visible: no reply ever came, and no one knows whether Watanabe read the letter.', 'Montage: f2 Berlin Olympics (early concrete moment), f71 sub-4:12 mile in sand (capability), f73 Green Hornet crash (threshold).']
-2026-11-28 04:33:57Z ask 009-poster written (113872 chars, 0 attachments); answered from an earlier run (009-poster)
-2026-11-28 04:33:57Z ask 009-poster answered after 0s; notes: ["Age set at about 80 (1998, the torch relay and the letter to the guard), the film's payoff for the hook; the torch light motivates the warm key.", "'Torturer' is grounded: f7 names Watanabe among those who tortured and beat him, and f106 is the letter forgiving him. The thumbnail does not claim the guard accepted it, which the film leaves open.", 'No pill: the two lines carry the hook without context.']
-2026-11-28 04:33:59Z ask 010-montage written (234347 chars, 0 attachments); answered from an earlier run (010-montage)
-2026-11-28 04:33:59Z ask 010-montage answered after 0s; notes: ['Moment 1 shows the drift itself with all three crewmates named in the facts (f74), not the landing: putting three men beside the Marshall Islands would be false, since McNamara died on day 33 (f80). Zamperini is 26 here (born January 1917; crash on May 27, 1943).', "Moment 2 gives no exact camp or year, because the facts don't pin a single date across the four camps. His age is given as 'in his twenties' because every captivity date from 1943 to August 1945 falls between 26 and 28. The torment is shown as a standoff in posture, with no invented violence.", "Moment 3 takes its age, about 80 to 86, from the ask. No place is named, because the facts don't say where the letter was written. The sheet is folded and the envelope is plain so no lettering shows. Watanabe is left out because he refused to meet him (f105)."]
 2026-11-28 04:34:23Z ask 011-narration written (445 chars, 0 attachments); waiting
 2026-11-28 04:34:39Z ask 011-narration answered after 16s; notes: ['Keeps the full name and the nickname; four words fit 1.4s. With the full name and the nickname there is no room for a verb, so the line is spoken as a naming sentence, the usual documentary form for introducing someone.']
 2026-11-28 04:34:41Z ask 012-narration written (532 chars, 0 attachments); waiting
@@ -76,6 +61,21 @@
 2026-11-28 04:51:44Z ask 017-visual_director written (22177 chars, 0 attachments); waiting
 2026-11-28 04:52:06Z ask 017-visual_director answered after 22s; notes: ['3.1 now shows him from behind as a silhouette against the barred opening, face not required, which ends the run of face-led images while keeping the confinement on Kwajalein (f83).']
 2026-11-28 04:52:06Z ask 018-shot_prompts written (22026 chars, 0 attachments); waiting
+2026-11-28 04:53:00Z ask 018-shot_prompts answered after 54s; notes: ["Cut every prompt to roughly 45-50 content words so it fits the 55-110 compiled limit, keeping each card's event, place, people and composition.", "7.1 now describes the hand with the supplied life_stage, 'elderly', instead of 'old man'. It is an object shot, so no name is given."]
+2026-11-28 04:53:00Z ask 019-visual_reviewer written (180869 chars, 0 attachments); waiting
+2026-11-28 04:53:54Z ask 019-visual_reviewer answered after 54s
+2026-11-28 04:53:54Z ask 020-visual_director written (46410 chars, 0 attachments); waiting
+2026-11-28 04:55:42Z ask 020-visual_director answered after 108s; notes: ["1.2 no longer repeats the runner: it is the empty stretch afterwards, the deep collapsing footprints alone, so the line 'He ran it in sand' lands on the ground itself.", '4.4 and 4.5 keep f94 for meaning, but their event facts are now f90 and f91, the after-the-war period. event_time is 1946-1949 and his age is about 29 to 32; must_not_show bars an old man.', '7.3 is now a true map with its own unlabelled relief-map profile (continuity_30) and no relay road. Only Nagano is labelled, because the fact does not name the camp.', '7.4 moves from the road to a close view of the flame and his old hand against the sky, so 7.2 is the only shot of the road and the crowd.']
+2026-11-28 04:55:42Z ask 021-prompt_writer written (23420 chars, 0 attachments); waiting
+2026-11-28 04:56:04Z ask 021-prompt_writer answered after 22s
+2026-11-28 04:56:04Z ask 022-prompt_writer written (20701 chars, 0 attachments); waiting
+2026-11-28 04:56:20Z ask 022-prompt_writer answered after 16s
+2026-11-28 04:56:20Z ask 023-prompt_writer written (20622 chars, 0 attachments); waiting
+2026-11-28 04:56:38Z ask 023-prompt_writer answered after 18s
+2026-11-28 04:57:01Z ask 024-archive_match written (20987 chars, 0 attachments); waiting
+2026-11-28 04:57:11Z ask 024-archive_match answered after 10s
+2026-11-28 04:57:17Z ask 025-metadata written (97232 chars, 0 attachments); waiting
+2026-11-28 04:57:33Z ask 025-metadata answered after 16s
 ```
 
 ## End of the run log
@@ -117,4 +117,24 @@
 2026-11-28 04:51:44,501 INFO Director: ask 017-visual_director written (22177 chars, 0 attachments); waiting
 2026-11-28 04:52:06,504 INFO Director: ask 017-visual_director answered after 22s; notes: ['3.1 now shows him from behind as a silhouette against the barred opening, face not required, which ends the run of face-led images while keeping the confinement on Kwajalein (f83).']
 2026-11-28 04:52:06,542 INFO Director: ask 018-shot_prompts written (22026 chars, 0 attachments); waiting
+2026-11-28 04:53:00,549 INFO Director: ask 018-shot_prompts answered after 54s; notes: ["Cut every prompt to roughly 45-50 content words so it fits the 55-110 compiled limit, keeping each card's event, place, people and composition.", "7.1 now describes the hand with the supplied life_stage, 'elderly', instead of 'old man'. It is an object shot, so no name is given."]
+2026-11-28 04:53:00,575 INFO Director: ask 019-visual_reviewer written (180869 chars, 0 attachments); waiting
+2026-11-28 04:53:54,581 INFO Director: ask 019-visual_reviewer answered after 54s
+2026-11-28 04:53:54,584 INFO Director: ask 020-visual_director written (46410 chars, 0 attachments); waiting
+2026-11-28 04:55:42,597 INFO Director: ask 020-visual_director answered after 108s; notes: ["1.2 no longer repeats the runner: it is the empty stretch afterwards, the deep collapsing footprints alone, so the line 'He ran it in sand' lands on the ground itself.", '4.4 and 4.5 keep f94 for meaning, but their event facts are now f90 and f91, the after-the-war period. event_time is 1946-1949 and his age is about 29 to 32; must_not_show bars an old man.', '7.3 is now a true map with its own unlabelled relief-map profile (continuity_30) and no relay road. Only Nagano is labelled, because the fact does not name the camp.', '7.4 moves from the road to a close view of the flame and his old hand against the sky, so 7.2 is the only shot of the road and the crowd.']
+2026-11-28 04:55:42,622 INFO Director: ask 021-prompt_writer written (23420 chars, 0 attachments); waiting
+2026-11-28 04:56:04,625 INFO Director: ask 021-prompt_writer answered after 22s
+2026-11-28 04:56:04,628 INFO Director: ask 022-prompt_writer written (20701 chars, 0 attachments); waiting
+2026-11-28 04:56:20,630 INFO Director: ask 022-prompt_writer answered after 16s
+2026-11-28 04:56:20,633 INFO Director: ask 023-prompt_writer written (20622 chars, 0 attachments); waiting
+2026-11-28 04:56:38,635 INFO Director: ask 023-prompt_writer answered after 18s
+2026-11-28 04:56:38,676 INFO Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+::notice title=Film story::Story scope: event_sequence (writer) -- The Green Hornet crash, May 1943; Forty-seven days adrift; The prison camps and the Bird, 1943-1945; Declared dead, then found alive; The war at home: nightmares, drinking, a marriage near its end; The 1949 crusade and the forgiveness of his captors; Visiting guards and war criminals in Tokyo, 1950; The 1998 torch relay and the letter to Watanabe -- The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.
+2026-11-28 04:56:39,910 INFO Generated portrait for Louis Zamperini from the story's identity
+2026-11-28 04:56:39,911 WARNING Hook narration runs 6.80s, past the 5.3s planned name reveal
+2026-11-28 04:56:44,365 INFO Archive search: story terms ['Mutsuhiro Watanabe', 'Green Hornet', 'Russell Allen Phillips', 'Francis Pershing Mc', 'Marshall Islands']
+2026-11-28 04:57:01,769 INFO Director: ask 024-archive_match written (20987 chars, 0 attachments); waiting
+2026-11-28 04:57:11,770 INFO Director: ask 024-archive_match answered after 10s
+2026-11-28 04:57:17,241 INFO Director: ask 025-metadata written (97232 chars, 0 attachments); waiting
+2026-11-28 04:57:33,243 INFO Director: ask 025-metadata answered after 16s
 ```
