@@ -279,3 +279,28 @@
 2026-11-28 14:28:36,242 INFO Director: ask 052-short_cut written (1803 chars, 2 attachments); waiting
 2026-11-28 14:28:46,244 INFO Director: ask 052-short_cut answered after 10s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain).']
 2026-11-28 14:28:50,348 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
+2026-11-28 14:30:18,977 INFO Short video encode and mix: 88.63s
+2026-11-28 14:30:22,129 INFO Short mastered to -14.0 LUFS
+2026-11-28 14:30:22,129 INFO Short mastering timing: measure 0.90s, encode 2.06s, verify 0.20s, correction 0.00s
+2026-11-28 14:30:22,129 INFO Derived mini-story Short written to /tmp/video-output/runs/20261128T122343Z-b01719799fe3/teaser_short.mp4 (31.3s, 10 shots)
+2026-11-28 14:30:22,174 INFO Grip Short built: /tmp/video-output/runs/20261128T122343Z-b01719799fe3/teaser_short.mp4
+2026-11-28 14:30:22,291 INFO Face detected at (90,538) 157x157
+2026-11-28 14:30:22,493 INFO Short kit packed: 89 files, 61.7 MiB in 0.09s
+2026-11-28 14:30:22,610 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-28 14:30:22,611 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-28 14:30:22,611 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-28 14:30:22,615 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-11-28 14:30:22,615 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-11-28 14:30:41,976 INFO Short kit uploaded in 4.27s
+2026-11-28 14:30:45,017 INFO Ready for YouTube: youtube/2026-11-28-b-r-ambedkar
+2026-11-28 14:30:47,395 INFO Retention removed 10 expired file(s)
+::warning title=Review note::Idea quote in scene 5: 'He was born a Hindu, but he would not die a Hindu.' -> '"I was born a Hindu but will not die one."'
+::warning title=Review note::Idea note (scene 6): Facts do not state what the constitution abolished, or that adoption was the next day. Both are consistent with the record and were left as written.
+::warning title=Review note::Idea note (scene 5): tells a claim the source records as doubted (f98, f99) with no attribution
+::warning title=Review note::Idea note (scene 7): tells a claim the source records as doubted (f115, f116) with no attribution
+::warning title=Review note::Idea hook still has 16 words for a 13-word montage; the intro timing step will fit it
+::warning title=Review note::Submitted thumbnail text kept as 'NOT ALLOWED TO TOUCH WATER' despite: text exceeds thumbnail panel at minimum readable size
+::warning title=Review note::visual direction repair requested: 5.9: cites separate dated events [1935, 2008] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 6.1: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 6.13: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 7.7: stages 'dais', which realizes an event the facts only record as a result or status. The facts establish the outcome, not the visible occasion. Replace it with a supported, ordinary moment: the work, the place, the aftermath, or the document as an object.

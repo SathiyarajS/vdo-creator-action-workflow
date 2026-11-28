@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 14:29:23 UTC
+# Run status at 2026-11-28 14:31:04 UTC
 
-- Job running for 2h27m
-- Director deadline in 17m55s
-- Film run: running
-- Director: running, 52 asks answered
+- Job running for 2h28m
+- Director deadline in 16m14s
+- Film run: not running
+- Director: ended, 52 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -87,31 +87,6 @@
 
 ## End of the run log
 ```
-2026-11-28 14:25:36,001 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:38,060 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:42,627 - INFO - face_placement.py:63 - Face detected at (375,237) 165x165
-2026-11-28 14:25:44,068 - INFO - face_placement.py:63 - Face detected at (1239,353) 120x120
-2026-11-28 14:25:46,837 - INFO - render_main.py:783 - Completed segment 3/9
-2026-11-28 14:25:46,841 - INFO - render_main.py:331 - Rendering segment 6/9: scene-5-1 (51.17s)
-2026-11-28 14:25:47,313 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:47,547 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:48,082 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:51,496 - INFO - face_placement.py:63 - Face detected at (805,14) 160x160
-2026-11-28 14:25:53,546 - INFO - render_main.py:783 - Completed segment 4/9
-2026-11-28 14:25:53,550 - INFO - render_main.py:331 - Rendering segment 7/9: scene-6-1 (64.80s)
-2026-11-28 14:25:53,903 - INFO - face_placement.py:63 - Face detected at (819,216) 359x359
-2026-11-28 14:25:57,122 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:25:57,282 - INFO - face_placement.py:63 - Face detected at (1355,473) 134x134
-2026-11-28 14:25:57,369 INFO Director: ask 051-short_visuals answered after 52s; notes: ['short.3.1 and 3.2 depart from the inherited cards: the lines name Columbia and London, so the pictures show the student at Columbia (f39) and in London (f53) rather than the Baroda ruler.', "short.4.2: the line is 'Other professors', so the picture shows two disapproving professors (f60), not the 1917 ship.", "short.5.2: no fact in this shot supports 'abolished untouchability', so the picture shows only the chairman with the draft; the boy-on-sack contrast was dropped.", 'short.1.1: the boy drinks from a stream with nothing touching him, matching f20.', "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."]
-2026-11-28 14:26:01,944 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:26:02,998 - INFO - face_placement.py:63 - Face detected at (765,169) 489x489
-2026-11-28 14:26:03,769 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:26:05,111 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:26:07,640 - INFO - face_placement.py:63 - Face detected at (731,104) 255x255
-2026-11-28 14:26:09,069 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 14:26:13,023 - INFO - render_main.py:783 - Completed segment 5/9
-2026-11-28 14:26:13,032 - INFO - render_main.py:331 - Rendering segment 8/9: scene-7-1 (47.80s)
-2026-11-28 14:26:13,638 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-11-28 14:26:13,766 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-11-28 14:26:15,095 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-11-28 14:26:17,617 - INFO - face_placement.py:63 - Face detected at (1651,310) 149x149
@@ -147,4 +122,29 @@
 2026-11-28 14:28:36,242 INFO Director: ask 052-short_cut written (1803 chars, 2 attachments); waiting
 2026-11-28 14:28:46,244 INFO Director: ask 052-short_cut answered after 10s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain).']
 2026-11-28 14:28:50,348 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
+2026-11-28 14:30:18,977 INFO Short video encode and mix: 88.63s
+2026-11-28 14:30:22,129 INFO Short mastered to -14.0 LUFS
+2026-11-28 14:30:22,129 INFO Short mastering timing: measure 0.90s, encode 2.06s, verify 0.20s, correction 0.00s
+2026-11-28 14:30:22,129 INFO Derived mini-story Short written to /tmp/video-output/runs/20261128T122343Z-b01719799fe3/teaser_short.mp4 (31.3s, 10 shots)
+2026-11-28 14:30:22,174 INFO Grip Short built: /tmp/video-output/runs/20261128T122343Z-b01719799fe3/teaser_short.mp4
+2026-11-28 14:30:22,291 INFO Face detected at (90,538) 157x157
+2026-11-28 14:30:22,493 INFO Short kit packed: 89 files, 61.7 MiB in 0.09s
+2026-11-28 14:30:22,610 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-11-28 14:30:22,611 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-11-28 14:30:22,611 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-11-28 14:30:22,615 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-11-28 14:30:22,615 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-11-28 14:30:41,976 INFO Short kit uploaded in 4.27s
+2026-11-28 14:30:45,017 INFO Ready for YouTube: youtube/2026-11-28-b-r-ambedkar
+2026-11-28 14:30:47,395 INFO Retention removed 10 expired file(s)
+::warning title=Review note::Idea quote in scene 5: 'He was born a Hindu, but he would not die a Hindu.' -> '"I was born a Hindu but will not die one."'
+::warning title=Review note::Idea note (scene 6): Facts do not state what the constitution abolished, or that adoption was the next day. Both are consistent with the record and were left as written.
+::warning title=Review note::Idea note (scene 5): tells a claim the source records as doubted (f98, f99) with no attribution
+::warning title=Review note::Idea note (scene 7): tells a claim the source records as doubted (f115, f116) with no attribution
+::warning title=Review note::Idea hook still has 16 words for a 13-word montage; the intro timing step will fit it
+::warning title=Review note::Submitted thumbnail text kept as 'NOT ALLOWED TO TOUCH WATER' despite: text exceeds thumbnail panel at minimum readable size
+::warning title=Review note::visual direction repair requested: 5.9: cites separate dated events [1935, 2008] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 6.1: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 6.13: cites separate dated events [1891, 1956] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 7.7: stages 'dais', which realizes an event the facts only record as a result or status. The facts establish the outcome, not the visible occasion. Replace it with a supported, ordinary moment: the work, the place, the aftermath, or the document as an object.
 ```

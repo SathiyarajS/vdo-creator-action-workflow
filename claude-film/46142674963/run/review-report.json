@@ -691,6 +691,18 @@
           "short.1.1: the boy drinks from a stream with nothing touching him, matching f20.",
           "Ambedkar's age_display in the character data looks wrong for the boy shots; ages follow the scene dates (born 1891)."
         ]
+      },
+      {
+        "ask": "052-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.002,
+        "notes": [
+          "Pictures match their words and read well on a phone, so no retakes.",
+          "No animations offered; hook and loop shot kept clean (no opening flash, to keep the first second plain)."
+        ]
       }
     ],
     "vision_calls": [
@@ -805,13 +817,89 @@
         "provider": "openai",
         "seconds": 4.819,
         "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 5.377,
+        "success": true
       }
     ],
-    "answered": 51,
+    "answered": 52,
     "unanswered": []
   },
-  "elapsed_seconds": 7431.821980241,
+  "elapsed_seconds": 7596.765,
   "peak_rss_mib": 915.7421875,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 84,
+  "short_story_warnings": [
+    "Short picture short.3.2: removed unsupported age",
+    "Short picture short.5.2: removed unsupported age"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 31.326,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 91,
+        "cached": 0,
+        "billable": 91,
+        "usd": 0.43680000000000097,
+        "unpriced": 0
+      },
+      {
+        "provider": "pollinations",
+        "model": "x-ai/grok-imagine-image",
+        "quality": null,
+        "images": 1,
+        "cached": 0,
+        "billable": 1,
+        "usd": 0.0,
+        "unpriced": 1
+      }
+    ],
+    "images": 92,
+    "billable_images": 92,
+    "cached_images": 0,
+    "unpriced_images": 1,
+    "known_usd": 0.4368,
+    "total_is_partial": true
+  },
+  "stage_seconds": {
+    "narration_packaging": 20.084,
+    "scene_images": 313.028,
+    "picture_review": 25.543,
+    "final_cut": 10.033,
+    "main_render": 194.75,
+    "short_teaser_build": 359.582,
+    "kit_pack": 0.095
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2895,
+      "chapter_count": 8,
+      "batches_planned": 3,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 3130,
+      "chapter_count": 8,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }
