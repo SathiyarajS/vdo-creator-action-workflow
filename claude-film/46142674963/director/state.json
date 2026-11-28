@@ -481,6 +481,15 @@
     "Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.",
     "Title is 71 characters including the name; the hook is in the first 55."
    ]
+  },
+  {
+   "ask": "044-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -587,6 +596,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.294,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.819,
    "success": true
   }
  ]

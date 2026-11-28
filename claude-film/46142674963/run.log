@@ -54,3 +54,36 @@
 2026-11-28 12:41:55,308 INFO Director: ask 042-archive_match answered after 16s; notes: ['Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.', 'The New York clip is from 1905, not 1913, but it shows the same city and a similar period.']
 2026-11-28 12:42:01,207 INFO Director: ask 043-metadata written (136722 chars, 0 attachments); waiting
 2026-11-28 12:42:21,210 INFO Director: ask 043-metadata answered after 20s; notes: ["Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.", 'Title is 71 characters including the name; the hook is in the first 55.']
+2026-11-28 12:45:14,866 WARNING Image provider 1 refused beat 6.4; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_60d4b43e289f4c938028917e92620c76.
+2026-11-28 12:46:23,463 INFO Face detected at (861,146) 189x189
+2026-11-28 12:46:23,679 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:46:35,507 INFO Face detected at (779,147) 377x377
+2026-11-28 12:46:35,742 INFO Face detected at (1373,390) 147x147
+2026-11-28 12:46:35,833 INFO Face detected at (815,96) 186x186
+2026-11-28 12:46:35,942 INFO Face detected at (857,163) 239x239
+2026-11-28 12:46:36,124 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:46:47,617 INFO Face detected at (783,161) 383x383
+2026-11-28 12:46:47,857 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:02,080 INFO Face detected at (819,216) 359x359
+2026-11-28 12:47:02,305 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:13,909 INFO Face detected at (765,169) 489x489
+2026-11-28 12:47:14,010 INFO Face detected at (731,104) 255x255
+2026-11-28 12:47:14,110 INFO Face detected at (562,124) 190x190
+2026-11-28 12:47:14,215 INFO Face detected at (777,438) 238x238
+2026-11-28 12:47:27,755 INFO Director: ask 044-picture_review written (22484 chars, 7 attachments); waiting
+2026-11-28 12:47:39,757 INFO Director: ask 044-picture_review answered after 12s
+2026-11-28 12:47:44,598 INFO Archive focus File:The David Sassoon Building for Elphinstone High School, Bombay.jpg: plain (nothing found that matches the narration)
+2026-11-28 12:47:44,840 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:46,164 INFO Face detected at (1078,154) 486x486
+2026-11-28 12:47:47,387 INFO Face detected at (454,217) 292x292
+2026-11-28 12:47:48,661 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:49,955 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:51,341 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:52,758 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:54,048 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:55,282 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:56,327 INFO Face detected at (861,146) 189x189
+2026-11-28 12:47:58,817 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:59,973 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:48:01,141 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:48:02,319 INFO No face detected; falling back to upper-third framing

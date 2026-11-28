@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 12:42:59 UTC
+# Run status at 2026-11-28 12:48:03 UTC
 
-- Job running for 40m40s
-- Director deadline in 2h04m
+- Job running for 45m44s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 43 asks answered
+- Director: running, 44 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -53,8 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:26:51Z ask 029-character_registry written (12760 chars, 0 attachments); waiting
-2026-11-28 12:27:03Z ask 029-character_registry answered after 12s
 2026-11-28 12:27:04Z ask 030-character_registry written (20725 chars, 0 attachments); waiting
 2026-11-28 12:27:12Z ask 030-character_registry answered after 8s; notes: ["Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."]
 2026-11-28 12:27:12Z ask 031-character_registry written (21195 chars, 0 attachments); waiting
@@ -83,39 +81,12 @@
 2026-11-28 12:41:55Z ask 042-archive_match answered after 16s; notes: ['Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.', 'The New York clip is from 1905, not 1913, but it shows the same city and a similar period.']
 2026-11-28 12:42:01Z ask 043-metadata written (136722 chars, 0 attachments); waiting
 2026-11-28 12:42:21Z ask 043-metadata answered after 20s; notes: ["Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.", 'Title is 71 characters including the name; the hook is in the first 55.']
+2026-11-28 12:47:27Z ask 044-picture_review written (22484 chars, 7 attachments); waiting
+2026-11-28 12:47:39Z ask 044-picture_review answered after 12s
 ```
 
 ## End of the run log
 ```
-2026-11-28 12:23:43,904 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:23:45,478 INFO Run 20261128T122343Z-b01719799fe3: selected B. R. Ambedkar
-2026-11-28 12:23:45,997 INFO Verified B. R. Ambedkar -> B. R. Ambedkar via wikidata Q231690
-2026-11-28 12:23:46,777 INFO No signature for the reveal: No free signature linked to the verified subject
-2026-11-28 12:23:46,777 INFO Verified source and portrait; generating grounded script
-2026-11-28 12:23:46,783 INFO Director: ask 024-idea_check written (126737 chars, 0 attachments); waiting
-2026-11-28 12:24:12,786 INFO Director: ask 024-idea_check answered after 26s; notes: ['Reveal kept: it already names him and adds the documented honorific Babasaheb (f13).', 'No doubt markers were needed: the facts record no disputed claims.']
-2026-11-28 12:24:12,829 INFO Director: ask 025-screenplay written (18315 chars, 0 attachments); waiting
-2026-11-28 12:24:48,834 INFO Director: ask 025-screenplay answered after 36s; notes: ['Payoff is scene 6: the constitution abolishing untouchability answers the schoolroom wall of scene 1; scene 7 is the resolve coda that keeps the vow from scene 5.', 'physical_description left empty: no fact describes how he looks.', 'Montage: the gunny sack (f22), the Columbia scholarship (f39), appointment to chair the drafting committee (f138).', "Water is the film's through-line (peon, jug, Mahad tank). Picture planners should keep it visible as a motif, but only in scenes where the words name it."]
-2026-11-28 12:24:48,844 INFO Story scope: life_arc (writer) -- barred from the water at school; degrees abroad, and the water jug at a Bombay college; the marches for water and temple entry; the Poona Pact during Gandhi's fast; the vow to leave Hinduism; chairing the drafting of the Constitution; the conversion at Nagpur and his death -- The change the film is about, from a boy barred from the water to the man who chaired the drafting of a law abolishing untouchability, only lands across the phases of his life.
-2026-11-28 12:24:49,161 INFO Director: ask 026-poster written (186812 chars, 0 attachments); waiting
-2026-11-28 12:25:27,166 INFO Director: ask 026-poster answered after 38s; notes: ["Used 'CHAIRED THE LAW' rather than 'WROTE': the facts say he chaired the drafting committee from Rau's first draft.", "Paradox candidate is strong but belongs to the film's ending; transformation matches the audience promise."]
-2026-11-28 12:25:29,547 INFO Director: ask 027-montage written (621476 chars, 0 attachments); waiting
-2026-11-28 12:26:07,551 INFO Director: ask 027-montage answered after 38s; notes: ["Moment 1 and 3 give an age of about 0-3, which cannot fit a schoolboy, so the prompts say 'small schoolboy' and give no number or year; the period is shown through dress and architecture.", 'Moment 2 is limited to the Constituent Assembly drafting years (1947-49) from f1 and the drafting-committee facts; shown from behind with no facial close-up, and Rau is left out.', 'Each prompt shows only its own numbered fact: the poured water, the drafting of the constitution, the gunny sack. Nothing is carried between them as a continuous incident.']
-2026-11-28 12:26:07,559 INFO Length plan: 299 ledger facts -> 1066 words, 300-360s
-2026-11-28 12:26:11,692 INFO Estimated timings for 6 untimed word(s): he helped write a nation's constitution
-2026-11-28 12:26:37,254 INFO Director: ask 028-narration written (450 chars, 0 attachments); waiting
-2026-11-28 12:26:49,256 INFO Director: ask 028-narration answered after 12s
-2026-11-28 12:26:49,258 INFO Name reveal ran 5.40s; using 'Bhimrao Ambedkar was honoured as Babasaheb.'
-2026-11-28 12:26:51,321 WARNING Submitted narration runs 381.7s, outside the 300-360s target; keeping it
-2026-11-28 12:26:51,337 INFO Director: ask 029-character_registry written (12760 chars, 0 attachments); waiting
-2026-11-28 12:27:03,338 INFO Director: ask 029-character_registry answered after 12s
-2026-11-28 12:27:04,761 INFO Director: ask 030-character_registry written (20725 chars, 0 attachments); waiting
-2026-11-28 12:27:12,762 INFO Director: ask 030-character_registry answered after 8s; notes: ["Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."]
-2026-11-28 12:27:12,769 INFO Director: ask 031-character_registry written (21195 chars, 0 attachments); waiting
-2026-11-28 12:27:20,770 INFO Director: ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
-2026-11-28 12:27:20,777 INFO Director: ask 032-shot_cards written (55461 chars, 0 attachments); waiting
-2026-11-28 12:34:58,830 INFO Director: ask 032-shot_cards answered after 458s; notes: ["Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.", "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.", '2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.', 'Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).', '6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images.']
-2026-11-28 12:34:58,865 WARNING Visual direction validation found 7 issue(s); running one bounded Director repair
 2026-11-28 12:34:58,868 INFO Director: ask 033-visual_director written (53775 chars, 0 attachments); waiting
 2026-11-28 12:35:34,872 INFO Director: ask 033-visual_director answered after 36s; notes: ['5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.', '6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.', '6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.', '7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.', '1.2/1.3/6.7: new single-place veranda profile continuity_55.']
 2026-11-28 12:35:34,922 INFO Director: ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
@@ -143,4 +114,37 @@
 2026-11-28 12:41:55,308 INFO Director: ask 042-archive_match answered after 16s; notes: ['Left out the Round Table photo, the Ambedkar portraits (colorised, undated) and the Gandhi 1948 page: the fit was not clear enough.', 'The New York clip is from 1905, not 1913, but it shows the same city and a similar period.']
 2026-11-28 12:42:01,207 INFO Director: ask 043-metadata written (136722 chars, 0 attachments); waiting
 2026-11-28 12:42:21,210 INFO Director: ask 043-metadata answered after 20s; notes: ["Title uses the one-against-many shape (boy vs. caste) and says 'drafts' rather than 'wrote', since Ambedkar chaired the committee and credited B. N. Rau's first draft.", 'Title is 71 characters including the name; the hook is in the first 55.']
+2026-11-28 12:45:14,866 WARNING Image provider 1 refused beat 6.4; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_60d4b43e289f4c938028917e92620c76.
+2026-11-28 12:46:23,463 INFO Face detected at (861,146) 189x189
+2026-11-28 12:46:23,679 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:46:35,507 INFO Face detected at (779,147) 377x377
+2026-11-28 12:46:35,742 INFO Face detected at (1373,390) 147x147
+2026-11-28 12:46:35,833 INFO Face detected at (815,96) 186x186
+2026-11-28 12:46:35,942 INFO Face detected at (857,163) 239x239
+2026-11-28 12:46:36,124 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:46:47,617 INFO Face detected at (783,161) 383x383
+2026-11-28 12:46:47,857 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:02,080 INFO Face detected at (819,216) 359x359
+2026-11-28 12:47:02,305 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:13,909 INFO Face detected at (765,169) 489x489
+2026-11-28 12:47:14,010 INFO Face detected at (731,104) 255x255
+2026-11-28 12:47:14,110 INFO Face detected at (562,124) 190x190
+2026-11-28 12:47:14,215 INFO Face detected at (777,438) 238x238
+2026-11-28 12:47:27,755 INFO Director: ask 044-picture_review written (22484 chars, 7 attachments); waiting
+2026-11-28 12:47:39,757 INFO Director: ask 044-picture_review answered after 12s
+2026-11-28 12:47:44,598 INFO Archive focus File:The David Sassoon Building for Elphinstone High School, Bombay.jpg: plain (nothing found that matches the narration)
+2026-11-28 12:47:44,840 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:46,164 INFO Face detected at (1078,154) 486x486
+2026-11-28 12:47:47,387 INFO Face detected at (454,217) 292x292
+2026-11-28 12:47:48,661 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:49,955 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:51,341 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:52,758 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:54,048 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:55,282 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:56,327 INFO Face detected at (861,146) 189x189
+2026-11-28 12:47:58,817 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:47:59,973 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:48:01,141 INFO No face detected; falling back to upper-third framing
+2026-11-28 12:48:02,319 INFO No face detected; falling back to upper-third framing
 ```
