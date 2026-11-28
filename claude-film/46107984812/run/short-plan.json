@@ -1,0 +1,2326 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Louis Zamperini",
+  "narration": "He tried to meet the guard who had tortured him. Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird. Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped. At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused. So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.5",
+        "3.3"
+      ],
+      "narration": "He tried to meet the guard who had tortured him.",
+      "source_narration": "He tried to meet the guard who had tortured him.",
+      "audio_start": 0.03,
+      "audio_end": 3.029,
+      "actual_seconds": 2.999,
+      "estimated_seconds": 2.999,
+      "short_role": "hook",
+      "emphasis_word": "tortured",
+      "beat": {
+        "n": 1,
+        "narration": "He tried to meet the guard who had tortured him.",
+        "fact_ids": [
+          "f104",
+          "f7"
+        ],
+        "source_beat_ids": [
+          "7.5",
+          "3.3"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "tortured",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 48
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "narration": "Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird.",
+      "source_narration": "Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird.",
+      "audio_start": 3.029,
+      "audio_end": 12.83,
+      "actual_seconds": 9.801,
+      "estimated_seconds": 9.801,
+      "short_role": "context",
+      "emphasis_word": "Bird",
+      "beat": {
+        "n": 2,
+        "narration": "Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird.",
+        "fact_ids": [
+          "f7",
+          "f85",
+          "f84"
+        ],
+        "source_beat_ids": [
+          "3.2",
+          "3.3",
+          "3.4"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "Bird",
+        "caption_treatment": "standard",
+        "start_char": 49,
+        "end_char": 191
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "narration": "Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped.",
+      "source_narration": "Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped.",
+      "audio_start": 12.758791666666665,
+      "audio_end": 22.638791666666663,
+      "actual_seconds": 9.879999999999997,
+      "estimated_seconds": 9.879999999999997,
+      "short_role": "action",
+      "emphasis_word": "forgave",
+      "beat": {
+        "n": 3,
+        "narration": "Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped.",
+        "fact_ids": [
+          "f94",
+          "f96",
+          "f98"
+        ],
+        "source_beat_ids": [
+          "4.4",
+          "5.5",
+          "5.8",
+          "5.9"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "forgave",
+        "caption_treatment": "standard",
+        "start_char": 192,
+        "end_char": 310
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.5",
+        "7.6"
+      ],
+      "narration": "At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused.",
+      "source_narration": "At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused.",
+      "audio_start": 23.598791666666664,
+      "audio_end": 32.31879166666667,
+      "actual_seconds": 8.720000000000006,
+      "estimated_seconds": 8.720000000000006,
+      "short_role": "pressure",
+      "emphasis_word": "refused",
+      "beat": {
+        "n": 4,
+        "narration": "At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused.",
+        "fact_ids": [
+          "f103",
+          "f104",
+          "f105"
+        ],
+        "source_beat_ids": [
+          "7.1",
+          "7.2",
+          "7.3",
+          "7.5",
+          "7.6"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "refused",
+        "caption_treatment": "standard",
+        "start_char": 311,
+        "end_char": 424
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.7",
+        "7.8",
+        "7.9"
+      ],
+      "narration": "So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+      "source_narration": "So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+      "audio_start": 33.27879166666667,
+      "audio_end": 41.302375,
+      "actual_seconds": 8.023583333333328,
+      "estimated_seconds": 8.023583333333328,
+      "short_role": "micro_payoff",
+      "emphasis_word": "forgiven",
+      "beat": {
+        "n": 5,
+        "narration": "So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+        "fact_ids": [
+          "f106",
+          "f107"
+        ],
+        "source_beat_ids": [
+          "7.7",
+          "7.8",
+          "7.9"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "forgiven",
+        "caption_treatment": "impact",
+        "start_char": 425,
+        "end_char": 541
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.5",
+        "3.3"
+      ],
+      "longform_beat_id": "7.5",
+      "source_asset_id": "short.1.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the guard who tortured him, recalled: standing hard-faced in the camp yard, prisoners at attention behind him",
+        "supported_setting": "a prisoner-of-war camp yard in Japan, wartime (illustrative recall, not archival)",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Mutsuhiro Watanabe as he was in the camps, aged about 26, in a Japanese army guard's uniform, recalled by the film; close, face dominant"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a line of gaunt prisoners at attention, out of focus behind him"
+          }
+        ],
+        "must_show": [
+          "Watanabe's face, close and centred",
+          "his khaki guard's uniform and field cap",
+          "the prisoners at attention behind him, soft"
+        ],
+        "must_not_show": [
+          "Watanabe aged in 1998",
+          "a meeting between the two men",
+          "Zamperini",
+          "a bird or bird imagery",
+          "legible lettering or insignia text",
+          "anything from a later era"
+        ],
+        "time_scope": "cross_time_context",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f104",
+          "f7"
+        ],
+        "event_fact_ids": [
+          "f104",
+          "f7"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f104",
+        "f7"
+      ],
+      "narration_excerpt": "He tried to meet the guard who had tortured him.",
+      "start_char": 0,
+      "end_char": 48,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the face he went looking for, the way he last saw it",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 close portrait, a recalled wartime scene: a Japanese army prison guard aged about 26, in a khaki uniform and field cap, his stern unsmiling face lit hard from one side, standing in a bare prisoner-of-war camp yard in Japan under a grey sky. Behind him, softly out of focus, a line of gaunt prisoners stands at attention. Face centred with space around it for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no birds. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.999,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.03,
+      "source_audio_end": 3.029,
+      "emphasis_word": "tortured",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.5",
+        "place": "the camp yard at Naoetsu, as the film first showed Watanabe",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Mutsuhiro Watanabe, a Japanese army guard in a khaki wool uniform, field cap and leather belt, stands in a bare camp yard with his hands behind his back and his face clearly visible, facing a line of thin prisoners in worn clothing who stand at attention before him. He dominates the foreground while the prisoners recede toward wooden barracks.",
+        "fact_ids": [
+          "f104",
+          "f7"
+        ],
+        "event_fact_ids": [
+          "f7"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "cross_time_context",
+        "continuity_id": "continuity_10",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Mutsuhiro Watanabe as he was in the camps, aged about 26, recalled by the film"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a line of prisoners at attention"
+          }
+        ],
+        "supported_action": "the guard standing before a line of prisoners, recalled",
+        "supported_setting": "a prisoner-of-war camp yard in Japan, wartime",
+        "must_show": [
+          "Watanabe's face",
+          "his guard's uniform",
+          "the prisoners before him"
+        ],
+        "may_stage": [
+          "hands behind his back"
+        ],
+        "must_not_show": [
+          "Watanabe aged in 1998",
+          "a meeting between the two men",
+          "a bird",
+          "legible lettering"
+        ],
+        "visual_tension": "the face he went looking for, the way he last saw it",
+        "visual_change": "a hard cut from the bright flame back to the camp and the man who ruled it",
+        "composition_hook": "Watanabe looms center-right from below; the prisoners shrink into the distance",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "3.4",
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_002",
+          "name": "Mutsuhiro Watanabe",
+          "role_summary": "prison guard who tormented him; his chief and most brutal tormentor, refused to see him, never answered his letter of forgiveness",
+          "gender": "male",
+          "role_in_beat": "Mutsuhiro Watanabe as he was in the camps, aged about 26, in a Japanese army guard's uniform, recalled by the film; close, face dominant"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a line of gaunt prisoners at attention, out of focus behind him"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Medium view from a low angle of Mutsuhiro Watanabe, a man in a khaki wool Imperial Japanese Army guard uniform, field cap and leather belt, hands behind his back, standing center-right and looming over the frame, face visible. Far behind him in a bare dirt yard, a line of prisoners in worn, patched clothing stand at attention, small in the distance. Long low wooden barracks and a tall board fence. Hard side light. Medium view. Hard side light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/3b9ec4fa1f4edf9d4c6d58a0860cfd029e299bf8d62789023fa88349aa215c09.jpg",
+      "vertical_prompt": "Vertical 9:16 close portrait, a recalled wartime scene: a Japanese army prison guard aged about 26, in a khaki uniform and field cap, his stern unsmiling face lit hard from one side, standing in a bare prisoner-of-war camp yard in Japan under a grey sky. Behind him, softly out of focus, a line of gaunt prisoners stands at attention. Face centred with space around it for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no birds. Must show: Watanabe's face, close and centred; his khaki guard's uniform and field cap; the prisoners at attention behind him, soft. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "longform_beat_id": "3.4",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "beat_id": "3.4",
+        "place": "the camp yard at Naoetsu",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Mutsuhiro Watanabe, a Japanese army guard in a khaki wool uniform, field cap and leather belt, stands in a bare camp yard with his hands behind his back and his face clearly visible, facing a line of thin prisoners in worn clothing who stand at attention before him. He dominates the foreground while the prisoners recede in a long row toward wooden barracks.",
+        "fact_ids": [
+          "f85",
+          "f84"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_10",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Mutsuhiro Watanabe, aged about 26, the guard who tormented Zamperini, face clearly visible"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a line of prisoners standing at attention"
+          }
+        ],
+        "supported_action": "the guard standing before a line of prisoners",
+        "supported_setting": "a prisoner-of-war camp yard in Japan",
+        "must_show": [
+          "Watanabe's face",
+          "a Japanese army guard's uniform",
+          "a line of prisoners at attention"
+        ],
+        "may_stage": [
+          "hands clasped behind his back",
+          "wooden barracks behind"
+        ],
+        "must_not_show": [
+          "a bird or bird imagery",
+          "a sword drawn",
+          "legible lettering or rank text",
+          "anything from a later era"
+        ],
+        "visual_tension": "one man's body filling the frame over many smaller ones",
+        "visual_change": "from a nameless guard's raised arm to the face of one particular man",
+        "composition_hook": "Watanabe looms center-right from below; the prisoners shrink into the left distance",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "Mutsuhiro Watanabe, \"the Bird\"",
+          "type": "name"
+        },
+        "event_fact_ids": [
+          "f85",
+          "f84"
+        ],
+        "view_direction": "front"
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f7",
+        "f85",
+        "f84"
+      ],
+      "narration_excerpt": "Louis Zamperini, an Olympic runner, was held in Japanese prison camps,",
+      "start_char": 49,
+      "end_char": 119,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "one man's body filling the frame over many smaller ones",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Seen from a low angle, looking up. Mutsuhiro Watanabe, a Japanese army guard in a khaki wool uniform, field cap and leather belt, stands in a bare camp yard with his hands behind his back and his face clearly visible, facing a line of thin prisoners in worn clothing who stand at attention before him. He dominates the foreground while the prisoners recede in a long row toward wooden barracks. Mutsuhiro Watanabe (a man; about 26 to 28 years old). Medium view. Hard side light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "vertical_strategy": "framed_archive",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.05,
+      "duration": 4.841,
+      "timeline_start": 2.9990000000000006,
+      "source_audio_start": 3.029,
+      "source_audio_end": 7.87,
+      "emphasis_word": "Bird",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/short-vertical/archive-2-framed-vertical.jpg",
+      "image_review": "failed"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "longform_beat_id": "3.4",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the guard standing before a line of prisoners at attention",
+        "supported_setting": "a prisoner-of-war camp yard in Japan, wartime (Omori and Naoetsu, kept generic)",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Mutsuhiro Watanabe, aged about 26, the guard who tormented Zamperini, in a Japanese army uniform, face clearly visible"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a line of thin, ragged prisoners standing at attention"
+          }
+        ],
+        "must_show": [
+          "Watanabe's face",
+          "a Japanese army guard's khaki uniform",
+          "a line of prisoners at attention facing him"
+        ],
+        "must_not_show": [
+          "a bird or bird imagery",
+          "a sword drawn",
+          "a beating in progress",
+          "legible lettering or rank text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1936,
+          "end_year": 1946,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f7",
+          "f85"
+        ],
+        "event_fact_ids": [
+          "f7",
+          "f85"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f7",
+        "f85"
+      ],
+      "narration_excerpt": "beaten and tortured. His chief tormentor was a guard known as the Bird.",
+      "start_char": 120,
+      "end_char": 191,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "one man's body filling the frame over many smaller ones",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 medium-wide view of a prisoner-of-war camp yard in wartime Japan, flat overcast light, packed bare earth and plain wooden barracks. A Japanese army guard aged about 26, in a khaki uniform and field cap, stands squarely before a line of thin, ragged prisoners at attention, his face turned three-quarters toward camera, hard and cold. The guard and the nearest prisoners sit in the centre of frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no birds, no sword. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.96,
+      "timeline_start": 7.84,
+      "source_audio_start": 7.87,
+      "source_audio_end": 12.83,
+      "emphasis_word": "Bird",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.4",
+        "place": "the camp yard at Naoetsu",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Mutsuhiro Watanabe, a Japanese army guard in a khaki wool uniform, field cap and leather belt, stands in a bare camp yard with his hands behind his back and his face clearly visible, facing a line of thin prisoners in worn clothing who stand at attention before him. He dominates the foreground while the prisoners recede in a long row toward wooden barracks.",
+        "fact_ids": [
+          "f85",
+          "f84"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_10",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Mutsuhiro Watanabe, aged about 26, the guard who tormented Zamperini, face clearly visible"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a line of prisoners standing at attention"
+          }
+        ],
+        "supported_action": "the guard standing before a line of prisoners",
+        "supported_setting": "a prisoner-of-war camp yard in Japan",
+        "must_show": [
+          "Watanabe's face",
+          "a Japanese army guard's uniform",
+          "a line of prisoners at attention"
+        ],
+        "may_stage": [
+          "hands clasped behind his back",
+          "wooden barracks behind"
+        ],
+        "must_not_show": [
+          "a bird or bird imagery",
+          "a sword drawn",
+          "legible lettering or rank text",
+          "anything from a later era"
+        ],
+        "visual_tension": "one man's body filling the frame over many smaller ones",
+        "visual_change": "from a nameless guard's raised arm to the face of one particular man",
+        "composition_hook": "Watanabe looms center-right from below; the prisoners shrink into the left distance",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "Mutsuhiro Watanabe, \"the Bird\"",
+          "type": "name"
+        },
+        "event_fact_ids": [
+          "f85",
+          "f84"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_002",
+          "name": "Mutsuhiro Watanabe",
+          "role_summary": "prison guard who tormented him; his chief and most brutal tormentor, refused to see him, never answered his letter of forgiveness",
+          "gender": "male",
+          "role_in_beat": "Mutsuhiro Watanabe, aged about 26, the guard who tormented Zamperini, in a Japanese army uniform, face clearly visible"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a line of thin, ragged prisoners standing at attention"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Mutsuhiro Watanabe, a Japanese army guard in a khaki wool uniform, field cap and leather belt, stands in a bare camp yard with his hands behind his back and his face clearly visible, facing a line of thin prisoners in worn clothing who stand at attention before him. He dominates the foreground while the prisoners recede in a long row toward wooden barracks. Mutsuhiro Watanabe (a man; about 26 to 28 years old). Medium view. Hard side light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/8e9307d72c75b96e3e24877396eb0f7743592f3b8c945537194875ae1a66b68e.jpg",
+      "vertical_prompt": "Vertical 9:16 medium-wide view of a prisoner-of-war camp yard in wartime Japan, flat overcast light, packed bare earth and plain wooden barracks. A Japanese army guard aged about 26, in a khaki uniform and field cap, stands squarely before a line of thin, ragged prisoners at attention, his face turned three-quarters toward camera, hard and cold. The guard and the nearest prisoners sit in the centre of frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no birds, no sword. Must show: Watanabe's face; a Japanese army guard's khaki uniform; a line of prisoners at attention facing him. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "5.8",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/1a5bd0d16d1bd1c5bded20dd1056985c1e0cbf8c7adb685da173b8823985314e.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "sitting alone at night with a glass of liquor, home after the war",
+        "supported_setting": "a modest kitchen in the United States, late 1940s, night",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged about 28 to 32, home after the war and drinking heavily, dark-haired, in a rumpled white shirt"
+          }
+        ],
+        "must_show": [
+          "him alone at a kitchen table",
+          "a glass and bottle of liquor before him",
+          "his face and hands"
+        ],
+        "must_not_show": [
+          "the guards",
+          "the camps",
+          "his wife",
+          "ghosted figures",
+          "legible labels or lettering",
+          "anything from a later era",
+          "an old or grey-haired man"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 2003,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f94"
+        ],
+        "event_fact_ids": [
+          "f94"
+        ]
+      },
+      "continuity_id": "continuity_22",
+      "fact_ids": [
+        "f94"
+      ],
+      "narration_excerpt": "Back home,",
+      "start_char": 192,
+      "end_char": 202,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "extreme_wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "open hands where there were fists",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, a modest American kitchen in the late 1940s, at night. A dark-haired man of about 30, in a rumpled white shirt with sleeves rolled, sits alone at a small table under a single hanging lamp, a glass of whiskey and a bottle before him, shoulders hunched, staring at nothing. The room falls away into shadow around him. Face and hands centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no labels. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 0.9600000000000009,
+      "timeline_start": 12.799999999999999,
+      "source_audio_start": 12.758791666666665,
+      "source_audio_end": 13.718791666666666,
+      "emphasis_word": "forgave",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.8",
+        "place": "the crusade's meeting space, emptied",
+        "camera_angle": "high",
+        "movement": "pull back",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A vast meeting space after the crowd has gone: long rows of empty wooden folding chairs stretch toward a bare platform. In the middle of them, seen from a distance, Louis Zamperini sits alone, upright, his hands resting open on his knees, a small, still figure surrounded by empty seats.",
+        "fact_ids": [
+          "f98"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_22",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 32, alone among empty chairs, small in the frame"
+          }
+        ],
+        "supported_action": "sitting alone with open hands after the meeting",
+        "supported_setting": "the crusade meeting space after the crowd has left, 1949",
+        "must_show": [
+          "rows of empty chairs",
+          "him alone among them, hands open"
+        ],
+        "may_stage": [
+          "a bare platform at the far end"
+        ],
+        "must_not_show": [
+          "the guards",
+          "the camps",
+          "ghosted figures",
+          "legible lettering"
+        ],
+        "visual_tension": "open hands where there were fists",
+        "visual_change": "the crowd is gone; one man and the space around him",
+        "composition_hook": "a small figure at center surrounded by a grid of empty seats",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "extreme_wide",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f98"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 85-86",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged about 28 to 32, home after the war and drinking heavily, dark-haired, in a rumpled white shirt"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A vast meeting space after the crowd has gone: long rows of empty wooden folding chairs stretch toward a bare platform. In the middle of them, seen from a distance, Louis Zamperini sits alone, upright, his hands resting open on his knees, a small, still figure surrounded by empty seats. Louis Zamperini (a man; about 31 to 33 years old). Extreme-wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/1a5bd0d16d1bd1c5bded20dd1056985c1e0cbf8c7adb685da173b8823985314e.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/9d70e596d22d8e5010a1cd9969aef0fc4281e9a41ac1581550d627ef332a6300.jpg",
+      "vertical_prompt": "Vertical 9:16, a modest American kitchen in the late 1940s, at night. A dark-haired man of about 30, in a rumpled white shirt with sleeves rolled, sits alone at a small table under a single hanging lamp, a glass of whiskey and a bottle before him, shoulders hunched, staring at nothing. The room falls away into shadow around him. Face and hands centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no labels. Must show: him alone at a kitchen table; a glass and bottle of liquor before him; his face and hands. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "4.4",
+      "source_asset_id": "short.3.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "thrashing in his sleep with clenched fists, in the grip of a nightmare",
+        "supported_setting": "a bedroom in the United States, late 1940s, night",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged about 28 to 32, after returning home, in the grip of a nightmare, face half in shadow"
+          }
+        ],
+        "must_show": [
+          "him twisted in bed",
+          "clenched fists",
+          "knotted sheets in the dark"
+        ],
+        "must_not_show": [
+          "an old or grey-haired man",
+          "the captors",
+          "dream imagery or ghosts",
+          "another person in the bed",
+          "legible lettering",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 2003,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f94"
+        ],
+        "event_fact_ids": [
+          "f94"
+        ]
+      },
+      "continuity_id": "continuity_17",
+      "fact_ids": [
+        "f94"
+      ],
+      "narration_excerpt": "he had nightmares about strangling his captors. Then,",
+      "start_char": 203,
+      "end_char": 256,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a body still fighting a war that is over",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, a dark late-1940s American bedroom at night. Framed close on a dark-haired man of about 30, twisted in knotted white sheets, fists clenched hard against the pillow, jaw locked, face half in shadow, caught in a violent nightmare. Faint blue moonlight from a window falls across the bed, his face and his hands. Figure centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no dream imagery. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.360000000000001,
+      "timeline_start": 13.76,
+      "source_audio_start": 13.718791666666666,
+      "source_audio_end": 18.078791666666667,
+      "emphasis_word": "forgave",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.4",
+        "place": "the couple's bedroom, late 1940s",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In a dark late-1940s bedroom, Louis Zamperini, a man of about thirty, lies twisted in bed, the cotton sheets wrenched and knotted around him, both hands clenched into rigid fists above the blanket, young muscular forearms tense, shoulders lifted off the pillow and face sunk in shadow. A thin edge of light from a doorway crosses the rumpled sheets and the strained tendons of his arms.",
+        "fact_ids": [
+          "f94",
+          "f90"
+        ],
+        "event_fact_ids": [
+          "f90"
+        ],
+        "event_time": "1946-1949",
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_17",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged about 29 to 32 (1946 to 1949, after returning home), in the grip of a nightmare, face in shadow"
+          }
+        ],
+        "supported_action": "thrashing in his sleep with clenched hands",
+        "supported_setting": "the couple's bedroom in the United States, 1946 to the late 1940s",
+        "must_show": [
+          "him twisted in bed",
+          "clenched fists",
+          "knotted sheets in the dark"
+        ],
+        "may_stage": [
+          "a thin edge of light from a doorway"
+        ],
+        "must_not_show": [
+          "an old or grey-haired man",
+          "the captors",
+          "dream imagery or ghosts",
+          "another person in the bed",
+          "legible lettering",
+          "anything from a later era"
+        ],
+        "visual_tension": "a body still fighting a war that is over",
+        "visual_change": "from tender hands to clenched ones, from soft light into darkness",
+        "composition_hook": "his fists are the brightest shapes; dark sheets spiral around them",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 85-86",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged about 28 to 32, after returning home, in the grip of a nightmare, face half in shadow"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. Medium view in a dark bedroom: Louis Zamperini, in pyjamas, twisted across a rumpled bed, face in shadow, both fists clenched and bright against dark cotton sheets that spiral and knot around them. A thin edge of light enters from a doorway at the side. Late-1940s modest home. Louis Zamperini (a man). Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/39e9144dd5402178c01d11a8eaeb2877eb581b6e9afe68b5123c62357343d6cf.jpg",
+      "vertical_prompt": "Vertical 9:16, a dark late-1940s American bedroom at night. Framed close on a dark-haired man of about 30, twisted in knotted white sheets, fists clenched hard against the pillow, jaw locked, face half in shadow, caught in a violent nightmare. Faint blue moonlight from a window falls across the bed, his face and his hands. Figure centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no dream imagery. Must show: him twisted in bed; clenched fists; knotted sheets in the dark. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed",
+      "director_retake": "This should be the same man as in 3.1 and 3.4 (Zamperini, about 28, just home from the war), but in the blue light his face reads as a different, darker man. Keep the moonlit nightmare in bed and make his face match 3.1 and 3.4."
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "5.5",
+      "source_asset_id": "short.3.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "seated in the crusade crowd, head bowed, his hands lying open: forgiveness shown as release (illustrative)",
+        "supported_setting": "an evening crusade meeting in Los Angeles, 1949, among rows of seated people",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 32, at the 1949 crusade he had reluctantly agreed to attend, head bowed, hands open"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "the seated crusade crowd in late-1940s clothes, out of focus"
+          }
+        ],
+        "must_show": [
+          "him seated among the crowd",
+          "his head bowed",
+          "his hands open on his knees"
+        ],
+        "must_not_show": [
+          "Billy Graham or any preacher",
+          "legible signs or banners",
+          "the guards",
+          "the camps",
+          "ghosted figures",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1949,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f96",
+          "f98"
+        ],
+        "event_fact_ids": [
+          "f96",
+          "f98"
+        ]
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f96",
+        "f98"
+      ],
+      "narration_excerpt": "in 1949, he forgave them,",
+      "start_char": 257,
+      "end_char": 282,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "one still body against a moving current",
+      "focal_anchor": "right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, an evening crusade meeting in Los Angeles, 1949. Among rows of seated people in late-1940s clothes, warm light falling from somewhere ahead, a dark-haired man of about 32 in a plain jacket sits with his head bowed and his hands resting open on his knees, the tension gone from them. The crowd around him softly out of focus; no preacher visible. Man centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no banners. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.078999999999997,
+      "timeline_start": 18.120000000000005,
+      "source_audio_start": 18.078791666666667,
+      "source_audio_end": 21.157791666666665,
+      "emphasis_word": "forgave",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.5",
+        "place": "outside the Billy Graham crusade in Los Angeles, 1949",
+        "camera_angle": "from_behind",
+        "movement": "drift right",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Outside a large evangelistic meeting in Los Angeles in 1949, crowds of people in suits, dresses and hats stream toward a wide entrance. At the edge of the flow, Louis Zamperini, seen from behind, stands still with his hands deep in his coat pockets, holding back from the crowd before he walks in.",
+        "fact_ids": [
+          "f96"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_21",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 32, hanging back reluctantly, seen from behind"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "people streaming into the crusade"
+          }
+        ],
+        "supported_action": "hesitating at the edge of a crowd going in",
+        "supported_setting": "outside the 1949 crusade in Los Angeles",
+        "must_show": [
+          "a crowd streaming toward an entrance",
+          "him standing still at the edge, from behind"
+        ],
+        "may_stage": [
+          "hands in coat pockets"
+        ],
+        "must_not_show": [
+          "legible signs or banners",
+          "Billy Graham",
+          "his face",
+          "anything from a later era"
+        ],
+        "visual_tension": "one still body against a moving current",
+        "visual_change": "out of the house into the open; the choice made but not yet taken",
+        "composition_hook": "the crowd flows left to right; he is a still vertical at the right edge",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "1949",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f96"
+        ],
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 31-32",
+          "life_stage": "adult",
+          "role_in_beat": "Louis Zamperini, aged 32, at the 1949 crusade he had reluctantly agreed to attend, head bowed, hands open"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "the seated crusade crowd in late-1940s clothes, out of focus"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Louis Zamperini, a man of about 31 to 32, in an overcoat and hat, stands still at the right edge, hands in his coat pockets, while a crowd in suits, dresses, overcoats and hats streams left to right across open ground toward a wide entrance. Wide view. View direction: back; same supported people and action. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/2899033e9305103d56f680ea5fc8818bea26a589e338bc767e80453ff4aa41de.jpg",
+      "vertical_prompt": "Vertical 9:16, an evening crusade meeting in Los Angeles, 1949. Among rows of seated people in late-1940s clothes, warm light falling from somewhere ahead, a dark-haired man of about 32 in a plain jacket sits with his head bowed and his hands resting open on his knees, the tension gone from them. The crowd around him softly out of focus; no preacher visible. Man centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no banners. Must show: him seated among the crowd; his head bowed; his hands open on his knees. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.4",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "longform_beat_id": "5.8",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/1a5bd0d16d1bd1c5bded20dd1056985c1e0cbf8c7adb685da173b8823985314e.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "sleeping peacefully, the nightmares gone",
+        "supported_setting": "a modest bedroom in the United States, after 1949, early morning",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged about 32 to 33, after he forgave his captors, asleep and at rest, hand open"
+          }
+        ],
+        "must_show": [
+          "him asleep and calm",
+          "smooth sheets",
+          "one hand relaxed and open",
+          "soft morning light"
+        ],
+        "must_not_show": [
+          "clenched fists",
+          "the guards",
+          "the camps",
+          "ghosted figures",
+          "another person in the bed",
+          "an old or grey-haired man",
+          "legible lettering"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1949,
+          "end_year": 1950,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f98"
+        ],
+        "event_fact_ids": [
+          "f98"
+        ]
+      },
+      "continuity_id": "continuity_22",
+      "fact_ids": [
+        "f98"
+      ],
+      "narration_excerpt": "and the nightmares stopped.",
+      "start_char": 283,
+      "end_char": 310,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "extreme_wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "open hands where there were fists",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, a modest late-1940s American bedroom in soft early-morning light. Framed close on a dark-haired man of about 32 sleeping peacefully on his side, face completely at rest, sheets smooth and calm, one hand relaxed and open on the pillow. Pale gold light through a thin curtain. Face and open hand centred with room for a slow zoom. Quiet, still, tender. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.480999999999998,
+      "timeline_start": 21.198999999999998,
+      "source_audio_start": 21.157791666666665,
+      "source_audio_end": 22.638791666666663,
+      "emphasis_word": "forgave",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.8",
+        "place": "the crusade's meeting space, emptied",
+        "camera_angle": "high",
+        "movement": "pull back",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A vast meeting space after the crowd has gone: long rows of empty wooden folding chairs stretch toward a bare platform. In the middle of them, seen from a distance, Louis Zamperini sits alone, upright, his hands resting open on his knees, a small, still figure surrounded by empty seats.",
+        "fact_ids": [
+          "f98"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_22",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 32, alone among empty chairs, small in the frame"
+          }
+        ],
+        "supported_action": "sitting alone with open hands after the meeting",
+        "supported_setting": "the crusade meeting space after the crowd has left, 1949",
+        "must_show": [
+          "rows of empty chairs",
+          "him alone among them, hands open"
+        ],
+        "may_stage": [
+          "a bare platform at the far end"
+        ],
+        "must_not_show": [
+          "the guards",
+          "the camps",
+          "ghosted figures",
+          "legible lettering"
+        ],
+        "visual_tension": "open hands where there were fists",
+        "visual_change": "the crowd is gone; one man and the space around him",
+        "composition_hook": "a small figure at center surrounded by a grid of empty seats",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "extreme_wide",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f98"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 31-33",
+          "life_stage": "adult",
+          "role_in_beat": "Louis Zamperini, aged about 32 to 33, after he forgave his captors, asleep and at rest, hand open"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A vast meeting space after the crowd has gone: long rows of empty wooden folding chairs stretch toward a bare platform. In the middle of them, seen from a distance, Louis Zamperini sits alone, upright, his hands resting open on his knees, a small, still figure surrounded by empty seats. Louis Zamperini (a man; about 31 to 33 years old). Extreme-wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/1a5bd0d16d1bd1c5bded20dd1056985c1e0cbf8c7adb685da173b8823985314e.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/4136fe1de0cdcb6e28a84f8b68d0554b1fe8ed640167887bc7b34763ec39ec70.jpg",
+      "vertical_prompt": "Vertical 9:16, a modest late-1940s American bedroom in soft early-morning light. Framed close on a dark-haired man of about 32 sleeping peacefully on his side, face completely at rest, sheets smooth and calm, one hand relaxed and open on the pillow. Pale gold light through a thin curtain. Face and open hand centred with room for a slow zoom. Quiet, still, tender. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: him asleep and calm; smooth sheets; one hand relaxed and open; soft morning light. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 963920530,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.5",
+        "7.6"
+      ],
+      "longform_beat_id": "7.1",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/66a58053216be72951e85f2574878bbf99387c2c0a15677ba3a8000b5212f38c.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "running his leg of the Olympic torch relay, torch raised",
+        "supported_setting": "a winter road on the torch relay route in Nagano, Japan, January 1998",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, white-haired, in plain winter running clothes, jogging with the lit torch"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "spectators in 1990s winter coats along the road, out of focus"
+          }
+        ],
+        "must_show": [
+          "an 80-year-old man running with the torch",
+          "its flame",
+          "his raised hand gripping it"
+        ],
+        "must_not_show": [
+          "Olympic rings or logos",
+          "legible lettering or bib numbers",
+          "a young man",
+          "anything from the 1940s",
+          "Watanabe"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1998,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f103"
+        ],
+        "event_fact_ids": [
+          "f103"
+        ]
+      },
+      "continuity_id": "continuity_27",
+      "fact_ids": [
+        "f103"
+      ],
+      "narration_excerpt": "At eighty, he carried the Olympic torch in Japan,",
+      "start_char": 311,
+      "end_char": 360,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "close",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "an eighty-year-old hand holding fire",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, a snowy road in Nagano, Japan, January 1998. A white-haired American man aged 80, in plain winter running clothes, jogs steadily toward camera holding a lit torch high in his right hand, its flame bright against a cold grey sky, his lined face set and calm. Spectators in 1990s winter coats line the roadside, softly out of focus. Face, raised hand and flame inside the centre of frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no Olympic rings. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.478999999999999,
+      "timeline_start": 22.68,
+      "source_audio_start": 23.598791666666664,
+      "source_audio_end": 27.077791666666663,
+      "emphasis_word": "refused",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.1",
+        "place": "the torch relay route in Nagano, Japan, January 1998",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Close on the hand of Louis Zamperini, an eighty-year-old man, wrinkled and spotted, gripping the handle of an Olympic torch whose flame burns bright above it. The sleeve of a winter running jacket covers his wrist. Behind, out of focus, spectators in winter coats line a road in Japan.",
+        "fact_ids": [
+          "f103"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_27",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, seen only by his hand gripping the torch"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "spectators along the road, out of focus"
+          }
+        ],
+        "supported_action": "an old hand gripping the Olympic torch",
+        "supported_setting": "the Olympic torch relay route in Nagano, Japan, 1998",
+        "must_show": [
+          "an aged hand gripping an Olympic torch",
+          "its flame"
+        ],
+        "may_stage": [
+          "a running jacket sleeve",
+          "blurred spectators behind"
+        ],
+        "must_not_show": [
+          "Olympic rings or logos",
+          "legible lettering",
+          "anything from the 1940s"
+        ],
+        "visual_tension": "an eighty-year-old hand holding fire",
+        "visual_change": "from an empty prison corridor to a bright flame, decades later",
+        "composition_hook": "the hand low center, the flame rising to the top of the frame",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "January 1998",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f103"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 80-81",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged 80, white-haired, in plain winter running clothes, jogging with the lit torch"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "spectators in 1990s winter coats along the road, out of focus"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. An aged, lined hand gripping the handle of a metal torch, low at center, a bright flame rising to the top of the frame. A torchbearer's running suit sleeve at the wrist. Behind, blurred spectators in winter coats, hats and scarves along an asphalt road with roadside barriers. The flame is the brightest thing in the frame. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/66a58053216be72951e85f2574878bbf99387c2c0a15677ba3a8000b5212f38c.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/e5720e93609f59cea11c4f72418dd1c197b3ccd9fa488989f9bbb489213c03b7.jpg",
+      "vertical_prompt": "Vertical 9:16, a snowy road in Nagano, Japan, January 1998. A white-haired American man aged 80, in plain winter running clothes, jogs steadily toward camera holding a lit torch high in his right hand, its flame bright against a cold grey sky, his lined face set and calm. Spectators in 1990s winter coats line the roadside, softly out of focus. Face, raised hand and flame inside the centre of frame. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no Olympic rings. Must show: an 80-year-old man running with the torch; its flame; his raised hand gripping it. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.5",
+        "7.6"
+      ],
+      "longform_beat_id": "7.6",
+      "source_asset_id": "short.4.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the torch run, seen small in the wide winter landscape of the region near his old camp",
+        "supported_setting": "snowy Nagano countryside, Japan, January 1998",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, a small distant figure carrying the torch flame"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a thin line of spectators along the verge, tiny"
+          }
+        ],
+        "must_show": [
+          "a vast snowy landscape with mountains",
+          "a winding road",
+          "a tiny runner with a bright flame"
+        ],
+        "must_not_show": [
+          "camp buildings, fences or barbed wire",
+          "Watanabe",
+          "Olympic rings or logos",
+          "legible signs",
+          "anything from the 1940s"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1998,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f103"
+        ],
+        "event_fact_ids": [
+          "f103"
+        ]
+      },
+      "continuity_id": "continuity_28",
+      "fact_ids": [
+        "f103"
+      ],
+      "narration_excerpt": "near his old camp,",
+      "start_char": 361,
+      "end_char": 379,
+      "subject_class": "person",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "an old man made small by an empty room and a refusal",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 high wide view over snowy Nagano countryside in Japan, January 1998: a road winds between white fields and dark pines toward snow-covered mountains under a pale winter sky. Far down the road, small but clear in the centre of frame, a lone runner carries a bright torch flame, a thin line of spectators along the verge. Vast, quiet and cold. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no signs, no fences or camp buildings. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.4810000000000016,
+      "timeline_start": 26.159,
+      "source_audio_start": 27.077791666666663,
+      "source_audio_end": 28.558791666666664,
+      "emphasis_word": "refused",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.6",
+        "place": "a plain room in Japan, January 1998",
+        "camera_angle": "high",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Louis Zamperini, eighty years old, in a winter overcoat, sits alone on a single wooden chair in a plain, quiet room in Japan, seen from above and slightly behind, hands resting on his knees, his hat on his lap. Bare walls and a long stretch of polished floor surround him, and no one comes toward him.",
+        "fact_ids": [
+          "f105"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_28",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, waiting alone, seen from above and behind"
+          }
+        ],
+        "supported_action": "sitting alone, waiting, with no one coming",
+        "supported_setting": "a plain room in Japan, January 1998",
+        "must_show": [
+          "him alone on a chair",
+          "empty space around him"
+        ],
+        "may_stage": [
+          "a hat resting on his lap"
+        ],
+        "must_not_show": [
+          "Watanabe",
+          "a closed door being slammed",
+          "his face",
+          "legible lettering"
+        ],
+        "visual_tension": "an old man made small by an empty room and a refusal",
+        "visual_change": "from the tormentor's commanding frame to his former prisoner alone and small",
+        "composition_hook": "a small seated figure low in the frame; bare floor and wall take everything else",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "bottom",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f105"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 80-81",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged 80, a small distant figure carrying the torch flame"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a thin line of spectators along the verge, tiny"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. Wide view from above and behind of Louis Zamperini, an elderly man of about 80 to 86 in a winter overcoat, seated alone on a single wooden chair, a hat resting on his lap. He is a small figure low in the frame. Polished bare floor and a plain bare wall fill the rest of the space around him. Wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/99fdbf01f89a515c2f90dc163ed656a283e2cb986f3c260f5cab6320cca73f15.jpg",
+      "vertical_prompt": "Vertical 9:16 high wide view over snowy Nagano countryside in Japan, January 1998: a road winds between white fields and dark pines toward snow-covered mountains under a pale winter sky. Far down the road, small but clear in the centre of frame, a lone runner carries a bright torch flame, a thin line of spectators along the verge. Vast, quiet and cold. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no signs, no fences or camp buildings. Must show: a vast snowy landscape with mountains; a winding road; a tiny runner with a bright flame. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "unchecked"
+    },
+    {
+      "shot_id": "short.4.3",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.5",
+        "7.6"
+      ],
+      "longform_beat_id": "7.1",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/66a58053216be72951e85f2574878bbf99387c2c0a15677ba3a8000b5212f38c.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "sitting alone, an empty chair opposite him: the meeting that was refused (illustrative)",
+        "supported_setting": "a plain, bare room in Japan, January 1998 (how the request was made and refused is not recorded; kept unobtrusive)",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, white-haired, in a dark winter coat, waiting alone, seen from the side and slightly behind"
+          }
+        ],
+        "must_show": [
+          "him alone on a chair",
+          "an empty chair across from him",
+          "empty space around them"
+        ],
+        "must_not_show": [
+          "Watanabe",
+          "a door being slammed",
+          "a meeting taking place",
+          "a bird",
+          "legible lettering",
+          "anything from the 1940s"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1998,
+          "end_year": 2003,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f104",
+          "f105"
+        ],
+        "event_fact_ids": [
+          "f104",
+          "f105"
+        ]
+      },
+      "continuity_id": "continuity_27",
+      "fact_ids": [
+        "f104",
+        "f105"
+      ],
+      "narration_excerpt": "and tried to see the Bird. The Bird refused.",
+      "start_char": 380,
+      "end_char": 424,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "close",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "an eighty-year-old hand holding fire",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, an illustrative scene: a white-haired man aged 80 in a dark winter coat sits alone on a plain wooden chair in a bare, quiet room, seen from the side and slightly behind, hands folded in his lap. Across from him stands a second chair, empty. Flat grey winter light from a single window. Both chairs inside the centre of frame, with empty floor around them. Still and patient. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 3.760000000000005,
+      "timeline_start": 27.64,
+      "source_audio_start": 28.558791666666664,
+      "source_audio_end": 32.31879166666667,
+      "emphasis_word": "refused",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.1",
+        "place": "the torch relay route in Nagano, Japan, January 1998",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Close on the hand of Louis Zamperini, an eighty-year-old man, wrinkled and spotted, gripping the handle of an Olympic torch whose flame burns bright above it. The sleeve of a winter running jacket covers his wrist. Behind, out of focus, spectators in winter coats line a road in Japan.",
+        "fact_ids": [
+          "f103"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_27",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80, seen only by his hand gripping the torch"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "spectators along the road, out of focus"
+          }
+        ],
+        "supported_action": "an old hand gripping the Olympic torch",
+        "supported_setting": "the Olympic torch relay route in Nagano, Japan, 1998",
+        "must_show": [
+          "an aged hand gripping an Olympic torch",
+          "its flame"
+        ],
+        "may_stage": [
+          "a running jacket sleeve",
+          "blurred spectators behind"
+        ],
+        "must_not_show": [
+          "Olympic rings or logos",
+          "legible lettering",
+          "anything from the 1940s"
+        ],
+        "visual_tension": "an eighty-year-old hand holding fire",
+        "visual_change": "from an empty prison corridor to a bright flame, decades later",
+        "composition_hook": "the hand low center, the flame rising to the top of the frame",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "January 1998",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f103"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 80-86",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged 80, white-haired, in a dark winter coat, waiting alone, seen from the side and slightly behind"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. An aged, lined hand gripping the handle of a metal torch, low at center, a bright flame rising to the top of the frame. A torchbearer's running suit sleeve at the wrist. Behind, blurred spectators in winter coats, hats and scarves along an asphalt road with roadside barriers. The flame is the brightest thing in the frame. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/66a58053216be72951e85f2574878bbf99387c2c0a15677ba3a8000b5212f38c.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/794e1e54216d902aa39d2ffe55a5d66a53377d854587a702a3b3970c29e07093.jpg",
+      "vertical_prompt": "Vertical 9:16, an illustrative scene: a white-haired man aged 80 in a dark winter coat sits alone on a plain wooden chair in a bare, quiet room, seen from the side and slightly behind, hands folded in his lap. Across from him stands a second chair, empty. Flat grey winter light from a single window. Both chairs inside the centre of frame, with empty floor around them. Still and patient. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Must show: him alone on a chair; an empty chair across from him; empty space around them. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 641015282,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.7",
+        "7.8",
+        "7.9"
+      ],
+      "longform_beat_id": "7.8",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/040cf7cbad17e9e051435588b929d5e9f9af59ffeff1ba052a077f8453237747.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "old hands sliding the finished, folded letter into its envelope",
+        "supported_setting": "a wooden writing desk in lamplight, after January 1998",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Zamperini, aged 80 or more, seen only by his aged hands"
+          }
+        ],
+        "must_show": [
+          "aged hands",
+          "a folded handwritten letter going into an open envelope",
+          "a pen beside it"
+        ],
+        "must_not_show": [
+          "legible words, addresses or stamps",
+          "a mailbox",
+          "Watanabe",
+          "a young man's hands"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1998,
+          "end_year": 2003,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f106"
+        ],
+        "event_fact_ids": [
+          "f106"
+        ]
+      },
+      "continuity_id": "continuity_29",
+      "fact_ids": [
+        "f106"
+      ],
+      "narration_excerpt": "So he wrote him a letter. He had suffered great mistreatment,",
+      "start_char": 425,
+      "end_char": 486,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "macro",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the whole weight of forgiveness folded into a small paper object",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 close view of a wooden writing desk in warm lamplight. An 's wrinkled, age-spotted hands slide a folded handwritten letter into an open envelope; a pen lies beside it. The handwriting is soft and illegible, the envelope blank. Hands, letter and pen centred with room for a slow zoom. Quiet, deliberate, intimate. Smooth cinematic painterly realism, no visible brush strokes, no text, no legible writing, no stamps, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.060000000000002,
+      "timeline_start": 31.400000000000013,
+      "source_audio_start": 33.27879166666667,
+      "source_audio_end": 37.33879166666667,
+      "emphasis_word": "forgiven",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.8",
+        "place": "the letter on the writing desk",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": "7.7",
+        "coverage": "insert",
+        "content_prompt": "A single folded letter rests half-inserted into a plain paper envelope on a bare wooden desk, with a pen laid beside it. The paper is creased in thirds and the envelope's flap stands open. The desk around it is empty, and soft light falls across the paper and the grain of the wood.",
+        "fact_ids": [
+          "f106"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_29",
+        "visual_job": "reveal",
+        "supported_subjects": [],
+        "supported_action": "the finished letter being placed in its envelope",
+        "supported_setting": "a wooden writing desk",
+        "must_show": [
+          "a folded letter in an open envelope",
+          "a pen beside it"
+        ],
+        "may_stage": [
+          "soft light across the wood grain"
+        ],
+        "must_not_show": [
+          "legible words, addresses or stamps",
+          "a mailbox",
+          "Watanabe"
+        ],
+        "visual_tension": "the whole weight of forgiveness folded into a small paper object",
+        "visual_change": "from the hands to the object they made",
+        "composition_hook": "the envelope sits dead center, square to the frame",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "macro",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f106"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Zamperini",
+          "role_summary": "documentary subject: American athlete and army officer (1917–2014) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 80-86",
+          "life_stage": "elderly",
+          "role_in_beat": "Louis Zamperini, aged 80 or more, seen only by his aged hands"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. Macro view of a folded letter resting in an open paper envelope, dead center and square to the frame, on a worn wooden desktop. A pen lies beside it. Soft light across the wood grain. Macro detail. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/040cf7cbad17e9e051435588b929d5e9f9af59ffeff1ba052a077f8453237747.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/fa6b20d97f143bddefe877ea7b6ab48e66b5ee954ca9e2fdb57e0ff89c3102a4.jpg",
+      "vertical_prompt": "Vertical 9:16 close view of a wooden writing desk in warm lamplight. An 's wrinkled, age-spotted hands slide a folded handwritten letter into an open envelope; a pen lies beside it. The handwriting is soft and illegible, the envelope blank. Hands, letter and pen centred with room for a slow zoom. Quiet, deliberate, intimate. Smooth cinematic painterly realism, no visible brush strokes, no text, no legible writing, no stamps, no logos. Must show: aged hands; a folded handwritten letter going into an open envelope; a pen beside it. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.2",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.7",
+        "7.8",
+        "7.9"
+      ],
+      "longform_beat_id": "7.9",
+      "source_asset_id": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/5ef1048ee5c665150c6c72d1e422d979fbf9b41dcf873d707ab0225d222e4878.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "the desk left empty, no reply ever arriving",
+        "supported_setting": "the wooden writing desk, some time later",
+        "subject_mode": "environment",
+        "supported_subjects": [],
+        "must_show": [
+          "the empty desk",
+          "the pen alone",
+          "the chair pushed back and empty"
+        ],
+        "must_not_show": [
+          "a reply letter",
+          "any envelope",
+          "Watanabe reading",
+          "a grave",
+          "people",
+          "legible lettering"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 2003,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f106",
+          "f107"
+        ],
+        "event_fact_ids": [
+          "f106",
+          "f107"
+        ]
+      },
+      "continuity_id": "continuity_29",
+      "fact_ids": [
+        "f106",
+        "f107"
+      ],
+      "narration_excerpt": "it said, and he had forgiven him. No answer ever came.",
+      "start_char": 487,
+      "end_char": 541,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "loss",
+      "emotional_evidence": "an answer that never comes, held as empty space",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16, a wooden writing desk some time later, empty now: no letter, no envelope, only a single pen lying alone on the bare wood, the chair pushed back from the desk and left empty. Pale late-afternoon light slants through a window, faint dust hanging in the air, a long quiet stillness. Desk, pen and chair centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no people. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 3.9635833333333252,
+      "timeline_start": 35.460000000000015,
+      "source_audio_start": 37.33879166666667,
+      "source_audio_end": 41.302375,
+      "emphasis_word": "forgiven",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.9",
+        "place": "the same writing desk, later",
+        "camera_angle": "eye_level",
+        "movement": "pull back",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "time",
+        "content_prompt": "The same bare wooden desk, now empty: no letter and no envelope, only the pen set down alone at the edge and the chair pushed back from it. Soft light lies across the empty surface and the bare wall behind. Nothing has arrived, and the space where the letter lay is clear.",
+        "fact_ids": [
+          "f107"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_29",
+        "visual_job": "aftermath",
+        "supported_subjects": [],
+        "supported_action": "an empty desk where no reply has come",
+        "supported_setting": "the wooden writing desk, some time later",
+        "must_show": [
+          "the empty desk",
+          "the pen alone",
+          "the chair pushed back"
+        ],
+        "may_stage": [
+          "soft light on the bare surface"
+        ],
+        "must_not_show": [
+          "a reply letter",
+          "Watanabe reading",
+          "a grave",
+          "legible lettering"
+        ],
+        "visual_tension": "an answer that never comes, held as empty space",
+        "visual_change": "the letter is gone; only the place where it was remains",
+        "composition_hook": "the empty desk sits low center; the frame widens to bare wall and air",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "bottom",
+        "visual_emotion": "loss",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f107"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "An empty worn wooden desk low at center, a single pen lying alone on its bare surface, a chair pushed back from it. The frame widens above to a bare wall and empty air. Soft light on the bare desktop. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/5ef1048ee5c665150c6c72d1e422d979fbf9b41dcf873d707ab0225d222e4878.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/99c4c4702b9f7b1e459feaae195af6b987628f2acd0901ecd61769062216d832.jpg",
+      "vertical_prompt": "Vertical 9:16, a wooden writing desk some time later, empty now: no letter, no envelope, only a single pen lying alone on the bare wood, the chair pushed back from the desk and left empty. Pale late-afternoon light slants through a window, faint dust hanging in the air, a long quiet stillness. Desk, pen and chair centred with room for a slow zoom. Smooth cinematic painterly realism, no visible brush strokes, no text, no logos, no people. Must show: the empty desk; the pen alone; the chair pushed back and empty. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 390494131,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 39.424,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Refused a meeting, Zamperini still delivers his forgiveness in a letter to the Bird, and no answer ever came; whether Watanabe even read it stays unknown.",
+  "larger_curiosity": "",
+  "word_count": 97,
+  "episode": {
+    "source_scene_index": 3,
+    "scene_title": "The Man Who Was Never Registered",
+    "source_beat_ids": [
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "4.4",
+      "4.5",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.8",
+      "5.9",
+      "6.6",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9"
+    ],
+    "allowed_fact_ids": [
+      "f7",
+      "f83",
+      "f84",
+      "f87",
+      "f85",
+      "f94",
+      "f90",
+      "f91",
+      "f96",
+      "f98",
+      "f104",
+      "f103",
+      "f105",
+      "f106",
+      "f107",
+      "f1"
+    ],
+    "micro_payoff": "Even unrecorded and tormented, he still finds something to give, and his parents receive a condolence note for a son who is alive.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 1,
+    "vertical_crops": 0,
+    "vertical_regenerations": 10
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 11,
+    "unchecked": [
+      "short.4.2"
+    ],
+    "failed": [
+      "short.2.1"
+    ],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 0,
+    "retakes": [
+      {
+        "shot_id": "short.3.2",
+        "note": "This should be the same man as in 3.1 and 3.4 (Zamperini, about 28, just home from the war), but in the blue light his face reads as a different, darker man. Keep the moonlit nightmare in bed and make his face match 3.1 and 3.4."
+      }
+    ],
+    "applied": [
+      {
+        "shot_id": "short.4.3",
+        "camera": "hold",
+        "reason": "The Bird refused: an old man facing an empty chair needs stillness, not a push."
+      },
+      {
+        "shot_id": "short.5.2",
+        "camera": "hold",
+        "reason": "No answer ever came: the empty desk holds still so the silence lands, and the loop back to the guard's face in the hook stays clean."
+      }
+    ],
+    "refused": [
+      {
+        "shot_id": "short.2.1",
+        "note": "The words name Louis Zamperini, the Olympic runner, but this small framed print seems to show a Japanese guard in a cap, and it failed review and can't be read on a phone. Show young Zamperini himself as a prisoner, close and filling the vertical frame.",
+        "why": "no such generated shot, no note, or an archive image"
+      }
+    ],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "12",
+    "1946",
+    "1949",
+    "80"
+  ],
+  "story": {
+    "micro_payoff": "Refused a meeting, Zamperini still delivers his forgiveness in a letter to the Bird, and no answer ever came; whether Watanabe even read it stays unknown.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261128T043354Z-e00e7ab64c32_short_01",
+  "source_video_id": "20261128T043354Z-e00e7ab64c32",
+  "related_video_target": "pending",
+  "static_end_card": false
+}

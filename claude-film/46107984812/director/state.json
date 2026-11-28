@@ -376,6 +376,19 @@
     "short.4.3 takes the waiting-alone idea for the refusal and adds an empty chair opposite him. It is marked as illustrative, because how the meeting was asked for and refused is not recorded.",
     "short.5.2 is the loop: a clean, empty desk with no reply. It keeps the doubt (f107) without showing Watanabe or his death."
    ]
+  },
+  {
+   "ask": "034-short_cut",
+   "stage": "short_cut",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 34.004,
+   "notes": [
+    "The hook stays plain (no flash_reveal). The guard's face already carries the first second.",
+    "No ink_bleed on 3.3 for '1949'. The picture of the crowd at the moment he forgives them is stronger than a type card, and no text overlay is offered for that shot.",
+    "4.2 (unchecked) stays. It runs 1.48s and shows only a road in a Japanese winter, and a retake could not show the real camp without inventing it."
+   ]
   }
  ],
  "vision_calls": [
@@ -566,6 +579,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.439,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.714,
    "success": true
   }
  ]

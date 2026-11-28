@@ -30,7 +30,9 @@
     "Verify existing music license and attribution before publishing.",
     "Archive image at beat 1.4: File:ZamperiniAndSuperMan.jpg (shows: A young man in a military uniform examines a hole in the metal side of an aircraft.). Check it matches the narration before publishing.",
     "Archive image at beat 3.4: File:Mutsuhiro Watanabe.jpg (shows: A black-and-white photograph of a man in a Japanese military uniform and cap, standing in front of a window.). Check it matches the narration before publishing.",
-    "Archive image at beat 6.1: File:Louis Zamperini 1953.jpg (shows: A black-and-white photograph shows a smiling man in a suit standing beside an American flag and holding a sheet of paper.). Check it matches the narration before publishing."
+    "Archive image at beat 6.1: File:Louis Zamperini 1953.jpg (shows: A black-and-white photograph shows a smiling man in a suit standing beside an American flag and holding a sheet of paper.). Check it matches the narration before publishing.",
+    "Grip images failed: short.2.1",
+    "Grip images unchecked: short.4.2"
   ],
   "style_notes": [
     "narration repeats 'now he was' across scenes 2, 5",
@@ -498,6 +500,37 @@
           "Beat 5 ends on 'No answer ever came.' Keep it in plain captions on screen; a payoff card must not drop that line, because the doubt in f107 has to stay visible.",
           "Beat 2 identifies him through f7 ('famous Olympic runner'). I didn't cite f1 because none of the supplied source beats carry it."
         ]
+      },
+      {
+        "ask": "033-short_visuals",
+        "stage": "short_visuals",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 142.04,
+        "notes": [
+          "short.1.1 is a tight close-up of the guard's face and short.2.2 a wider view of him before the line. Both are camp scenes, but they are framed differently so the hook stays bold and the two never read as the same picture.",
+          "short.3.1 ('Back home,') inherited the empty-chairs crusade card, which belongs to 1949 and not to the return home. It is replaced with drinking alone at night after the war (f94).",
+          "short.3.3 ('he forgave them') shows him seated at the 1949 crusade with head bowed and hands open, instead of the inherited hesitation outside, which shows reluctance rather than forgiveness. The open hands answer the clenched fists of 3.2.",
+          "short.3.4 ('the nightmares stopped') shows peaceful sleep in place of the duplicated empty-chairs card. It mirrors the nightmare in 3.2, so the change can be seen. The two shots are not neighbours.",
+          "Broke the inherited 'hand only' card in short.4.1: on a phone, an 80-year-old man running with the flame reads more clearly than a hand alone, and he is fully supported by f103.",
+          "short.4.2 ('near his old camp') is now a wide Nagano landscape with the runner small. No camp is drawn, because the facts do not say what remains of it or where exactly it was.",
+          "short.4.3 takes the waiting-alone idea for the refusal and adds an empty chair opposite him. It is marked as illustrative, because how the meeting was asked for and refused is not recorded.",
+          "short.5.2 is the loop: a clean, empty desk with no reply. It keeps the doubt (f107) without showing Watanabe or his death."
+        ]
+      },
+      {
+        "ask": "034-short_cut",
+        "stage": "short_cut",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 34.004,
+        "notes": [
+          "The hook stays plain (no flash_reveal). The guard's face already carries the first second.",
+          "No ink_bleed on 3.3 for '1949'. The picture of the crowd at the moment he forgives them is stronger than a type card, and no text overlay is offered for that shot.",
+          "4.2 (unchecked) stays. It runs 1.48s and shows only a road in a Japanese winter, and a retake could not show the real camp without inventing it."
+        ]
       }
     ],
     "vision_calls": [
@@ -689,13 +722,80 @@
         "provider": "openai",
         "seconds": 2.439,
         "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.714,
+        "success": true
       }
     ],
-    "answered": 32,
+    "answered": 34,
     "unanswered": []
   },
-  "elapsed_seconds": 2588.165763764,
+  "elapsed_seconds": 2916.095,
   "peak_rss_mib": 895.67578125,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 97,
+  "short_story_warnings": [
+    "Short picture short.5.1: removed unsupported age",
+    "Grip images failed: short.2.1",
+    "Grip images unchecked: short.4.2"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 39.424,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 82,
+        "cached": 2,
+        "billable": 80,
+        "usd": 0.3840000000000007,
+        "unpriced": 0
+      }
+    ],
+    "images": 82,
+    "billable_images": 80,
+    "cached_images": 2,
+    "unpriced_images": 0,
+    "known_usd": 0.384,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 16.108,
+    "scene_images": 230.774,
+    "picture_review": 58.903,
+    "final_cut": 325.698,
+    "main_render": 180.638,
+    "short_teaser_build": 508.412,
+    "kit_pack": 0.135
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2895,
+      "chapter_count": 8,
+      "batches_planned": 3,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 3098,
+      "chapter_count": 8,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }
