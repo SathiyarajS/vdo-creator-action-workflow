@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 14:19:14 UTC
+# Run status at 2026-11-28 14:24:18 UTC
 
-- Job running for 2h16m
-- Director deadline in 28m04s
+- Job running for 2h21m
+- Director deadline in 23m00s
 - Film run: running
-- Director: running, 44 asks answered
-- Waiting asks: 045-edit_decisions (waiting 1h29m)
+- Director: running, 48 asks answered
+- Waiting asks: 049-translations (waiting 0m43s)
 
 ## Steps
 **keepalive**: completed success
@@ -53,14 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:27:12Z ask 030-character_registry answered after 8s; notes: ["Only Ambedkar has a stated heritage: his family was 'of Marathi background'. Mahar/Dalit and Brahmin are castes, not heritage, so Nehru and the others are omitted."]
-2026-11-28 12:27:12Z ask 031-character_registry written (21195 chars, 0 attachments); waiting
-2026-11-28 12:27:20Z ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
-2026-11-28 12:27:20Z ask 032-shot_cards written (55461 chars, 0 attachments); waiting
-2026-11-28 12:34:58Z ask 032-shot_cards answered after 458s; notes: ["Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.", "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.", '2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.', 'Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).', '6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images.']
-2026-11-28 12:34:58Z ask 033-visual_director written (53775 chars, 0 attachments); waiting
-2026-11-28 12:35:34Z ask 033-visual_director answered after 36s; notes: ['5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.', '6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.', '6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.', '7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.', '1.2/1.3/6.7: new single-place veranda profile continuity_55.']
-2026-11-28 12:35:34Z ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
 2026-11-28 12:35:56Z ask 034-shot_prompts answered after 22s
 2026-11-28 12:35:56Z ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
 2026-11-28 12:37:56Z ask 035-visual_reviewer answered after 120s
@@ -83,21 +75,18 @@
 2026-11-28 12:47:27Z ask 044-picture_review written (22484 chars, 7 attachments); waiting
 2026-11-28 12:47:39Z ask 044-picture_review answered after 12s
 2026-11-28 12:49:17Z ask 045-edit_decisions written (163232 chars, 0 attachments); waiting
+2026-11-28 14:22:00Z ask 045-edit_decisions answered after 5563s; notes: ['Graphics only on spoken dates, numbers and verified items; grief shots and the weighing climax shots are left plain.']
+2026-11-28 14:22:00Z ask 046-edit_decisions written (8958 chars, 0 attachments); waiting
+2026-11-28 14:22:08Z ask 046-edit_decisions answered after 8s; notes: ['scene-2-1#3: no map animation is offered for this planned_map shot, so the rejected proposal is dropped and the shot keeps the house camera and its planned picture.']
+2026-11-28 14:22:08Z ask 047-final_cut written (42113 chars, 2 attachments); waiting
+2026-11-28 14:22:18Z ask 047-final_cut answered after 10s; notes: ['Kept the cut as planned: no move, transition, handover, retake or effect changes. I did not open the shot pictures or the shots file, so no picture was checked for age or era.', "Kept all three explainer cards and today's intro."]
+2026-11-28 14:22:51Z ask 048-translations written (4437 chars, 0 attachments); waiting
+2026-11-28 14:23:35Z ask 048-translations answered after 44s
+2026-11-28 14:23:35Z ask 049-translations written (4469 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-28 12:48:03,602 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:04,710 INFO Face detected at (779,147) 377x377
-2026-11-28 12:48:05,712 INFO Face detected at (1139,46) 158x158
-2026-11-28 12:48:06,694 INFO Face detected at (1373,390) 147x147
-2026-11-28 12:48:08,058 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:09,195 INFO Face detected at (815,96) 186x186
-2026-11-28 12:48:10,449 INFO No face detected; falling back to upper-third framing
-2026-11-28 12:48:11,773 INFO Face detected at (803,238) 209x209
-2026-11-28 12:48:13,249 INFO Face detected at (1190,306) 577x577
-2026-11-28 12:48:14,703 INFO Face detected at (1591,577) 138x138
-2026-11-28 12:48:15,864 INFO Face detected at (596,130) 193x193
 2026-11-28 12:48:17,214 INFO No face detected; falling back to upper-third framing
 2026-11-28 12:48:18,437 INFO No face detected; falling back to upper-third framing
 2026-11-28 12:48:19,479 INFO Face detected at (375,237) 165x165
@@ -147,4 +136,15 @@
 2026-11-28 12:49:15,150 INFO No face detected; falling back to upper-third framing
 2026-11-28 12:49:16,546 INFO No face detected; falling back to upper-third framing
 2026-11-28 12:49:17,743 INFO Director: ask 045-edit_decisions written (163232 chars, 0 attachments); waiting
+2026-11-28 14:22:00,405 INFO Director: ask 045-edit_decisions answered after 5563s; notes: ['Graphics only on spoken dates, numbers and verified items; grief shots and the weighing climax shots are left plain.']
+2026-11-28 14:22:00,410 INFO Director: ask 046-edit_decisions written (8958 chars, 0 attachments); waiting
+2026-11-28 14:22:08,411 INFO Director: ask 046-edit_decisions answered after 8s; notes: ['scene-2-1#3: no map animation is offered for this planned_map shot, so the rejected proposal is dropped and the shot keeps the house camera and its planned picture.']
+2026-11-28 14:22:08,439 INFO Director: ask 047-final_cut written (42113 chars, 2 attachments); waiting
+2026-11-28 14:22:18,441 INFO Director: ask 047-final_cut answered after 10s; notes: ['Kept the cut as planned: no move, transition, handover, retake or effect changes. I did not open the shot pictures or the shots file, so no picture was checked for age or era.', "Kept all three explainer cards and today's intro."]
+2026-11-28 14:22:51,339 INFO Description chapters: 8
+2026-11-28 14:22:51,458 INFO Face detected at (726,100) 375x375
+2026-11-28 14:22:51,545 INFO Thumbnail written to /tmp/video-output/runs/20261128T122343Z-b01719799fe3/thumbnail.jpg (left text)
+2026-11-28 14:22:51,552 INFO Director: ask 048-translations written (4437 chars, 0 attachments); waiting
+2026-11-28 14:23:35,557 INFO Director: ask 048-translations answered after 44s
+2026-11-28 14:23:35,561 INFO Director: ask 049-translations written (4469 chars, 0 attachments); waiting
 ```

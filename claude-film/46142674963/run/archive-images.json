@@ -1,0 +1,106 @@
+{
+  "enabled": true,
+  "candidates": 17,
+  "proposed": [
+    {
+      "beat": "2.2",
+      "title": "File:The David Sassoon Building for Elphinstone High School, Bombay.jpg",
+      "why": "Engraving of the David Sassoon Building for Elphinstone High School, Bombay, the school the beat names."
+    },
+    {
+      "beat": "2.4",
+      "title": "File:Bryant Park and Hippodrome Theater,1905.webm",
+      "why": "Real 1905 footage of New York, the city where Columbia University sat when he arrived in 1913."
+    },
+    {
+      "beat": "4.11",
+      "title": "File:Mahatma-Gandhi, studio, 1931.jpg",
+      "why": "Studio photograph of Gandhi in 1931, close in time to the 1932 fast the beat is about."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "2.2",
+      "title": "File:The David Sassoon Building for Elphinstone High School, Bombay.jpg",
+      "path": "/tmp/video-output/runs/20261128T122343Z-b01719799fe3/media/archive-1.jpg",
+      "shows": "A black-and-white engraving of a large Victorian school building, with trees, people, horse-drawn carriages, and a statue in the foreground.",
+      "narration": "where he was the only untouchable boy at Elphinstone High School in Bombay.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_David_Sassoon_Building_for_Elphinstone_High_School,_Bombay.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "2.4",
+      "title": "File:Bryant Park and Hippodrome Theater,1905.webm",
+      "verdict": {
+        "shows": "Four black-and-white frames show an elevated view over a dense city intersection, with buildings and streets below.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.97,
+        "reason": "The frames show an old city panorama, not Columbia University or Ambedkar; no title card or caption is visible.",
+        "title_card": false
+      }
+    },
+    {
+      "beat": "4.11",
+      "title": "File:Mahatma-Gandhi, studio, 1931.jpg",
+      "verdict": {
+        "shows": "A black-and-white studio portrait of Mahatma Gandhi wearing round glasses and wrapped in a white shawl.",
+        "matches_narration": false,
+        "person_at_this_time": true,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.98,
+        "reason": "The image shows Gandhi, not Ambedkar or the events described in the narration."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 6,
+  "described": 11,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:The David Sassoon Building for Elphinstone High School, Bombay.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/The_David_Sassoon_Building_for_Elphinstone_High_School%2C_Bombay.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:The_David_Sassoon_Building_for_Elphinstone_High_School,_Bombay.jpg",
+      "artist": "Illustrated London News",
+      "description": "\"The David Sassoon Building for Elphinstone High School, Bombay,\" from the Illustrated London News, 1880\nSource: ebay, June 2009",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 1000,
+      "height": 591,
+      "date": "1880",
+      "object_name": "The David Sassoon Building for Elphinstone High School, Bombay",
+      "story_term": "Elphinstone High School",
+      "relevance_evidence": "File metadata names Elphinstone High School, a place or event in the film, dated 1880",
+      "seen": {
+        "shows": "An engraving shows a large Gothic-style building with a statue in the foreground, scattered pedestrians, and horse-drawn carriages in the street.",
+        "kind": "drawing",
+        "period": "1880s",
+        "people": "Small, distant figures in period dress, including people standing and walking and carriage passengers; their ages and clothing details are indistinct.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261128T122343Z-b01719799fe3/media/archive-1.jpg",
+      "source_dimensions": [
+        1000,
+        591
+      ],
+      "match": {
+        "beat_id": "2.2",
+        "why": "Engraving of the David Sassoon Building for Elphinstone High School, Bombay, the school the beat names.",
+        "shows": "A black-and-white engraving of a large Victorian school building, with trees, people, horse-drawn carriages, and a statue in the foreground.",
+        "reason": "The image depicts the David Sassoon Building for Elphinstone High School, the school named in the narration.",
+        "confidence": 0.95
+      }
+    }
+  ]
+}
