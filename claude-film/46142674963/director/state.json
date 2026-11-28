@@ -112,6 +112,83 @@
    "notes": [
     "Extraction only; kept to sentences that state an event or reaction, and left out reference-list titles."
    ]
+  },
+  {
+   "ask": "011-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Extraction only; no story selection or invented detail."
+   ]
+  },
+  {
+   "ask": "012-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Split s1 into the demand (f1) and MacDonald's acceptance in 1932 (f2); the year qualifies only the acceptance.",
+    "s2 is kept as written. No cause, date or later outcome is added."
+   ]
+  },
+  {
+   "ask": "013-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Skipped s2 and s4 because they are about the other man, not Ambedkar."
+   ]
+  },
+  {
+   "ask": "014-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 74.01,
+   "notes": [
+    "Ordered list places overview and posthumous facts where they fit the life, and groups undated economics and ideas facts at the end; several facts (f46, f161) mix dates, so order is approximate there.",
+    "Contested list includes internal inconsistencies of the article (conversion date, Sikhism reasons, Ramabai's age) so the writer can show doubt rather than pick one."
+   ]
+  },
+  {
+   "ask": "015-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 84.01,
+   "notes": []
+  },
+  {
+   "ask": "016-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Answer rests only on the article. The article names the abolition of untouchability and the outlawing of all forms of discrimination, but does not say caste discrimination explicitly in that sentence."
+   ]
+  },
+  {
+   "ask": "017-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "The article gives no reason for the Baroda resignation, so the answer says so rather than guessing."
+   ]
   }
  ],
  "vision_calls": []

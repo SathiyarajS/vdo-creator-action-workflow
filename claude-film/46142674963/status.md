@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 12:07:32 UTC
+# Run status at 2026-11-28 12:12:35 UTC
 
-- Job running for 5m13s
-- Director deadline in 2h39m
-- Director: running, 10 asks answered
-- Waiting asks: 011-ledger (waiting 0m03s)
+- Job running for 10m16s
+- Director deadline in 2h34m
+- Director: running, 17 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed success
@@ -29,9 +29,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (10s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration when its facts match: pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (409s)
+- 18. Reuse the earlier narration when its facts match: completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -45,20 +45,13 @@
 - 30. Report the idea's result on its issue: pending 
 - 31. Ship the logs one last time: pending 
 - 32. Alert on a failure the run could not report itself: pending 
+- 62. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 63. Post Set up Python 3.11: pending 
 - 64. Post Check out the pipeline code: pending 
 **route**: completed skipped
 
 ## Last director events
 ```
-2026-11-28 12:03:59Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:03:59Z ask 001-suitability written (43242 chars, 0 attachments); waiting
-2026-11-28 12:04:11Z ask 001-suitability answered after 12s; notes: ['No taste rule was broken; this is a suitability answer only.']
-2026-11-28 12:04:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:04:11Z ask 002-ledger written (16054 chars, 0 attachments); waiting
-2026-11-28 12:04:11Z ask 003-ledger written (17516 chars, 0 attachments); waiting
-2026-11-28 12:04:11Z ask 004-ledger written (17915 chars, 0 attachments); waiting
-2026-11-28 12:04:37Z ask 002-ledger answered after 26s; notes: ['Compound sentences (s23, s36, s37, s38, s39, s40) are split into separate atomic facts.']
 2026-11-28 12:04:37Z ask 005-ledger written (17177 chars, 0 attachments); waiting
 2026-11-28 12:05:03Z ask 003-ledger answered after 52s
 2026-11-28 12:05:03Z ask 006-ledger written (17877 chars, 0 attachments); waiting
@@ -74,4 +67,19 @@
 2026-11-28 12:07:07Z ask 010-ledger written (18054 chars, 0 attachments); waiting
 2026-11-28 12:07:23Z ask 010-ledger answered after 16s; notes: ['Extraction only; kept to sentences that state an event or reaction, and left out reference-list titles.']
 2026-11-28 12:07:29Z ask 011-ledger written (4132 chars, 0 attachments); waiting
+2026-11-28 12:07:39Z ask 011-ledger answered after 10s; notes: ['Extraction only; no story selection or invented detail.']
+2026-11-28 12:07:39Z ask 012-ledger written (4182 chars, 0 attachments); waiting
+2026-11-28 12:07:51Z ask 012-ledger answered after 12s; notes: ["Split s1 into the demand (f1) and MacDonald's acceptance in 1932 (f2); the year qualifies only the acceptance.", 's2 is kept as written. No cause, date or later outcome is added.']
+2026-11-28 12:07:51Z ask 013-ledger written (4112 chars, 0 attachments); waiting
+2026-11-28 12:08:03Z ask 013-ledger answered after 12s; notes: ['Skipped s2 and s4 because they are about the other man, not Ambedkar.']
+2026-11-28 12:08:03Z ask 014-dossier written (163186 chars, 0 attachments); waiting
+2026-11-28 12:09:17Z ask 014-dossier answered after 74s; notes: ['Ordered list places overview and posthumous facts where they fit the life, and groups undated economics and ideas facts at the end; several facts (f46, f161) mix dates, so order is approximate there.', "Contested list includes internal inconsistencies of the article (conversion date, Sikhism reasons, Ramabai's age) so the writer can show doubt rather than pick one."]
+2026-11-28 12:09:17Z ask 015-article_sweep written (53880 chars, 0 attachments); waiting
+2026-11-28 12:10:41Z ask 015-article_sweep answered after 84s
+2026-11-28 12:11:59Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:11:59Z ask 016-ask_source written (42233 chars, 0 attachments); waiting
+2026-11-28 12:12:11Z ask 016-ask_source answered after 12s; notes: ['Answer rests only on the article. The article names the abolition of untouchability and the outlawing of all forms of discrimination, but does not say caste discrimination explicitly in that sentence.']
+2026-11-28 12:12:12Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:12:12Z ask 017-ask_source written (42232 chars, 0 attachments); waiting
+2026-11-28 12:12:22Z ask 017-ask_source answered after 10s; notes: ['The article gives no reason for the Baroda resignation, so the answer says so rather than guessing.']
 ```
