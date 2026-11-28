@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 05:22:54 UTC
+# Run status at 2026-11-28 05:23:15 UTC
 
-- Job running for 50m47s
-- Director deadline in 1h54m
-- Film run: running
-- Director: running, 34 asks answered
+- Job running for 51m08s
+- Director deadline in 1h53m
+- Film run: not running
+- Director: ended, 34 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -32,8 +32,8 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
+- 25. Wait for the film run: completed success (2960s)
+- 26. Stop tier sessions and archive result records: in_progress 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
 - 29. Report the idea's result on its issue: pending 
@@ -80,17 +80,6 @@
 
 ## End of the run log
 ```
-2026-11-28 05:15:22,360 - INFO - render_main.py:783 - Completed segment 3/9
-2026-11-28 05:15:22,363 - INFO - render_main.py:331 - Rendering segment 5/9: scene-4-1 (29.60s)
-2026-11-28 05:15:22,776 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 05:15:26,683 - INFO - render_main.py:783 - Completed segment 2/9
-2026-11-28 05:15:26,686 - INFO - render_main.py:331 - Rendering segment 6/9: scene-5-1 (33.77s)
-2026-11-28 05:15:26,931 - INFO - face_placement.py:63 - Face detected at (912,441) 151x151
-2026-11-28 05:15:30,397 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 05:15:30,737 - INFO - face_placement.py:63 - Face detected at (619,231) 222x222
-2026-11-28 05:15:32,693 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-11-28 05:15:35,228 - INFO - face_placement.py:63 - Face detected at (766,128) 416x416
-2026-11-28 05:15:35,321 - INFO - face_placement.py:63 - Face detected at (684,231) 136x136
 2026-11-28 05:15:38,450 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-11-28 05:15:39,131 - INFO - render_main.py:783 - Completed segment 4/9
 2026-11-28 05:15:39,133 - INFO - render_main.py:331 - Rendering segment 7/9: scene-6-1 (28.50s)
@@ -140,4 +129,15 @@
 2026-11-28 05:22:32,177 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
 2026-11-28 05:22:32,178 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
 2026-11-28 05:22:53,013 INFO Short kit uploaded in 12.25s
+2026-11-28 05:22:55,860 INFO Ready for YouTube: youtube/2026-11-28-louis-zamperini
+::warning title=Review note::Idea hook still has 16 words for a 12-word montage; the intro timing step will fit it
+::warning title=Review note::film grammar: 3.3: third high angle in a row reset to eye level
+::warning title=Review note::film grammar: 6.4: eyeline to 6.5 dropped (not one scene, place and period, or nothing grounded to look at)
+::warning title=Review note::visual direction repair requested: 3.1: second face-led protagonist image in a row; show them by hands, back, silhouette or as a small figure (face_required false)
+::warning title=Review note::1.1: compiled prompt has 106 words; preferred range is 65-105
+::warning title=Review note::1.5: compiled prompt has 110 words; preferred range is 65-105
+::warning title=Review note::2.1: compiled prompt has 110 words; preferred range is 65-105
+::warning title=Review note::2.13: compiled prompt has 110 words; preferred range is 65-105
+::warning title=Review note::3.4: compiled prompt has 110 words; preferred range is 65-105
+::warning title=Review note::3.6: compiled prompt has 106 words; preferred range is 65-105
 ```
