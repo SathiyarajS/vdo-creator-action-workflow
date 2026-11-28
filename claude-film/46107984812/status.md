@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 05:07:44 UTC
+# Run status at 2026-11-28 05:12:47 UTC
 
-- Job running for 35m37s
-- Director deadline in 2h09m
+- Job running for 40m40s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 28 asks answered
-- Waiting asks: 029-final_cut (waiting 0m36s)
+- Director: running, 29 asks answered
+- Waiting asks: 030-translations (waiting 0m13s)
 
 ## Steps
 **film**: in_progress 
@@ -46,8 +46,6 @@
 
 ## Last director events
 ```
-2026-11-28 04:35:06Z ask 014-character_registry answered after 0s
-2026-11-28 04:35:06Z ask 015-character_registry written (16909 chars, 0 attachments); answered from an earlier run (016-character_registry)
 2026-11-28 04:35:06Z ask 015-character_registry answered after 0s
 2026-11-28 04:35:06Z ask 016-shot_cards written (45203 chars, 0 attachments); waiting
 2026-11-28 04:51:44Z ask 016-shot_cards answered after 998s; notes: ["Scene 2: the rafts are the only world for 47 days, so two runs of four new images share a setting_mode (raft close-ups, then open sea). Variety comes from place inside that world instead: night, the sky, the shark at the raft's edge, the storm, the burial, the island. I broke this rule on purpose.", "3.2: 26 words held on one map, past the 20-word guide. The route from Kwajalein to Naoetsu needs the time, and 'never registered' cannot be cut off as its own clause without inventing a picture of something that is not visible.", "4.4: 'But the war came home with him' is a short reflective line, so it is merged into the nightmare shot (20 words) rather than given a picture of its own.", "4.6: 'She was pregnant.' is only 3 words, so it shares a card with the strangling line. The card is staged as the still aftermath on the bed, not the act itself. It is the held frame the writer asked for.", "4.3: 'married' is shown as two hands with new wedding bands at home, not a wedding ceremony. 5.7: 'committed his life' is shown as a bowed head among the crowd, not an altar call. Neither occasion is described in the facts.", "1.6: 'lemon' means a defective aircraft. The picture is an open engine with pilots under the wing, never fruit.", "3.8: Boyington is shown listening in the camp, not as a book still life. The book came later, and the scene already uses its one document still for MacArthur's list (3.5).", "The film's only reuse_asset is 7.5, which goes back to Watanabe's image 3.4, as the writer's note for scene 3 asks ('the film returns to him at its peak').", "Phillips, McNamara, Cynthia Applewhite and Billy Graham have unknown gender in the registry. The content prompts use names and roles, not gendered pronouns, except where the approved narration itself says 'she' or 'his body'."]
@@ -76,15 +74,12 @@
 2026-11-28 05:06:40Z ask 028-edit_decisions written (18722 chars, 0 attachments); waiting
 2026-11-28 05:07:06Z ask 028-edit_decisions answered after 26s; notes: ['scene-3-1#0 is a loss beat but not marked weighs, and its words name a route between camps, which the brief allows to be explained; the map keeps a muted paper style so it does not decorate the loss.', 'scene-3-1#0: the 1944 stamp is left off; its fact (the condolence note) is not about this moment.']
 2026-11-28 05:07:07Z ask 029-final_cut written (32444 chars, 2 attachments); waiting
+2026-11-28 05:11:31Z ask 029-final_cut answered after 264s; notes: ['Retakes are spent on pictures that contradict their words: skeletons in the raft on the forty-seventh day and at the capture (the men were alive), a wartime Watanabe for a 1998 refusal, and a third crusade crowd where the words are friends urging him at home.', "The burial at sea (scene-2-1#10) and 'She was pregnant' (scene-4-1#3) keep no graphic, only the held picture and the score drop, as the writer asked.", 'The refusal (scene-7-1#5) also gets no graphic: it is retaken as a held frame and dissolves into the letter.', 'Two handovers in the whole film, never adjacent: a carry along the Tokyo prison wall (6-1#2), and a pull_back from the old hand holding the torch to the eighty-year-old runner (7-1#0). The torch designs differ slightly between the two pictures; the old hand is the continuity, and it holds.', 'Intro: there is no real portrait for a mystery opening, so the film opens on the frozen moment and strikes the crash date, 27 MAY 1943, the day the life turned. Every later chapter follows from it.', "Scene 3's opening carries no carry handover, because the new journey_map takes that beat; one graphic at a time."]
+2026-11-28 05:12:34Z ask 030-translations written (4406 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-11-28 05:02:21,104 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:22,184 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:23,422 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:24,622 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:25,729 INFO Face detected at (514,272) 168x168
 2026-11-28 05:02:26,966 INFO No face detected; falling back to upper-third framing
 2026-11-28 05:02:27,996 INFO No face detected; falling back to upper-third framing
 2026-11-28 05:02:28,644 INFO No face detected; falling back to upper-third framing
@@ -140,4 +135,9 @@
 2026-11-28 05:07:07,796 INFO Animation place 'Naoetsu': no such article
 2026-11-28 05:07:07,797 INFO Rejected 2 selected animation/graphic choices
 2026-11-28 05:07:07,813 INFO Director: ask 029-final_cut written (32444 chars, 2 attachments); waiting
+2026-11-28 05:11:31,841 INFO Director: ask 029-final_cut answered after 264s; notes: ['Retakes are spent on pictures that contradict their words: skeletons in the raft on the forty-seventh day and at the capture (the men were alive), a wartime Watanabe for a 1998 refusal, and a third crusade crowd where the words are friends urging him at home.', "The burial at sea (scene-2-1#10) and 'She was pregnant' (scene-4-1#3) keep no graphic, only the held picture and the score drop, as the writer asked.", 'The refusal (scene-7-1#5) also gets no graphic: it is retaken as a held frame and dissolves into the letter.', 'Two handovers in the whole film, never adjacent: a carry along the Tokyo prison wall (6-1#2), and a pull_back from the old hand holding the torch to the eighty-year-old runner (7-1#0). The torch designs differ slightly between the two pictures; the old hand is the continuity, and it holds.', 'Intro: there is no real portrait for a mystery opening, so the film opens on the frozen moment and strikes the crash date, 27 MAY 1943, the day the life turned. Every later chapter follows from it.', "Scene 3's opening carries no carry handover, because the new journey_map takes that beat; one graphic at a time."]
+2026-11-28 05:12:33,992 INFO Description chapters: 8
+2026-11-28 05:12:34,095 INFO Face detected at (631,133) 346x346
+2026-11-28 05:12:34,179 INFO Thumbnail written to /tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/thumbnail.jpg (left text)
+2026-11-28 05:12:34,184 INFO Director: ask 030-translations written (4406 chars, 0 attachments); waiting
 ```

@@ -1,0 +1,160 @@
+{
+  "enabled": true,
+  "candidates": 21,
+  "proposed": [
+    {
+      "beat": "1.4",
+      "title": "File:ZamperiniAndSuperMan.jpg",
+      "why": "April 1943 photograph of Zamperini beside his B-24D Liberator Super Man, matching the beat about him as a B-24 bombardier."
+    },
+    {
+      "beat": "3.4",
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "why": "Wartime portrait of Mutsuhiro Watanabe in uniform, the guard the beat names."
+    },
+    {
+      "beat": "6.1",
+      "title": "File:Louis Zamperini 1953.jpg",
+      "why": "1953 photograph of Zamperini as a middle-aged man, from the period of his new life as an evangelist."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "1.4",
+      "title": "File:ZamperiniAndSuperMan.jpg",
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-1.jpg",
+      "shows": "A young man in a military uniform examines a hole in the metal side of an aircraft.",
+      "narration": "Now he was a bombardier on B-24 bombers in the Pacific.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZamperiniAndSuperMan.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "3.4",
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "shows": "A black-and-white photograph of a man in a Japanese military uniform and cap, standing in front of a window.",
+      "narration": "At the last two camps, his chief tormentor was a guard named Mutsuhiro Watanabe, known as the Bird.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.1",
+      "title": "File:Louis Zamperini 1953.jpg",
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-3.jpg",
+      "shows": "A black-and-white photograph shows a smiling man in a suit standing beside an American flag and holding a sheet of paper.",
+      "narration": "Graham helped him start a new life as an evangelist. But Zamperini did more than preach forgiveness.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Zamperini_1953.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "clip_candidates": 1,
+  "described": 20,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:ZamperiniAndSuperMan.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ZamperiniAndSuperMan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:ZamperiniAndSuperMan.jpg",
+      "artist": "Unknown author",
+      "description": "1st Lt Louis Zamperini, peers through a hole in his B-24D Liberator Super Man  made by a 20mm shell over Nauru, Apr 18 1943",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 697,
+      "height": 642,
+      "date": "1943-04-18 15:33:01",
+      "object_name": "ZamperiniAndSuperMan",
+      "relevance_evidence": "Commons says the file depicts Louis Zamperini (Q11762840)",
+      "seen": {
+        "shows": "A man in a short-sleeved uniform shirt and trousers touches a damaged area of an aircraft fuselage.",
+        "kind": "photograph",
+        "period": "1940s",
+        "people": "One adult man with short dark hair, wearing a short-sleeved uniform shirt and trousers.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-1.jpg",
+      "source_dimensions": [
+        697,
+        642
+      ],
+      "match": {
+        "beat_id": "1.4",
+        "why": "April 1943 photograph of Zamperini beside his B-24D Liberator Super Man, matching the beat about him as a B-24 bombardier.",
+        "shows": "A young man in a military uniform examines a hole in the metal side of an aircraft.",
+        "reason": "The image shows Zamperini beside apparent aircraft damage, but it does not visibly show him as a bombardier or identify the plane as a B-24.",
+        "confidence": 0.88
+      }
+    },
+    {
+      "title": "File:Mutsuhiro Watanabe.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mutsuhiro_Watanabe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+      "artist": "Unknown author",
+      "description": "Mutsuhiro Watanabe in his WWII Japanese Army uniform",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 417,
+      "height": 409,
+      "date": "pre-1946",
+      "object_name": "Mutsuhiro Watanabe",
+      "story_term": "Mutsuhiro Watanabe",
+      "relevance_evidence": "File metadata names Mutsuhiro Watanabe, a place or event in the film, dated 1946",
+      "seen": {
+        "shows": "A black-and-white portrait of a man in a military-style uniform and peaked cap, standing in front of a window.",
+        "kind": "photograph",
+        "period": "1940s",
+        "people": "One adult man, appearing middle-aged, wearing a buttoned uniform shirt and peaked cap.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+      "source_dimensions": [
+        417,
+        409
+      ],
+      "match": {
+        "beat_id": "3.4",
+        "why": "Wartime portrait of Mutsuhiro Watanabe in uniform, the guard the beat names.",
+        "shows": "A black-and-white photograph of a man in a Japanese military uniform and cap, standing in front of a window.",
+        "reason": "The image appears to show Mutsuhiro Watanabe in a wartime Japanese Army uniform, the guard named in the narration.",
+        "confidence": 0.78
+      }
+    },
+    {
+      "title": "File:Louis Zamperini 1953.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Louis_Zamperini_1953.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Zamperini_1953.jpg",
+      "artist": "Unknown author",
+      "description": "American long distance runner and World War II veteran Louis Zamperini",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 1033,
+      "height": 1908,
+      "date": "1953",
+      "object_name": "Louis Zamperini 1953",
+      "relevance_evidence": "File metadata names Louis Zamperini",
+      "seen": {
+        "shows": "A smiling man in a suit and tie stands beside a flag, holding a sheet of paper and gesturing with one hand.",
+        "kind": "photograph",
+        "period": "1950s",
+        "people": "One adult man, apparently middle-aged, wearing a suit, white shirt, and tie.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-3.jpg",
+      "source_dimensions": [
+        1033,
+        1908
+      ],
+      "match": {
+        "beat_id": "6.1",
+        "why": "1953 photograph of Zamperini as a middle-aged man, from the period of his new life as an evangelist.",
+        "shows": "A black-and-white photograph shows a smiling man in a suit standing beside an American flag and holding a sheet of paper.",
+        "reason": "This appears to be a period photograph of Louis Zamperini, but it does not visibly show him preaching forgiveness or starting a new life as an evangelist.",
+        "confidence": 0.86
+      }
+    }
+  ]
+}
