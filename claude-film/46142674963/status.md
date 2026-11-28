@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 12:17:39 UTC
+# Run status at 2026-11-28 12:22:42 UTC
 
-- Job running for 15m20s
-- Director deadline in 2h29m
-- Director: running, 18 asks answered
-- Waiting asks: 019-repair (waiting 1m22s)
+- Job running for 20m23s
+- Director deadline in 2h24m
+- Director: running, 21 asks answered
+- Waiting asks: 022-fact_check (waiting 0m51s)
 
 ## Steps
 **keepalive**: completed success
@@ -52,15 +52,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:05:49Z ask 005-ledger answered after 72s; notes: ['Pure description sentences s148, s150 and s151 skipped, per the brief.']
-2026-11-28 12:05:49Z ask 008-ledger written (18255 chars, 0 attachments); waiting
-2026-11-28 12:06:13Z ask 006-ledger answered after 70s
-2026-11-28 12:06:13Z ask 009-ledger written (4274 chars, 0 attachments); waiting
-2026-11-28 12:06:37Z ask 007-ledger answered after 70s
-2026-11-28 12:06:59Z ask 008-ledger answered after 70s
-2026-11-28 12:07:07Z ask 009-ledger answered after 54s; notes: ['Returned no facts because the three source sentences are catalogue headings, not events of the life. Nothing was invented.']
-2026-11-28 12:07:07Z ask 010-ledger written (18054 chars, 0 attachments); waiting
-2026-11-28 12:07:23Z ask 010-ledger answered after 16s; notes: ['Extraction only; kept to sentences that state an event or reaction, and left out reference-list titles.']
 2026-11-28 12:07:29Z ask 011-ledger written (4132 chars, 0 attachments); waiting
 2026-11-28 12:07:39Z ask 011-ledger answered after 10s; notes: ['Extraction only; no story selection or invented detail.']
 2026-11-28 12:07:39Z ask 012-ledger written (4182 chars, 0 attachments); waiting
@@ -82,4 +73,13 @@
 2026-11-28 12:15:13Z ask 018-table_read answered after 24s
 2026-11-28 12:16:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
 2026-11-28 12:16:16Z ask 019-repair written (134446 chars, 0 attachments); waiting
+2026-11-28 12:19:00Z ask 019-repair answered after 164s; notes: ['No hook candidates were offered, and the hook already introduces the promised contradiction (no water at school, the constitution decades later) with a marked time gap, so hook_choice and reveal_fix stay null.', "The title and thumbnail are accurate ('helped write' fits chairing the drafting committee), so the only packaging edit is to the description: 1935 to October 1956 is more than twenty years, matching scene 6.", "The closing callback to the thirsty boy, followed by 'educate, agitate, organise', finishes the thread the opening planted, so I left it alone.", "The pinned question borrowed Poona and Gandhi's fast. The replacement keeps its theme (giving up a hard-won gain under pressure) as a question any viewer can answer.", 'No optional cuts: every sentence in scenes 6 and 7 carries an essential event, a setup for a later payoff (the Rau draft, the 1954 illness), or the ending.']
+2026-11-28 12:19:32Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:19:32Z ask 020-fact_check written (76110 chars, 0 attachments); waiting
+2026-11-28 12:20:22Z ask 020-fact_check answered after 50s; notes: ['Every sentence checked against the facts and article; none found unsupported, overstated or contradicted.', "Minor looseness left as supported: 'every day' carrying the sack (source: 'had to take home with him'); 'built a house' (source: 'oversaw the construction'); the reservation line omits Other Backward Class."]
+2026-11-28 12:20:41Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:20:41Z ask 021-fact_check written (76125 chars, 0 attachments); waiting
+2026-11-28 12:21:35Z ask 021-fact_check answered after 54s; notes: ["Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.", "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."]
+2026-11-28 12:21:50Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:21:50Z ask 022-fact_check written (76117 chars, 0 attachments); waiting
 ```

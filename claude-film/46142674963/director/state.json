@@ -198,6 +198,45 @@
    "answered": true,
    "seconds": 24.003,
    "notes": []
+  },
+  {
+   "ask": "019-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 164.019,
+   "notes": [
+    "No hook candidates were offered, and the hook already introduces the promised contradiction (no water at school, the constitution decades later) with a marked time gap, so hook_choice and reveal_fix stay null.",
+    "The title and thumbnail are accurate ('helped write' fits chairing the drafting committee), so the only packaging edit is to the description: 1935 to October 1956 is more than twenty years, matching scene 6.",
+    "The closing callback to the thirsty boy, followed by 'educate, agitate, organise', finishes the thread the opening planted, so I left it alone.",
+    "The pinned question borrowed Poona and Gandhi's fast. The replacement keeps its theme (giving up a hard-won gain under pressure) as a question any viewer can answer.",
+    "No optional cuts: every sentence in scenes 6 and 7 carries an essential event, a setup for a later payoff (the Rau draft, the 1954 illness), or the ending."
+   ]
+  },
+  {
+   "ask": "020-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 50.006,
+   "notes": [
+    "Every sentence checked against the facts and article; none found unsupported, overstated or contradicted.",
+    "Minor looseness left as supported: 'every day' carrying the sack (source: 'had to take home with him'); 'built a house' (source: 'oversaw the construction'); the reservation line omits Other Backward Class."
+   ]
+  },
+  {
+   "ask": "021-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.007,
+   "notes": [
+    "Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.",
+    "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."
+   ]
   }
  ],
  "vision_calls": []

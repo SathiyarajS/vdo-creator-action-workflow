@@ -1,0 +1,81 @@
+{
+ "round": 2,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 2",
+   "sentence": "But other professors objected to him sharing their drinking-water jug.",
+   "kind": "unsupported",
+   "issue": "The source says he shared a jug with the students, not that it was the professors' jug.",
+   "evidence": "Although he was successful with the students, other professors objected to his sharing a drinking-water jug with them."
+  },
+  {
+   "part": "short 4",
+   "sentence": "Other professors objected to him sharing their drinking-water jug.",
+   "kind": "unsupported",
+   "issue": "The source says he shared a jug with the students, not that it was the professors' jug.",
+   "evidence": "Although he was successful with the students, other professors objected to his sharing a drinking-water jug with them."
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 1068,
+  "seconds": 439,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 83,
+  "seconds": 33,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "life_arc",
+  "events": [
+   "barred from the water at school",
+   "degrees abroad, and the water jug at a Bombay college",
+   "the marches for water and temple entry",
+   "the Poona Pact during Gandhi's fast",
+   "the vow to leave Hinduism",
+   "chairing the drafting of the Constitution",
+   "the conversion at Nagpur and his death"
+  ],
+  "fact_ids": [
+   "f17",
+   "f20",
+   "f21",
+   "f60",
+   "f75",
+   "f82",
+   "f85",
+   "f285",
+   "f89",
+   "f95",
+   "f138",
+   "f142",
+   "f140",
+   "f211",
+   "f218",
+   "f220"
+  ],
+  "role": "",
+  "reason": "The change the film is about, from a boy barred from the water to the man who chaired the drafting of a law abolishing untouchability, only lands across the phases of his life.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}
