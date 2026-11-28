@@ -1,0 +1,86 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [],
+ "sentence_check": "done",
+ "clean": true,
+ "length": {
+  "words": 872,
+  "seconds": 361,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 97,
+  "seconds": 39,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "The Green Hornet crash, May 1943",
+   "Forty-seven days adrift",
+   "The prison camps and the Bird, 1943-1945",
+   "Declared dead, then found alive",
+   "The war at home: nightmares, drinking, a marriage near its end",
+   "The 1949 crusade and the forgiveness of his captors",
+   "Visiting guards and war criminals in Tokyo, 1950",
+   "The 1998 torch relay and the letter to Watanabe"
+  ],
+  "fact_ids": [
+   "f71",
+   "f72",
+   "f73",
+   "f74",
+   "f78",
+   "f79",
+   "f80",
+   "f81",
+   "f83",
+   "f84",
+   "f7",
+   "f85",
+   "f86",
+   "f87",
+   "f112",
+   "f113",
+   "f88",
+   "f89",
+   "f90",
+   "f91",
+   "f94",
+   "f95",
+   "f96",
+   "f97",
+   "f98",
+   "f99",
+   "f100",
+   "f101",
+   "f102",
+   "f103",
+   "f104",
+   "f105",
+   "f106",
+   "f107",
+   "f114"
+  ],
+  "role": "",
+  "reason": "The familiar story stops at the homecoming; this film follows the one linked thread from the crash to the letter he sent his torturer, the forgiveness the raft and the camps made so costly.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}
