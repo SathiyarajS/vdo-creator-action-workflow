@@ -1,9 +1,9 @@
-# Run status at 2026-11-28 12:12:35 UTC
+# Run status at 2026-11-28 12:17:39 UTC
 
-- Job running for 10m16s
-- Director deadline in 2h34m
-- Director: running, 17 asks answered
-- Waiting asks: none
+- Job running for 15m20s
+- Director deadline in 2h29m
+- Director: running, 18 asks answered
+- Waiting asks: 019-repair (waiting 1m22s)
 
 ## Steps
 **keepalive**: completed success
@@ -52,11 +52,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:04:37Z ask 005-ledger written (17177 chars, 0 attachments); waiting
-2026-11-28 12:05:03Z ask 003-ledger answered after 52s
-2026-11-28 12:05:03Z ask 006-ledger written (17877 chars, 0 attachments); waiting
-2026-11-28 12:05:27Z ask 004-ledger answered after 76s
-2026-11-28 12:05:27Z ask 007-ledger written (17254 chars, 0 attachments); waiting
 2026-11-28 12:05:49Z ask 005-ledger answered after 72s; notes: ['Pure description sentences s148, s150 and s151 skipped, per the brief.']
 2026-11-28 12:05:49Z ask 008-ledger written (18255 chars, 0 attachments); waiting
 2026-11-28 12:06:13Z ask 006-ledger answered after 70s
@@ -82,4 +77,9 @@
 2026-11-28 12:12:12Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
 2026-11-28 12:12:12Z ask 017-ask_source written (42232 chars, 0 attachments); waiting
 2026-11-28 12:12:22Z ask 017-ask_source answered after 10s; notes: ['The article gives no reason for the Baroda resignation, so the answer says so rather than guessing.']
+2026-11-28 12:14:49Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:14:49Z ask 018-table_read written (7254 chars, 0 attachments); waiting
+2026-11-28 12:15:13Z ask 018-table_read answered after 24s
+2026-11-28 12:16:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
+2026-11-28 12:16:16Z ask 019-repair written (134446 chars, 0 attachments); waiting
 ```
