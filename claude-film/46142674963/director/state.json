@@ -348,6 +348,45 @@
    "notes": [
     "The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."
    ]
+  },
+  {
+   "ask": "032-shot_cards",
+   "stage": "shot_cards",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 458.053,
+   "notes": [
+    "Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.",
+    "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.",
+    "2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.",
+    "Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).",
+    "6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images."
+   ]
+  },
+  {
+   "ask": "033-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 36.004,
+   "notes": [
+    "5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.",
+    "6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.",
+    "6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.",
+    "7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.",
+    "1.2/1.3/6.7: new single-place veranda profile continuity_55."
+   ]
+  },
+  {
+   "ask": "034-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
   }
  ],
  "vision_calls": []

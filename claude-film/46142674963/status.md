@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 12:32:50 UTC
+# Run status at 2026-11-28 12:37:54 UTC
 
-- Job running for 30m31s
-- Director deadline in 2h14m
+- Job running for 35m35s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 31 asks answered
-- Waiting asks: 032-shot_cards (waiting 5m29s)
+- Director: running, 34 asks answered
+- Waiting asks: 035-visual_reviewer (waiting 1m57s)
 
 ## Steps
 **keepalive**: completed success
@@ -53,12 +53,6 @@
 
 ## Last director events
 ```
-2026-11-28 12:19:32Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:19:32Z ask 020-fact_check written (76110 chars, 0 attachments); waiting
-2026-11-28 12:20:22Z ask 020-fact_check answered after 50s; notes: ['Every sentence checked against the facts and article; none found unsupported, overstated or contradicted.', "Minor looseness left as supported: 'every day' carrying the sack (source: 'had to take home with him'); 'built a house' (source: 'oversaw the construction'); the reservation line omits Other Backward Class."]
-2026-11-28 12:20:41Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
-2026-11-28 12:20:41Z ask 021-fact_check written (76125 chars, 0 attachments); waiting
-2026-11-28 12:21:35Z ask 021-fact_check answered after 54s; notes: ["Only the 'their drinking-water jug' line (scene 2, short 4) is flagged: the source has him sharing the jug with the students, and the professors objected.", "Everything else follows the facts or article, including the 'more than twenty years' (1935 to 1956) and 'Six others' counts."]
 2026-11-28 12:21:50Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-11-28 14:47:19Z
 2026-11-28 12:21:50Z ask 022-fact_check written (76117 chars, 0 attachments); waiting
 2026-11-28 12:22:54Z ask 022-fact_check answered after 64s; notes: ["Only one flag: 'every day' with the gunny sack is not in the source; the rest follows the facts or the article."]
@@ -83,6 +77,12 @@
 2026-11-28 12:27:12Z ask 031-character_registry written (21195 chars, 0 attachments); waiting
 2026-11-28 12:27:20Z ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
 2026-11-28 12:27:20Z ask 032-shot_cards written (55461 chars, 0 attachments); waiting
+2026-11-28 12:34:58Z ask 032-shot_cards answered after 458s; notes: ["Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.", "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.", '2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.', 'Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).', '6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images.']
+2026-11-28 12:34:58Z ask 033-visual_director written (53775 chars, 0 attachments); waiting
+2026-11-28 12:35:34Z ask 033-visual_director answered after 36s; notes: ['5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.', '6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.', '6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.', '7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.', '1.2/1.3/6.7: new single-place veranda profile continuity_55.']
+2026-11-28 12:35:34Z ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
+2026-11-28 12:35:56Z ask 034-shot_prompts answered after 22s
+2026-11-28 12:35:56Z ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -114,4 +114,11 @@
 2026-11-28 12:27:12,769 INFO Director: ask 031-character_registry written (21195 chars, 0 attachments); waiting
 2026-11-28 12:27:20,770 INFO Director: ask 031-character_registry answered after 8s; notes: ["The source names no lasting visible physical condition for any listed person. Ambedkar's 'long illness' note is about his wife, and his father's illness is about a relative, so both are omitted."]
 2026-11-28 12:27:20,777 INFO Director: ask 032-shot_cards written (55461 chars, 0 attachments); waiting
+2026-11-28 12:34:58,830 INFO Director: ask 032-shot_cards answered after 458s; notes: ["Registry char_008 is 'Pandita Ramabai' (1858-1922) but the narration's Ramabai is Ambedkar's wife who died in 1935; her id is not used (character_id null) and no age is stated.", "7.11 keeps 'No ministers came.' inside the cremation shot: the line is under 4 words and cannot stand alone; the editor can hold the final frame for it.", '2.4 is a map beat (Columbia, New York); its content_prompt is the fallback picture.', 'Rau (gender unknown) is never pictured; the draft appears only as a bound stack of pages (6.6).', '6.1, 6.7, 6.12, 5.12 and 1.9 are deliberate callbacks (reuse_asset) to earlier images.']
+2026-11-28 12:34:58,865 WARNING Visual direction validation found 7 issue(s); running one bounded Director repair
+2026-11-28 12:34:58,868 INFO Director: ask 033-visual_director written (53775 chars, 0 attachments); waiting
+2026-11-28 12:35:34,872 INFO Director: ask 033-visual_director answered after 36s; notes: ['5.9: cite only f233 (1935); the 2008 citation fact is dropped so the beat is one moment.', '6.1: callback to the 1935 vow is declared cross_time_context, interpretive_symbolic.', '6.13: anchored on f139 (25 Nov 1949) instead of the lifespan fact.', '7.7: dais and couple removed; shows the Nagpur ceremony ground and gathered crowd from f209.', '1.2/1.3/6.7: new single-place veranda profile continuity_55.']
+2026-11-28 12:35:34,922 INFO Director: ask 034-shot_prompts written (19023 chars, 0 attachments); waiting
+2026-11-28 12:35:56,925 INFO Director: ask 034-shot_prompts answered after 22s
+2026-11-28 12:35:56,955 INFO Director: ask 035-visual_reviewer written (189534 chars, 0 attachments); waiting
 ```
