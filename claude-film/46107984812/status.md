@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 04:47:32 UTC
+# Run status at 2026-11-28 04:52:35 UTC
 
-- Job running for 15m25s
-- Director deadline in 2h29m
+- Job running for 20m28s
+- Director deadline in 2h24m
 - Film run: running
-- Director: running, 15 asks answered
-- Waiting asks: 016-shot_cards (waiting 12m25s)
+- Director: running, 17 asks answered
+- Waiting asks: 018-shot_prompts (waiting 0m28s)
 
 ## Steps
 **film**: in_progress 
@@ -46,10 +46,6 @@
 
 ## Last director events
 ```
-2026-11-28 04:33:49Z ask 002-ledger written (12560 chars, 0 attachments); answered from an earlier run (003-ledger)
-2026-11-28 04:33:49Z ask 003-ledger written (17335 chars, 0 attachments); answered from an earlier run (002-ledger)
-2026-11-28 04:33:49Z ask 002-ledger answered after 0s
-2026-11-28 04:33:49Z ask 003-ledger answered after 0s
 2026-11-28 04:33:49Z ask 004-ledger written (10003 chars, 0 attachments); answered from an earlier run (004-ledger)
 2026-11-28 04:33:49Z ask 004-ledger answered after 0s
 2026-11-28 04:33:52Z ask 005-dossier written (57776 chars, 0 attachments); answered from an earlier run (005-dossier)
@@ -76,6 +72,10 @@
 2026-11-28 04:35:06Z ask 015-character_registry written (16909 chars, 0 attachments); answered from an earlier run (016-character_registry)
 2026-11-28 04:35:06Z ask 015-character_registry answered after 0s
 2026-11-28 04:35:06Z ask 016-shot_cards written (45203 chars, 0 attachments); waiting
+2026-11-28 04:51:44Z ask 016-shot_cards answered after 998s; notes: ["Scene 2: the rafts are the only world for 47 days, so two runs of four new images share a setting_mode (raft close-ups, then open sea). Variety comes from place inside that world instead: night, the sky, the shark at the raft's edge, the storm, the burial, the island. I broke this rule on purpose.", "3.2: 26 words held on one map, past the 20-word guide. The route from Kwajalein to Naoetsu needs the time, and 'never registered' cannot be cut off as its own clause without inventing a picture of something that is not visible.", "4.4: 'But the war came home with him' is a short reflective line, so it is merged into the nightmare shot (20 words) rather than given a picture of its own.", "4.6: 'She was pregnant.' is only 3 words, so it shares a card with the strangling line. The card is staged as the still aftermath on the bed, not the act itself. It is the held frame the writer asked for.", "4.3: 'married' is shown as two hands with new wedding bands at home, not a wedding ceremony. 5.7: 'committed his life' is shown as a bowed head among the crowd, not an altar call. Neither occasion is described in the facts.", "1.6: 'lemon' means a defective aircraft. The picture is an open engine with pilots under the wing, never fruit.", "3.8: Boyington is shown listening in the camp, not as a book still life. The book came later, and the scene already uses its one document still for MacArthur's list (3.5).", "The film's only reuse_asset is 7.5, which goes back to Watanabe's image 3.4, as the writer's note for scene 3 asks ('the film returns to him at its peak').", "Phillips, McNamara, Cynthia Applewhite and Billy Graham have unknown gender in the registry. The content prompts use names and roles, not gendered pronouns, except where the approved narration itself says 'she' or 'his body'."]
+2026-11-28 04:51:44Z ask 017-visual_director written (22177 chars, 0 attachments); waiting
+2026-11-28 04:52:06Z ask 017-visual_director answered after 22s; notes: ['3.1 now shows him from behind as a silhouette against the barred opening, face not required, which ends the run of face-led images while keeping the confinement on Kwajalein (f83).']
+2026-11-28 04:52:06Z ask 018-shot_prompts written (22026 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -112,4 +112,9 @@
 2026-11-28 04:35:06,363 INFO Director: ask 015-character_registry written (16909 chars, 0 attachments); answered from an earlier run (016-character_registry)
 2026-11-28 04:35:06,363 INFO Director: ask 015-character_registry answered after 0s
 2026-11-28 04:35:06,368 INFO Director: ask 016-shot_cards written (45203 chars, 0 attachments); waiting
+2026-11-28 04:51:44,475 INFO Director: ask 016-shot_cards answered after 998s; notes: ["Scene 2: the rafts are the only world for 47 days, so two runs of four new images share a setting_mode (raft close-ups, then open sea). Variety comes from place inside that world instead: night, the sky, the shark at the raft's edge, the storm, the burial, the island. I broke this rule on purpose.", "3.2: 26 words held on one map, past the 20-word guide. The route from Kwajalein to Naoetsu needs the time, and 'never registered' cannot be cut off as its own clause without inventing a picture of something that is not visible.", "4.4: 'But the war came home with him' is a short reflective line, so it is merged into the nightmare shot (20 words) rather than given a picture of its own.", "4.6: 'She was pregnant.' is only 3 words, so it shares a card with the strangling line. The card is staged as the still aftermath on the bed, not the act itself. It is the held frame the writer asked for.", "4.3: 'married' is shown as two hands with new wedding bands at home, not a wedding ceremony. 5.7: 'committed his life' is shown as a bowed head among the crowd, not an altar call. Neither occasion is described in the facts.", "1.6: 'lemon' means a defective aircraft. The picture is an open engine with pilots under the wing, never fruit.", "3.8: Boyington is shown listening in the camp, not as a book still life. The book came later, and the scene already uses its one document still for MacArthur's list (3.5).", "The film's only reuse_asset is 7.5, which goes back to Watanabe's image 3.4, as the writer's note for scene 3 asks ('the film returns to him at its peak').", "Phillips, McNamara, Cynthia Applewhite and Billy Graham have unknown gender in the registry. The content prompts use names and roles, not gendered pronouns, except where the approved narration itself says 'she' or 'his body'."]
+2026-11-28 04:51:44,499 WARNING Visual direction validation found 1 issue(s); running one bounded Director repair
+2026-11-28 04:51:44,501 INFO Director: ask 017-visual_director written (22177 chars, 0 attachments); waiting
+2026-11-28 04:52:06,504 INFO Director: ask 017-visual_director answered after 22s; notes: ['3.1 now shows him from behind as a silhouette against the barred opening, face not required, which ends the run of face-led images while keeping the confinement on Kwajalein (f83).']
+2026-11-28 04:52:06,542 INFO Director: ask 018-shot_prompts written (22026 chars, 0 attachments); waiting
 ```
