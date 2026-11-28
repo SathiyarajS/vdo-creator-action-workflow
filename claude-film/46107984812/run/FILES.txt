@@ -1,10 +1,86 @@
 20261128T043354Z-e00e7ab64c32
          875  animations.json
         7589  archive-images.json
+       10532  cards/layer-00/00000.png
+       68189  cards/layer-00/00001.png
+      120463  cards/layer-00/00002.png
+      133387  cards/layer-00/00003.png
+      128852  cards/layer-00/00004.png
+      111320  cards/layer-00/00005.png
+       97489  cards/layer-00/00006.png
+       81484  cards/layer-00/00007.png
+       66972  cards/layer-00/00008.png
+       60653  cards/layer-00/00009.png
+       41466  cards/layer-00/00010.png
+       41192  cards/layer-00/00011.png
+       41163  cards/layer-00/00012.png
+       40912  cards/layer-00/00013.png
+       45670  cards/layer-00/00014.png
+       45670  cards/layer-00/00015.png
+       45670  cards/layer-00/00016.png
+       70098  cards/layer-00/00017.png
+       75836  cards/layer-00/00018.png
+       78665  cards/layer-00/00019.png
+       80969  cards/layer-00/00020.png
+       82090  cards/layer-00/00021.png
+       82542  cards/layer-00/00022.png
+       83125  cards/layer-00/00023.png
+       83120  cards/layer-00/00024.png
+       83413  cards/layer-00/00025.png
+       83269  cards/layer-00/00026.png
+       83162  cards/layer-00/00027.png
+       83564  cards/layer-00/00028.png
+       86934  cards/layer-00/00029.png
+       86893  cards/layer-00/00030.png
+       86902  cards/layer-00/00031.png
+       86949  cards/layer-00/00032.png
+       86933  cards/layer-00/00033.png
+       86961  cards/layer-00/00034.png
+       86946  cards/layer-00/00035.png
+       86946  cards/layer-00/00036.png
+       89065  cards/layer-00/00037.png
+       89467  cards/layer-00/00038.png
+       89598  cards/layer-00/00039.png
+       89752  cards/layer-00/00040.png
+       90058  cards/layer-00/00041.png
+       90345  cards/layer-00/00042.png
+       90640  cards/layer-00/00043.png
+       90813  cards/layer-00/00044.png
+       90926  cards/layer-00/00045.png
+       91068  cards/layer-00/00046.png
+       91373  cards/layer-00/00047.png
+       91716  cards/layer-00/00048.png
+       91991  cards/layer-00/00049.png
+       92145  cards/layer-00/00050.png
+       92376  cards/layer-00/00051.png
+       92508  cards/layer-00/00052.png
+       92627  cards/layer-00/00053.png
+       92670  cards/layer-00/00054.png
+       92973  cards/layer-00/00055.png
+       93008  cards/layer-00/00056.png
+       93037  cards/layer-00/00057.png
+       92622  cards/layer-00/00058.png
+       92053  cards/layer-00/00059.png
+       79280  cards/layer-00/00060.png
+       74796  cards/layer-00/00061.png
+       68450  cards/layer-00/00062.png
+       63319  cards/layer-00/00063.png
+       57155  cards/layer-00/00064.png
+       52478  cards/layer-00/00065.png
+       46985  cards/layer-00/00066.png
+       37562  cards/layer-00/00067.png
+       23097  cards/layer-00/00068.png
+       10532  cards/layer-00/00069.png
+       10532  cards/layer-00/00070.png
+       10532  cards/layer-00/00071.png
+        2624  cards/layer-00/index.json
+        9165  cards/map-24119559.png
       786765  contact-sheet.jpg
+       98187  edit-plan.json
        37648  effects-catalogue.json
      2637590  explainers/scene-1-1_0.png
      4147328  explainers/scene-1-1_0_depth.npy
+     2637590  explainers/scene-1-1_0_work.png
      1854815  explainers/scene-1-1_1.png
      4147328  explainers/scene-1-1_1_depth.npy
      3727923  explainers/scene-1-1_2.png
@@ -17,6 +93,7 @@
      4147328  explainers/scene-1-1_5_depth.npy
      2843151  explainers/scene-1-1_6.png
      4147328  explainers/scene-1-1_6_depth.npy
+     2843151  explainers/scene-1-1_6_work.png
      2622381  explainers/scene-1-1_7.png
      4147328  explainers/scene-1-1_7_depth.npy
      2758730  explainers/scene-1-1_8.png
@@ -35,10 +112,12 @@
      4147328  explainers/scene-2-1_1_depth.npy
       492672  explainers/scene-2-1_2.png
      4147328  explainers/scene-2-1_2_depth.npy
+      492672  explainers/scene-2-1_2_work.png
      2733721  explainers/scene-2-1_3.png
      4147328  explainers/scene-2-1_3_depth.npy
      2380065  explainers/scene-2-1_4.png
      4147328  explainers/scene-2-1_4_depth.npy
+     2380065  explainers/scene-2-1_4_work.png
      2461623  explainers/scene-2-1_5.png
      4147328  explainers/scene-2-1_5_depth.npy
      3353050  explainers/scene-2-1_6.png
@@ -47,6 +126,7 @@
      4147328  explainers/scene-2-1_7_depth.npy
      2482111  explainers/scene-2-1_8.png
      4147328  explainers/scene-2-1_8_depth.npy
+     2482111  explainers/scene-2-1_8_work.png
      2570488  explainers/scene-2-1_9.png
      4147328  explainers/scene-2-1_9_depth.npy
      3017930  explainers/scene-3-1_0.png
@@ -59,6 +139,7 @@
      4147328  explainers/scene-3-1_3_depth.npy
      1895799  explainers/scene-3-1_4.png
      4147328  explainers/scene-3-1_4_depth.npy
+     1895799  explainers/scene-3-1_4_work.png
      2630381  explainers/scene-3-1_5.png
      4147328  explainers/scene-3-1_5_depth.npy
      2133943  explainers/scene-3-1_6.png
@@ -73,6 +154,7 @@
      4147328  explainers/scene-4-1_1_depth.npy
      1734389  explainers/scene-4-1_2.png
      4147328  explainers/scene-4-1_2_depth.npy
+     1734389  explainers/scene-4-1_2_work.png
      1340153  explainers/scene-4-1_3.png
      4147328  explainers/scene-4-1_3_depth.npy
      1979318  explainers/scene-4-1_4.png
@@ -120,6 +202,7 @@
           90  explainers.json
       240364  fact-ledger.json
        38683  final-cut-shots.json
+       64132  image-credits.json
       254661  images/00108ab7d95c31cfa72eefab34b8af12622fd5c043395489de5544d5dd4308e4.jpg
       619041  images/040cf7cbad17e9e051435588b929d5e9f9af59ffeff1ba052a077f8453237747.jpg
       447056  images/0d7a64a5fbed82ace26d79237604a02f088c9b3a7e046bb929bfd3e031269813.jpg
@@ -136,6 +219,7 @@
       485586  images/38a702cd5fb4619e6f1564f577a8ec1cd989a78640718c8a8bb862509d739e52.jpg
          469  images/397befd35b9c5a8028032b0e26f5fe7d2778dc94e233d20cb593fb16a8d37d0a.credit.json
       361211  images/397befd35b9c5a8028032b0e26f5fe7d2778dc94e233d20cb593fb16a8d37d0a.jpg
+      450846  images/3b9ec4fa1f4edf9d4c6d58a0860cfd029e299bf8d62789023fa88349aa215c09.jpg
       571979  images/3ee1c2777d342849a14e445d1ec42d0d61e647de25bd2041cca8cc69913f455c.jpg
       556348  images/43134cc54e8e3226490edc3ec8137427c86a99f93e7933bc148b1919c507481a.jpg
       408708  images/457ddce6cbe446959d9718dce4183554676c902effcfd5a50b740c1fee387932.jpg
@@ -159,7 +243,9 @@
       492337  images/8c086e2fb29a2a203aa8674a3a1acb7bd28086f6365f654cab50955ba3512b92.jpg
       250658  images/8d1c36c83e7bf73aad441cd7b6cccdf0a4fd022da09baf0f25105743cd62645a.jpg
       677162  images/8e4029668aacef751b434fb1409be4a4e91aa51884be230363c0227c41f5a759.jpg
+      480104  images/8e9307d72c75b96e3e24877396eb0f7743592f3b8c945537194875ae1a66b68e.jpg
       542040  images/91028dec4bfcbc65fd94072cd9c160f0024c95d4f47164963138f24aab1df57d.jpg
+      319240  images/9d70e596d22d8e5010a1cd9969aef0fc4281e9a41ac1581550d627ef332a6300.jpg
       525485  images/9e7ad6e78ef9f3b8731e996118b3f9a510370d389a2b3109b98a2e33713e4751.jpg
       393247  images/9eef269b51fa5641495f3121363233aaddb62dcd193e903cc329167ae823f7f4.jpg
       607922  images/a8b727765a2875508339c51d3781cf027c1d3b9acffc57f25e83bfc13a95737e.jpg
@@ -191,13 +277,15 @@
       290386  images/f8a947dce822dc5d0c1158e8af91e93a8b5c129ccf80578a15c35d17d844e58c.jpg
       479254  images/f8ccdb74994541cb9ed43f59d739b58e5ab0ea60fd342c650c2dc62b84e9ac94.jpg
       373976  images/fd77d74d92ebceb08ed0b6539fe4b16bec5f433b4dab2e573b7989585ae334b0.jpg
-         397  images/scene_image_metadata.json
+       27068  images/scene_image_metadata.json
         1366  media/archive-1.credit.json
       109559  media/archive-1.jpg
         1345  media/archive-2.credit.json
        45188  media/archive-2.jpg
         1304  media/archive-3.credit.json
       997159  media/archive-3.jpg
+       33652  metadata.json
+    64663001  motivational_video.mp4
       379244  narration-0/hook.wav
       165913  narration-0/narration.json
       544844  narration-0/outro.wav
@@ -211,8 +299,39 @@
      1610444  narration-0/scene-7-1.wav
       283244  narration-0-fit0/hook.wav
         1677  picture-review.json
+       31935  review-report.json
      1076360  script.json
+         739  segments/concat.txt
+     3721836  segments/intro.mkv
+     3506973  segments/outro.mkv
+    19195633  segments/scene-1-1.mkv
+    27807415  segments/scene-2-1.mkv
+    16780378  segments/scene-3-1.mkv
+     8879826  segments/scene-4-1.mkv
+    12158122  segments/scene-5-1.mkv
+    10397550  segments/scene-6-1.mkv
+    13996781  segments/scene-7-1.mkv
+     1982558  short-narration/short.wav
+        3924  short-narration/voice-cache/845c6a3306bb1f7c16198bd138f482f2ca669614a4b8d3c18d1c1be7fe5e2aca.json
+      609646  short-narration/voice-cache/845c6a3306bb1f7c16198bd138f482f2ca669614a4b8d3c18d1c1be7fe5e2aca.wav
+        7600  short-narration/voice-cache/d5f43e98c2722f2245a502b67793c3fa8827d7004ec328a5568f4ef0836e407e.json
+     1382446  short-narration/voice-cache/d5f43e98c2722f2245a502b67793c3fa8827d7004ec328a5568f4ef0836e407e.wav
+        4298  short-script.json
+      126360  short-vertical/archive-2-framed-vertical.jpg
        16301  source.json
       210968  thumbnail.jpg
+      227117  thumbnail_de.jpg
+         670  thumbnail_de_textbox.json
+      199667  thumbnail_es.jpg
+         676  thumbnail_es_textbox.json
        10305  thumbnail_feedsize.jpg
+      196092  thumbnail_fr.jpg
+         686  thumbnail_fr_textbox.json
+      189129  thumbnail_hi.jpg
+         778  thumbnail_hi_textbox.json
+      201729  thumbnail_id.jpg
+         666  thumbnail_id_textbox.json
+      200321  thumbnail_pt.jpg
+         670  thumbnail_pt_textbox.json
          668  thumbnail_textbox.json
+      414386  timeline.json

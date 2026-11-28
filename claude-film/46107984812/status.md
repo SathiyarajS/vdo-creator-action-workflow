@@ -1,10 +1,10 @@
-# Run status at 2026-11-28 05:12:47 UTC
+# Run status at 2026-11-28 05:17:51 UTC
 
-- Job running for 40m40s
-- Director deadline in 2h04m
+- Job running for 45m44s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 29 asks answered
-- Waiting asks: 030-translations (waiting 0m13s)
+- Director: running, 33 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -46,13 +46,6 @@
 
 ## Last director events
 ```
-2026-11-28 04:35:06Z ask 015-character_registry answered after 0s
-2026-11-28 04:35:06Z ask 016-shot_cards written (45203 chars, 0 attachments); waiting
-2026-11-28 04:51:44Z ask 016-shot_cards answered after 998s; notes: ["Scene 2: the rafts are the only world for 47 days, so two runs of four new images share a setting_mode (raft close-ups, then open sea). Variety comes from place inside that world instead: night, the sky, the shark at the raft's edge, the storm, the burial, the island. I broke this rule on purpose.", "3.2: 26 words held on one map, past the 20-word guide. The route from Kwajalein to Naoetsu needs the time, and 'never registered' cannot be cut off as its own clause without inventing a picture of something that is not visible.", "4.4: 'But the war came home with him' is a short reflective line, so it is merged into the nightmare shot (20 words) rather than given a picture of its own.", "4.6: 'She was pregnant.' is only 3 words, so it shares a card with the strangling line. The card is staged as the still aftermath on the bed, not the act itself. It is the held frame the writer asked for.", "4.3: 'married' is shown as two hands with new wedding bands at home, not a wedding ceremony. 5.7: 'committed his life' is shown as a bowed head among the crowd, not an altar call. Neither occasion is described in the facts.", "1.6: 'lemon' means a defective aircraft. The picture is an open engine with pilots under the wing, never fruit.", "3.8: Boyington is shown listening in the camp, not as a book still life. The book came later, and the scene already uses its one document still for MacArthur's list (3.5).", "The film's only reuse_asset is 7.5, which goes back to Watanabe's image 3.4, as the writer's note for scene 3 asks ('the film returns to him at its peak').", "Phillips, McNamara, Cynthia Applewhite and Billy Graham have unknown gender in the registry. The content prompts use names and roles, not gendered pronouns, except where the approved narration itself says 'she' or 'his body'."]
-2026-11-28 04:51:44Z ask 017-visual_director written (22177 chars, 0 attachments); waiting
-2026-11-28 04:52:06Z ask 017-visual_director answered after 22s; notes: ['3.1 now shows him from behind as a silhouette against the barred opening, face not required, which ends the run of face-led images while keeping the confinement on Kwajalein (f83).']
-2026-11-28 04:52:06Z ask 018-shot_prompts written (22026 chars, 0 attachments); waiting
-2026-11-28 04:53:00Z ask 018-shot_prompts answered after 54s; notes: ["Cut every prompt to roughly 45-50 content words so it fits the 55-110 compiled limit, keeping each card's event, place, people and composition.", "7.1 now describes the hand with the supplied life_stage, 'elderly', instead of 'old man'. It is an object shot, so no name is given."]
 2026-11-28 04:53:00Z ask 019-visual_reviewer written (180869 chars, 0 attachments); waiting
 2026-11-28 04:53:54Z ask 019-visual_reviewer answered after 54s
 2026-11-28 04:53:54Z ask 020-visual_director written (46410 chars, 0 attachments); waiting
@@ -76,68 +69,75 @@
 2026-11-28 05:07:07Z ask 029-final_cut written (32444 chars, 2 attachments); waiting
 2026-11-28 05:11:31Z ask 029-final_cut answered after 264s; notes: ['Retakes are spent on pictures that contradict their words: skeletons in the raft on the forty-seventh day and at the capture (the men were alive), a wartime Watanabe for a 1998 refusal, and a third crusade crowd where the words are friends urging him at home.', "The burial at sea (scene-2-1#10) and 'She was pregnant' (scene-4-1#3) keep no graphic, only the held picture and the score drop, as the writer asked.", 'The refusal (scene-7-1#5) also gets no graphic: it is retaken as a held frame and dissolves into the letter.', 'Two handovers in the whole film, never adjacent: a carry along the Tokyo prison wall (6-1#2), and a pull_back from the old hand holding the torch to the eighty-year-old runner (7-1#0). The torch designs differ slightly between the two pictures; the old hand is the continuity, and it holds.', 'Intro: there is no real portrait for a mystery opening, so the film opens on the frozen moment and strikes the crash date, 27 MAY 1943, the day the life turned. Every later chapter follows from it.', "Scene 3's opening carries no carry handover, because the new journey_map takes that beat; one graphic at a time."]
 2026-11-28 05:12:34Z ask 030-translations written (4406 chars, 0 attachments); waiting
+2026-11-28 05:13:16Z ask 030-translations answered after 42s
+2026-11-28 05:13:16Z ask 031-translations written (4438 chars, 0 attachments); waiting
+2026-11-28 05:13:56Z ask 031-translations answered after 40s
+2026-11-28 05:14:03Z ask 032-short written (44476 chars, 0 attachments); waiting
+2026-11-28 05:14:33Z ask 032-short answered after 30s; notes: ["Beat 3's 'in 1949, he forgave them' compresses f96 (the 1949 crusade) and f98 (forgiveness 'following this'). The sources date the crusade to 1949, not the forgiveness. Any on-screen date should sit with the crusade, not appear as a dated forgiveness card.", "The episode's listed micro_payoff (the condolence note, the recipes) isn't in this submitted Short. The payoff here is the letter in beat 5, the result the hook promises.", "Beat 5 ends on 'No answer ever came.' Keep it in plain captions on screen; a payoff card must not drop that line, because the doubt in f107 has to stay visible.", "Beat 2 identifies him through f7 ('famous Olympic runner'). I didn't cite f1 because none of the supplied source beats carry it."]
+2026-11-28 05:14:46Z ask 033-short_visuals written (82082 chars, 0 attachments); waiting
+2026-11-28 05:17:08Z ask 033-short_visuals answered after 142s; notes: ["short.1.1 is a tight close-up of the guard's face and short.2.2 a wider view of him before the line. Both are camp scenes, but they are framed differently so the hook stays bold and the two never read as the same picture.", "short.3.1 ('Back home,') inherited the empty-chairs crusade card, which belongs to 1949 and not to the return home. It is replaced with drinking alone at night after the war (f94).", "short.3.3 ('he forgave them') shows him seated at the 1949 crusade with head bowed and hands open, instead of the inherited hesitation outside, which shows reluctance rather than forgiveness. The open hands answer the clenched fists of 3.2.", "short.3.4 ('the nightmares stopped') shows peaceful sleep in place of the duplicated empty-chairs card. It mirrors the nightmare in 3.2, so the change can be seen. The two shots are not neighbours.", "Broke the inherited 'hand only' card in short.4.1: on a phone, an 80-year-old man running with the flame reads more clearly than a hand alone, and he is fully supported by f103.", "short.4.2 ('near his old camp') is now a wide Nagano landscape with the runner small. No camp is drawn, because the facts do not say what remains of it or where exactly it was.", 'short.4.3 takes the waiting-alone idea for the refusal and adds an empty chair opposite him. It is marked as illustrative, because how the meeting was asked for and refused is not recorded.', 'short.5.2 is the loop: a clean, empty desk with no reply. It keeps the doubt (f107) without showing Watanabe or his death.']
 ```
 
 ## End of the run log
 ```
-2026-11-28 05:02:26,966 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:27,996 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:28,644 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:29,837 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:30,921 INFO Face detected at (1109,168) 127x127
-2026-11-28 05:02:32,042 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:33,133 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:34,174 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:35,300 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:36,400 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:37,547 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:38,670 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:39,832 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:41,020 INFO Face detected at (696,129) 149x149
-2026-11-28 05:02:42,333 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:43,657 INFO Face detected at (182,136) 168x168
-2026-11-28 05:02:44,801 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:45,898 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:46,952 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:47,984 INFO Face detected at (437,136) 217x217
-2026-11-28 05:02:49,067 INFO Face detected at (1631,261) 157x157
-2026-11-28 05:02:50,174 INFO Face detected at (619,231) 222x222
-2026-11-28 05:02:51,379 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:52,565 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:53,617 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:54,602 INFO Face detected at (202,161) 146x146
-2026-11-28 05:02:55,594 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:56,705 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:02:57,725 INFO Face detected at (912,441) 151x151
-2026-11-28 05:02:58,934 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:00,182 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:01,412 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:02,453 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:03,555 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:04,758 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:05,793 INFO Face detected at (737,172) 319x319
-2026-11-28 05:03:06,934 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:08,021 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:09,150 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:10,195 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:11,160 INFO Face detected at (698,159) 241x241
-2026-11-28 05:03:12,247 INFO Face detected at (537,140) 119x119
-2026-11-28 05:03:13,354 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:14,364 INFO Face detected at (1101,97) 145x145
-2026-11-28 05:03:15,370 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:16,428 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:17,616 INFO No face detected; falling back to upper-third framing
-2026-11-28 05:03:18,629 INFO Director: ask 027-edit_decisions written (137461 chars, 0 attachments); waiting
-2026-11-28 05:06:40,651 INFO Director: ask 027-edit_decisions answered after 202s; notes: ["Garbled or misleading offers are refused: '24 BOMBERS' (B-24 is a type), '30-THIRD' and '40-SEVENTH', '12 SECONDS' (the time was under 4:12), the 1944, 1946, 1949 and OCTOBER 1950 stamps whose windows or facts date the wrong event, and the photo wall that dates the postwar nightmares to 2003.", "The journey map passes f84 alongside f83, the shot's listed animation fact, because Naoetsu is grounded only in f84. The Marshall Islands locator passes f81, because that shot lists no animation facts and f81 is the fact that names the islands.", "Typed records form a motif of official papers: the mile time, the crash date, 'never registered as a prisoner of war' and 'killed in action'. The last two frame the false death record.", "Maps are spaced a shot or more apart (Oahu, Marshall Islands, the camp journey, Nagano) and share the paper style, so the geography reads as one map. The heaviest moments (the deaths, the strangling, the Bird's absence, the unanswered letter) get silence and stillness instead of graphics."]
-2026-11-28 05:06:40,655 INFO Director: ask 028-edit_decisions written (18722 chars, 0 attachments); waiting
-2026-11-28 05:07:06,658 INFO Director: ask 028-edit_decisions answered after 26s; notes: ['scene-3-1#0 is a loss beat but not marked weighs, and its words name a route between camps, which the brief allows to be explained; the map keeps a muted paper style so it does not decorate the loss.', 'scene-3-1#0: the 1944 stamp is left off; its fact (the condolence note) is not about this moment.']
-2026-11-28 05:07:07,244 INFO Animation place 'Nagano, Japan': a disambiguation page
-2026-11-28 05:07:07,796 INFO Animation place 'Naoetsu': no such article
-2026-11-28 05:07:07,797 INFO Rejected 2 selected animation/graphic choices
-2026-11-28 05:07:07,813 INFO Director: ask 029-final_cut written (32444 chars, 2 attachments); waiting
-2026-11-28 05:11:31,841 INFO Director: ask 029-final_cut answered after 264s; notes: ['Retakes are spent on pictures that contradict their words: skeletons in the raft on the forty-seventh day and at the capture (the men were alive), a wartime Watanabe for a 1998 refusal, and a third crusade crowd where the words are friends urging him at home.', "The burial at sea (scene-2-1#10) and 'She was pregnant' (scene-4-1#3) keep no graphic, only the held picture and the score drop, as the writer asked.", 'The refusal (scene-7-1#5) also gets no graphic: it is retaken as a held frame and dissolves into the letter.', 'Two handovers in the whole film, never adjacent: a carry along the Tokyo prison wall (6-1#2), and a pull_back from the old hand holding the torch to the eighty-year-old runner (7-1#0). The torch designs differ slightly between the two pictures; the old hand is the continuity, and it holds.', 'Intro: there is no real portrait for a mystery opening, so the film opens on the frozen moment and strikes the crash date, 27 MAY 1943, the day the life turned. Every later chapter follows from it.', "Scene 3's opening carries no carry handover, because the new journey_map takes that beat; one graphic at a time."]
-2026-11-28 05:12:33,992 INFO Description chapters: 8
-2026-11-28 05:12:34,095 INFO Face detected at (631,133) 346x346
-2026-11-28 05:12:34,179 INFO Thumbnail written to /tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/thumbnail.jpg (left text)
-2026-11-28 05:12:34,184 INFO Director: ask 030-translations written (4406 chars, 0 attachments); waiting
+2026-11-28 05:14:42,276 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:14:45,814 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:14:46,152 INFO Director: ask 033-short_visuals written (82082 chars, 0 attachments); waiting
+2026-11-28 05:14:49,796 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:14:58,412 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:14:59,589 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:14:59,600 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:01,601 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:03,275 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:04,647 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:10,823 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:11,157 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:15,240 - INFO - face_placement.py:63 - Face detected at (437,136) 217x217
+2026-11-28 05:15:19,187 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:19,776 - INFO - face_placement.py:63 - Face detected at (1631,261) 157x157
+2026-11-28 05:15:21,887 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:22,360 - INFO - render_main.py:783 - Completed segment 3/9
+2026-11-28 05:15:22,363 - INFO - render_main.py:331 - Rendering segment 5/9: scene-4-1 (29.60s)
+2026-11-28 05:15:22,776 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:26,683 - INFO - render_main.py:783 - Completed segment 2/9
+2026-11-28 05:15:26,686 - INFO - render_main.py:331 - Rendering segment 6/9: scene-5-1 (33.77s)
+2026-11-28 05:15:26,931 - INFO - face_placement.py:63 - Face detected at (912,441) 151x151
+2026-11-28 05:15:30,397 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:30,737 - INFO - face_placement.py:63 - Face detected at (619,231) 222x222
+2026-11-28 05:15:32,693 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:35,228 - INFO - face_placement.py:63 - Face detected at (766,128) 416x416
+2026-11-28 05:15:35,321 - INFO - face_placement.py:63 - Face detected at (684,231) 136x136
+2026-11-28 05:15:38,450 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:39,131 - INFO - render_main.py:783 - Completed segment 4/9
+2026-11-28 05:15:39,133 - INFO - render_main.py:331 - Rendering segment 7/9: scene-6-1 (28.50s)
+2026-11-28 05:15:39,134 - INFO - render_main.py:345 - Cross-scene transition scene-6-1 left as a hard cut: ineligible boundary
+2026-11-28 05:15:44,271 - INFO - face_placement.py:63 - Face detected at (202,161) 146x146
+2026-11-28 05:15:44,819 - INFO - face_placement.py:63 - Face detected at (737,172) 319x319
+2026-11-28 05:15:45,922 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:47,015 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:47,409 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:51,431 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:52,644 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:53,468 - INFO - face_placement.py:63 - Face detected at (912,441) 151x151
+2026-11-28 05:15:56,094 - INFO - render_main.py:783 - Completed segment 5/9
+2026-11-28 05:15:56,097 - INFO - render_main.py:331 - Rendering segment 8/9: scene-7-1 (33.57s)
+2026-11-28 05:15:56,532 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:15:58,624 - INFO - render_main.py:783 - Completed segment 6/9
+2026-11-28 05:15:58,631 - INFO - render_main.py:331 - Rendering segment 9/9: outro (15.37s)
+2026-11-28 05:15:58,783 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:00,892 - INFO - face_placement.py:63 - Face detected at (698,159) 241x241
+2026-11-28 05:16:10,669 - INFO - face_placement.py:63 - Face detected at (537,140) 119x119
+2026-11-28 05:16:12,792 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:16,869 - INFO - render_main.py:783 - Completed segment 9/9
+2026-11-28 05:16:18,885 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:22,766 - INFO - render_main.py:783 - Completed segment 7/9
+2026-11-28 05:16:23,846 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:25,542 - INFO - face_placement.py:63 - Face detected at (1101,97) 145x145
+2026-11-28 05:16:27,440 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:28,255 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:41,556 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-11-28 05:16:46,500 - INFO - render_main.py:783 - Completed segment 8/9
+2026-11-28 05:17:04,165 INFO Main final assembly and verification: 17.47s
+::notice title=Film edit::Edit (edit_decisions, from model): 0 of ? spoken years/numbers shown, 0 punch-ins, 0 cut sounds, 0 moving cuts, 0 cut-ins, map style -%0AAnimations: 0 planned, 3 made (place_locator, place_locator, visual_callback), 2 rejected: 2x ?%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-11-28 05:17:08,192 INFO Director: ask 033-short_visuals answered after 142s; notes: ["short.1.1 is a tight close-up of the guard's face and short.2.2 a wider view of him before the line. Both are camp scenes, but they are framed differently so the hook stays bold and the two never read as the same picture.", "short.3.1 ('Back home,') inherited the empty-chairs crusade card, which belongs to 1949 and not to the return home. It is replaced with drinking alone at night after the war (f94).", "short.3.3 ('he forgave them') shows him seated at the 1949 crusade with head bowed and hands open, instead of the inherited hesitation outside, which shows reluctance rather than forgiveness. The open hands answer the clenched fists of 3.2.", "short.3.4 ('the nightmares stopped') shows peaceful sleep in place of the duplicated empty-chairs card. It mirrors the nightmare in 3.2, so the change can be seen. The two shots are not neighbours.", "Broke the inherited 'hand only' card in short.4.1: on a phone, an 80-year-old man running with the flame reads more clearly than a hand alone, and he is fully supported by f103.", "short.4.2 ('near his old camp') is now a wide Nagano landscape with the runner small. No camp is drawn, because the facts do not say what remains of it or where exactly it was.", 'short.4.3 takes the waiting-alone idea for the refusal and adds an empty chair opposite him. It is marked as illustrative, because how the meeting was asked for and refused is not recorded.', 'short.5.2 is the loop: a clean, empty desk with no reply. It keeps the doubt (f107) without showing Watanabe or his death.']
 ```

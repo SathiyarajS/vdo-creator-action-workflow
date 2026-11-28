@@ -1,0 +1,3248 @@
+{
+  "enabled": true,
+  "source": "model",
+  "editor": "edit_decisions",
+  "applied": [
+    {
+      "shot": "scene-1-1#0",
+      "chosen_by": "claude",
+      "reason": "Opening of the body: the MAY 1943 stamp (fact f71) tells the viewer when we are, and the depth move lifts the lone runner off the picture.",
+      "proposal_ids": [
+        "scene-1-1#0:stamp:1",
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-1-1#2",
+      "chosen_by": "claude",
+      "reason": "An 8-second hold over a group picture: the cut-in at 'for his country at the Olympics' changes the view as the words move from fame to Berlin.",
+      "proposal_ids": [
+        "framing-cut-in"
+      ]
+    },
+    {
+      "shot": "scene-1-1#3",
+      "chosen_by": "claude",
+      "reason": "The real 1943 photograph of Zamperini at his B-24 shows the bombardier as he is named. The '24 BOMBERS' callout is left out because B-24 is a type name, not a count. The filename caption is left out too.",
+      "proposal_ids": [
+        "scene-1-1#3:archive_image:0"
+      ]
+    },
+    {
+      "shot": "scene-1-1#6",
+      "chosen_by": "claude",
+      "reason": "The day the plane went down, typed as a record when it is said. The offered '27' callout means nothing on its own. The depth move gives the empty ocean picture some life.",
+      "proposal_ids": [
+        "recipe_typed_record",
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-1-1#7",
+      "chosen_by": "claude",
+      "reason": "'850 miles south of Oahu' is a where moment that viewers cannot picture: the locator puts them in the open Pacific. The deaths that follow are left to the picture, with no graphic.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-1-1#8",
+      "chosen_by": "claude",
+      "reason": "'Three came up alive. Now they were the ones who were lost.' The score drops out and the house pull-out isolates them. Silence does this better than a '3' callout.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-2-1#0",
+      "chosen_by": "claude",
+      "reason": "Three full names in six seconds, and the film follows all three through the raft scene. Showing who is who as each name is spoken helps the viewer keep them apart.",
+      "proposal_ids": [
+        "animate_relationship_map"
+      ]
+    },
+    {
+      "shot": "scene-2-1#2",
+      "chosen_by": "claude",
+      "reason": "An empty still of the rations: a depth move gives it life without a graphic.",
+      "proposal_ids": [
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-2-1#3",
+      "chosen_by": "claude",
+      "reason": "An 8-second list of what the sea gave them: the cut-in lands on the list so the eye does not wait.",
+      "proposal_ids": [
+        "framing-cut-in"
+      ]
+    },
+    {
+      "shot": "scene-2-1#4",
+      "chosen_by": "claude",
+      "reason": "One figure with the albatross: a depth move works better than a '2 ALBATROSSES' counter, which would trivialise the hunger.",
+      "proposal_ids": [
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-2-1#5",
+      "chosen_by": "claude",
+      "reason": "'The sharks kept coming': a slow push in builds the threat instead of a static hold.",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-2-1#8",
+      "chosen_by": "claude",
+      "reason": "'But a Japanese bomber found them': a low hit on the cut marks the attack, and the depth move carries the empty sky picture.",
+      "proposal_ids": [
+        "edit-sound-hit_low",
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-2-1#9",
+      "chosen_by": "claude",
+      "reason": "McNamara's death: stillness instead of a drift, and a dissolve into the burial. The offered '30-THIRD' callout is garbled and would cheapen the death.",
+      "move": "static",
+      "transition": "dissolve"
+    },
+    {
+      "shot": "scene-2-1#10",
+      "chosen_by": "claude",
+      "reason": "The burial at sea: the score drops away under the cut, and the house static camera holds. Grief stays with the picture.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-2-1#11",
+      "chosen_by": "claude",
+      "reason": "'fourteen more days to go': a dissolve into the next shot carries those days passing.",
+      "transition": "dissolve"
+    },
+    {
+      "shot": "scene-3-1#1",
+      "chosen_by": "claude",
+      "reason": "The missing record is the story: typed as it is said, it sets up the false 'killed in action' later. The cut-in lands on 'beaten and tortured' with no graphic on the cruelty.",
+      "proposal_ids": [
+        "recipe_typed_record",
+        "framing-cut-in"
+      ]
+    },
+    {
+      "shot": "scene-3-1#2",
+      "chosen_by": "claude",
+      "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end.",
+      "proposal_ids": [
+        "scene-3-1#2:archive_image:0",
+        "scene-3-1#2:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-3-1#4",
+      "chosen_by": "claude",
+      "reason": "A single figure as the tone turns ('Even there, Zamperini found something to give'): a depth move without any graphic.",
+      "proposal_ids": [
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-3-1#7",
+      "chosen_by": "claude",
+      "reason": "The official status change, typed as a record, mirrors 'never registered'. The next line, 'Their son was alive', shows the record was wrong.",
+      "proposal_ids": [
+        "recipe_typed_record"
+      ]
+    },
+    {
+      "shot": "scene-4-1#0",
+      "chosen_by": "claude",
+      "reason": "The cut-in gives the long hold a second view, and the 1946 callout appears exactly at 'in 1946 he married'. The 1946 stamp is refused because it would appear over 'found alive only when the war ended', which was 1945. The photo wall is refused because it dates the postwar nightmares to 2003, the year of the interview.",
+      "proposal_ids": [
+        "framing-cut-in",
+        "number_c19"
+      ]
+    },
+    {
+      "shot": "scene-4-1#2",
+      "chosen_by": "claude",
+      "reason": "One man and his nightmares: a slow depth move gives the inner unrest some life without a graphic.",
+      "proposal_ids": [
+        "explainer_effects_0"
+      ]
+    },
+    {
+      "shot": "scene-4-1#3",
+      "chosen_by": "claude",
+      "reason": "The worst moment at home. The score drops out and the camera holds still.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-5-1#3",
+      "chosen_by": "claude",
+      "reason": "The choice turns on 'Or he could go': the cut-in lands there, and 1949 appears as it is spoken. This is the date he went. The 1949 stamp on Cynthia's crusade is refused because the facts do not date her visit.",
+      "proposal_ids": [
+        "framing-cut-in",
+        "number_c20"
+      ]
+    },
+    {
+      "shot": "scene-5-1#4",
+      "chosen_by": "claude",
+      "reason": "The cut-in closes in as the words return to 'the raft and in the camps', and the house tilt up carries the commitment.",
+      "proposal_ids": [
+        "framing-cut-in"
+      ]
+    },
+    {
+      "shot": "scene-5-1#5",
+      "chosen_by": "claude",
+      "reason": "Forgiveness and the end of the nightmares: the film's one warm grade marks the release, and the house pull-out opens the frame.",
+      "proposal_ids": [
+        "warm-look"
+      ]
+    },
+    {
+      "shot": "scene-6-1#0",
+      "chosen_by": "claude",
+      "reason": "A real 1953 photograph of Zamperini in his evangelist years, smiling, with his name: the new life seen as it is spoken. The OCTOBER 1950 stamp is refused because it belongs to the prison visit two shots later.",
+      "proposal_ids": [
+        "scene-6-1#0:archive_image:0",
+        "scene-6-1#0:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-6-1#2",
+      "chosen_by": "claude",
+      "reason": "'In October 1950, five years after the camps': the year appears as it is spoken, so the viewer sees when he went back.",
+      "proposal_ids": [
+        "number_c21"
+      ]
+    },
+    {
+      "shot": "scene-6-1#4",
+      "chosen_by": "claude",
+      "reason": "A weighs shot: 'But one man was not there to hear it.' The score drops out, the house pull-out holds on the emptiness, and there is no graphic.",
+      "proposal_ids": [
+        "quiet-beat"
+      ]
+    },
+    {
+      "shot": "scene-7-1#0",
+      "chosen_by": "claude",
+      "reason": "The film's payoff and a 48-year leap: the JANUARY 1998 stamp shows when, as it is spoken, and the climax bed opens the torch relay.",
+      "proposal_ids": [
+        "scene-7-1#0:stamp:0",
+        "body-music-climax"
+      ]
+    },
+    {
+      "shot": "scene-7-1#1",
+      "chosen_by": "claude",
+      "reason": "'eighty years old' as it is spoken: the age the viewer needs to compare with the young runner at the start.",
+      "proposal_ids": [
+        "number_c24"
+      ]
+    },
+    {
+      "shot": "scene-7-1#2",
+      "chosen_by": "claude",
+      "reason": "A weighs shot whose words name geography ('Nagano, not far from the camp where he had been held'). The locator shows that closeness on the same paper map as the camp journey.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-7-1#3",
+      "chosen_by": "claude",
+      "reason": "The line that closes the loop, 'The runner they had beaten for being a runner was carrying the Olympic flame': a slow push in on the flame, with nothing added.",
+      "move": "push_in"
+    },
+    {
+      "shot": "scene-7-1#4",
+      "chosen_by": "claude",
+      "reason": "The Bird's name returns after two minutes, so the film returns to his picture from beat 3.4 as he is named. This is the film's one deliberate callback. The music goes back to the quiet bed when the triumph meets the tormentor.",
+      "proposal_ids": [
+        "animate_visual_callback",
+        "music-cue-default"
+      ]
+    },
+    {
+      "shot": "scene-7-1#5",
+      "chosen_by": "claude",
+      "reason": "A weighs shot: no REFUSED stamp, because the refusal belongs to the picture. A dissolve from 'wrote to him instead' into the letter.",
+      "transition": "dissolve"
+    },
+    {
+      "shot": "scene-7-1#7",
+      "chosen_by": "claude",
+      "reason": "A weighs shot: 'No reply ever came.' The narration is left unscored so the unanswered letter is heard as silence. The open doubt stays in the words, with no graphic.",
+      "proposal_ids": [
+        "music-cue-silence"
+      ]
+    },
+    {
+      "shot": "scene-1-1#1",
+      "chosen_by": "claude",
+      "reason": "The record time is the number that matters here; circle it as it is spoken, with the offered label and no wording of my own, and let 'He ran it in sand' land on the picture.",
+      "proposal_ids": [
+        "number_c2:circle"
+      ]
+    },
+    {
+      "shot": "scene-2-1#12",
+      "chosen_by": "claude",
+      "reason": "Forty-seven days adrift is the measure of the ordeal; type it as a record as it is spoken, in exact narration wording, over the house push-in. The awkward '40-SEVENTH' callout is avoided.",
+      "proposal_ids": [
+        "recipe_typed_record"
+      ]
+    },
+    {
+      "shot": "scene-3-1#0",
+      "chosen_by": "claude",
+      "reason": "The words name a real movement between camps, from Kwajalein Atoll to Naoetsu in the north of Japan; a plain-marker route on a paper map shows how far he was carried, anchored on the two spoken places and the Kwajalein fact.",
+      "proposal_ids": [
+        "animate_journey_map"
+      ]
+    }
+  ],
+  "refused": [
+    {
+      "shot": "scene-1-1#1",
+      "why": "display wording must be an exact single-line phrase from this shot’s narration or verified facts"
+    },
+    {
+      "shot": "scene-2-1#12",
+      "why": "Proposal was not offered for this shot."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "why": "choose this shot’s fact IDs and literal narration anchors"
+    }
+  ],
+  "proposal_receipts": [
+    {
+      "shot": "scene-1-1#0",
+      "id": "scene-1-1#0:stamp:1",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Opening of the body: the MAY 1943 stamp (fact f71) tells the viewer when we are, and the depth move lifts the lone runner off the picture."
+    },
+    {
+      "shot": "scene-1-1#0",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Opening of the body: the MAY 1943 stamp (fact f71) tells the viewer when we are, and the depth move lifts the lone runner off the picture."
+    },
+    {
+      "shot": "scene-1-1#2",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "An 8-second hold over a group picture: the cut-in at 'for his country at the Olympics' changes the view as the words move from fame to Berlin."
+    },
+    {
+      "shot": "scene-1-1#3",
+      "id": "scene-1-1#3:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The real 1943 photograph of Zamperini at his B-24 shows the bombardier as he is named. The '24 BOMBERS' callout is left out because B-24 is a type name, not a count. The filename caption is left out too."
+    },
+    {
+      "shot": "scene-1-1#6",
+      "id": "recipe_typed_record",
+      "kind": "recipe",
+      "wording": "May 27th, 1943",
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The day the plane went down, typed as a record when it is said. The offered '27' callout means nothing on its own. The depth move gives the empty ocean picture some life."
+    },
+    {
+      "shot": "scene-1-1#6",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The day the plane went down, typed as a record when it is said. The offered '27' callout means nothing on its own. The depth move gives the empty ocean picture some life."
+    },
+    {
+      "shot": "scene-1-1#7",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f73"
+        ],
+        "anchors": [
+          "Oahu"
+        ],
+        "map_style": "paper"
+      },
+      "chosen_by": "claude",
+      "reason": "'850 miles south of Oahu' is a where moment that viewers cannot picture: the locator puts them in the open Pacific. The deaths that follow are left to the picture, with no graphic."
+    },
+    {
+      "shot": "scene-1-1#8",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'Three came up alive. Now they were the ones who were lost.' The score drops out and the house pull-out isolates them. Silence does this better than a '3' callout."
+    },
+    {
+      "shot": "scene-2-1#0",
+      "id": "animate_relationship_map",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f74"
+        ],
+        "anchors": [
+          "Zamperini",
+          "Russell Allen Phillips",
+          "Francis Pershing McNamara"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Three full names in six seconds, and the film follows all three through the raft scene. Showing who is who as each name is spoken helps the viewer keep them apart."
+    },
+    {
+      "shot": "scene-2-1#2",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "An empty still of the rations: a depth move gives it life without a graphic."
+    },
+    {
+      "shot": "scene-2-1#3",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "An 8-second list of what the sea gave them: the cut-in lands on the list so the eye does not wait."
+    },
+    {
+      "shot": "scene-2-1#4",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "One figure with the albatross: a depth move works better than a '2 ALBATROSSES' counter, which would trivialise the hunger."
+    },
+    {
+      "shot": "scene-2-1#8",
+      "id": "edit-sound-hit_low",
+      "kind": "sound",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'But a Japanese bomber found them': a low hit on the cut marks the attack, and the depth move carries the empty sky picture."
+    },
+    {
+      "shot": "scene-2-1#8",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'But a Japanese bomber found them': a low hit on the cut marks the attack, and the depth move carries the empty sky picture."
+    },
+    {
+      "shot": "scene-2-1#10",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The burial at sea: the score drops away under the cut, and the house static camera holds. Grief stays with the picture."
+    },
+    {
+      "shot": "scene-3-1#1",
+      "id": "recipe_typed_record",
+      "kind": "recipe",
+      "wording": "never registered as a prisoner of war",
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The missing record is the story: typed as it is said, it sets up the false 'killed in action' later. The cut-in lands on 'beaten and tortured' with no graphic on the cruelty."
+    },
+    {
+      "shot": "scene-3-1#1",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The missing record is the story: typed as it is said, it sets up the false 'killed in action' later. The cut-in lands on 'beaten and tortured' with no graphic on the cruelty."
+    },
+    {
+      "shot": "scene-3-1#2",
+      "id": "scene-3-1#2:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end."
+    },
+    {
+      "shot": "scene-3-1#2",
+      "id": "scene-3-1#2:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end."
+    },
+    {
+      "shot": "scene-3-1#4",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A single figure as the tone turns ('Even there, Zamperini found something to give'): a depth move without any graphic."
+    },
+    {
+      "shot": "scene-3-1#7",
+      "id": "recipe_typed_record",
+      "kind": "recipe",
+      "wording": "killed in action",
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The official status change, typed as a record, mirrors 'never registered'. The next line, 'Their son was alive', shows the record was wrong."
+    },
+    {
+      "shot": "scene-4-1#0",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The cut-in gives the long hold a second view, and the 1946 callout appears exactly at 'in 1946 he married'. The 1946 stamp is refused because it would appear over 'found alive only when the war ended', which was 1945. The photo wall is refused because it dates the postwar nightmares to 2003, the year of the interview."
+    },
+    {
+      "shot": "scene-4-1#0",
+      "id": "number_c19",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The cut-in gives the long hold a second view, and the 1946 callout appears exactly at 'in 1946 he married'. The 1946 stamp is refused because it would appear over 'found alive only when the war ended', which was 1945. The photo wall is refused because it dates the postwar nightmares to 2003, the year of the interview."
+    },
+    {
+      "shot": "scene-4-1#2",
+      "id": "explainer_effects_0",
+      "kind": "explainer",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "One man and his nightmares: a slow depth move gives the inner unrest some life without a graphic."
+    },
+    {
+      "shot": "scene-4-1#3",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The worst moment at home. The score drops out and the camera holds still."
+    },
+    {
+      "shot": "scene-5-1#3",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The choice turns on 'Or he could go': the cut-in lands there, and 1949 appears as it is spoken. This is the date he went. The 1949 stamp on Cynthia's crusade is refused because the facts do not date her visit."
+    },
+    {
+      "shot": "scene-5-1#3",
+      "id": "number_c20",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The choice turns on 'Or he could go': the cut-in lands there, and 1949 appears as it is spoken. This is the date he went. The 1949 stamp on Cynthia's crusade is refused because the facts do not date her visit."
+    },
+    {
+      "shot": "scene-5-1#4",
+      "id": "framing-cut-in",
+      "kind": "camera",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The cut-in closes in as the words return to 'the raft and in the camps', and the house tilt up carries the commitment."
+    },
+    {
+      "shot": "scene-5-1#5",
+      "id": "warm-look",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Forgiveness and the end of the nightmares: the film's one warm grade marks the release, and the house pull-out opens the frame."
+    },
+    {
+      "shot": "scene-6-1#0",
+      "id": "scene-6-1#0:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A real 1953 photograph of Zamperini in his evangelist years, smiling, with his name: the new life seen as it is spoken. The OCTOBER 1950 stamp is refused because it belongs to the prison visit two shots later."
+    },
+    {
+      "shot": "scene-6-1#0",
+      "id": "scene-6-1#0:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A real 1953 photograph of Zamperini in his evangelist years, smiling, with his name: the new life seen as it is spoken. The OCTOBER 1950 stamp is refused because it belongs to the prison visit two shots later."
+    },
+    {
+      "shot": "scene-6-1#2",
+      "id": "number_c21",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'In October 1950, five years after the camps': the year appears as it is spoken, so the viewer sees when he went back."
+    },
+    {
+      "shot": "scene-6-1#4",
+      "id": "quiet-beat",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A weighs shot: 'But one man was not there to hear it.' The score drops out, the house pull-out holds on the emptiness, and there is no graphic."
+    },
+    {
+      "shot": "scene-7-1#0",
+      "id": "scene-7-1#0:stamp:0",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The film's payoff and a 48-year leap: the JANUARY 1998 stamp shows when, as it is spoken, and the climax bed opens the torch relay."
+    },
+    {
+      "shot": "scene-7-1#0",
+      "id": "body-music-climax",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The film's payoff and a 48-year leap: the JANUARY 1998 stamp shows when, as it is spoken, and the climax bed opens the torch relay."
+    },
+    {
+      "shot": "scene-7-1#1",
+      "id": "number_c24",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "'eighty years old' as it is spoken: the age the viewer needs to compare with the young runner at the start."
+    },
+    {
+      "shot": "scene-7-1#2",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f103"
+        ],
+        "anchors": [
+          "Nagano"
+        ],
+        "map_style": "paper"
+      },
+      "chosen_by": "claude",
+      "reason": "A weighs shot whose words name geography ('Nagano, not far from the camp where he had been held'). The locator shows that closeness on the same paper map as the camp journey."
+    },
+    {
+      "shot": "scene-7-1#4",
+      "id": "animate_visual_callback",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "source_beat_id": "3.4",
+        "fact_ids": [
+          "f104",
+          "f7"
+        ],
+        "anchors": [
+          "Mutsuhiro Watanabe"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "The Bird's name returns after two minutes, so the film returns to his picture from beat 3.4 as he is named. This is the film's one deliberate callback. The music goes back to the quiet bed when the triumph meets the tormentor."
+    },
+    {
+      "shot": "scene-7-1#4",
+      "id": "music-cue-default",
+      "kind": "music",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The Bird's name returns after two minutes, so the film returns to his picture from beat 3.4 as he is named. This is the film's one deliberate callback. The music goes back to the quiet bed when the triumph meets the tormentor."
+    },
+    {
+      "shot": "scene-7-1#7",
+      "id": "music-cue-silence",
+      "kind": "music",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A weighs shot: 'No reply ever came.' The narration is left unscored so the unanswered letter is heard as silence. The open doubt stays in the words, with no graphic."
+    },
+    {
+      "shot": "scene-1-1#1",
+      "id": "number_c2:circle",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The record time is the number that matters here; circle it as it is spoken, with the offered label and no wording of my own, and let 'He ran it in sand' land on the picture."
+    },
+    {
+      "shot": "scene-2-1#12",
+      "id": "recipe_typed_record",
+      "kind": "recipe",
+      "wording": "On the forty-seventh day",
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Forty-seven days adrift is the measure of the ordeal; type it as a record as it is spoken, in exact narration wording, over the house push-in. The awkward '40-SEVENTH' callout is avoided."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "animate_journey_map",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f83"
+        ],
+        "anchors": [
+          "Kwajalein Atoll",
+          "Naoetsu"
+        ],
+        "map_style": "paper"
+      },
+      "chosen_by": "claude",
+      "reason": "The words name a real movement between camps, from Kwajalein Atoll to Naoetsu in the north of Japan; a plain-marker route on a paper map shows how far he was carried, anchored on the two spoken places and the Kwajalein fact."
+    }
+  ],
+  "proposal_ids": [
+    "scene-1-1#0:stamp:1",
+    "explainer_effects_0",
+    "framing-cut-in",
+    "scene-1-1#3:archive_image:0",
+    "recipe_typed_record",
+    "explainer_effects_0",
+    "animate_place_locator",
+    "quiet-beat",
+    "animate_relationship_map",
+    "explainer_effects_0",
+    "framing-cut-in",
+    "explainer_effects_0",
+    "edit-sound-hit_low",
+    "explainer_effects_0",
+    "quiet-beat",
+    "recipe_typed_record",
+    "framing-cut-in",
+    "scene-3-1#2:archive_image:0",
+    "scene-3-1#2:archive_label:2",
+    "explainer_effects_0",
+    "recipe_typed_record",
+    "framing-cut-in",
+    "number_c19",
+    "explainer_effects_0",
+    "quiet-beat",
+    "framing-cut-in",
+    "number_c20",
+    "framing-cut-in",
+    "warm-look",
+    "scene-6-1#0:archive_image:0",
+    "scene-6-1#0:archive_label:2",
+    "number_c21",
+    "quiet-beat",
+    "scene-7-1#0:stamp:0",
+    "body-music-climax",
+    "number_c24",
+    "animate_place_locator",
+    "animate_visual_callback",
+    "music-cue-default",
+    "music-cue-silence",
+    "number_c2:circle",
+    "recipe_typed_record",
+    "animate_journey_map"
+  ],
+  "repair_rounds": 1,
+  "moving_cuts": 0,
+  "repeated_images_carried": 0,
+  "archive_choices": {
+    "applied": [
+      {
+        "shot": "scene-1-1#3",
+        "id": "scene-1-1#3:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The real 1943 photograph of Zamperini at his B-24 shows the bombardier as he is named. The '24 BOMBERS' callout is left out because B-24 is a type name, not a count. The filename caption is left out too."
+      },
+      {
+        "shot": "scene-3-1#2",
+        "id": "scene-3-1#2:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end."
+      },
+      {
+        "shot": "scene-6-1#0",
+        "id": "scene-6-1#0:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "A real 1953 photograph of Zamperini in his evangelist years, smiling, with his name: the new life seen as it is spoken. The OCTOBER 1950 stamp is refused because it belongs to the prison visit two shots later."
+      },
+      {
+        "shot": "scene-1-1#0",
+        "id": "scene-1-1#0:stamp:1",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Opening of the body: the MAY 1943 stamp (fact f71) tells the viewer when we are, and the depth move lifts the lone runner off the picture."
+      },
+      {
+        "shot": "scene-7-1#0",
+        "id": "scene-7-1#0:stamp:0",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The film's payoff and a 48-year leap: the JANUARY 1998 stamp shows when, as it is spoken, and the climax bed opens the torch relay."
+      },
+      {
+        "shot": "scene-3-1#2",
+        "id": "scene-3-1#2:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end."
+      },
+      {
+        "shot": "scene-6-1#0",
+        "id": "scene-6-1#0:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "A real 1953 photograph of Zamperini in his evangelist years, smiling, with his name: the new life seen as it is spoken. The OCTOBER 1950 stamp is refused because it belongs to the prison visit two shots later."
+      }
+    ],
+    "rejected": [],
+    "placed": [
+      {
+        "beat": "1.4",
+        "title": "File:ZamperiniAndSuperMan.jpg",
+        "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-1.jpg",
+        "shows": "A young man in a military uniform examines a hole in the metal side of an aircraft.",
+        "narration": "Now he was a bombardier on B-24 bombers in the Pacific.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:ZamperiniAndSuperMan.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "3.4",
+        "title": "File:Mutsuhiro Watanabe.jpg",
+        "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-2.jpg",
+        "shows": "A black-and-white photograph of a man in a Japanese military uniform and cap, standing in front of a window.",
+        "narration": "At the last two camps, his chief tormentor was a guard named Mutsuhiro Watanabe, known as the Bird.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "6.1",
+        "title": "File:Louis Zamperini 1953.jpg",
+        "path": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/media/archive-3.jpg",
+        "shows": "A black-and-white photograph shows a smiling man in a suit standing beside an American flag and holding a sheet of paper.",
+        "narration": "Graham helped him start a new life as an evangelist. But Zamperini did more than preach forgiveness.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Zamperini_1953.jpg",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "recipes": {
+    "applied": [
+      {
+        "shot": "scene-1-1#6",
+        "recipe": "typed_record",
+        "family": "text",
+        "chosen_by": "claude",
+        "reason": "The day the plane went down, typed as a record when it is said. The offered '27' callout means nothing on its own. The depth move gives the empty ocean picture some life."
+      },
+      {
+        "shot": "scene-3-1#1",
+        "recipe": "typed_record",
+        "family": "text",
+        "chosen_by": "claude",
+        "reason": "The missing record is the story: typed as it is said, it sets up the false 'killed in action' later. The cut-in lands on 'beaten and tortured' with no graphic on the cruelty."
+      },
+      {
+        "shot": "scene-3-1#7",
+        "recipe": "typed_record",
+        "family": "text",
+        "chosen_by": "claude",
+        "reason": "The official status change, typed as a record, mirrors 'never registered'. The next line, 'Their son was alive', shows the record was wrong."
+      },
+      {
+        "shot": "scene-2-1#12",
+        "recipe": "typed_record",
+        "family": "text",
+        "chosen_by": "claude",
+        "reason": "Forty-seven days adrift is the measure of the ordeal; type it as a record as it is spoken, in exact narration wording, over the house push-in. The awkward '40-SEVENTH' callout is avoided."
+      }
+    ],
+    "refused": [],
+    "created": []
+  },
+  "explainer_walls": {
+    "applied": [],
+    "refused": []
+  },
+  "music_cue_changes": 2,
+  "held_pictures": {
+    "merged": [],
+    "refused": []
+  },
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-4-1#5",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Lowest point to the turn ('Cynthia went first'): a dissolve lets the empty kitchen breathe and marks time passing into 1949."
+      },
+      {
+        "shot": "scene-6-1#2",
+        "handover": {
+          "transition": "carry",
+          "direction": "right"
+        },
+        "chosen_by": "claude",
+        "reason": "Both pictures show the man in the hat walking right along the prison wall toward the gate; one move carries him from the arrival to the gate where he tells them he forgave them. The 1950 year graphic gives way to a story moment that shows the year and Tokyo together."
+      },
+      {
+        "shot": "scene-6-1#4",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Forty-eight years pass between the empty cell block and January 1998; a dissolve under the score drop carries that gap instead of a hard cut."
+      },
+      {
+        "shot": "scene-7-1#0",
+        "handover": {
+          "transition": "pull_back",
+          "at": [
+            0.2,
+            0.45
+          ]
+        },
+        "chosen_by": "claude",
+        "reason": "A close shot of an old hand gripping the torch pulls back to reveal the eighty-year-old runner holding it, so the viewer learns who carries the flame on 'He was eighty years old'."
+      },
+      {
+        "shot": "scene-7-1#6",
+        "transition": "dissolve",
+        "custom": "ink_bleed",
+        "chosen_by": "claude",
+        "reason": "The first and only picture of the letter: it blooms out of paper like ink, and the words it said ('forgiven him', spoken here) settle as he says them. It then dissolves into the empty desk, the reply that never came."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-2-1#12",
+        "note": "The men are ALIVE here; the picture shows two skeletons, which contradicts the words and the facts. Show two gaunt, sunburned, starving but living American airmen in 1943 USAAF flight clothes worn to rags (Zamperini aged 26 and the pilot Phillips) in a battered life raft, seen from behind as they drift toward a low palm atoll of the Marshall Islands. No skeletons, no bones, no death imagery.",
+        "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/2c78d0590908ba372da59f962628aa1c5ce191ce5e73be48d440d834844c378e.jpg"
+      },
+      {
+        "shot": "scene-2-1#13",
+        "note": "The picture again shows skeletons in the raft. The words say they were taken prisoner at once by Japan. Show the capture: a 1943 Imperial Japanese Navy boat off an atoll, Japanese sailors in period navy uniform hauling the two emaciated, living American airmen out of their raft. No skeletons, nothing modern.",
+        "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/ba7172eab266dd99b54e89fe7dca05b37d76b9aa5814f308ed54f6cd68a8097d.jpg"
+      },
+      {
+        "shot": "scene-7-1#5",
+        "note": "Wrong era, and a near copy of the previous shot: this is January 1998, but the picture shows the young Watanabe in wartime uniform in a camp. The refusal needs a held frame with no face: a closed wooden door or gate of a quiet Japanese house in winter, 1998, with nobody answering, or Zamperini aged 80 in a winter coat standing alone before it, seen from behind. No uniforms, no prison camp, no Watanabe.",
+        "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/4b4c3ac6e2391f389a249d692ce52f58b597343283c733bfa1f7e883111dc06a.jpg"
+      },
+      {
+        "shot": "scene-5-1#2",
+        "note": "This picture contradicts its words, and it is the third crusade crowd in a row. The words say Cynthia and her Christian friends urged him to go. Show a late-1940s Los Angeles living room: Cynthia and two or three church friends in 1949 dress talking earnestly to Zamperini, aged 32, who sits apart and reluctant. No crowd, no tent, no preacher.",
+        "image": "/tmp/video-output/runs/20261128T043354Z-e00e7ab64c32/images/ccc0493847c660bcaac0b7417764e2245c52156c0979641a077639ad3c35fedc.jpg"
+      }
+    ],
+    "removed_choices": [
+      {
+        "shot": "scene-2-1#12",
+        "id": "graphic:1",
+        "kind": "graphic",
+        "reason": "The day counter running 33 to 47 across the last two raft shots now lands on 'the forty-seventh day', so the static text graphic of the same words would stack a second graphic on it."
+      },
+      {
+        "shot": "scene-6-1#2",
+        "id": "graphic:2",
+        "kind": "graphic",
+        "reason": "Both pictures show the man in the hat walking right along the prison wall toward the gate; one move carries him from the arrival to the gate where he tells them he forgave them. The 1950 year graphic gives way to a story moment that shows the year and Tokyo together."
+      }
+    ],
+    "animations": {
+      "added": [],
+      "removed": [],
+      "refused": []
+    },
+    "intro": {
+      "applied": [
+        {
+          "reveal": "date_strike",
+          "date": "27 MAY 1943"
+        },
+        {
+          "opening": "freeze"
+        }
+      ],
+      "refused": []
+    },
+    "effects": {
+      "applied": [
+        {
+          "effect": "counter",
+          "scene": "scene-2-1",
+          "to": 47,
+          "unit": "DAY"
+        },
+        {
+          "effect": "story",
+          "shot": "scene-6-1#2",
+          "elements": [
+            "year",
+            "map"
+          ]
+        }
+      ],
+      "refused": []
+    }
+  },
+  "explainer_cards": {
+    "placed": [],
+    "refused": []
+  },
+  "readability": {
+    "held": [],
+    "dropped_short": [],
+    "dropped_repeat": [
+      "scene-6-1: archive_caption LOUIS ZAMPERINI"
+    ],
+    "labels_cleared": []
+  },
+  "card_layers": {
+    "layers": 1,
+    "skipped": [],
+    "browser": true
+  },
+  "active_plan": {
+    "stage": "post_readability",
+    "scope": "main_timeline",
+    "render_verified": false,
+    "timing": "segment_local_seconds",
+    "items": [
+      {
+        "kind": "graphic",
+        "name": "name",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "channel_signature",
+        "reason": null,
+        "start": 7.283,
+        "end": 9.483333333333333,
+        "text": "LOUIS ZAMPERINI",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "hit_low",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 5.316
+      },
+      {
+        "kind": "music",
+        "name": "bgm_intro_name.wav",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 2.338333
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 2.683333333333333
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 0.0,
+        "end": 2.683333333333333
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 2.683333333333333,
+        "end": 4.683333333333333
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 2.683333333333333,
+        "end": 4.683333333333333
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 4.683333333333333,
+        "end": 5.833333333333333
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 4.683333333333333,
+        "end": 5.833333333333333
+      },
+      {
+        "kind": "graphic",
+        "name": "opening",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "freeze",
+        "start": 4.683333333333333,
+        "end": 5.833333333333333
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 5.833333333333333,
+        "end": 9.633333333333333
+      },
+      {
+        "kind": "graphic",
+        "name": "split_frame",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": true,
+        "start": 5.833333333333333,
+        "end": 9.633333333333333
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Opening of the body: the MAY 1943 stamp (fact f71) tells the viewer when we are, and the depth move lifts the lone runner off the picture.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "MAY 1943",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The record time is the number that matters here; circle it as it is spoken, with the offered label and no wording of my own, and let 'He ran it in sand' land on the picture.",
+        "start": 4.11,
+        "end": 7.31,
+        "text": "12 SECONDS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "designed_text",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The day the plane went down, typed as a record when it is said. The offered '27' callout means nothing on its own. The depth move gives the empty ocean picture some life.",
+        "start": 31.2,
+        "end": 36.993,
+        "text": "May 27th, 1943",
+        "style": "typed_record"
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 0.0,
+        "end": 4.09
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.09
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 0.0,
+        "end": 4.09
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 4.09,
+        "end": 8.83
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.09,
+        "end": 8.83
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 8.83,
+        "end": 16.79
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 8.83,
+        "end": 16.79
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.83,
+        "end": 16.79
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 16.79,
+        "end": 21.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.79,
+        "end": 21.43
+      },
+      {
+        "kind": "archive",
+        "name": "File:ZamperiniAndSuperMan.jpg",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:ZamperiniAndSuperMan.jpg",
+        "start": 16.79,
+        "end": 21.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 21.43,
+        "end": 26.04
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.43,
+        "end": 26.04
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 26.04,
+        "end": 31.2
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 26.04,
+        "end": 31.2
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 31.2,
+        "end": 36.993
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.2,
+        "end": 36.993
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 31.2,
+        "end": 36.993
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 36.993,
+        "end": 43.55
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 36.993,
+        "end": 43.55
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "claude",
+        "reason": "'850 miles south of Oahu' is a where moment that viewers cannot picture: the locator puts them in the open Pacific. The deaths that follow are left to the picture, with no graphic.",
+        "value": "place_locator",
+        "start": 36.993,
+        "end": 43.55
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 43.55,
+        "end": 47.3
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.55,
+        "end": 47.3
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 43.55,
+        "end": 47.3
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 43.55,
+        "end": 44.15
+      },
+      {
+        "kind": "graphic",
+        "name": "counter",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 54.759,
+        "end": 62.981,
+        "text": "DAY",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "hit_low",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": null,
+        "at": 39.92
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 0.0,
+        "end": 6.51
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.51
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.51,
+        "end": 10.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.51,
+        "end": 10.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 10.87,
+        "end": 14.93
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 10.87,
+        "end": 14.93
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 10.87,
+        "end": 14.93
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 14.93,
+        "end": 22.929
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 14.93,
+        "end": 22.929
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 14.93,
+        "end": 22.929
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 22.929,
+        "end": 28.65
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 22.929,
+        "end": 28.65
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 22.929,
+        "end": 28.65
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "claude",
+        "reason": "'The sharks kept coming': a slow push in builds the threat instead of a static hold.",
+        "value": "push_in",
+        "start": 28.65,
+        "end": 32.264
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.65,
+        "end": 32.264
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 32.264,
+        "end": 36.85
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 32.264,
+        "end": 36.85
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 36.85,
+        "end": 39.92
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 36.85,
+        "end": 39.92
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 39.92,
+        "end": 45.919
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.92,
+        "end": 45.919
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 39.92,
+        "end": 45.919
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "claude",
+        "reason": "McNamara's death: stillness instead of a drift, and a dissolve into the burial. The offered '30-THIRD' callout is garbled and would cheapen the death.",
+        "value": "static",
+        "start": 45.919,
+        "end": 50.52
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "claude",
+        "reason": "McNamara's death: stillness instead of a drift, and a dissolve into the burial. The offered '30-THIRD' callout is garbled and would cheapen the death.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 45.919,
+        "end": 50.52
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 50.52,
+        "end": 54.559
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 50.52,
+        "end": 54.559
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 50.52,
+        "end": 54.559
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 50.52,
+        "end": 51.120000000000005
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 54.559,
+        "end": 59.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#11",
+        "chosen_by": "claude",
+        "reason": "'fourteen more days to go': a dissolve into the next shot carries those days passing.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 54.559,
+        "end": 59.6
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 59.6,
+        "end": 63.181
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 59.6,
+        "end": 63.181
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#13",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 63.181,
+        "end": 67.26666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#13",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 63.181,
+        "end": 67.26666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "designed_text",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The missing record is the story: typed as it is said, it sets up the false 'killed in action' later. The cut-in lands on 'beaten and tortured' with no graphic on the cruelty.",
+        "start": 7.895,
+        "end": 14.18,
+        "text": "never registered as a prisoner of war",
+        "style": "typed_record"
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The real photograph of Mutsuhiro Watanabe in uniform, with his name on it as it is spoken. This is the face the film returns to at the end.",
+        "start": 14.78,
+        "end": 19.18,
+        "text": "MUTSUHIRO WATANABE",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "designed_text",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The official status change, typed as a record, mirrors 'never registered'. The next line, 'Their son was alive', shows the record was wrong.",
+        "start": 38.79,
+        "end": 43.73,
+        "text": "killed in action",
+        "style": "typed_record"
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 0.0,
+        "end": 7.895
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.895
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 7.895,
+        "end": 14.18
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 7.895,
+        "end": 14.18
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.895,
+        "end": 14.18
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 14.18,
+        "end": 20.02
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 14.18,
+        "end": 20.02
+      },
+      {
+        "kind": "archive",
+        "name": "File:Mutsuhiro Watanabe.jpg",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mutsuhiro_Watanabe.jpg",
+        "start": 14.18,
+        "end": 20.02
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 20.02,
+        "end": 24.14
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.02,
+        "end": 24.14
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 24.14,
+        "end": 28.67
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.14,
+        "end": 28.67
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 24.14,
+        "end": 28.67
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 28.67,
+        "end": 33.11
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.67,
+        "end": 33.11
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 33.11,
+        "end": 38.79
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.11,
+        "end": 38.79
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 38.79,
+        "end": 43.73
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 38.79,
+        "end": 43.73
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 43.73,
+        "end": 48.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.73,
+        "end": 48.6
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The cut-in gives the long hold a second view, and the 1946 callout appears exactly at 'in 1946 he married'. The 1946 stamp is refused because it would appear over 'found alive only when the war ended', which was 1945. The photo wall is refused because it dates the postwar nightmares to 2003, the year of the interview.",
+        "start": 5.304,
+        "end": 7.77,
+        "text": "1946",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 0.0,
+        "end": 7.87
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 0.0,
+        "end": 7.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 7.87,
+        "end": 11.384
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.87,
+        "end": 11.384
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 11.384,
+        "end": 16.49
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.384,
+        "end": 16.49
+      },
+      {
+        "kind": "graphic",
+        "name": "explainer",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 11.384,
+        "end": 16.49
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 16.49,
+        "end": 21.49
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.49,
+        "end": 21.49
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 16.49,
+        "end": 21.49
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 16.49,
+        "end": 17.09
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 21.49,
+        "end": 25.69
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.49,
+        "end": 25.69
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 25.69,
+        "end": 29.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "claude",
+        "reason": "Lowest point to the turn ('Cynthia went first'): a dissolve lets the empty kitchen breathe and marks time passing into 1949.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 25.69,
+        "end": 29.6
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The choice turns on 'Or he could go': the cut-in lands there, and 1949 appears as it is spoken. This is the date he went. The 1949 stamp on Cynthia's crusade is refused because the facts do not date her visit.",
+        "start": 18.099,
+        "end": 20.33,
+        "text": "1949",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 5.254
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 5.254
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 5.254,
+        "end": 9.877
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.254,
+        "end": 9.877
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 9.877,
+        "end": 13.629
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.877,
+        "end": 13.629
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 13.629,
+        "end": 20.43
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 13.629,
+        "end": 20.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 13.629,
+        "end": 20.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 20.43,
+        "end": 27.589
+      },
+      {
+        "kind": "camera",
+        "name": "framing_cut_in",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "start": 20.43,
+        "end": 27.589
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.43,
+        "end": 27.589
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 27.589,
+        "end": 33.766666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 27.589,
+        "end": 33.766666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "look_style",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "warm",
+        "start": 27.589,
+        "end": 33.766666666666666
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 12.637
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 15.21
+      },
+      {
+        "kind": "sound",
+        "name": "whoosh_fast",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 17.712
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 0.0,
+        "end": 6.51
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.51
+      },
+      {
+        "kind": "archive",
+        "name": "File:Louis Zamperini 1953.jpg",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Zamperini_1953.jpg",
+        "start": 0.0,
+        "end": 6.51
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.51,
+        "end": 11.49
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.51,
+        "end": 11.49
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 11.49,
+        "end": 17.812
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "carry",
+        "direction": null,
+        "duration": 0.9,
+        "start": 11.49,
+        "end": 17.812
+      },
+      {
+        "kind": "transition",
+        "name": "continuity",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "direction": null,
+        "duration": 0.9,
+        "start": 11.49,
+        "end": 17.812
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 17.812,
+        "end": 23.049
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.812,
+        "end": 23.049
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 23.049,
+        "end": 28.5
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "claude",
+        "reason": "Forty-eight years pass between the empty cell block and January 1998; a dissolve under the score drop carries that gap instead of a hard cut.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 23.049,
+        "end": 28.5
+      },
+      {
+        "kind": "graphic",
+        "name": "effects",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "silence_beat",
+        "start": 23.049,
+        "end": 28.5
+      },
+      {
+        "kind": "music_drop",
+        "name": "silence_beat",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 23.049,
+        "end": 23.649
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The film's payoff and a 48-year leap: the JANUARY 1998 stamp shows when, as it is spoken, and the climax bed opens the torch relay.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "JANUARY 1998",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "'eighty years old' as it is spoken: the age the viewer needs to compare with the young runner at the start.",
+        "start": 4.71,
+        "end": 7.91,
+        "text": "80 YEARS",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "whoosh_soft",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 4.29
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_climax.wav",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_cue",
+        "name": "default",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 16.33
+      },
+      {
+        "kind": "music_cue",
+        "name": "silence",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 29.44
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.39
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_back",
+        "direction": null,
+        "duration": 1.3,
+        "start": 0.0,
+        "end": 4.39
+      },
+      {
+        "kind": "transition",
+        "name": "continuity",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "direction": null,
+        "duration": 1.3,
+        "start": 0.0,
+        "end": 4.39
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.39,
+        "end": 8.059
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.39,
+        "end": 8.059
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 8.059,
+        "end": 12.53
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.059,
+        "end": 12.53
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "claude",
+        "reason": "A weighs shot whose words name geography ('Nagano, not far from the camp where he had been held'). The locator shows that closeness on the same paper map as the camp journey.",
+        "value": "place_locator",
+        "start": 8.059,
+        "end": 12.53
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "claude",
+        "reason": "The line that closes the loop, 'The runner they had beaten for being a runner was carrying the Olympic flame': a slow push in on the flame, with nothing added.",
+        "value": "push_in",
+        "start": 12.53,
+        "end": 16.33
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.53,
+        "end": 16.33
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 16.33,
+        "end": 20.357
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.33,
+        "end": 20.357
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "claude",
+        "reason": "The Bird's name returns after two minutes, so the film returns to his picture from beat 3.4 as he is named. This is the film's one deliberate callback. The music goes back to the quiet bed when the triumph meets the tormentor.",
+        "value": "visual_callback",
+        "start": 16.33,
+        "end": 20.357
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 20.357,
+        "end": 24.48
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "claude",
+        "reason": "A weighs shot: no REFUSED stamp, because the refusal belongs to the picture. A dissolve from 'wrote to him instead' into the letter.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 20.357,
+        "end": 24.48
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.48,
+        "end": 29.44
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "claude",
+        "reason": "The first and only picture of the letter: it blooms out of paper like ink, and the words it said ('forgiven him', spoken here) settle as he says them. It then dissolves into the empty desk, the reply that never came.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.8,
+        "start": 24.48,
+        "end": 29.44
+      },
+      {
+        "kind": "graphic",
+        "name": "custom",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "claude",
+        "reason": "The first and only picture of the letter: it blooms out of paper like ink, and the words it said ('forgiven him', spoken here) settle as he says them. It then dissolves into the empty desk, the reply that never came.",
+        "value": "ink_bleed",
+        "start": 24.48,
+        "end": 29.44
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 29.44,
+        "end": 33.56666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.44,
+        "end": 33.56666666666667
+      },
+      {
+        "kind": "music",
+        "name": "bgm_outro.wav",
+        "segment": "outro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 0,
+        "end": 8.35
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 8.35,
+        "end": 15.366666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "The man who would not see him had been forgiven anyway.",
+        "start": 8.35,
+        "end": 15.366666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "text_style",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "question",
+        "start": 8.35,
+        "end": 15.366666666666667
+      }
+    ]
+  }
+}

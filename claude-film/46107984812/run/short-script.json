@@ -1,0 +1,163 @@
+{
+  "short_title": "The Letter to the Bird",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "Louis Zamperini",
+  "narration": "He tried to meet the guard who had tortured him. Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird. Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped. At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused. So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "He tried to meet the guard who had tortured him.",
+      "fact_ids": [
+        "f104",
+        "f7"
+      ],
+      "source_beat_ids": [
+        "7.5",
+        "3.3"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "tortured",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 48
+    },
+    {
+      "n": 2,
+      "narration": "Louis Zamperini, an Olympic runner, was held in Japanese prison camps, beaten and tortured. His chief tormentor was a guard known as the Bird.",
+      "fact_ids": [
+        "f7",
+        "f85",
+        "f84"
+      ],
+      "source_beat_ids": [
+        "3.2",
+        "3.3",
+        "3.4"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "Bird",
+      "caption_treatment": "standard",
+      "start_char": 49,
+      "end_char": 191
+    },
+    {
+      "n": 3,
+      "narration": "Back home, he had nightmares about strangling his captors. Then, in 1949, he forgave them, and the nightmares stopped.",
+      "fact_ids": [
+        "f94",
+        "f96",
+        "f98"
+      ],
+      "source_beat_ids": [
+        "4.4",
+        "5.5",
+        "5.8",
+        "5.9"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "forgave",
+      "caption_treatment": "standard",
+      "start_char": 192,
+      "end_char": 310
+    },
+    {
+      "n": 4,
+      "narration": "At eighty, he carried the Olympic torch in Japan, near his old camp, and tried to see the Bird. The Bird refused.",
+      "fact_ids": [
+        "f103",
+        "f104",
+        "f105"
+      ],
+      "source_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.3",
+        "7.5",
+        "7.6"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "refused",
+      "caption_treatment": "standard",
+      "start_char": 311,
+      "end_char": 424
+    },
+    {
+      "n": 5,
+      "narration": "So he wrote him a letter. He had suffered great mistreatment, it said, and he had forgiven him. No answer ever came.",
+      "fact_ids": [
+        "f106",
+        "f107"
+      ],
+      "source_beat_ids": [
+        "7.7",
+        "7.8",
+        "7.9"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "forgiven",
+      "caption_treatment": "impact",
+      "start_char": 425,
+      "end_char": 541
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Refused a meeting, Zamperini still delivers his forgiveness in a letter to the Bird, and no answer ever came; whether Watanabe even read it stays unknown.",
+  "larger_curiosity": "",
+  "word_count": 97,
+  "episode": {
+    "source_scene_index": 3,
+    "scene_title": "The Man Who Was Never Registered",
+    "source_beat_ids": [
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "4.4",
+      "4.5",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.8",
+      "5.9",
+      "6.6",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9"
+    ],
+    "allowed_fact_ids": [
+      "f7",
+      "f83",
+      "f84",
+      "f87",
+      "f85",
+      "f94",
+      "f90",
+      "f91",
+      "f96",
+      "f98",
+      "f104",
+      "f103",
+      "f105",
+      "f106",
+      "f107",
+      "f1"
+    ],
+    "micro_payoff": "Even unrecorded and tormented, he still finds something to give, and his parents receive a condolence note for a son who is alive.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}
