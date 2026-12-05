@@ -1,8 +1,9 @@
-# Run status at 2026-12-05 12:19:30 UTC
+# Run status at 2026-12-05 12:24:33 UTC
 
-- Job running for 0m13s
-- Director deadline in 2h44m
-- Waiting asks: none
+- Job running for 5m16s
+- Director deadline in 2h39m
+- Director: running, 11 asks answered
+- Waiting asks: 012-dossier (waiting 0m31s)
 
 ## Steps
 **keepalive**: completed success
@@ -17,18 +18,18 @@
 - 3. Check out the pipeline code: completed success (7s)
 - 4. Set up Python 3.11: completed success (5s)
 - 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
-- 6. Install system dependencies and fonts: in_progress 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Save the scene vision models: pending 
-- 12. Offline regression gate before paid work: pending 
-- 13. Read the submitted idea: pending 
-- 14. Install Claude Code for OAuth-only tier sessions: pending 
-- 15. Fetch an earlier run's work to reuse: pending 
-- 16. Start the Opus, Sonnet and Haiku workers: pending 
-- 17. Research the subject: pending 
+- 6. Install system dependencies and fonts: completed success (30s)
+- 7. Install Python dependencies: completed success (29s)
+- 8. Restore the scene vision models: completed success (3s)
+- 9. Download the scene vision models: completed skipped (0s)
+- 10. Check the scene vision models: completed success (0s)
+- 11. Save the scene vision models: completed skipped (0s)
+- 12. Offline regression gate before paid work: completed success (12s)
+- 13. Read the submitted idea: completed skipped (0s)
+- 14. Install Claude Code for OAuth-only tier sessions: completed success (10s)
+- 15. Fetch an earlier run's work to reuse: completed skipped (0s)
+- 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
+- 17. Research the subject: in_progress 
 - 18. Reuse the earlier narration when its facts match: pending 
 - 19. Writer (Claude Opus) writes and checks the narration: pending 
 - 20. Report the writer session: pending 
@@ -47,3 +48,32 @@
 - 63. Post Set up Python 3.11: pending 
 - 64. Post Check out the pipeline code: pending 
 **route**: completed skipped
+
+## Last director events
+```
+2026-12-05 12:21:02Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:21:02Z ask 001-suitability written (19153 chars, 0 attachments); waiting
+2026-12-05 12:21:12Z ask 001-suitability answered after 10s; notes: ['Kept: hardship and war are not reasons to skip; the story turns on survival, music and the unlikely help of Hosenfeld.']
+2026-12-05 12:21:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:21:13Z ask 002-ledger written (16204 chars, 0 attachments); waiting
+2026-12-05 12:21:13Z ask 003-ledger written (17364 chars, 0 attachments); waiting
+2026-12-05 12:21:13Z ask 004-ledger written (17473 chars, 0 attachments); waiting
+2026-12-05 12:21:39Z ask 002-ledger answered after 26s; notes: ['Extraction only; facts are split per clause and no motives or dates are inferred. s2 and s9 are included as reception facts.']
+2026-12-05 12:22:03Z ask 003-ledger answered after 50s
+2026-12-05 12:22:25Z ask 004-ledger answered after 72s
+2026-12-05 12:22:25Z ask 005-ledger written (12542 chars, 0 attachments); waiting
+2026-12-05 12:22:37Z ask 005-ledger answered after 12s; notes: ["Extracted only the two sentences that state something about Szpilman's work; the rest are reference listings or about other people."]
+2026-12-05 12:22:37Z ask 006-ledger written (9826 chars, 0 attachments); waiting
+2026-12-05 12:22:55Z ask 006-ledger answered after 18s
+2026-12-05 12:22:55Z ask 007-ledger written (3555 chars, 0 attachments); waiting
+2026-12-05 12:23:03Z ask 007-ledger answered after 8s
+2026-12-05 12:23:03Z ask 008-ledger written (11942 chars, 0 attachments); waiting
+2026-12-05 12:23:27Z ask 008-ledger answered after 24s
+2026-12-05 12:23:27Z ask 009-ledger written (6515 chars, 0 attachments); waiting
+2026-12-05 12:23:37Z ask 009-ledger answered after 10s; notes: ["Extracted only two facts because only two source sentences were supplied. f1 is tagged 'reaction' as a friend's editorial support. Waldorff's role in the book's authorship (s5) is not in SOURCE and is not extracted."]
+2026-12-05 12:23:37Z ask 010-ledger written (8556 chars, 0 attachments); waiting
+2026-12-05 12:23:53Z ask 010-ledger answered after 16s
+2026-12-05 12:23:53Z ask 011-ledger written (5772 chars, 0 attachments); waiting
+2026-12-05 12:24:02Z ask 011-ledger answered after 8s; notes: ['Skipped s13 as a reference list entry, as the brief allows.']
+2026-12-05 12:24:02Z ask 012-dossier written (96537 chars, 0 attachments); waiting
+```
