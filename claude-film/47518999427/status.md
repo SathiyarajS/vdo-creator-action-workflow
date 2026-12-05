@@ -1,9 +1,9 @@
-# Run status at 2026-12-05 12:24:33 UTC
+# Run status at 2026-12-05 12:29:36 UTC
 
-- Job running for 5m16s
-- Director deadline in 2h39m
-- Director: running, 11 asks answered
-- Waiting asks: 012-dossier (waiting 0m31s)
+- Job running for 10m19s
+- Director deadline in 2h34m
+- Director: running, 14 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed success
@@ -29,9 +29,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (10s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration when its facts match: pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (327s)
+- 18. Reuse the earlier narration when its facts match: completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -45,13 +45,13 @@
 - 30. Report the idea's result on its issue: pending 
 - 31. Ship the logs one last time: pending 
 - 32. Alert on a failure the run could not report itself: pending 
+- 62. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 63. Post Set up Python 3.11: pending 
 - 64. Post Check out the pipeline code: pending 
 **route**: completed skipped
 
 ## Last director events
 ```
-2026-12-05 12:21:02Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
 2026-12-05 12:21:02Z ask 001-suitability written (19153 chars, 0 attachments); waiting
 2026-12-05 12:21:12Z ask 001-suitability answered after 10s; notes: ['Kept: hardship and war are not reasons to skip; the story turns on survival, music and the unlikely help of Hosenfeld.']
 2026-12-05 12:21:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
@@ -76,4 +76,10 @@
 2026-12-05 12:23:53Z ask 011-ledger written (5772 chars, 0 attachments); waiting
 2026-12-05 12:24:02Z ask 011-ledger answered after 8s; notes: ['Skipped s13 as a reference list entry, as the brief allows.']
 2026-12-05 12:24:02Z ask 012-dossier written (96537 chars, 0 attachments); waiting
+2026-12-05 12:25:10Z ask 012-dossier answered after 68s; notes: ['Ordered list places the composition summary facts (f53, f8, f48, f49) early, as they span 1932 onward, and puts the 2002 film and later honours after his death.']
+2026-12-05 12:25:10Z ask 013-article_sweep written (34160 chars, 0 attachments); waiting
+2026-12-05 12:26:22Z ask 013-article_sweep answered after 72s; notes: ['Finds lean on paragraphs 5-30 and 77-109 because the ledger-unused paragraphs (33-45, 71, 80, 90, 96, 97, 108, 110) are mostly discography and pointers; 96 is the one real find among them.']
+2026-12-05 12:27:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:27:33Z ask 014-ask_source written (18178 chars, 0 attachments); waiting
+2026-12-05 12:27:45Z ask 014-ask_source answered after 12s; notes: ['The article never names the 1939 piece or the piece played for Hosenfeld, so found=false rather than assuming it was the nocturne.']
 ```
