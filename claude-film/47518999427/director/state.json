@@ -197,6 +197,60 @@
    "answered": true,
    "seconds": 62.008,
    "notes": []
+  },
+  {
+   "ask": "019-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 56.008,
+   "notes": [
+    "Only one sentence fails: the clientele of the Caf\u00e9 Nowoczesna (upper class, smugglers and their guests) is not in the source and should be cut or reworded to the sourced detail that patrons sometimes ignored his playing to do business."
+   ]
+  },
+  {
+   "ask": "020-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.008,
+   "notes": []
+  },
+  {
+   "ask": "021-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 66.009,
+   "notes": [
+    "Every sentence checked against the cited facts and the article. No sentence is more than loosely inferred.",
+    "Two light inferences, both kept as supported: scene 7 'never learned who his rescuer was' (implied by f157, where a visitor told him the helper's identity in 1950) and 'Szpilman never saw it' (the film is from 2002 and he died in 2000).",
+    "The Waldorff 'wrote it down' line follows f134. The article also calls his role 'elaborated' and 'collaboration', so a gentler wording would be safer if the script is revised."
+   ]
+  },
+  {
+   "ask": "022-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.009,
+   "notes": [
+    "Two flags only: 'the Germans called the Umschlagplatz' (naming not attributed in the source) and 'never learned who his rescuer was' (inferred from the 1950 visit, not stated).",
+    "Other items were left supported: narration inferences (family kept their home, Szpilman never saw the film) follow directly from dates and facts given."
+   ]
+  },
+  {
+   "ask": "023-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
   }
  ],
  "vision_calls": []

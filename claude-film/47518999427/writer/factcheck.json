@@ -1,83 +1,27 @@
 {
- "round": 1,
+ "round": 3,
  "max_rounds": 3,
  "flagged": [
   {
-   "part": "hook",
-   "sentence": "Gunfire stopped a pianist mid-broadcast.",
-   "kind": "code",
-   "issue": "the name 'Gunfire' is not in the article"
-  },
-  {
-   "part": "scene 1",
-   "sentence": "At its piano sits a celebrity, twenty-seven years old, a composer whose songs are popular across the country.",
-   "kind": "code",
-   "issue": "the number 'twenty' is in neither its facts nor the article"
-  },
-  {
-   "part": "scene 1",
-   "sentence": "On the twenty-third, in the middle of his broadcast, German guns open fire on the studio.",
-   "kind": "code",
-   "issue": "the number 'twenty' is in neither its facts nor the article"
-  },
-  {
-   "part": "scene 2",
-   "sentence": "The Germans' Polish-language newspaper called Jews parasites who spread infection.",
-   "kind": "code",
-   "issue": "the name \"Germans' Polish-language\" is not in the article"
-  },
-  {
-   "part": "scene 5",
-   "sentence": "And for several weeks he brought him bread and jam, until he took command of a company in the German Ninth Army, and the Germans pulled out of Warsaw.",
-   "kind": "code",
-   "issue": "the name 'German Ninth Army' is not in the article"
-  },
-  {
-   "part": "scene 7",
-   "sentence": "Wilm Hosenfeld was a prisoner of the Soviets.",
-   "kind": "code",
-   "issue": "the name 'Soviets' is not in the article"
-  },
-  {
-   "part": "scene 7",
-   "sentence": "Szpilman went to Jakub Berman, a member of Communist Poland's politburo, and pressed for his release.",
-   "kind": "code",
-   "issue": "the name \"Communist Poland's\" is not in the article"
-  },
-  {
-   "part": "scene 2",
-   "sentence": "The first, the Café Nowoczesna, served mostly smugglers and their guests, and they sometimes ignored his playing to do business.",
-   "kind": "unsupported",
-   "issue": "The source says only that patrons sometimes ignored his playing to do business. It never says they were smugglers or their guests.",
-   "evidence": "He first worked at the Nowoczesna Cafe, where the patrons sometimes ignored his playing in order to conduct business, as he recalled in the memoir."
-  },
-  {
    "part": "scene 3",
-   "sentence": "And he helped the fight to come: he smuggled weapons in for the Jewish uprising that was coming.",
+   "sentence": "At the loading yard the Germans called the Umschlagplatz, the whole family stood in line: his parents, his brother, his two sisters, and him.",
    "kind": "overstated",
-   "issue": "The source says he helped smuggle in weapons, a shared effort. The narration credits him alone.",
-   "evidence": "Szpilman stayed in the ghetto as a labourer, and helped smuggle in weapons for the coming Jewish resistance uprising."
+   "issue": "The source says the site was called the Umschlagplatz but does not say the Germans named it.",
+   "evidence": "being loaded onto a train at the transport site (which, as in other ghettos, was called the Umschlagplatz)."
   },
   {
-   "part": "scene 6",
-   "sentence": "Its last lines walk through the wreckage: \"A stormy wind rattled the scrap-iron in the ruins, whistling and howling through the charred cavities of the windows. Snow fell from the darkening, leaden sky.\"",
+   "part": "scene 7",
+   "sentence": "In the attic, Szpilman had never learned who his rescuer was.",
    "kind": "overstated",
-   "issue": "The quotation runs two sentences together and drops \"Twilight came on.\" without marking the cut. The source also calls these the final paragraphs, not the last lines.",
-   "evidence": "A stormy wind rattled the scrap-iron in the ruins, whistling and howling through the charred cavities of the windows. Twilight came on. Snow fell from the darkening, leaden sky."
-  },
-  {
-   "part": "question",
-   "sentence": "Wilm Hosenfeld praised Hitler in his writings, and he saved Szpilman's life.",
-   "kind": "overstated",
-   "issue": "The Hitler claim comes from Węgrów locals, reported in 2012 and disputed as against his idealisation. The question tells it as settled fact.",
-   "evidence": "Local inhabitants in Węgrów, where Hosenfeld was active during World War II, were reported in 2012 to have objected to what they saw as Hosenfeld's \"idealisation,\" pointing out that he had praised Adolf Hitler in his writings."
+   "issue": "The source says only that a visitor later notified him of his helper's identity and fate; it does not say he never knew the name in the attic.",
+   "evidence": "He was visited in November 1950 by Leon Warm-Warczyński, who proceeded to notify Szpilman about the identity and fate of his helper."
   }
  ],
- "sentence_check": "unavailable: 2 narrated line(s) not reviewed",
+ "sentence_check": "unavailable: 3 narrated line(s) not reviewed",
  "clean": false,
  "length": {
-  "words": 1079,
-  "seconds": 444,
+  "words": 1063,
+  "seconds": 437,
   "target_words": [
    720,
    870

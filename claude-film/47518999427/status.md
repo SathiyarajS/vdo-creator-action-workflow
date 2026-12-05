@@ -1,9 +1,9 @@
-# Run status at 2026-12-05 12:39:42 UTC
+# Run status at 2026-12-05 12:44:29 UTC
 
-- Job running for 20m25s
-- Director deadline in 2h24m
-- Director: running, 18 asks answered
-- Waiting asks: 019-fact_check (waiting 0m39s)
+- Job running for 25m12s
+- Director deadline in 2h19m
+- Director: running, 23 asks answered
+- Waiting asks: none
 
 ## Steps
 **keepalive**: completed success
@@ -31,19 +31,19 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (327s)
 - 18. Reuse the earlier narration when its facts match: completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
-- 26. Stop tier sessions and archive result records: pending 
-- 27. Keep validated declarative recipes in the library: pending 
-- 28. Propose new Python effects for review: pending 
-- 29. Propose kept HTML animations for review: pending 
-- 30. Report the idea's result on its issue: pending 
-- 31. Ship the logs one last time: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (1084s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed failure (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed skipped (0s)
+- 25. Wait for the film run: completed skipped (0s)
+- 26. Stop tier sessions and archive result records: completed success (2s)
+- 27. Keep validated declarative recipes in the library: completed skipped (0s)
+- 28. Propose new Python effects for review: completed skipped (0s)
+- 29. Propose kept HTML animations for review: completed skipped (0s)
+- 30. Report the idea's result on its issue: completed skipped (0s)
+- 31. Ship the logs one last time: in_progress 
 - 32. Alert on a failure the run could not report itself: pending 
 - 62. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 63. Post Set up Python 3.11: pending 
@@ -52,17 +52,6 @@
 
 ## Last director events
 ```
-2026-12-05 12:22:55Z ask 007-ledger written (3555 chars, 0 attachments); waiting
-2026-12-05 12:23:03Z ask 007-ledger answered after 8s
-2026-12-05 12:23:03Z ask 008-ledger written (11942 chars, 0 attachments); waiting
-2026-12-05 12:23:27Z ask 008-ledger answered after 24s
-2026-12-05 12:23:27Z ask 009-ledger written (6515 chars, 0 attachments); waiting
-2026-12-05 12:23:37Z ask 009-ledger answered after 10s; notes: ["Extracted only two facts because only two source sentences were supplied. f1 is tagged 'reaction' as a friend's editorial support. Waldorff's role in the book's authorship (s5) is not in SOURCE and is not extracted."]
-2026-12-05 12:23:37Z ask 010-ledger written (8556 chars, 0 attachments); waiting
-2026-12-05 12:23:53Z ask 010-ledger answered after 16s
-2026-12-05 12:23:53Z ask 011-ledger written (5772 chars, 0 attachments); waiting
-2026-12-05 12:24:02Z ask 011-ledger answered after 8s; notes: ['Skipped s13 as a reference list entry, as the brief allows.']
-2026-12-05 12:24:02Z ask 012-dossier written (96537 chars, 0 attachments); waiting
 2026-12-05 12:25:10Z ask 012-dossier answered after 68s; notes: ['Ordered list places the composition summary facts (f53, f8, f48, f49) early, as they span 1932 onward, and puts the 2002 film and later honours after his death.']
 2026-12-05 12:25:10Z ask 013-article_sweep written (34160 chars, 0 attachments); waiting
 2026-12-05 12:26:22Z ask 013-article_sweep answered after 72s; notes: ['Finds lean on paragraphs 5-30 and 77-109 because the ledger-unused paragraphs (33-45, 71, 80, 90, 96, 97, 108, 110) are mostly discography and pointers; 96 is the one real find among them.']
@@ -82,4 +71,15 @@
 2026-12-05 12:38:28Z ask 018-fact_check answered after 62s
 2026-12-05 12:39:02Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
 2026-12-05 12:39:02Z ask 019-fact_check written (54300 chars, 0 attachments); waiting
+2026-12-05 12:39:59Z ask 019-fact_check answered after 56s; notes: ['Only one sentence fails: the clientele of the Café Nowoczesna (upper class, smugglers and their guests) is not in the source and should be cut or reworded to the sourced detail that patrons sometimes ignored his playing to do business.']
+2026-12-05 12:39:59Z ask 020-fact_check written (54300 chars, 0 attachments); waiting
+2026-12-05 12:40:53Z ask 020-fact_check answered after 54s
+2026-12-05 12:41:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:41:11Z ask 021-fact_check written (54219 chars, 0 attachments); waiting
+2026-12-05 12:42:17Z ask 021-fact_check answered after 66s; notes: ['Every sentence checked against the cited facts and the article. No sentence is more than loosely inferred.', "Two light inferences, both kept as supported: scene 7 'never learned who his rescuer was' (implied by f157, where a visitor told him the helper's identity in 1950) and 'Szpilman never saw it' (the film is from 2002 and he died in 2000).", "The Waldorff 'wrote it down' line follows f134. The article also calls his role 'elaborated' and 'collaboration', so a gentler wording would be safer if the script is revised."]
+2026-12-05 12:42:17Z ask 022-fact_check written (54219 chars, 0 attachments); waiting
+2026-12-05 12:43:19Z ask 022-fact_check answered after 62s; notes: ["Two flags only: 'the Germans called the Umschlagplatz' (naming not attributed in the source) and 'never learned who his rescuer was' (inferred from the 1950 visit, not stated).", 'Other items were left supported: narration inferences (family kept their home, Szpilman never saw the film) follow directly from dates and facts given.']
+2026-12-05 12:43:28Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:43:28Z ask 023-settle written (19072 chars, 0 attachments); waiting
+2026-12-05 12:43:40Z ask 023-settle answered after 12s
 ```
