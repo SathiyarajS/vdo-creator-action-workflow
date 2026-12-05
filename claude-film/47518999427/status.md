@@ -1,9 +1,9 @@
-# Run status at 2026-12-05 12:29:36 UTC
+# Run status at 2026-12-05 12:34:39 UTC
 
-- Job running for 10m19s
-- Director deadline in 2h34m
-- Director: running, 14 asks answered
-- Waiting asks: none
+- Job running for 15m22s
+- Director deadline in 2h29m
+- Director: running, 15 asks answered
+- Waiting asks: 016-repair (waiting 2m53s)
 
 ## Steps
 **keepalive**: completed success
@@ -52,11 +52,6 @@
 
 ## Last director events
 ```
-2026-12-05 12:21:02Z ask 001-suitability written (19153 chars, 0 attachments); waiting
-2026-12-05 12:21:12Z ask 001-suitability answered after 10s; notes: ['Kept: hardship and war are not reasons to skip; the story turns on survival, music and the unlikely help of Hosenfeld.']
-2026-12-05 12:21:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
-2026-12-05 12:21:13Z ask 002-ledger written (16204 chars, 0 attachments); waiting
-2026-12-05 12:21:13Z ask 003-ledger written (17364 chars, 0 attachments); waiting
 2026-12-05 12:21:13Z ask 004-ledger written (17473 chars, 0 attachments); waiting
 2026-12-05 12:21:39Z ask 002-ledger answered after 26s; notes: ['Extraction only; facts are split per clause and no motives or dates are inferred. s2 and s9 are included as reception facts.']
 2026-12-05 12:22:03Z ask 003-ledger answered after 50s
@@ -82,4 +77,9 @@
 2026-12-05 12:27:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
 2026-12-05 12:27:33Z ask 014-ask_source written (18178 chars, 0 attachments); waiting
 2026-12-05 12:27:45Z ask 014-ask_source answered after 12s; notes: ['The article never names the 1939 piece or the piece played for Hosenfeld, so found=false rather than assuming it was the nocturne.']
+2026-12-05 12:31:30Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:31:30Z ask 015-table_read written (8189 chars, 0 attachments); waiting
+2026-12-05 12:31:42Z ask 015-table_read answered after 12s
+2026-12-05 12:31:45Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:31:45Z ask 016-repair written (105482 chars, 0 attachments); waiting
 ```
