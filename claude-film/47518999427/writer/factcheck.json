@@ -1,0 +1,145 @@
+{
+ "round": 1,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "hook",
+   "sentence": "Gunfire stopped a pianist mid-broadcast.",
+   "kind": "code",
+   "issue": "the name 'Gunfire' is not in the article"
+  },
+  {
+   "part": "scene 1",
+   "sentence": "At its piano sits a celebrity, twenty-seven years old, a composer whose songs are popular across the country.",
+   "kind": "code",
+   "issue": "the number 'twenty' is in neither its facts nor the article"
+  },
+  {
+   "part": "scene 1",
+   "sentence": "On the twenty-third, in the middle of his broadcast, German guns open fire on the studio.",
+   "kind": "code",
+   "issue": "the number 'twenty' is in neither its facts nor the article"
+  },
+  {
+   "part": "scene 2",
+   "sentence": "The Germans' Polish-language newspaper called Jews parasites who spread infection.",
+   "kind": "code",
+   "issue": "the name \"Germans' Polish-language\" is not in the article"
+  },
+  {
+   "part": "scene 5",
+   "sentence": "And for several weeks he brought him bread and jam, until he took command of a company in the German Ninth Army, and the Germans pulled out of Warsaw.",
+   "kind": "code",
+   "issue": "the name 'German Ninth Army' is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Wilm Hosenfeld was a prisoner of the Soviets.",
+   "kind": "code",
+   "issue": "the name 'Soviets' is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Szpilman went to Jakub Berman, a member of Communist Poland's politburo, and pressed for his release.",
+   "kind": "code",
+   "issue": "the name \"Communist Poland's\" is not in the article"
+  },
+  {
+   "part": "scene 2",
+   "sentence": "The first, the Café Nowoczesna, served mostly smugglers and their guests, and they sometimes ignored his playing to do business.",
+   "kind": "unsupported",
+   "issue": "The source says only that patrons sometimes ignored his playing to do business. It never says they were smugglers or their guests.",
+   "evidence": "He first worked at the Nowoczesna Cafe, where the patrons sometimes ignored his playing in order to conduct business, as he recalled in the memoir."
+  },
+  {
+   "part": "scene 3",
+   "sentence": "And he helped the fight to come: he smuggled weapons in for the Jewish uprising that was coming.",
+   "kind": "overstated",
+   "issue": "The source says he helped smuggle in weapons, a shared effort. The narration credits him alone.",
+   "evidence": "Szpilman stayed in the ghetto as a labourer, and helped smuggle in weapons for the coming Jewish resistance uprising."
+  },
+  {
+   "part": "scene 6",
+   "sentence": "Its last lines walk through the wreckage: \"A stormy wind rattled the scrap-iron in the ruins, whistling and howling through the charred cavities of the windows. Snow fell from the darkening, leaden sky.\"",
+   "kind": "overstated",
+   "issue": "The quotation runs two sentences together and drops \"Twilight came on.\" without marking the cut. The source also calls these the final paragraphs, not the last lines.",
+   "evidence": "A stormy wind rattled the scrap-iron in the ruins, whistling and howling through the charred cavities of the windows. Twilight came on. Snow fell from the darkening, leaden sky."
+  },
+  {
+   "part": "question",
+   "sentence": "Wilm Hosenfeld praised Hitler in his writings, and he saved Szpilman's life.",
+   "kind": "overstated",
+   "issue": "The Hitler claim comes from Węgrów locals, reported in 2012 and disputed as against his idealisation. The question tells it as settled fact.",
+   "evidence": "Local inhabitants in Węgrów, where Hosenfeld was active during World War II, were reported in 2012 to have objected to what they saw as Hosenfeld's \"idealisation,\" pointing out that he had praised Adolf Hitler in his writings."
+  }
+ ],
+ "sentence_check": "unavailable: 2 narrated line(s) not reviewed",
+ "clean": false,
+ "length": {
+  "words": 1079,
+  "seconds": 444,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 89,
+  "seconds": 36,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "the 1939 broadcast cut off by gunfire",
+   "the ghetto and the loss of his family",
+   "hiding with the help of about thirty Poles",
+   "the German captain in the attic, November 1944",
+   "the return to Polish Radio in 1945",
+   "his failed attempt to free the captain, 1950-1952"
+  ],
+  "fact_ids": [
+   "f35",
+   "f36",
+   "f140",
+   "f145",
+   "f19",
+   "f20",
+   "f24",
+   "f25",
+   "f26",
+   "f27",
+   "f28",
+   "f29",
+   "f9",
+   "f31",
+   "f32",
+   "f155",
+   "f156",
+   "f37",
+   "f58",
+   "f59",
+   "f157",
+   "f158",
+   "f159",
+   "f82",
+   "f100"
+  ],
+  "role": "",
+  "reason": "The film is the run from the silenced broadcast to the same music played again, and the debt it left; childhood, the long career and the honours stay out.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "retry the unavailable fact check; do not release; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

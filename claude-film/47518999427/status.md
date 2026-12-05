@@ -1,9 +1,9 @@
-# Run status at 2026-12-05 12:34:39 UTC
+# Run status at 2026-12-05 12:39:42 UTC
 
-- Job running for 15m22s
-- Director deadline in 2h29m
-- Director: running, 15 asks answered
-- Waiting asks: 016-repair (waiting 2m53s)
+- Job running for 20m25s
+- Director deadline in 2h24m
+- Director: running, 18 asks answered
+- Waiting asks: 019-fact_check (waiting 0m39s)
 
 ## Steps
 **keepalive**: completed success
@@ -52,14 +52,6 @@
 
 ## Last director events
 ```
-2026-12-05 12:21:13Z ask 004-ledger written (17473 chars, 0 attachments); waiting
-2026-12-05 12:21:39Z ask 002-ledger answered after 26s; notes: ['Extraction only; facts are split per clause and no motives or dates are inferred. s2 and s9 are included as reception facts.']
-2026-12-05 12:22:03Z ask 003-ledger answered after 50s
-2026-12-05 12:22:25Z ask 004-ledger answered after 72s
-2026-12-05 12:22:25Z ask 005-ledger written (12542 chars, 0 attachments); waiting
-2026-12-05 12:22:37Z ask 005-ledger answered after 12s; notes: ["Extracted only the two sentences that state something about Szpilman's work; the rest are reference listings or about other people."]
-2026-12-05 12:22:37Z ask 006-ledger written (9826 chars, 0 attachments); waiting
-2026-12-05 12:22:55Z ask 006-ledger answered after 18s
 2026-12-05 12:22:55Z ask 007-ledger written (3555 chars, 0 attachments); waiting
 2026-12-05 12:23:03Z ask 007-ledger answered after 8s
 2026-12-05 12:23:03Z ask 008-ledger written (11942 chars, 0 attachments); waiting
@@ -82,4 +74,12 @@
 2026-12-05 12:31:42Z ask 015-table_read answered after 12s
 2026-12-05 12:31:45Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
 2026-12-05 12:31:45Z ask 016-repair written (105482 chars, 0 attachments); waiting
+2026-12-05 12:34:47Z ask 016-repair answered after 182s; notes: ["I kept the scene 5 line 'Think about what hung on the next few minutes.' as the film's single audience instruction. It holds the tension right before the nocturne. I removed the scene 3 'Think of that' so the device isn't used twice.", "No optional cuts: in scenes 6 and 7 every sentence carries the memoir/censorship thread, the attempt to rescue Hosenfeld, or how he was remembered. Removing the 1998–2000 sentences would orphan 'Andrzej' and drop the subject's death.", 'Title and thumbnail match the hook and the 1945 payoff, so they are unchanged.']
+2026-12-05 12:36:25Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:36:25Z ask 017-fact_check written (54290 chars, 0 attachments); waiting
+2026-12-05 12:37:26Z ask 017-fact_check answered after 60s; notes: ["Only four sentences are flagged: the smugglers claim, the quotation with a dropped sentence, 'barely reported', and the Hitler/'saved' question.", "Scene 7 'never learned who his rescuer was' is inferred from the source saying he was told Hosenfeld's identity in 1950, so I marked it supported."]
+2026-12-05 12:37:26Z ask 018-fact_check written (54290 chars, 0 attachments); waiting
+2026-12-05 12:38:28Z ask 018-fact_check answered after 62s
+2026-12-05 12:39:02Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-05 15:04:17Z
+2026-12-05 12:39:02Z ask 019-fact_check written (54300 chars, 0 attachments); waiting
 ```

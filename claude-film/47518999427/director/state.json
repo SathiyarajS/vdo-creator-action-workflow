@@ -163,6 +163,40 @@
    "answered": true,
    "seconds": 12.002,
    "notes": []
+  },
+  {
+   "ask": "016-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 182.024,
+   "notes": [
+    "I kept the scene 5 line 'Think about what hung on the next few minutes.' as the film's single audience instruction. It holds the tension right before the nocturne. I removed the scene 3 'Think of that' so the device isn't used twice.",
+    "No optional cuts: in scenes 6 and 7 every sentence carries the memoir/censorship thread, the attempt to rescue Hosenfeld, or how he was remembered. Removing the 1998\u20132000 sentences would orphan 'Andrzej' and drop the subject's death.",
+    "Title and thumbnail match the hook and the 1945 payoff, so they are unchanged."
+   ]
+  },
+  {
+   "ask": "017-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.009,
+   "notes": [
+    "Only four sentences are flagged: the smugglers claim, the quotation with a dropped sentence, 'barely reported', and the Hitler/'saved' question.",
+    "Scene 7 'never learned who his rescuer was' is inferred from the source saying he was told Hosenfeld's identity in 1950, so I marked it supported."
+   ]
+  },
+  {
+   "ask": "018-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.008,
+   "notes": []
   }
  ],
  "vision_calls": []
