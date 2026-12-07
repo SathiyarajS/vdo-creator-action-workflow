@@ -19,6 +19,10 @@ on:
         description: 'Hero moves (two views per shot) instead of the single-picture moves'
         type: boolean
         default: false
+      keyframes:
+        description: 'Moves from several views with computed in-between frames'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -65,7 +69,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
           OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
-        run: python -m code.layered_camera_test --out out --only "${{ inputs.only }}" ${{ inputs.hero && '--hero' || '' }}
+        run: python -m code.layered_camera_test --out out --only "${{ inputs.only }}" ${{ inputs.hero && '--hero' || '' }} ${{ inputs.keyframes && '--keyframes' || '' }}
 
       - name: Put the clips on the layered-camera-output branch
         if: always()
