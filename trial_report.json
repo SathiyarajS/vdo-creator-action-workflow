@@ -1,0 +1,164 @@
+[
+ {
+  "name": "arc_desk",
+  "mode": "full",
+  "views": 5,
+  "tries": [
+   {
+    "view": "6.3.1-v1",
+    "try": 1,
+    "step": 0.0236,
+    "face_similarity": 0.864,
+    "ok": true
+   },
+   {
+    "view": "6.3.1-v2",
+    "try": 1,
+    "step": 0.0335,
+    "face_similarity": 0.675,
+    "ok": true
+   },
+   {
+    "view": "6.3.1-v3",
+    "try": 1,
+    "step": 0.0296,
+    "face_similarity": 0.751,
+    "ok": true
+   },
+   {
+    "view": "6.3.1-v4",
+    "try": 1,
+    "step": 0.0222,
+    "face_similarity": 0.649,
+    "ok": true
+   }
+  ],
+  "film_seconds": 1242.3,
+  "seconds": 1299.9,
+  "used": {
+   "depth": "depth_anything_v2_small",
+   "faces": "sface",
+   "between": "film"
+  }
+ },
+ {
+  "name": "crane_march",
+  "mode": "full",
+  "views": 5,
+  "tries": [
+   {
+    "view": "3.4-v1",
+    "try": 1,
+    "step": 0.0362,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "3.4-v2",
+    "try": 1,
+    "step": 0.025,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "3.4-v3",
+    "try": 1,
+    "step": 0.0326,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "3.4-v4",
+    "try": 1,
+    "step": 0.0087,
+    "face_similarity": null,
+    "ok": true
+   }
+  ],
+  "film_seconds": 1242.6,
+  "seconds": 1307.6,
+  "used": {
+   "depth": "depth_anything_v2_small",
+   "faces": "sface",
+   "between": "film"
+  }
+ },
+ {
+  "name": "push_walk",
+  "mode": "empty",
+  "views": 5,
+  "tries": [
+   {
+    "view": "2.4-v1",
+    "try": 1,
+    "step": 0.0005,
+    "face_similarity": null,
+    "ok": false
+   },
+   {
+    "view": "2.4-v1",
+    "try": 2,
+    "step": 0.0069,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "2.4-v2",
+    "try": 1,
+    "step": 0.0021,
+    "face_similarity": null,
+    "ok": false
+   },
+   {
+    "view": "2.4-v2",
+    "try": 2,
+    "step": 0.0158,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "2.4-v3",
+    "try": 1,
+    "step": 0.0077,
+    "face_similarity": null,
+    "ok": true
+   },
+   {
+    "view": "2.4-v4",
+    "try": 1,
+    "step": 0.0079,
+    "face_similarity": null,
+    "ok": true
+   }
+  ],
+  "feet_track": [
+   [
+    567.0,
+    701.0
+   ],
+   [
+    556.5,
+    700.2
+   ],
+   [
+    548.8,
+    702.8
+   ],
+   [
+    542.0,
+    690.3
+   ],
+   [
+    541.0,
+    686.7
+   ]
+  ],
+  "seconds": 1341.9,
+  "used": {
+   "depth": "depth_anything_v2_small",
+   "faces": "sface",
+   "between": "film",
+   "fill": "lama"
+  }
+ }
+]
