@@ -23,6 +23,10 @@ on:
         description: 'Moves from several views with computed in-between frames'
         type: boolean
         default: false
+      trial:
+        description: 'Camera trial with open models (FILM, Depth Anything, LaMa, SFace)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -30,7 +34,7 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 80
     steps:
       - name: Check out the pipeline code
         uses: actions/checkout@v4
@@ -64,7 +68,24 @@ jobs:
         if: steps.scene_models.outputs.cache-hit != 'true'
         run: python deploy/fetch_scene_models.py assets/models
 
+      - name: Open models for the trial (PyTorch CPU and the model files)
+        if: inputs.trial
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          python -c "from code import open_models as om; om.fetch()"
+          ls -la assets/open-models
+
+      - name: Camera trial
+        if: inputs.trial
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
+          OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
+          OMP_NUM_THREADS: '4'
+        run: python -m code.camera_trial --out out --only "${{ inputs.only }}"
+
       - name: Make the pictures and render the camera moves
+        if: ${{ !inputs.trial }}
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
