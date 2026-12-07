@@ -15,6 +15,10 @@ on:
         description: 'Beats to test, comma separated (blank: all four)'
         required: false
         default: ''
+      hero:
+        description: 'Hero moves (two views per shot) instead of the single-picture moves'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -61,7 +65,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
           OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
-        run: python -m code.layered_camera_test --out out --only "${{ inputs.only }}"
+        run: python -m code.layered_camera_test --out out --only "${{ inputs.only }}" ${{ inputs.hero && '--hero' || '' }}
 
       - name: Put the clips on the layered-camera-output branch
         if: always()
@@ -70,7 +74,7 @@ jobs:
         run: |
           [ -d out ] || exit 0
           mkdir -p /tmp/pub && cd out
-          find . \( -name '*.mp4' -o -name '*.jpg' -o -name '*.png' -o -name 'report.json' \) \
+          find . \( -name '*.mp4' -o -name '*.jpg' -o -name '*.png' -o -name '*report.json' \) \
             -not -path './images/*' -exec cp --parents {} /tmp/pub/ \;
           cd /tmp/pub
           git init -q -b layered-camera-output
@@ -85,7 +89,8 @@ jobs:
         with:
           name: layered-camera-test
           path: |
-            out/report.json
+            out/*.json
+            out/*.mp4
             out/reel.mp4
             out/*/*.mp4
             out/*/*.jpg
