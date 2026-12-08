@@ -389,6 +389,8 @@ jobs:
           POLLINATIONS_REFERENCE_MODEL: ${{ vars.POLLINATIONS_REFERENCE_MODEL }}
           IMAGE_WORKERS: ${{ vars.IMAGE_WORKERS }}
           IMAGE_LIMIT: ${{ vars.IMAGE_LIMIT || '150' }}
+          # Depth model: depth_anything_v2 (default) or midas.
+          DEPTH_MODEL: ${{ vars.DEPTH_MODEL || 'depth_anything_v2' }}
           AMAZON_AFFILIATE_TAG: ${{ vars.AMAZON_AFFILIATE_TAG }}
           VOICE_BASS: ${{ vars.VOICE_BASS }}
           VOICE_GRAVEL: ${{ vars.VOICE_GRAVEL }}
