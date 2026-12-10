@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 12:21:06 UTC
+# Run status at 2026-12-10 12:26:10 UTC
 
-- Job running for 30m35s
-- Director deadline in 2h14m
+- Job running for 35m39s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 24 asks answered
-- Waiting asks: 025-shot_cards (waiting 7m50s)
+- Director: running, 30 asks answered
+- Waiting asks: 031-archive_match (waiting 0m05s)
 
 ## Steps
 **film**: in_progress 
@@ -48,18 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 12:02:21Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 12:02:21Z ask 013-table_read written (8876 chars, 0 attachments); waiting
-2026-12-10 12:02:37Z ask 013-table_read answered after 16s
-2026-12-10 12:03:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 12:03:05Z ask 014-repair written (158382 chars, 0 attachments); waiting
-2026-12-10 12:05:43Z ask 014-repair answered after 158s; notes: ["No optional cuts: scenes 6 and 7 carry the peak choice, the documented KGB response and the necessary method controversy; the library order and the Rostropovich/Odom lines extend the book's survival thread rather than detour.", "Pinned question replaced: the original borrowed the film's own circumstances (a hidden piece of a banned book, prison). The new one keeps the theme (entrusting what must not be lost) but any viewer can answer it.", "Description corrected in the same response as scene 5's body fix ('never lets it exist whole' -> 'never works on it whole') and to stop calling a nineteen-month correspondence 'a few lines'."]
-2026-12-10 12:06:10Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 12:06:10Z ask 015-fact_check written (92172 chars, 0 attachments); waiting
-2026-12-10 12:07:12Z ask 015-fact_check answered after 62s; notes: ['Scene 5 and short 4 say the original went to Susi. The facts say the original typed manuscript went to Susi (f297), and the article says the original handwritten script was kept by Heli Susi. The two sources differ slightly, so I left the wording as supported.', "The year 1991 appears twice (closing and short 5) but is not in the source. Replace it with 'the collapse of the Soviet Union'."]
-2026-12-10 12:07:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 12:07:34Z ask 016-fact_check written (92304 chars, 0 attachments); waiting
-2026-12-10 12:08:36Z ask 016-fact_check answered after 62s; notes: ['Every sentence checked against the facts and article; none is contradicted or invented. Mild glosses (SMERSH as counter-intelligence, The Trail carried in memory) are fair readings of the sources and are marked supported.']
 2026-12-10 12:09:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
 2026-12-10 12:09:13Z ask 017-idea_check written (165576 chars, 0 attachments); waiting
 2026-12-10 12:09:55Z ask 017-idea_check answered after 42s; notes: ['Narration is well supported by the FACTS; no corrections needed. The Gulag Archipelago dispute (Getty, Wheatcroft, Applebaum) is stated once in scene 7 and left as written.', "The KGB poisoning is already told as 'allegedly' in scene 5."]
@@ -78,6 +66,18 @@
 2026-12-10 12:13:07Z ask 024-character_registry written (21162 chars, 0 attachments); waiting
 2026-12-10 12:13:15Z ask 024-character_registry answered after 8s; notes: ["The source mentions Solzhenitsyn's tumor/cancer (went into remission) and a poisoning that left him seriously ill. Both are illnesses and neither is stated as a lasting visible condition. Nothing is stated for the other people, so none are listed."]
 2026-12-10 12:13:15Z ask 025-shot_cards written (65273 chars, 0 attachments); waiting
+2026-12-10 12:22:06Z ask 025-shot_cards answered after 530s; notes: ["Scene 7 shot 7.2+ graphic 'compare' planned on 7.1 (21 words, slightly over 20 by design).", 'Shots 3.5-3.7 split one long sentence into three pictures because each clause brings a new thing to see.', 'Shot 4.10 carries a numbers graphic; the picture keeps one empty side for it.', "Voronyanskaya's gender is never stated or implied in any card field; the narration's own pronouns are left to the voice.", 'Only one still life per scene; 1.9, 3.15, 4.4, 4.7, 7.3 and 7.9 are reuse callbacks, never two reuse in a row beyond the limit.']
+2026-12-10 12:22:06Z ask 026-visual_director written (51992 chars, 0 attachments); waiting
+2026-12-10 12:22:42Z ask 026-visual_director answered after 36s; notes: ['1.14 and 5.8: dropped f296 (other scene / mixes 1944 and 1945) and kept a single fact each.', '5.7 now shows the finished copies as objects instead of a third process image; 4.8 goes to a close on the writing hand; 2.2 moves in to medium_close.']
+2026-12-10 12:22:42Z ask 027-shot_prompts written (12407 chars, 0 attachments); waiting
+2026-12-10 12:22:56Z ask 027-shot_prompts answered after 14s
+2026-12-10 12:22:56Z ask 028-prompt_writer written (9028 chars, 0 attachments); waiting
+2026-12-10 12:23:08Z ask 028-prompt_writer answered after 12s; notes: ["Supplied age_display values (about 68-72, about 46-51) belong to the 1965-1969 event_time, not the 1945 cell, and contradict the card's older/younger men; no numeric ages stated, only the card's 'older man' and 'younger man'.", 'Trimmed the prompt to about 50 content words to fit the word limit; same image, people and composition.']
+2026-12-10 12:23:08Z ask 029-visual_reviewer written (207769 chars, 0 attachments); waiting
+2026-12-10 12:25:06Z ask 029-visual_reviewer answered after 118s
+2026-12-10 12:25:06Z ask 030-visual_director written (52330 chars, 0 attachments); waiting
+2026-12-10 12:25:44Z ask 030-visual_director answered after 38s; notes: ['2.1 moves to an earthworks work site and 2.3 to bricklaying at Ekibastuz; neither shows the compound, so 1.16 stays the only camp-overview picture.', '6.3 shows the consequence of the five days, the manuscript taken, rather than a second view of the interrogation room; it avoids staging the later death, which the narration does not reach.', '1.14 event_time reset to 1945 so ages resolve to about 48 and 27.']
+2026-12-10 12:26:04Z ask 031-archive_match written (28756 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -107,4 +107,22 @@
 2026-12-10 12:13:07,955 INFO Director: ask 024-character_registry written (21162 chars, 0 attachments); waiting
 2026-12-10 12:13:15,957 INFO Director: ask 024-character_registry answered after 8s; notes: ["The source mentions Solzhenitsyn's tumor/cancer (went into remission) and a poisoning that left him seriously ill. Both are illnesses and neither is stated as a lasting visible condition. Nothing is stated for the other people, so none are listed."]
 2026-12-10 12:13:15,962 INFO Director: ask 025-shot_cards written (65273 chars, 0 attachments); waiting
+2026-12-10 12:22:06,017 INFO Director: ask 025-shot_cards answered after 530s; notes: ["Scene 7 shot 7.2+ graphic 'compare' planned on 7.1 (21 words, slightly over 20 by design).", 'Shots 3.5-3.7 split one long sentence into three pictures because each clause brings a new thing to see.', 'Shot 4.10 carries a numbers graphic; the picture keeps one empty side for it.', "Voronyanskaya's gender is never stated or implied in any card field; the narration's own pronouns are left to the voice.", 'Only one still life per scene; 1.9, 3.15, 4.4, 4.7, 7.3 and 7.9 are reuse callbacks, never two reuse in a row beyond the limit.']
+2026-12-10 12:22:06,053 WARNING Visual direction validation found 8 issue(s); running one bounded Director repair
+2026-12-10 12:22:06,055 INFO Director: ask 026-visual_director written (51992 chars, 0 attachments); waiting
+2026-12-10 12:22:42,059 INFO Director: ask 026-visual_director answered after 36s; notes: ['1.14 and 5.8: dropped f296 (other scene / mixes 1944 and 1945) and kept a single fact each.', '5.7 now shows the finished copies as objects instead of a third process image; 4.8 goes to a close on the writing hand; 2.2 moves in to medium_close.']
+2026-12-10 12:22:42,107 INFO Director: ask 027-shot_prompts written (12407 chars, 0 attachments); waiting
+2026-12-10 12:22:56,109 INFO Director: ask 027-shot_prompts answered after 14s
+2026-12-10 12:22:56,111 INFO Director: ask 028-prompt_writer written (9028 chars, 0 attachments); waiting
+2026-12-10 12:23:08,113 INFO Director: ask 028-prompt_writer answered after 12s; notes: ["Supplied age_display values (about 68-72, about 46-51) belong to the 1965-1969 event_time, not the 1945 cell, and contradict the card's older/younger men; no numeric ages stated, only the card's 'older man' and 'younger man'.", 'Trimmed the prompt to about 50 content words to fit the word limit; same image, people and composition.']
+2026-12-10 12:23:08,138 INFO Director: ask 029-visual_reviewer written (207769 chars, 0 attachments); waiting
+2026-12-10 12:25:06,151 INFO Director: ask 029-visual_reviewer answered after 118s
+2026-12-10 12:25:06,154 INFO Director: ask 030-visual_director written (52330 chars, 0 attachments); waiting
+2026-12-10 12:25:44,158 INFO Director: ask 030-visual_director answered after 38s; notes: ['2.1 moves to an earthworks work site and 2.3 to bricklaying at Ekibastuz; neither shows the compound, so 1.16 stays the only camp-overview picture.', '6.3 shows the consequence of the five days, the manuscript taken, rather than a second view of the interrogation room; it avoids staging the later death, which the narration does not reach.', '1.14 event_time reset to 1945 so ages resolve to about 48 and 27.']
+2026-12-10 12:25:44,239 INFO Story scope: event_sequence (writer) -- arrest in 1945 for private letters; the camps and exile, writing from memory; One Day published, then the thaw ends and the KGB seizes his papers; The Gulag Archipelago written and hidden in pieces; the typist's interrogation and the decision to publish in Paris; deportation in 1974 -- One linked chain carries the film: words on paper put him in prison, so he learned to keep his great book in pieces, and getting it out cost a life and his country; childhood and the later political views are left out.
+::notice title=Film story::Story scope: event_sequence (writer) -- arrest in 1945 for private letters; the camps and exile, writing from memory; One Day published, then the thaw ends and the KGB seizes his papers; The Gulag Archipelago written and hidden in pieces; the typist's interrogation and the decision to publish in Paris; deportation in 1974 -- One linked chain carries the film: words on paper put him in prison, so he learned to keep his great book in pieces, and getting it out cost a life and his country; childhood and the later political views are left out.
+2026-12-10 12:25:44,446 INFO Director pauses placed: 14
+2026-12-10 12:25:44,446 WARNING Hook narration runs 6.00s, past the 5.3s planned name reveal
+2026-12-10 12:25:50,543 INFO Archive search: story terms ['Arnold Susi', 'Gulag Archipelago', 'Nobel Prize', 'East Prussia', 'Red Army']
+2026-12-10 12:26:04,656 INFO Director: ask 031-archive_match written (28756 chars, 0 attachments); waiting
 ```
