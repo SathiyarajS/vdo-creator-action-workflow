@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 18:21:03 UTC
+# Run status at 2026-12-10 18:26:08 UTC
 
-- Job running for 20m34s
-- Director deadline in 2h24m
+- Job running for 25m39s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 20 asks answered
-- Waiting asks: 021-montage (waiting 0m32s)
+- Director: running, 25 asks answered
+- Waiting asks: 026-shot_cards (waiting 3m36s)
 
 ## Steps
 **film**: in_progress 
@@ -48,16 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:06:31Z ask 010-article_sweep answered after 64s
-2026-12-10 18:07:03Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:07:03Z ask 011-ask_source written (52531 chars, 0 attachments); waiting
-2026-12-10 18:07:15Z ask 011-ask_source answered after 12s; notes: ['The question assumes Arnold Susi handed the manuscript to his daughter. The article never says so, so the answer states that gap instead of filling it.']
-2026-12-10 18:07:19Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:07:19Z ask 012-ask_source written (52593 chars, 0 attachments); waiting
-2026-12-10 18:07:33Z ask 012-ask_source answered after 14s; notes: ['The article does not mention microfilm copies, so that part of the question is unanswered. Everything else rests on the quoted sentences.']
-2026-12-10 18:10:49Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:10:49Z ask 013-table_read written (8921 chars, 0 attachments); waiting
-2026-12-10 18:11:09Z ask 013-table_read answered after 20s
 2026-12-10 18:11:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
 2026-12-10 18:11:13Z ask 014-repair written (158186 chars, 0 attachments); waiting
 2026-12-10 18:13:55Z ask 014-repair answered after 162s; notes: ['Kept the hook, reveal and title. They raise the hidden-book-in-pieces tension that scenes 4-7 deliver and pay off.', "Kept 'Remember that name.' in scene 1, although it speaks to the audience. It plants Arnold Susi, who pays off in scenes 4 and 7, so it does a job, unlike 'Think of that.'", "Chose to cut the 1990/1994 return rather than reorder it: the film's thread is the book, and the closing line lands best right after the original survives the state.", "Did not change the closing consequence. It is a deliberate callback to 'One arrest could not take it all.' and is supported by f300 and f93.", "Description: 'a typist paid with her life' is a narrator verdict that frames her death as a price. It is replaced with the documented sequence (f293, f116, f294), as the narration tells it.", "The pinned question borrowed the typist's death and the book, so 'closing' gives a question on the same theme that any viewer can answer."]
@@ -78,6 +68,16 @@
 2026-12-10 18:19:50Z ask 020-poster written (229178 chars, 0 attachments); waiting
 2026-12-10 18:20:30Z ask 020-poster answered after 40s; notes: ['Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived.']
 2026-12-10 18:20:31Z ask 021-montage written (829386 chars, 0 attachments); waiting
+2026-12-10 18:21:05Z ask 021-montage answered after 34s; notes: ['I did not read parts 9 to 13 of the ask. The tool I would have used to read them was denied, and I only used the Read tool for the parts I opened. The three numbered facts (f299 to f301), the rules and the output format were all in parts 1 and 15, which I did read in full.', "None of the three facts gives a year or an age. I kept the period to 'the 1960s' and gave no age.", 'Each prompt is one beat. Image 1 shows pressure and isolation (f299). Image 2 shows resolve, with the manuscript split into small bundles and a car outside the window for the surveillance (f300). Image 3 shows the parts being handed to a trusted friend in the suburbs (f301).', 'No close-up faces. The shots are a back view, an over-shoulder shot and a profile in shadow.']
+2026-12-10 18:21:39Z ask 022-narration written (463 chars, 0 attachments); waiting
+2026-12-10 18:21:53Z ask 022-narration answered after 14s; notes: ["Kept the name and the book that defines him; used the possessive rather than 'wrote' so it claims no more than the original line says."]
+2026-12-10 18:21:55Z ask 023-character_registry written (14950 chars, 0 attachments); waiting
+2026-12-10 18:22:09Z ask 023-character_registry answered after 14s
+2026-12-10 18:22:11Z ask 024-character_registry written (20692 chars, 0 attachments); waiting
+2026-12-10 18:22:21Z ask 024-character_registry answered after 10s; notes: ["The source states heritage only for Solzhenitsyn's parents (father of Russian descent, mother of Ukrainian descent, father of Cossack origin). A relative's heritage is not the person's, so he is omitted. No heritage is stated for any other listed person."]
+2026-12-10 18:22:21Z ask 025-character_registry written (21162 chars, 0 attachments); waiting
+2026-12-10 18:22:31Z ask 025-character_registry answered after 10s; notes: ["The source names no lasting visible disability for any listed person. Solzhenitsyn's tumor/cancer and the 1971 poisoning illness are illnesses, not lasting visible conditions."]
+2026-12-10 18:22:31Z ask 026-shot_cards written (61136 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -94,4 +94,19 @@
 2026-12-10 18:19:50,656 INFO Director: ask 020-poster written (229178 chars, 0 attachments); waiting
 2026-12-10 18:20:30,661 INFO Director: ask 020-poster answered after 40s; notes: ['Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived.']
 2026-12-10 18:20:31,549 INFO Director: ask 021-montage written (829386 chars, 0 attachments); waiting
+2026-12-10 18:21:05,553 INFO Director: ask 021-montage answered after 34s; notes: ['I did not read parts 9 to 13 of the ask. The tool I would have used to read them was denied, and I only used the Read tool for the parts I opened. The three numbered facts (f299 to f301), the rules and the output format were all in parts 1 and 15, which I did read in full.', "None of the three facts gives a year or an age. I kept the period to 'the 1960s' and gave no age.", 'Each prompt is one beat. Image 1 shows pressure and isolation (f299). Image 2 shows resolve, with the manuscript split into small bundles and a car outside the window for the surveillance (f300). Image 3 shows the parts being handed to a trusted friend in the suburbs (f301).', 'No close-up faces. The shots are a back view, an over-shoulder shot and a profile in shadow.']
+2026-12-10 18:21:05,559 INFO Length plan: 326 ledger facts -> 1068 words, 300-360s
+2026-12-10 18:21:09,081 INFO Estimated timings for 1 untimed word(s): again
+2026-12-10 18:21:19,836 INFO Estimated timings for 11 untimed word(s): went into remission He would turn that ward into a novel
+2026-12-10 18:21:39,340 INFO Director: ask 022-narration written (463 chars, 0 attachments); waiting
+2026-12-10 18:21:53,342 INFO Director: ask 022-narration answered after 14s; notes: ["Kept the name and the book that defines him; used the possessive rather than 'wrote' so it claims no more than the original line says."]
+2026-12-10 18:21:53,343 INFO Name reveal ran 5.30s; using 'This is Aleksandr Solzhenitsyn.'
+2026-12-10 18:21:55,437 WARNING Submitted narration runs 423.5s, outside the 300-360s target; keeping it
+2026-12-10 18:21:55,450 INFO Director: ask 023-character_registry written (14950 chars, 0 attachments); waiting
+2026-12-10 18:22:09,452 INFO Director: ask 023-character_registry answered after 14s
+2026-12-10 18:22:11,609 INFO Director: ask 024-character_registry written (20692 chars, 0 attachments); waiting
+2026-12-10 18:22:21,610 INFO Director: ask 024-character_registry answered after 10s; notes: ["The source states heritage only for Solzhenitsyn's parents (father of Russian descent, mother of Ukrainian descent, father of Cossack origin). A relative's heritage is not the person's, so he is omitted. No heritage is stated for any other listed person."]
+2026-12-10 18:22:21,612 INFO Director: ask 025-character_registry written (21162 chars, 0 attachments); waiting
+2026-12-10 18:22:31,614 INFO Director: ask 025-character_registry answered after 10s; notes: ["The source names no lasting visible disability for any listed person. Solzhenitsyn's tumor/cancer and the 1971 poisoning illness are illnesses, not lasting visible conditions."]
+2026-12-10 18:22:31,619 INFO Director: ask 026-shot_cards written (61136 chars, 0 attachments); waiting
 ```
