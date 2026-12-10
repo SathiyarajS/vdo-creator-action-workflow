@@ -163,6 +163,67 @@
     "Only one flag: scene 1 gives 'the boss' to both men; the source gives it to Solzhenitsyn alone.",
     "The 'original' manuscript is typed and proofread in the Susi fact (f292) but handwritten in the Heli Susi fact (f93). Both are in the sources, so I marked the lines supported. The film should not say which kind of original it is."
    ]
+  },
+  {
+   "ask": "016-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.008,
+   "notes": [
+    "Only one flag: the Getty line names one historian but says 'historians such as'. The facts cite no other historian who criticizes the method. Fix by saying 'the historian J. Arch Getty'.",
+    "The original manuscript is described two ways. The facts say Susi received the typed original. The article says Susi's daughter Heli kept the original handwritten script. The script treats both as 'the original' and does not contradict the facts, but a stricter edit could say 'a manuscript'."
+   ]
+  },
+  {
+   "ask": "017-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.008,
+   "notes": [
+    "Checked every sentence against the facts and article; nothing is contradicted or unsupported.",
+    "Minor wording to watch, not worth a rewrite: 'sold out at once' (source: 'quickly sold out'); 'one part at a time' (source: 'only parts of the manuscript at any one time'); 'for words on paper' leaves out the Resolution No. 1 program found with the letters; Voronyanskaya's death is told as 'found dead', and the article gives only Solzhenitsyn's account that she hanged herself."
+   ]
+  },
+  {
+   "ask": "018-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 38.005,
+   "notes": [
+    "No corrections: narration matches the facts; Voronyanskaya's account is already attributed to Solzhenitsyn and Getty's criticism is already stated once.",
+    "No quotation added: none of the quotation facts fits a scene the narration does not already tell; existing quotes kept."
+   ]
+  },
+  {
+   "ask": "019-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 38.005,
+   "notes": [
+    "Payoff is scene 7: the film's question is the book's survival, and it lands when the state expels the man but the book is already out and the original is still safe with Heli Susi; scene 6 is the emotional low point and the decision that turns to it.",
+    "Physical description left empty: none of the facts describe how he looked.",
+    "Montage: story drafts in the map case (early concrete evidence), parts of the book hidden with friends across Moscow (the capability that keeps it alive), the decision to publish in Paris (the threshold).",
+    "Scene 6 visual world is the empty stairwell, without a body: the facts give the place and date, and the death stays off screen."
+   ]
+  },
+  {
+   "ask": "020-poster",
+   "stage": "poster",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 40.005,
+   "notes": [
+    "Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived."
+   ]
   }
  ],
  "vision_calls": []

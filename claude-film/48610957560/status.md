@@ -1,9 +1,10 @@
-# Run status at 2026-12-10 18:15:59 UTC
+# Run status at 2026-12-10 18:21:03 UTC
 
-- Job running for 15m30s
-- Director deadline in 2h29m
-- Director: running, 15 asks answered
-- Waiting asks: 016-fact_check (waiting 0m03s)
+- Job running for 20m34s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 20 asks answered
+- Waiting asks: 021-montage (waiting 0m32s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (234s)
 - 18. Reuse the earlier narration when its facts match: completed success (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (717s)
+- 20. Report the writer session: completed success (1s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -47,18 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:02:44Z ask 004-ledger answered after 0s
-2026-12-10 18:02:44Z ask 005-ledger answered after 0s
-2026-12-10 18:03:48Z ask 002-ledger answered after 64s
-2026-12-10 18:03:48Z ask 006-ledger written (18170 chars, 0 attachments); waiting
-2026-12-10 18:04:02Z ask 006-ledger answered after 14s
-2026-12-10 18:04:04Z ask 007-ledger written (12344 chars, 0 attachments); answered from an earlier run (008-ledger)
-2026-12-10 18:04:04Z ask 007-ledger answered after 0s
-2026-12-10 18:04:04Z ask 008-ledger written (9284 chars, 0 attachments); answered from an earlier run (009-ledger)
-2026-12-10 18:04:04Z ask 008-ledger answered after 0s
-2026-12-10 18:04:05Z ask 009-dossier written (214335 chars, 0 attachments); waiting
-2026-12-10 18:05:27Z ask 009-dossier answered after 82s
-2026-12-10 18:05:27Z ask 010-article_sweep written (70932 chars, 0 attachments); waiting
 2026-12-10 18:06:31Z ask 010-article_sweep answered after 64s
 2026-12-10 18:07:03Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
 2026-12-10 18:07:03Z ask 011-ask_source written (52531 chars, 0 attachments); waiting
@@ -77,4 +66,32 @@
 2026-12-10 18:15:40Z ask 015-fact_check answered after 58s; notes: ["Only one flag: scene 1 gives 'the boss' to both men; the source gives it to Solzhenitsyn alone.", "The 'original' manuscript is typed and proofread in the Susi fact (f292) but handwritten in the Heli Susi fact (f93). Both are in the sources, so I marked the lines supported. The film should not say which kind of original it is."]
 2026-12-10 18:15:56Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
 2026-12-10 18:15:56Z ask 016-fact_check written (89754 chars, 0 attachments); waiting
+2026-12-10 18:16:56Z ask 016-fact_check answered after 60s; notes: ["Only one flag: the Getty line names one historian but says 'historians such as'. The facts cite no other historian who criticizes the method. Fix by saying 'the historian J. Arch Getty'.", "The original manuscript is described two ways. The facts say Susi received the typed original. The article says Susi's daughter Heli kept the original handwritten script. The script treats both as 'the original' and does not contradict the facts, but a stricter edit could say 'a manuscript'."]
+2026-12-10 18:17:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:17:01Z ask 017-fact_check written (89749 chars, 0 attachments); waiting
+2026-12-10 18:18:01Z ask 017-fact_check answered after 60s; notes: ['Checked every sentence against the facts and article; nothing is contradicted or unsupported.', "Minor wording to watch, not worth a rewrite: 'sold out at once' (source: 'quickly sold out'); 'one part at a time' (source: 'only parts of the manuscript at any one time'); 'for words on paper' leaves out the Resolution No. 1 program found with the letters; Voronyanskaya's death is told as 'found dead', and the article gives only Solzhenitsyn's account that she hanged herself."]
+2026-12-10 18:18:30Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:18:34Z ask 018-idea_check written (163493 chars, 0 attachments); waiting
+2026-12-10 18:19:12Z ask 018-idea_check answered after 38s; notes: ["No corrections: narration matches the facts; Voronyanskaya's account is already attributed to Solzhenitsyn and Getty's criticism is already stated once.", 'No quotation added: none of the quotation facts fits a scene the narration does not already tell; existing quotes kept.']
+2026-12-10 18:19:12Z ask 019-screenplay written (19591 chars, 0 attachments); waiting
+2026-12-10 18:19:50Z ask 019-screenplay answered after 38s; notes: ["Payoff is scene 7: the film's question is the book's survival, and it lands when the state expels the man but the book is already out and the original is still safe with Heli Susi; scene 6 is the emotional low point and the decision that turns to it.", 'Physical description left empty: none of the facts describe how he looked.', 'Montage: story drafts in the map case (early concrete evidence), parts of the book hidden with friends across Moscow (the capability that keeps it alive), the decision to publish in Paris (the threshold).', 'Scene 6 visual world is the empty stairwell, without a body: the facts give the place and date, and the death stays off screen.']
+2026-12-10 18:19:50Z ask 020-poster written (229178 chars, 0 attachments); waiting
+2026-12-10 18:20:30Z ask 020-poster answered after 40s; notes: ['Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived.']
+2026-12-10 18:20:31Z ask 021-montage written (829386 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-10 18:18:30,678 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:18:31,715 INFO Run 20261210T181830Z-3cbd0c41162d: selected Aleksandr Solzhenitsyn
+2026-12-10 18:18:32,417 INFO Verified Aleksandr Solzhenitsyn -> Aleksandr Solzhenitsyn via wikidata Q34474
+2026-12-10 18:18:34,064 INFO Verified source and portrait; generating grounded script
+2026-12-10 18:18:34,069 INFO Director: ask 018-idea_check written (163493 chars, 0 attachments); waiting
+2026-12-10 18:19:12,075 INFO Director: ask 018-idea_check answered after 38s; notes: ["No corrections: narration matches the facts; Voronyanskaya's account is already attributed to Solzhenitsyn and Getty's criticism is already stated once.", 'No quotation added: none of the quotation facts fits a scene the narration does not already tell; existing quotes kept.']
+2026-12-10 18:19:12,116 INFO Director: ask 019-screenplay written (19591 chars, 0 attachments); waiting
+2026-12-10 18:19:50,121 INFO Director: ask 019-screenplay answered after 38s; notes: ["Payoff is scene 7: the film's question is the book's survival, and it lands when the state expels the man but the book is already out and the original is still safe with Heli Susi; scene 6 is the emotional low point and the decision that turns to it.", 'Physical description left empty: none of the facts describe how he looked.', 'Montage: story drafts in the map case (early concrete evidence), parts of the book hidden with friends across Moscow (the capability that keeps it alive), the decision to publish in Paris (the threshold).', 'Scene 6 visual world is the empty stairwell, without a body: the facts give the place and date, and the death stays off screen.']
+2026-12-10 18:19:50,130 INFO Story scope: event_sequence (writer) -- arrest over private letters (1945); camps and exile, writing without paper; One Day published under Khrushchev (1962); the thaw ends; The Gulag Archipelago written and hidden in pieces; the KGB finds a copy; the typist's death; publication in Paris (1973); deportation (1974) and the hidden original outlasting the Soviet Union -- The film is the life of one forbidden book: why words on paper were dangerous to him, how he hid it, what it cost when a copy was found, and how it outlasted the state.
+2026-12-10 18:19:50,656 INFO Director: ask 020-poster written (229178 chars, 0 attachments); waiting
+2026-12-10 18:20:30,661 INFO Director: ask 020-poster answered after 40s; notes: ['Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived.']
+2026-12-10 18:20:31,549 INFO Director: ask 021-montage written (829386 chars, 0 attachments); waiting
 ```

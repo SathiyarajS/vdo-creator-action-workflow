@@ -1,50 +1,12 @@
 {
- "round": 1,
+ "round": 3,
  "max_rounds": 3,
- "flagged": [
-  {
-   "part": "scene 1",
-   "sentence": "In Moscow's Lubyanka prison, he was interrogated.",
-   "kind": "code",
-   "issue": "the name \"Moscow's Lubyanka\" is not in the article"
-  },
-  {
-   "part": "scene 3",
-   "sentence": "After Nikita Khrushchev's Secret Speech in 1956, Solzhenitsyn was freed from exile and cleared.",
-   "kind": "code",
-   "issue": "the name \"Nikita Khrushchev's Secret Speech\" is not in the article"
-  },
-  {
-   "part": "scene 7",
-   "sentence": "In January 1974, Pravda, the Party's newspaper, accused him of \"pathological hatred\" for the country where he was born.",
-   "kind": "code",
-   "issue": "the name \"Party's\" is not in the article"
-  },
-  {
-   "part": "scene 7",
-   "sentence": "Inside the Politburo, the options were prison again, or expulsion.",
-   "kind": "code",
-   "issue": "the name 'Inside' is not in the article"
-  },
-  {
-   "part": "short 2",
-   "sentence": "Owning his new book, The Gulag Archipelago, risked a long prison sentence.",
-   "kind": "code",
-   "issue": "the name 'Owning' is not in the article"
-  },
-  {
-   "part": "scene 1",
-   "sentence": "For nineteen months, he and a friend, Nikolai Vitkevich, had traded letters criticizing Stalin, whom they called \"the boss.\"",
-   "kind": "overstated",
-   "issue": "The source says Solzhenitsyn used the epithet; it does not say both men did.",
-   "evidence": "in which they criticized the Soviet state and the conduct of the war by Joseph Stalin, whom Solzhenitsyn called hozyain ('the boss')"
-  }
- ],
+ "flagged": [],
  "sentence_check": "done",
- "clean": false,
+ "clean": true,
  "length": {
-  "words": 1069,
-  "seconds": 440,
+  "words": 1068,
+  "seconds": 439,
   "target_words": [
    720,
    870
@@ -58,8 +20,8 @@
  },
  "short_length": {
   "beats": 4,
-  "words": 83,
-  "seconds": 33,
+  "words": 88,
+  "seconds": 35,
   "target_seconds": [
    30.0,
    40.0
@@ -99,5 +61,5 @@
   "source": "writer",
   "widened": []
  },
- "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
 }
