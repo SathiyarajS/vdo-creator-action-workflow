@@ -1,0 +1,118 @@
+{
+  "short_title": "The Book Hidden in Pieces",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "Aleksandr Solzhenitsyn",
+  "narration": "He hid his own book in pieces across Moscow. Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence. So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell. Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "He hid his own book in pieces across Moscow.",
+      "fact_ids": [
+        "f300",
+        "f301"
+      ],
+      "source_beat_ids": [
+        "4.11",
+        "4.12"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "pieces",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 44
+    },
+    {
+      "n": 2,
+      "narration": "Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence.",
+      "fact_ids": [
+        "f305",
+        "f299"
+      ],
+      "source_beat_ids": [
+        "4.10"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "danger",
+      "caption_treatment": "standard",
+      "start_char": 45,
+      "end_char": 222
+    },
+    {
+      "n": 3,
+      "narration": "So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell.",
+      "fact_ids": [
+        "f300",
+        "f301",
+        "f292",
+        "f291"
+      ],
+      "source_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "original",
+      "caption_treatment": "standard",
+      "start_char": 223,
+      "end_char": 364
+    },
+    {
+      "n": 4,
+      "narration": "Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+      "fact_ids": [
+        "f93"
+      ],
+      "source_beat_ids": [
+        "7.12",
+        "7.13"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "collapsed",
+      "caption_treatment": "impact",
+      "start_char": 365,
+      "end_char": 495
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "The original manuscript, handed to a friend from a prison cell, stayed hidden from the KGB in Estonia by his daughter Heli until the Soviet Union itself collapsed.",
+  "larger_curiosity": "",
+  "word_count": 88,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "Evidence",
+    "source_beat_ids": [
+      "1.10",
+      "4.10",
+      "4.11",
+      "4.12",
+      "4.13",
+      "4.15",
+      "4.16",
+      "5.7",
+      "7.12",
+      "7.13"
+    ],
+    "allowed_fact_ids": [
+      "f291",
+      "f299",
+      "f300",
+      "f301",
+      "f292",
+      "f93",
+      "f305"
+    ],
+    "micro_payoff": "Words on paper are enough to cost him eight years, and in the cell he meets Arnold Susi, a name the film tells us to remember.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}

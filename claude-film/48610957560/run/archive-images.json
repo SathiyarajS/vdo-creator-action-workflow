@@ -1,0 +1,78 @@
+{
+  "enabled": true,
+  "candidates": 14,
+  "proposed": [
+    {
+      "beat": "7.6",
+      "title": "File:Aleksandr Solzhenitsyn 1974crop.jpg",
+      "why": "Portrait of Solzhenitsyn from 14 Feb 1974, the days of his arrest and expulsion."
+    },
+    {
+      "beat": "7.7",
+      "title": "File:De schrijver staat de pers te woord, Bestanddeelnr 927-0023.jpg",
+      "why": "Press photo of him at Heinrich Böll's house in West Germany on 14 Feb 1974, right after deportation."
+    },
+    {
+      "beat": "7.8",
+      "title": "File:De schrijver staat de pers te woord, rechts van hem Heinrich Böll, Bestanddeelnr 927-0024.jpg",
+      "why": "Photo from the same days after expulsion, showing the man whose books were pulled from Soviet libraries."
+    },
+    {
+      "beat": "7.10",
+      "title": "File:De schrijver staat de pers te woord, rechts achter hem Heinrich Böll, Bestanddeelnr 927-0025.jpg",
+      "why": "Photo of him in exile in West Germany in 1974, the year he received his Nobel Prize."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "7.6",
+      "title": "File:Aleksandr Solzhenitsyn 1974crop.jpg",
+      "path": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/media/archive-1.jpg",
+      "shows": "A black-and-white close-up portrait of Aleksandr Solzhenitsyn with a long beard, wearing a light-colored shirt.",
+      "narration": "On 12 February 1974, six weeks after the book left the Paris presses, Solzhenitsyn was arrested.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Solzhenitsyn_1974crop.jpg",
+      "license": "CC0"
+    }
+  ],
+  "rejected": [],
+  "notes": [],
+  "clip_candidates": 1,
+  "described": 13,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:Aleksandr Solzhenitsyn 1974crop.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Aleksandr_Solzhenitsyn_1974crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Aleksandr_Solzhenitsyn_1974crop.jpg",
+      "artist": "Bert Verhoeff for Anefo",
+      "description": "De Russische schrijver Alexander Solzjenitsyn is uitgewezen uit Rusland en verblijft nu in het huis van Heinrich Böll",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "kind": "archival",
+      "width": 1704,
+      "height": 2136,
+      "date": "1974-02-14",
+      "object_name": "Aleksandr Solzhenitsyn 1974crop",
+      "relevance_evidence": "Commons says the file depicts Aleksandr Solzhenitsyn (Q34474)",
+      "seen": {
+        "shows": "A black-and-white close-up portrait of a bearded man in a light collared shirt, standing before a stone wall.",
+        "kind": "photograph",
+        "period": "1970s",
+        "people": "One middle-aged man with swept-back hair and a long beard, wearing a light collared shirt.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/media/archive-1.jpg",
+      "source_dimensions": [
+        1704,
+        2136
+      ],
+      "match": {
+        "beat_id": "7.6",
+        "why": "Portrait of Solzhenitsyn from 14 Feb 1974, the days of his arrest and expulsion.",
+        "shows": "A black-and-white close-up portrait of Aleksandr Solzhenitsyn with a long beard, wearing a light-colored shirt.",
+        "reason": "It shows Solzhenitsyn around the time described, but not his arrest.",
+        "confidence": 0.98
+      }
+    }
+  ]
+}

@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 18:46:26 UTC
+# Run status at 2026-12-10 18:51:30 UTC
 
-- Job running for 45m57s
-- Director deadline in 1h59m
+- Job running for 51m01s
+- Director deadline in 1h53m
 - Film run: running
-- Director: running, 39 asks answered
-- Waiting asks: 040-final_cut (waiting 0m06s)
+- Director: running, 44 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -48,15 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:22:31Z ask 025-character_registry answered after 10s; notes: ["The source names no lasting visible disability for any listed person. Solzhenitsyn's tumor/cancer and the 1971 poisoning illness are illnesses, not lasting visible conditions."]
-2026-12-10 18:22:31Z ask 026-shot_cards written (61136 chars, 0 attachments); waiting
-2026-12-10 18:30:09Z ask 026-shot_cards answered after 458s; notes: ['Scene 1.12, 3.15, 5.7 and 6.7 reuse earlier pictures as deliberate callbacks (letters, the camp day, the hiding places, the typewriter).', 'Several shots over about 8 spoken words are held as one picture (e.g. 1.5, 4.8, 7.12) because their words stay on one moment.', "Elizaveta Voronyanskaya is shown as a woman because the approved narration says 'she' and 'a woman'. Her death is shown only through the empty stairwell and the building, never the body.", 'The Nobel line 5.4 shows the man at home with a closed foreign envelope, not a ceremony; 7.10 shows the medal in hands, not a ceremony.', 'Politburo and KGB figures are unnamed participants; Rostropovich and Arnold Susi are shown without registry ids.']
-2026-12-10 18:30:09Z ask 027-visual_director written (38086 chars, 0 attachments); waiting
-2026-12-10 18:30:37Z ask 027-visual_director answered after 28s; notes: ['1.10: single fact f291 spans 1944-45 background, so declared representative_period (a friendship over time in the cell) rather than single_moment.', '1.5: changed from medium_close over-the-shoulder to a wide dugout view to break the run of close pictures.', '3.1: changed from wide to a medium group shot to break the run of wides; still grounded in f73.', "5.10: fact_ids now f313 (novels circulated illegally), from this scene's pool; continuity_45 holds the loose floorboard and parcel."]
-2026-12-10 18:30:37Z ask 028-shot_prompts written (12955 chars, 0 attachments); waiting
-2026-12-10 18:30:51Z ask 028-shot_prompts answered after 14s
-2026-12-10 18:30:51Z ask 029-visual_reviewer written (181596 chars, 0 attachments); waiting
-2026-12-10 18:33:23Z ask 029-visual_reviewer answered after 152s
 2026-12-10 18:33:23Z ask 030-visual_director written (50307 chars, 0 attachments); waiting
 2026-12-10 18:34:01Z ask 030-visual_director answered after 38s; notes: ['2.7 now an empty village track; 2.8 a close hand-on-coat detail so they differ in subject and scale.', '3.12 moves to the Kremlin wall exterior and 4.1 to a Moscow street, leaving the Politburo room for 3.11 only.', '5.4 moves to the Stockholm waterfront (no ceremony staged) and 5.8 to apartment blocks with one lit window, leaving the home room for 5.6.']
 2026-12-10 18:34:01Z ask 031-prompt_writer written (22077 chars, 0 attachments); waiting
@@ -78,68 +69,77 @@
 2026-12-10 18:45:52Z ask 039-edit_decisions written (13446 chars, 0 attachments); waiting
 2026-12-10 18:46:04Z ask 039-edit_decisions answered after 12s; notes: ['Repair: the two verdict stamps overlapped each other. Only EXPELLED is kept, since it is the outcome the film follows. The shot weighs, so no extra motion is added.']
 2026-12-10 18:46:19Z ask 040-final_cut written (47208 chars, 5 attachments); waiting
+2026-12-10 18:46:31Z ask 040-final_cut answered after 12s; notes: ['No changes to moves, transitions or pictures; I did not open the screening sheets or the shots file, so this is an unreviewed pass-through.', 'Scene 4 card does not fit whole (rows spoken over 21 s, limit 16 s). I chose fit_cards: it will show only its last three rows: a finished typescript, paper and on microfilm, the original went to Arnold Susi.', 'Intro left as it is. No effects, graphics or animations added.']
+2026-12-10 18:47:13Z ask 041-translations written (3664 chars, 0 attachments); waiting
+2026-12-10 18:48:03Z ask 041-translations answered after 50s
+2026-12-10 18:48:03Z ask 042-translations written (3532 chars, 0 attachments); waiting
+2026-12-10 18:48:33Z ask 042-translations answered after 30s
+2026-12-10 18:48:52Z ask 043-short written (25658 chars, 0 attachments); waiting
+2026-12-10 18:49:14Z ask 043-short answered after 22s; notes: ["Beat 2's 'eight years for his letters' rests on f305 (imprisoned 1945 to 1953 for letters to friends), which no listed source beat carries; 4.10 is cited for the f299 danger line. No screen should show more than the spoken 'eight years'.", "f292 calls the original 'typed and proofread' while f93 calls it 'handwritten'; the narration says only 'the original' and 'it', so on-screen text must not call it typed or handwritten.", "Beat 3 says 'met in a prison cell'. f291 names the Lubyanka in 1945, but the narration doesn't, so no Lubyanka label on screen unless it's tied only to the facts and adds clarity.", 'Hook and payoff stay as ordinary impact captions. A title_slam or payoff_card would add little over the spoken words here.']
+2026-12-10 18:49:25Z ask 044-short_visuals written (77794 chars, 0 attachments); waiting
+2026-12-10 18:50:21Z ask 044-short_visuals answered after 56s; notes: ['Shots 3.1 and 3.2 cards were rewritten: the inherited cards showed a handover to Susi and a Lubyanka cell, which their lines do not say. Those scenes now sit on 3.3 and 3.4, where the lines name Susi and the cell.', "Heli Susi's age is kept vague at about 40 because the sources give no exact age; Susi's age is left unstated."]
 ```
 
 ## End of the run log
 ```
-2026-12-10 18:43:16,753 INFO Face detected at (396,185) 272x272
-2026-12-10 18:43:18,675 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:20,712 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:22,668 INFO Face detected at (1606,409) 234x234
-2026-12-10 18:43:24,498 INFO Face detected at (919,266) 121x121
-2026-12-10 18:43:26,474 INFO Face detected at (964,91) 549x549
-2026-12-10 18:43:28,502 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:30,542 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:32,543 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:34,619 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:36,623 INFO Face detected at (286,99) 120x120
-2026-12-10 18:43:38,409 INFO Face detected at (233,87) 132x132
-2026-12-10 18:43:40,311 INFO Face detected at (1294,247) 147x147
-2026-12-10 18:43:42,276 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:44,268 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:46,315 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:48,317 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:50,151 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:53,862 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:55,644 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:43:57,285 INFO Face detected at (1227,227) 201x201
-2026-12-10 18:43:59,177 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:00,918 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:02,706 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:04,614 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:06,601 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:08,633 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:10,464 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:12,536 INFO Face detected at (424,493) 149x149
-2026-12-10 18:44:14,518 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:16,549 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:18,452 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:20,487 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:22,549 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:24,553 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:26,597 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:28,589 INFO Face detected at (207,288) 148x148
-2026-12-10 18:44:30,572 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:32,607 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:34,674 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:36,710 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:38,813 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:40,761 INFO Face detected at (848,300) 192x192
-2026-12-10 18:44:42,781 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:44,883 INFO Face detected at (994,180) 141x141
-2026-12-10 18:44:46,732 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:50,373 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:52,399 INFO Face detected at (871,150) 151x151
-2026-12-10 18:44:54,442 INFO Face detected at (922,478) 301x301
-2026-12-10 18:44:56,442 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:44:58,442 INFO Face detected at (953,134) 145x145
-2026-12-10 18:45:00,306 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:45:02,286 INFO Director: ask 038-edit_decisions written (194406 chars, 0 attachments); waiting
-2026-12-10 18:45:52,293 INFO Director: ask 038-edit_decisions answered after 50s; notes: ['No animations chosen: the ask does not specify their anchor parameters, so planned maps fall back to their planned pictures.', 'Camera moves left to house defaults.']
-2026-12-10 18:45:52,296 INFO Director: ask 039-edit_decisions written (13446 chars, 0 attachments); waiting
-2026-12-10 18:46:04,298 INFO Director: ask 039-edit_decisions answered after 12s; notes: ['Repair: the two verdict stamps overlapped each other. Only EXPELLED is kept, since it is the outcome the film follows. The shot weighs, so no extra motion is added.']
-2026-12-10 18:46:04,472 INFO No face detected; falling back to upper-third framing
-2026-12-10 18:46:04,715 INFO Face detected at (184,312) 126x126
-2026-12-10 18:46:04,870 INFO Face detected at (1238,233) 136x136
-2026-12-10 18:46:19,538 INFO Director: ask 040-final_cut written (47208 chars, 5 attachments); waiting
+2026-12-10 18:49:48,697 - INFO - render_main.py:376 - Rendering segment 5/9: scene-4-1 (76.17s)
+2026-12-10 18:49:49,110 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:49:49,541 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:49:52,788 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:49:55,413 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:49:57,943 - INFO - face_placement.py:63 - Face detected at (677,172) 179x179
+2026-12-10 18:49:58,285 - INFO - face_placement.py:63 - Face detected at (286,99) 120x120
+2026-12-10 18:50:02,345 - INFO - face_placement.py:63 - Face detected at (233,87) 132x132
+2026-12-10 18:50:02,398 - INFO - render_main.py:802 - Completed segment 4/9
+2026-12-10 18:50:02,405 - INFO - render_main.py:376 - Rendering segment 6/9: scene-5-1 (42.00s)
+2026-12-10 18:50:02,735 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:03,807 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:07,353 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:07,883 - INFO - face_placement.py:63 - Face detected at (1294,247) 147x147
+2026-12-10 18:50:09,708 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:10,913 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:14,600 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:17,570 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:21,245 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:21,570 INFO Director: ask 044-short_visuals answered after 56s; notes: ['Shots 3.1 and 3.2 cards were rewritten: the inherited cards showed a handover to Susi and a Lubyanka cell, which their lines do not say. Those scenes now sit on 3.3 and 3.4, where the lines name Susi and the cell.', "Heli Susi's age is kept vague at about 40 because the sources give no exact age; Susi's age is left unstated."]
+2026-12-10 18:50:23,136 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:23,333 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:27,239 - INFO - face_placement.py:63 - Face detected at (424,493) 149x149
+2026-12-10 18:50:30,826 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:31,760 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:35,180 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:35,580 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:36,872 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:38,137 - INFO - face_placement.py:63 - Face detected at (468,277) 159x159
+2026-12-10 18:50:41,925 - INFO - face_placement.py:63 - Face detected at (830,62) 285x285
+2026-12-10 18:50:42,401 - INFO - render_main.py:802 - Completed segment 6/9
+2026-12-10 18:50:42,408 - INFO - render_main.py:376 - Rendering segment 7/9: scene-6-1 (39.20s)
+2026-12-10 18:50:42,827 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:46,321 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:47,159 - INFO - render_main.py:802 - Completed segment 3/9
+2026-12-10 18:50:47,166 - INFO - render_main.py:376 - Rendering segment 8/9: scene-7-1 (72.17s)
+2026-12-10 18:50:47,549 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:50,099 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:51,568 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:53,212 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:57,170 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:50:57,321 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:01,210 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:01,397 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:03,104 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:05,546 - INFO - face_placement.py:63 - Face detected at (848,300) 192x192
+2026-12-10 18:51:05,653 - INFO - face_placement.py:63 - Face detected at (207,288) 148x148
+2026-12-10 18:51:07,725 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:09,675 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:11,761 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:13,743 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:14,709 - INFO - render_main.py:802 - Completed segment 7/9
+2026-12-10 18:51:14,713 - INFO - render_main.py:376 - Rendering segment 9/9: outro (11.90s)
+2026-12-10 18:51:15,105 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:18,191 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:20,240 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:22,554 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:25,384 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:28,244 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:30,396 - INFO - face_placement.py:63 - Face detected at (871,150) 151x151
 ```
