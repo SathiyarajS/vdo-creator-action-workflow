@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 18:31:12 UTC
+# Run status at 2026-12-10 18:36:17 UTC
 
-- Job running for 30m43s
-- Director deadline in 2h14m
+- Job running for 35m48s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 28 asks answered
-- Waiting asks: 029-visual_reviewer (waiting 0m20s)
+- Director: running, 35 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -48,19 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:15:56Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:15:56Z ask 016-fact_check written (89754 chars, 0 attachments); waiting
-2026-12-10 18:16:56Z ask 016-fact_check answered after 60s; notes: ["Only one flag: the Getty line names one historian but says 'historians such as'. The facts cite no other historian who criticizes the method. Fix by saying 'the historian J. Arch Getty'.", "The original manuscript is described two ways. The facts say Susi received the typed original. The article says Susi's daughter Heli kept the original handwritten script. The script treats both as 'the original' and does not contradict the facts, but a stricter edit could say 'a manuscript'."]
-2026-12-10 18:17:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:17:01Z ask 017-fact_check written (89749 chars, 0 attachments); waiting
-2026-12-10 18:18:01Z ask 017-fact_check answered after 60s; notes: ['Checked every sentence against the facts and article; nothing is contradicted or unsupported.', "Minor wording to watch, not worth a rewrite: 'sold out at once' (source: 'quickly sold out'); 'one part at a time' (source: 'only parts of the manuscript at any one time'); 'for words on paper' leaves out the Resolution No. 1 program found with the letters; Voronyanskaya's death is told as 'found dead', and the article gives only Solzhenitsyn's account that she hanged herself."]
-2026-12-10 18:18:30Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:18:34Z ask 018-idea_check written (163493 chars, 0 attachments); waiting
-2026-12-10 18:19:12Z ask 018-idea_check answered after 38s; notes: ["No corrections: narration matches the facts; Voronyanskaya's account is already attributed to Solzhenitsyn and Getty's criticism is already stated once.", 'No quotation added: none of the quotation facts fits a scene the narration does not already tell; existing quotes kept.']
-2026-12-10 18:19:12Z ask 019-screenplay written (19591 chars, 0 attachments); waiting
-2026-12-10 18:19:50Z ask 019-screenplay answered after 38s; notes: ["Payoff is scene 7: the film's question is the book's survival, and it lands when the state expels the man but the book is already out and the original is still safe with Heli Susi; scene 6 is the emotional low point and the decision that turns to it.", 'Physical description left empty: none of the facts describe how he looked.', 'Montage: story drafts in the map case (early concrete evidence), parts of the book hidden with friends across Moscow (the capability that keeps it alive), the decision to publish in Paris (the threshold).', 'Scene 6 visual world is the empty stairwell, without a body: the facts give the place and date, and the death stays off screen.']
-2026-12-10 18:19:50Z ask 020-poster written (229178 chars, 0 attachments); waiting
-2026-12-10 18:20:30Z ask 020-poster answered after 40s; notes: ['Chose lopsided: one against the KGB. Avoided naming the book or manuscript in the hook text, since objects are not allowed; the film answers how it survived.']
 2026-12-10 18:20:31Z ask 021-montage written (829386 chars, 0 attachments); waiting
 2026-12-10 18:21:05Z ask 021-montage answered after 34s; notes: ['I did not read parts 9 to 13 of the ask. The tool I would have used to read them was denied, and I only used the Read tool for the parts I opened. The three numbered facts (f299 to f301), the rules and the output format were all in parts 1 and 15, which I did read in full.', "None of the three facts gives a year or an age. I kept the period to 'the 1960s' and gave no age.", 'Each prompt is one beat. Image 1 shows pressure and isolation (f299). Image 2 shows resolve, with the manuscript split into small bundles and a car outside the window for the surveillance (f300). Image 3 shows the parts being handed to a trusted friend in the suburbs (f301).', 'No close-up faces. The shots are a back view, an over-shoulder shot and a profile in shadow.']
 2026-12-10 18:21:39Z ask 022-narration written (463 chars, 0 attachments); waiting
@@ -78,6 +65,19 @@
 2026-12-10 18:30:37Z ask 028-shot_prompts written (12955 chars, 0 attachments); waiting
 2026-12-10 18:30:51Z ask 028-shot_prompts answered after 14s
 2026-12-10 18:30:51Z ask 029-visual_reviewer written (181596 chars, 0 attachments); waiting
+2026-12-10 18:33:23Z ask 029-visual_reviewer answered after 152s
+2026-12-10 18:33:23Z ask 030-visual_director written (50307 chars, 0 attachments); waiting
+2026-12-10 18:34:01Z ask 030-visual_director answered after 38s; notes: ['2.7 now an empty village track; 2.8 a close hand-on-coat detail so they differ in subject and scale.', '3.12 moves to the Kremlin wall exterior and 4.1 to a Moscow street, leaving the Politburo room for 3.11 only.', '5.4 moves to the Stockholm waterfront (no ceremony staged) and 5.8 to apartment blocks with one lit window, leaving the home room for 5.6.']
+2026-12-10 18:34:01Z ask 031-prompt_writer written (22077 chars, 0 attachments); waiting
+2026-12-10 18:34:23Z ask 031-prompt_writer answered after 22s
+2026-12-10 18:34:23Z ask 032-prompt_writer written (25768 chars, 0 attachments); waiting
+2026-12-10 18:34:45Z ask 032-prompt_writer answered after 22s
+2026-12-10 18:34:45Z ask 033-prompt_writer written (26635 chars, 0 attachments); waiting
+2026-12-10 18:35:11Z ask 033-prompt_writer answered after 26s
+2026-12-10 18:35:11Z ask 034-prompt_writer written (17338 chars, 0 attachments); waiting
+2026-12-10 18:35:31Z ask 034-prompt_writer answered after 20s
+2026-12-10 18:35:53Z ask 035-archive_match written (25637 chars, 0 attachments); waiting
+2026-12-10 18:36:09Z ask 035-archive_match answered after 16s; notes: ['Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.', 'Used only 1974 photos of him, for beats set in 1974.']
 ```
 
 ## End of the run log
@@ -116,4 +116,25 @@
 2026-12-10 18:30:37,749 INFO Director: ask 028-shot_prompts written (12955 chars, 0 attachments); waiting
 2026-12-10 18:30:51,751 INFO Director: ask 028-shot_prompts answered after 14s
 2026-12-10 18:30:51,773 INFO Director: ask 029-visual_reviewer written (181596 chars, 0 attachments); waiting
+2026-12-10 18:33:23,792 INFO Director: ask 029-visual_reviewer answered after 152s
+2026-12-10 18:33:23,796 INFO Director: ask 030-visual_director written (50307 chars, 0 attachments); waiting
+2026-12-10 18:34:01,801 INFO Director: ask 030-visual_director answered after 38s; notes: ['2.7 now an empty village track; 2.8 a close hand-on-coat detail so they differ in subject and scale.', '3.12 moves to the Kremlin wall exterior and 4.1 to a Moscow street, leaving the Politburo room for 3.11 only.', '5.4 moves to the Stockholm waterfront (no ceremony staged) and 5.8 to apartment blocks with one lit window, leaving the home room for 5.6.']
+2026-12-10 18:34:01,831 INFO Director: ask 031-prompt_writer written (22077 chars, 0 attachments); waiting
+2026-12-10 18:34:23,834 INFO Director: ask 031-prompt_writer answered after 22s
+2026-12-10 18:34:23,837 INFO Director: ask 032-prompt_writer written (25768 chars, 0 attachments); waiting
+2026-12-10 18:34:45,840 INFO Director: ask 032-prompt_writer answered after 22s
+2026-12-10 18:34:45,843 INFO Director: ask 033-prompt_writer written (26635 chars, 0 attachments); waiting
+2026-12-10 18:35:11,847 INFO Director: ask 033-prompt_writer answered after 26s
+2026-12-10 18:35:11,850 INFO Director: ask 034-prompt_writer written (17338 chars, 0 attachments); waiting
+2026-12-10 18:35:31,852 INFO Director: ask 034-prompt_writer answered after 20s
+2026-12-10 18:35:31,903 INFO Story scope: event_sequence (writer) -- arrest over private letters (1945); camps and exile, writing without paper; One Day published under Khrushchev (1962); the thaw ends; The Gulag Archipelago written and hidden in pieces; the KGB finds a copy; the typist's death; publication in Paris (1973); deportation (1974) and the hidden original outlasting the Soviet Union -- The film is the life of one forbidden book: why words on paper were dangerous to him, how he hid it, what it cost when a copy was found, and how it outlasted the state.
+::notice title=Film story::Story scope: event_sequence (writer) -- arrest over private letters (1945); camps and exile, writing without paper; One Day published under Khrushchev (1962); the thaw ends; The Gulag Archipelago written and hidden in pieces; the KGB finds a copy; the typist's death; publication in Paris (1973); deportation (1974) and the hidden original outlasting the Soviet Union -- The film is the life of one forbidden book: why words on paper were dangerous to him, how he hid it, what it cost when a copy was found, and how it outlasted the state.
+2026-12-10 18:35:31,972 INFO Director pauses placed: 18
+2026-12-10 18:35:31,972 WARNING Hook narration runs 6.90s, past the 5.3s planned name reveal
+2026-12-10 18:35:31,975 WARNING Beat 2.11 runs 8.7s and has no usable split point; holding the frame
+2026-12-10 18:35:31,976 WARNING Beat 3.9 runs 8.6s and has no usable split point; holding the frame
+2026-12-10 18:35:31,977 WARNING Beat 4.8 runs 7.6s and has no usable split point; holding the frame
+2026-12-10 18:35:39,461 INFO Archive search: story terms ['Arnold Susi', 'Gulag Archipelago', 'Nobel Prize', 'East Prussia', 'Nikolai Vitkevich']
+2026-12-10 18:35:53,136 INFO Director: ask 035-archive_match written (25637 chars, 0 attachments); waiting
+2026-12-10 18:36:09,138 INFO Director: ask 035-archive_match answered after 16s; notes: ['Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.', 'Used only 1974 photos of him, for beats set in 1974.']
 ```
