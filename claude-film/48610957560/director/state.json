@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "ended",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -489,6 +489,18 @@
     "Shots 3.1 and 3.2 cards were rewritten: the inherited cards showed a handover to Susi and a Lubyanka cell, which their lines do not say. Those scenes now sit on 3.3 and 3.4, where the lines name Susi and the cell.",
     "Heli Susi's age is kept vague at about 40 because the sources give no exact age; Susi's age is left unstated."
    ]
+  },
+  {
+   "ask": "045-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "No animations are offered, so none are used.",
+    "The hook stays plain with no opening flash, to keep the first second clean."
+   ]
   }
  ],
  "vision_calls": [
@@ -644,6 +656,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.975,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 5.564,
+   "success": true
+  },
+  {
+   "stage": "dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.426,
    "success": true
   }
  ]

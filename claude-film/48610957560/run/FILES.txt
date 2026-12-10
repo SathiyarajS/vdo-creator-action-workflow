@@ -1,4 +1,5 @@
 20261210T181830Z-3cbd0c41162d
+        1731  DONE
          116  animations.json
         3516  archive-images.json
        10532  cards/layer-00/00000.png
@@ -284,6 +285,7 @@
        10532  cards/layer-00/00280.png
         4536  cards/layer-00/index.json
       960353  contact-sheet.jpg
+          77  cut-check.json
        86350  edit-plan.json
        37648  effects-catalogue.json
         3720  effects-summary.json
@@ -452,6 +454,7 @@
       851229  fact-ledger.json
        54006  final-cut-shots.json
        77335  image-credits.json
+       44740  image-generation-ledger.json
       675043  images/054c5db33e2065c94319e2088bf45f1a721bd5389f8d8c3fa7147775926467d7.jpg
       518244  images/0c07e5c60dc712f2534bc8b08eff31f5ae1f4e17f765b806f27398cc153d0446.jpg
       586645  images/0d65397338bc8fcea86940ef279163da5e6477c501f28d6664ca632c501c0e6e.jpg
@@ -486,6 +489,7 @@
       362310  images/6d575f1bac5aac8b9fe8add3f92d7ec3cffaea03feaa3b5417e43117a79d098c.jpg
       373738  images/7007d56e33d9d9008caa7f05b94a6e9e2aa5e35d17d2ce2d083ceae8a68966e6.jpg
       436134  images/72e3c906a8b1491c85933d5b859101f38f276f7f84871eb238805ff9c378ec16.jpg
+      365849  images/74fc085012c57ea9e896281ca05cc96ebf72adefbfa30381ddd5f33493f9c92b.jpg
       579553  images/79694dbd795fb02ac01ff6014ebd6f7c245ac8257a75fcc43662d5f5eb7eb541.jpg
       449411  images/7c42131135b81a8f9ebc043f0c9d12c6b18d36c81a795aaceef022666fdd9bff.jpg
       263393  images/84891211c6f09b9d2f8943fbb4460c78c186505defffef4a20a43d8d815c7b6e.jpg
@@ -496,6 +500,9 @@
       486365  images/8fcd8367bcd908570e93900e90ce877636bb0a55150b4b62f17c2d02d6789fc9.jpg
       582489  images/93f67620925883ef26e78111828b044f7ed3bcc9dd1b42a690eaf1323e7e1aa2.jpg
       416096  images/977fd81529c38b9f237066856e4dbc5dbc8775af5453f6a4152ac21b5b2480c3.jpg
+      436318  images/98b089746be8a2c5344a7ae70dd01af949d366904517a9dddc2b71d295993413.jpg
+      414575  images/997ca147d42582466fb7ad01e0997d951ee7b5c898d4314c915b8c98c177d97b.jpg
+      460317  images/9b604a9345b9ab015853d3faf53741fad7396ef53ad8ec597fc2536e53cc6e2a.jpg
       400335  images/9bcd53c28deb63f4a8050576f30f9b450dc4f12ee55fc3e36916c3f6f975f3b4.jpg
       272083  images/9dbef985916c7011c53e4d554fa1c5703111d2f2a845d45b7e0be46f5292a953.jpg
       458311  images/a44a69e956725d509f4c3afbeb58d6e41c9a9e0776aff8477e392dce06cf9431.jpg
@@ -508,6 +515,7 @@
       443368  images/b270e04ef9a9e6631c430b5a8b33d8bb10f7b0b4e0d1c76ad008f6356bbddac8.jpg
       348823  images/b547ec1a86aaf0f795b5e8ce1f89fad4e454d4b50f66fd5b8f6ebd527ba58459.jpg
       940805  images/b5f956e71fc8107e4e9b14f8a7ab94044f5b984632c9ad642aa88eb50bd2fa41.jpg
+      391036  images/b66f4e6f63d5f767656528a970564fa77dd686500a799c2adf0d4b5b5e7a411f.jpg
       421673  images/b6d003bed1b934f21c226a9594fb34e4d07588e0f155e556def7497ff86bbada.jpg
       786688  images/b6de28eb0934a31f2e9e08ffce731c7a7a68659b5bb27bac856d7f4aebddcb5e.jpg
       465104  images/b7d54b3e8fd8df03830fa8a84852c46d050b0da81cf99ed38166e663f71059d5.jpg
@@ -530,6 +538,7 @@
       821723  images/da4cded1739659ad304de08bc72d626e207db276bdfbffa48b8dd35a6525ae9a.jpg
       327805  images/dc949156f67180c42e6e37e42a46cbde6d5dfb8a35b62e14a1efedc2b559c146.jpg
       428381  images/dcc355868b4bda02705ee843072530c38712a50bcdf80d491057828ebf134346.jpg
+      487401  images/e2a2c66b2a2189235150c06537a6d3f9a041640db7f696ee742f9012be87dd66.jpg
       347882  images/e456724b1ccb1176facee3031edb2459515d142e31e550e2f7f638567766ce21.jpg
       467723  images/e4cf214d23ae404ad186f794bc8deacdb660b7b0f78bb5b52edb5a48295a2e9d.jpg
       408927  images/e608dd71a9094ba95299651da80ee63d3417a9e44cee750486af3bf570c687e3.jpg
@@ -543,7 +552,7 @@
       447361  images/fc3c005e2b410d7b86133df62455efb201dd45b11d864941106c8ea704f29315.jpg
       393124  images/fcc8fd61e4a1223ff2cb2b555899616cf767ed32480d082940fb3323e495b825.jpg
       321127  images/fecb7bd92571febc6ec119a9a635142df05f7bbabc321cf57b4b77d8104bdb4d.jpg
-       33986  images/scene_image_metadata.json
+           2  images/scene_image_metadata.json
         1525  media/archive-1.credit.json
      1089132  media/archive-1.jpg
         2131  media/archive-2.credit.json
@@ -556,6 +565,8 @@
      1089132  media/portrait.jpg
          709  media/signature.credit.json
        73726  media/signature.png
+       24018  metadata.json
+    68406051  motivational_video.mp4
       288044  narration-0/hook.wav
       203115  narration-0/narration.json
       379244  narration-0/outro.wav
@@ -568,26 +579,34 @@
      1881644  narration-0/scene-6-1.wav
      3463244  narration-0/scene-7-1.wav
         3521  picture-review.json
+       36737  review-report.json
       749077  screening/screening-1.jpg
       702571  screening/screening-2.jpg
       115340  screening/screening-3.jpg
      1879749  script.json
+         739  segments/concat.txt
      3297211  segments/intro.mkv
-      262192  segments/outro.mp4
+     2768265  segments/outro.mkv
     17119181  segments/scene-1-1.mkv
     21176073  segments/scene-2-1.mkv
     22428720  segments/scene-3-1.mkv
-     8388656  segments/scene-4-1.mp4
+    24095073  segments/scene-4-1.mkv
     15097879  segments/scene-5-1.mkv
     11262800  segments/scene-6-1.mkv
-     5505072  segments/scene-7-1.mp4
+    23612365  segments/scene-7-1.mkv
+      138850  short-contact-sheet.jpg
+        4942  short-cut-shots.json
+    61020444  short-kit.zip
      1778344  short-narration/short.wav
         5897  short-narration/voice-cache/b2630aae504ce58a2a7751d5176c8bc34da3fbace07d0ba62e010a35e5225b72.json
       984046  short-narration/voice-cache/b2630aae504ce58a2a7751d5176c8bc34da3fbace07d0ba62e010a35e5225b72.wav
         4158  short-narration/voice-cache/e66d38778a49d4ec96e65672964812a05129f13adf4e597533ef1ff77ecfa16e.json
       792046  short-narration/voice-cache/e66d38778a49d4ec96e65672964812a05129f13adf4e597533ef1ff77ecfa16e.wav
-        3521  short-script.json
+       75871  short-plan.json
+        3616  short-script.json
+      377138  short_thumbnail.jpg
        53055  source.json
+     7163130  teaser_short.mp4
       231800  thumbnail.jpg
       228047  thumbnail_de.jpg
          687  thumbnail_de_textbox.json
@@ -604,3 +623,4 @@
          700  thumbnail_pt_textbox.json
          683  thumbnail_textbox.json
       500322  timeline.json
+       23064  youtube-details.txt

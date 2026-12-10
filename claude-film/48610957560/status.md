@@ -1,9 +1,9 @@
-# Run status at 2026-12-10 18:51:30 UTC
+# Run status at 2026-12-10 18:56:10 UTC
 
-- Job running for 51m01s
-- Director deadline in 1h53m
-- Film run: running
-- Director: running, 44 asks answered
+- Job running for 55m41s
+- Director deadline in 1h49m
+- Film run: not running
+- Director: ended, 45 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -48,8 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:33:23Z ask 030-visual_director written (50307 chars, 0 attachments); waiting
-2026-12-10 18:34:01Z ask 030-visual_director answered after 38s; notes: ['2.7 now an empty village track; 2.8 a close hand-on-coat detail so they differ in subject and scale.', '3.12 moves to the Kremlin wall exterior and 4.1 to a Moscow street, leaving the Politburo room for 3.11 only.', '5.4 moves to the Stockholm waterfront (no ceremony staged) and 5.8 to apartment blocks with one lit window, leaving the home room for 5.6.']
 2026-12-10 18:34:01Z ask 031-prompt_writer written (22077 chars, 0 attachments); waiting
 2026-12-10 18:34:23Z ask 031-prompt_writer answered after 22s
 2026-12-10 18:34:23Z ask 032-prompt_writer written (25768 chars, 0 attachments); waiting
@@ -78,50 +76,12 @@
 2026-12-10 18:49:14Z ask 043-short answered after 22s; notes: ["Beat 2's 'eight years for his letters' rests on f305 (imprisoned 1945 to 1953 for letters to friends), which no listed source beat carries; 4.10 is cited for the f299 danger line. No screen should show more than the spoken 'eight years'.", "f292 calls the original 'typed and proofread' while f93 calls it 'handwritten'; the narration says only 'the original' and 'it', so on-screen text must not call it typed or handwritten.", "Beat 3 says 'met in a prison cell'. f291 names the Lubyanka in 1945, but the narration doesn't, so no Lubyanka label on screen unless it's tied only to the facts and adds clarity.", 'Hook and payoff stay as ordinary impact captions. A title_slam or payoff_card would add little over the spoken words here.']
 2026-12-10 18:49:25Z ask 044-short_visuals written (77794 chars, 0 attachments); waiting
 2026-12-10 18:50:21Z ask 044-short_visuals answered after 56s; notes: ['Shots 3.1 and 3.2 cards were rewritten: the inherited cards showed a handover to Susi and a Lubyanka cell, which their lines do not say. Those scenes now sit on 3.3 and 3.4, where the lines name Susi and the cell.', "Heli Susi's age is kept vague at about 40 because the sources give no exact age; Susi's age is left unstated."]
+2026-12-10 18:52:44Z ask 045-short_cut written (1803 chars, 2 attachments); waiting
+2026-12-10 18:52:56Z ask 045-short_cut answered after 12s; notes: ['No animations are offered, so none are used.', 'The hook stays plain with no opening flash, to keep the first second clean.']
 ```
 
 ## End of the run log
 ```
-2026-12-10 18:49:48,697 - INFO - render_main.py:376 - Rendering segment 5/9: scene-4-1 (76.17s)
-2026-12-10 18:49:49,110 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:49:49,541 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:49:52,788 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:49:55,413 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:49:57,943 - INFO - face_placement.py:63 - Face detected at (677,172) 179x179
-2026-12-10 18:49:58,285 - INFO - face_placement.py:63 - Face detected at (286,99) 120x120
-2026-12-10 18:50:02,345 - INFO - face_placement.py:63 - Face detected at (233,87) 132x132
-2026-12-10 18:50:02,398 - INFO - render_main.py:802 - Completed segment 4/9
-2026-12-10 18:50:02,405 - INFO - render_main.py:376 - Rendering segment 6/9: scene-5-1 (42.00s)
-2026-12-10 18:50:02,735 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:03,807 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:07,353 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:07,883 - INFO - face_placement.py:63 - Face detected at (1294,247) 147x147
-2026-12-10 18:50:09,708 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:10,913 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:14,600 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:17,570 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:21,245 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:21,570 INFO Director: ask 044-short_visuals answered after 56s; notes: ['Shots 3.1 and 3.2 cards were rewritten: the inherited cards showed a handover to Susi and a Lubyanka cell, which their lines do not say. Those scenes now sit on 3.3 and 3.4, where the lines name Susi and the cell.', "Heli Susi's age is kept vague at about 40 because the sources give no exact age; Susi's age is left unstated."]
-2026-12-10 18:50:23,136 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:23,333 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:27,239 - INFO - face_placement.py:63 - Face detected at (424,493) 149x149
-2026-12-10 18:50:30,826 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:31,760 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:35,180 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:35,580 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:36,872 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:38,137 - INFO - face_placement.py:63 - Face detected at (468,277) 159x159
-2026-12-10 18:50:41,925 - INFO - face_placement.py:63 - Face detected at (830,62) 285x285
-2026-12-10 18:50:42,401 - INFO - render_main.py:802 - Completed segment 6/9
-2026-12-10 18:50:42,408 - INFO - render_main.py:376 - Rendering segment 7/9: scene-6-1 (39.20s)
-2026-12-10 18:50:42,827 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:46,321 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:47,159 - INFO - render_main.py:802 - Completed segment 3/9
-2026-12-10 18:50:47,166 - INFO - render_main.py:376 - Rendering segment 8/9: scene-7-1 (72.17s)
-2026-12-10 18:50:47,549 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:50,099 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:51,568 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-10 18:50:53,212 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-10 18:50:57,170 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-10 18:50:57,321 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-10 18:51:01,210 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
@@ -142,4 +102,44 @@
 2026-12-10 18:51:25,384 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-10 18:51:28,244 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-10 18:51:30,396 - INFO - face_placement.py:63 - Face detected at (871,150) 151x151
+2026-12-10 18:51:32,807 - INFO - render_main.py:802 - Completed segment 9/9
+2026-12-10 18:51:32,955 - INFO - face_placement.py:63 - Face detected at (922,478) 301x301
+2026-12-10 18:51:35,448 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:39,635 - INFO - face_placement.py:63 - Face detected at (953,134) 145x145
+2026-12-10 18:51:43,152 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:44,236 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-10 18:51:46,945 - INFO - render_main.py:802 - Completed segment 8/9
+2026-12-10 18:52:31,315 - INFO - face_placement.py:63 - Face detected at (1227,227) 201x201
+2026-12-10 18:52:44,037 INFO Director: ask 045-short_cut written (1803 chars, 2 attachments); waiting
+2026-12-10 18:52:49,569 - INFO - render_main.py:802 - Completed segment 5/9
+2026-12-10 18:52:56,038 INFO Director: ask 045-short_cut answered after 12s; notes: ['No animations are offered, so none are used.', 'The hook stays plain with no opening flash, to keep the first second clean.']
+2026-12-10 18:53:08,737 WARNING Short average shot 3.9s may feel static
+2026-12-10 18:53:11,697 INFO Main final assembly and verification: 21.91s
+::notice title=Film edit::Edit (edit_decisions, from model): 24 shots given choices, 0 text recipes, 11 archive photos, 0 cut-ins, 1 HTML card layers, 0 moving cuts, 1 refused (1 repair rounds)%0AAnimations: 0 planned, 0 made (none), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-10 18:53:12,272 INFO Short music bed at -21.5 dB (24.0 LU under the narration)
+2026-12-10 18:54:58,065 INFO Short video encode and mix: 105.79s
+2026-12-10 18:55:01,805 INFO Short mastered to -14.0 LUFS
+2026-12-10 18:55:01,805 INFO Short mastering timing: measure 1.00s, encode 2.49s, verify 0.25s, correction 0.00s
+2026-12-10 18:55:01,805 INFO Derived mini-story Short written to /tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/teaser_short.mp4 (35.5s, 9 shots)
+2026-12-10 18:55:01,853 INFO Grip Short built: /tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/teaser_short.mp4
+2026-12-10 18:55:01,960 INFO Face detected at (406,554) 284x284
+::notice title=Cut check::Still for 41%25 of the film
+2026-12-10 18:55:29,913 INFO Short kit packed: 96 files, 58.2 MiB in 0.08s
+2026-12-10 18:55:29,993 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-10 18:55:29,993 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-10 18:55:29,993 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-10 18:55:29,998 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-10 18:55:29,998 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-10 18:55:46,814 INFO Short kit uploaded in 3.83s
+2026-12-10 18:55:52,532 INFO Ready for YouTube: youtube/2026-12-10-aleksandr-solzhenitsyn
+::warning title=Review note::Idea note (scene 1): tells a claim the source records as doubted (f40, f41) with no attribution
+::warning title=Review note::Idea note (scene 4): tells a claim the source records as doubted (f103, f105) with no attribution
+::warning title=Review note::Idea note (scene 7): tells a claim the source records as doubted (f102, f110, f111, f112, f113, f115, f99) with no attribution
+::warning title=Review note::Idea hook still has 16 words for a 11-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 1.10: cites separate dated events [1944, 1945] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 5.10: cites ['f301'] which are not this scene's facts (['f295', 'f313', 'f94', 'f95', 'f96']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 1.5: fourth close picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::visual direction repair requested: 3.1: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::1.10: compiled prompt has 110 words; preferred range is 65-105
+::warning title=Review note::1.12: compiled prompt has 57 words; preferred range is 65-105
 ```

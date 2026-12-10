@@ -1,0 +1,1742 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Aleksandr Solzhenitsyn",
+  "narration": "He hid his own book in pieces across Moscow. Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence. So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell. Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.11",
+        "4.12"
+      ],
+      "narration": "He hid his own book in pieces across Moscow.",
+      "source_narration": "He hid his own book in pieces across Moscow.",
+      "audio_start": 0.03,
+      "audio_end": 2.989,
+      "actual_seconds": 2.959,
+      "estimated_seconds": 2.959,
+      "short_role": "hook",
+      "emphasis_word": "pieces",
+      "beat": {
+        "n": 1,
+        "narration": "He hid his own book in pieces across Moscow.",
+        "fact_ids": [
+          "f300",
+          "f301"
+        ],
+        "source_beat_ids": [
+          "4.11",
+          "4.12"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "pieces",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 44
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.10"
+      ],
+      "narration": "Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence.",
+      "source_narration": "Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence.",
+      "audio_start": 3.79,
+      "audio_end": 16.63,
+      "actual_seconds": 12.84,
+      "estimated_seconds": 12.84,
+      "short_role": "context",
+      "emphasis_word": "danger",
+      "beat": {
+        "n": 2,
+        "narration": "Aleksandr Solzhenitsyn had already served eight years for his letters. His new book, The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence.",
+        "fact_ids": [
+          "f305",
+          "f299"
+        ],
+        "source_beat_ids": [
+          "4.10"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "danger",
+        "caption_treatment": "standard",
+        "start_char": 45,
+        "end_char": 222
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "narration": "So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell.",
+      "source_narration": "So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell.",
+      "audio_start": 16.63670833333333,
+      "audio_end": 26.63670833333333,
+      "actual_seconds": 10.0,
+      "estimated_seconds": 10.0,
+      "short_role": "action",
+      "emphasis_word": "original",
+      "beat": {
+        "n": 3,
+        "narration": "So he worked on one part at a time, and hid the rest with trusted friends. The original went to Arnold Susi, a man he'd met in a prison cell.",
+        "fact_ids": [
+          "f300",
+          "f301",
+          "f292",
+          "f291"
+        ],
+        "source_beat_ids": [
+          "4.11",
+          "4.12",
+          "4.16",
+          "1.10"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "original",
+        "caption_treatment": "standard",
+        "start_char": 223,
+        "end_char": 364
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.12",
+        "7.13"
+      ],
+      "narration": "Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+      "source_narration": "Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+      "audio_start": 27.315708333333333,
+      "audio_end": 37.047916666666666,
+      "actual_seconds": 9.732208333333332,
+      "estimated_seconds": 9.732208333333332,
+      "short_role": "micro_payoff",
+      "emphasis_word": "collapsed",
+      "beat": {
+        "n": 4,
+        "narration": "Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed. The state fell apart first.",
+        "fact_ids": [
+          "f93"
+        ],
+        "source_beat_ids": [
+          "7.12",
+          "7.13"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "collapsed",
+        "caption_treatment": "impact",
+        "start_char": 365,
+        "end_char": 495
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.11",
+        "4.12"
+      ],
+      "longform_beat_id": "4.11",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d039cddbb1f3d35a5c80562506bb8b11b9dc3efd19fa511199801eae4036bc76.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "working at a desk on a single stack of pages while a watcher stands outside",
+        "supported_setting": "Moscow apartment",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, at a desk with one stack of pages"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed watcher in a plain coat in the street below"
+          }
+        ],
+        "must_show": [
+          "single stack of pages",
+          "watcher outside the window",
+          "man's face and hands"
+        ],
+        "must_not_show": [
+          "legible text",
+          "full manuscript",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f300",
+          "f301"
+        ],
+        "event_fact_ids": [
+          "f300",
+          "f301"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f300",
+        "f301"
+      ],
+      "narration_excerpt": "He hid his own book in pieces across Moscow.",
+      "start_char": 0,
+      "end_char": 44,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "watched work",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. A lean man of about 47 with a receding hairline and short beard stubble sits at a plain wooden desk in a modest 1960s Moscow apartment, writing on one thin stack of blank pages under a desk lamp. Through the window behind him a figure in a dark overcoat watches from the snowy street. Tense, muted palette, faces and hands centred, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.959,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.03,
+      "source_audio_end": 2.989,
+      "emphasis_word": "pieces",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.11",
+        "place": "apartment window and street",
+        "camera_angle": "eye_level",
+        "movement": "drift right",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in plain clothes sits at a desk with one small neat stack of pages before him, the desk otherwise bare. Beside the window, a curtain is drawn aside by a hand, and a figure in a dark overcoat and hat watching the building can be seen outside in the street.",
+        "fact_ids": [
+          "f300",
+          "f299"
+        ],
+        "event_fact_ids": [
+          "f300"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 47, at a desk with one stack of pages"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a KGB watcher in the street"
+          }
+        ],
+        "supported_action": "working on one stack under watch",
+        "supported_setting": "apartment",
+        "must_show": [
+          "single stack of pages",
+          "watcher outside"
+        ],
+        "may_stage": [
+          "curtain"
+        ],
+        "must_not_show": [
+          "legible text"
+        ],
+        "visual_tension": "watched work",
+        "visual_change": "from listening to method",
+        "composition_hook": "stack at the centre, watcher small",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "role_in_beat": "the subject, aged about 47, at a desk with one stack of pages"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "an unnamed watcher in a plain coat in the street below"
+        }
+      ],
+      "film_visual_prompt": "A dim Moscow apartment. Aleksandr Solzhenitsyn, a man in a plain shirt and trousers, works at a worn desk left of centre over one single stack of pages. Through the curtained window, a small figure in a dark overcoat and hat stands far off in the street below. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d039cddbb1f3d35a5c80562506bb8b11b9dc3efd19fa511199801eae4036bc76.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/281269ee3d2186319a097f3279a3ec5db83a7626e80eb37e8ae60d7ce12b97d5.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. A lean man of about 47 with a receding hairline and short beard stubble sits at a plain wooden desk in a modest 1960s Moscow apartment, writing on one thin stack of blank pages under a desk lamp. Through the window behind him a figure in a dark overcoat watches from the snowy street. Tense, muted palette, faces and hands centred, no text, no logos. Must show: single stack of pages; watcher outside the window; man's face and hands. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.10"
+      ],
+      "longform_beat_id": "4.10",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a7b2669cd859b09b2d24b34c53608b6b6e88e9d2827d2867268300078f4e74e9.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a man listens toward a closed door beside a wrapped bundle",
+        "supported_setting": "apartment room",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, listening toward the door, seen from behind"
+          }
+        ],
+        "must_show": [
+          "wrapped bundle",
+          "head turned to the door"
+        ],
+        "must_not_show": [
+          "legible text",
+          "agents",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1945,
+          "end_year": 1953,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f305"
+        ],
+        "event_fact_ids": [
+          "f305"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f305"
+      ],
+      "narration_excerpt": "Aleksandr Solzhenitsyn had already served eight years for his letters. His new book,",
+      "start_char": 45,
+      "end_char": 129,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a threat that has not arrived",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Seen from behind, a lean man of about 47 in a plain wool jacket stands in a dim 1960s Soviet apartment room, head turned toward a closed wooden door, listening. On a table beside him sits a bundle wrapped in brown paper and string. A thin strip of hallway light shows under the door. Quiet, tense mood, muted colours, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 6.28,
+      "timeline_start": 2.9590000000000005,
+      "source_audio_start": 3.79,
+      "source_audio_end": 10.07,
+      "emphasis_word": "danger",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.10",
+        "place": "Moscow apartment room",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man sits at a table in a dim apartment, seen from behind, a thick bundle of typed pages wrapped in cloth before him. His head is turned toward the closed door of the room, listening. A coat hangs by the door and the window is curtained.",
+        "fact_ids": [
+          "f299"
+        ],
+        "event_fact_ids": [
+          "f299"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_constraint",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 47, listening toward the door, seen from behind"
+          }
+        ],
+        "supported_action": "a man listens toward a closed door beside a wrapped bundle",
+        "supported_setting": "apartment room",
+        "must_show": [
+          "wrapped bundle",
+          "head turned to the door"
+        ],
+        "may_stage": [
+          "curtain"
+        ],
+        "must_not_show": [
+          "legible text",
+          "agents"
+        ],
+        "visual_tension": "a threat that has not arrived",
+        "visual_change": "from the history to the danger",
+        "composition_hook": "back in the foreground, door ahead",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 26-35",
+          "life_stage": "adult",
+          "role_in_beat": "the subject, aged about 47, listening toward the door, seen from behind"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Medium view from behind of Aleksandr Solzhenitsyn, a man in a plain shirt and trousers, at the left foreground of a dim Moscow apartment room, his head turned toward a closed door ahead. A wrapped bundle lies on the worn desk beside him. A curtain hangs at the side, and emptied drawers stand open. Medium view. View direction: back; same supported people and action. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a7b2669cd859b09b2d24b34c53608b6b6e88e9d2827d2867268300078f4e74e9.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/2a14d01d873928cf68cb5b1378bf41739be2d00ae0347fa88ecaf809411ae3dc.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Seen from behind, a lean man of about 47 in a plain wool jacket stands in a dim 1960s Soviet apartment room, head turned toward a closed wooden door, listening. On a table beside him sits a bundle wrapped in brown paper and string. A thin strip of hallway light shows under the door. Quiet, tense mood, muted colours, no text, no logos. Must show: wrapped bundle; head turned to the door. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.10"
+      ],
+      "longform_beat_id": "4.10",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a7b2669cd859b09b2d24b34c53608b6b6e88e9d2827d2867268300078f4e74e9.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a7b2669cd859b09b2d24b34c53608b6b6e88e9d2827d2867268300078f4e74e9.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a man listens toward a closed door with a wrapped bundle close beside him, risking a prison sentence",
+        "supported_setting": "apartment room",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, one hand resting on the wrapped bundle, face turned in profile toward the door"
+          }
+        ],
+        "must_show": [
+          "wrapped bundle under his hand",
+          "face in profile toward the door"
+        ],
+        "must_not_show": [
+          "legible text",
+          "agents",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f299"
+        ],
+        "event_fact_ids": [
+          "f299"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f299"
+      ],
+      "narration_excerpt": "The Gulag Archipelago, carried the same danger: possessing it risked a long prison sentence.",
+      "start_char": 130,
+      "end_char": 222,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a threat that has not arrived",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Closer view of a lean man of about 47 in a plain wool jacket, shown in profile, one hand resting protectively on a string-tied bundle wrapped in brown paper on a table, his wary face turned toward a closed door out of frame. Dim 1960s Soviet apartment, single lamp, long shadows, muted tones, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 6.559999999999999,
+      "timeline_start": 9.239,
+      "source_audio_start": 10.07,
+      "source_audio_end": 16.63,
+      "emphasis_word": "danger",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.10",
+        "place": "Moscow apartment room",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man sits at a table in a dim apartment, seen from behind, a thick bundle of typed pages wrapped in cloth before him. His head is turned toward the closed door of the room, listening. A coat hangs by the door and the window is curtained.",
+        "fact_ids": [
+          "f299"
+        ],
+        "event_fact_ids": [
+          "f299"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_constraint",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 47, listening toward the door, seen from behind"
+          }
+        ],
+        "supported_action": "a man listens toward a closed door beside a wrapped bundle",
+        "supported_setting": "apartment room",
+        "must_show": [
+          "wrapped bundle",
+          "head turned to the door"
+        ],
+        "may_stage": [
+          "curtain"
+        ],
+        "must_not_show": [
+          "legible text",
+          "agents"
+        ],
+        "visual_tension": "a threat that has not arrived",
+        "visual_change": "from the history to the danger",
+        "composition_hook": "back in the foreground, door ahead",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "role_in_beat": "the subject, aged about 47, one hand resting on the wrapped bundle, face turned in profile toward the door"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Medium view from behind of Aleksandr Solzhenitsyn, a man in a plain shirt and trousers, at the left foreground of a dim Moscow apartment room, his head turned toward a closed door ahead. A wrapped bundle lies on the worn desk beside him. A curtain hangs at the side, and emptied drawers stand open. Medium view. View direction: back; same supported people and action. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/ca29491cc2e1a341fae135c862eb8bda5ed96f730d6d1ddf7ee70f6dd16256f2.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Closer view of a lean man of about 47 in a plain wool jacket, shown in profile, one hand resting protectively on a string-tied bundle wrapped in brown paper on a table, his wary face turned toward a closed door out of frame. Dim 1960s Soviet apartment, single lamp, long shadows, muted tones, no text, no logos. Must show: wrapped bundle under his hand; face in profile toward the door. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "longform_beat_id": "4.16",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/c1610024401066a38c31bd1612d56e448698fd26c70fa4cf858f5333944f48b3.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "working on one part of the manuscript at a time while the other parts lie wrapped away",
+        "supported_setting": "apartment desk",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, typing one section, other sections wrapped and set aside"
+          }
+        ],
+        "must_show": [
+          "one thin section of pages in the typewriter",
+          "wrapped bundles set aside",
+          "hands and face"
+        ],
+        "must_not_show": [
+          "legible text",
+          "complete stacked manuscript",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f300"
+        ],
+        "event_fact_ids": [
+          "f300"
+        ]
+      },
+      "continuity_id": "continuity_24",
+      "fact_ids": [
+        "f300"
+      ],
+      "narration_excerpt": "So he worked on one part at a time,",
+      "start_char": 223,
+      "end_char": 258,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "trust passed from hand to hand",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Close view of a lean man of about 47 at a manual typewriter in a 1960s Moscow apartment, fingers on the keys, a single thin sheaf of blank pages beside him. Behind him on a shelf, several other bundles are already wrapped in brown paper and tied with string, set apart. Warm desk lamp, focused and careful mood, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.4800000000000004,
+      "timeline_start": 15.799,
+      "source_audio_start": 16.63670833333333,
+      "source_audio_end": 19.11670833333333,
+      "emphasis_word": "original",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.16",
+        "place": "Estonian room",
+        "camera_angle": "over_the_shoulder",
+        "movement": "drift right",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Over the shoulder of a man in a plain jacket, a grey-haired man in a dark civilian jacket accepts a thick bound bundle of typed pages in both hands. The two stand close in a timber room beside a tiled stove. Lamplight falls on the bundle.",
+        "fact_ids": [
+          "f292"
+        ],
+        "event_fact_ids": [
+          "f292"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_24",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 47 to 49, handing over the typescript, seen over the shoulder"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Arnold Susi, the Estonian friend receiving it"
+          }
+        ],
+        "supported_action": "a bundle of pages is handed over",
+        "supported_setting": "Estonian room",
+        "must_show": [
+          "bundle passing between two men"
+        ],
+        "may_stage": [
+          "tiled stove"
+        ],
+        "must_not_show": [
+          "legible text"
+        ],
+        "visual_tension": "trust passed from hand to hand",
+        "visual_change": "from copies to the handover",
+        "composition_hook": "bundle in the centre between two men",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "role_in_beat": "the subject, aged about 47, typing one section, other sections wrapped and set aside"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Medium view over the shoulder of Aleksandr Solzhenitsyn, a man in plain wool clothes, handing a bundle of typed pages across to an Estonian friend in plain wool clothes. The bundle is at the centre between their hands, their faces visible. A tiled stove and small window stand behind them in low lamp light. Medium view. Low-key light, deep shadows. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/c1610024401066a38c31bd1612d56e448698fd26c70fa4cf858f5333944f48b3.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/997ca147d42582466fb7ad01e0997d951ee7b5c898d4314c915b8c98c177d97b.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Close view of a lean man of about 47 at a manual typewriter in a 1960s Moscow apartment, fingers on the keys, a single thin sheaf of blank pages beside him. Behind him on a shelf, several other bundles are already wrapped in brown paper and tied with string, set apart. Warm desk lamp, focused and careful mood, no text, no logos. Must show: one thin section of pages in the typewriter; wrapped bundles set aside; hands and face. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "failed",
+      "director_retake": "The earlier picture failed review. Show him working on a single section of the manuscript, close and bold on a phone, with one clear page or typewriter and no stray details."
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "longform_beat_id": "1.10",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/f8ab5eab77f1c4aa830c8d858adfc804e47ddadfddb33cebc92d6092c82557cf.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a wrapped parcel is handed to a trusted friend at a door",
+        "supported_setting": "suburban wooden house near Moscow",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, handing over a wrapped parcel"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed trusted friend receiving it"
+          }
+        ],
+        "must_show": [
+          "parcel passing between two people",
+          "wooden house door",
+          "both faces"
+        ],
+        "must_not_show": [
+          "legible text",
+          "named identity for the friend",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f301"
+        ],
+        "event_fact_ids": [
+          "f301"
+        ]
+      },
+      "continuity_id": "continuity_03",
+      "fact_ids": [
+        "f301"
+      ],
+      "narration_excerpt": "and hid the rest with trusted friends.",
+      "start_char": 259,
+      "end_char": 297,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "protagonist_with_crowd",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "warmth of one friendship in a cold cell",
+      "focal_anchor": "center",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. At the open door of a weathered wooden suburban house outside Moscow, a lean man of about 47 in a plain coat passes a string-tied brown-paper parcel to a friend in a cardigan, both glancing cautiously. Bare birch trees and a muddy yard behind, overcast dusk light, faces and hands centred, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.1999999999999993,
+      "timeline_start": 18.278999999999996,
+      "source_audio_start": 19.11670833333333,
+      "source_audio_end": 22.31670833333333,
+      "emphasis_word": "original",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "1.10",
+        "place": "Lubyanka cell, Moscow",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f291"
+        ],
+        "event_fact_ids": [
+          "f291"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_03",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 26, a prisoner talking with a cellmate"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Arnold Susi, an Estonian lawyer, a fellow prisoner seated beside him"
+          }
+        ],
+        "supported_action": "two prisoners sit close and talk",
+        "supported_setting": "Lubyanka cell",
+        "must_show": [
+          "two men side by side on a bunk"
+        ],
+        "may_stage": [
+          "dim window light"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "warmth of one friendship in a cold cell",
+        "visual_change": "from the isolated men to one pair",
+        "composition_hook": "two figures lit, bare wall behind",
+        "subject_mode": "main_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "Arnold Susi",
+          "type": "name"
+        },
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "role_in_beat": "the subject, aged about 47, handing over a wrapped parcel"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "an unnamed trusted friend receiving it"
+        }
+      ],
+      "film_visual_prompt": "Aleksandr Solzhenitsyn, a man of about 25 to 27 in a worn army tunic without a belt, sits close beside Arnold Susi, a fellow prisoner in a worn coat, on an iron bunk in a Lubyanka cell in Moscow. They lean toward each other in quiet talk. Dim light from a small high window falls on both faces; the bare wall behind them stays empty. Medium view. Low-key light, deep shadows. Full head and shoulders in frame. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/f8ab5eab77f1c4aa830c8d858adfc804e47ddadfddb33cebc92d6092c82557cf.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/da2c8a59394547d38dd1c5c4539354dbac4ac39d8d7d820e90a2b1a01b46de80.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. At the open door of a weathered wooden suburban house outside Moscow, a lean man of about 47 in a plain coat passes a string-tied brown-paper parcel to a friend in a cardigan, both glancing cautiously. Bare birch trees and a muddy yard behind, overcast dusk light, faces and hands centred, no text, no logos. Must show: parcel passing between two people; wooden house door; both faces. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "longform_beat_id": "4.12",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a44a69e956725d509f4c3afbeb58d6e41c9a9e0776aff8477e392dce06cf9431.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a bundle of typed pages is handed over to Arnold Susi",
+        "supported_setting": "plain room",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47 to 49, handing over the typescript"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Arnold Susi, an older man receiving it"
+          }
+        ],
+        "must_show": [
+          "bundle passing between two men",
+          "both faces"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f292"
+        ],
+        "event_fact_ids": [
+          "f292"
+        ]
+      },
+      "continuity_id": "continuity_23",
+      "fact_ids": [
+        "f292"
+      ],
+      "narration_excerpt": "The original went to Arnold Susi,",
+      "start_char": 298,
+      "end_char": 331,
+      "subject_class": "people",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "care and secrecy",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. In a simple, sparsely furnished room, a lean man of about 48 in a plain jacket holds out a thick bundle of typed pages bound in string to an older grey-haired man in a dark suit, who takes it in both hands with a serious look. Soft window light, both faces and hands centred, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.120000000000001,
+      "timeline_start": 21.479,
+      "source_audio_start": 22.31670833333333,
+      "source_audio_end": 24.436708333333332,
+      "emphasis_word": "original",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "film_visual_card": {
+        "beat_id": "4.12",
+        "place": "Moscow and its suburbs",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In the doorway of a wooden suburban house, a friend in a plain coat takes a cloth-wrapped parcel from a man's hands, glancing along the lane. A fence and bare trees line the lane behind them. The parcel is the size of a thick book.",
+        "fact_ids": [
+          "f301"
+        ],
+        "event_fact_ids": [
+          "f301"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_23",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged about 47, handing a parcel, partly seen"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a trusted friend receiving it"
+          }
+        ],
+        "supported_action": "a parcel is handed to a friend at a door",
+        "supported_setting": "suburban wooden house",
+        "must_show": [
+          "parcel handed over",
+          "wooden house door"
+        ],
+        "may_stage": [
+          "fence"
+        ],
+        "must_not_show": [
+          "legible text"
+        ],
+        "visual_tension": "care and secrecy",
+        "visual_change": "from the desk to the suburbs",
+        "composition_hook": "parcel between two sets of hands",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "map",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "role_in_beat": "the subject, aged about 47 to 49, handing over the typescript"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "Arnold Susi, an older man receiving it"
+        }
+      ],
+      "film_visual_prompt": "Medium view at the door of a suburban wooden house with a fence beside it. A parcel passes between two sets of hands at the centre. Aleksandr Solzhenitsyn, a man in a plain coat and cap, is partly seen at the frame edge handing it to a friend in a plain coat and cap, in soft daylight. Medium view. Soft, diffused light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/a44a69e956725d509f4c3afbeb58d6e41c9a9e0776aff8477e392dce06cf9431.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/74fc085012c57ea9e896281ca05cc96ebf72adefbfa30381ddd5f33493f9c92b.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. In a simple, sparsely furnished room, a lean man of about 48 in a plain jacket holds out a thick bundle of typed pages bound in string to an older grey-haired man in a dark suit, who takes it in both hands with a serious look. Soft window light, both faces and hands centred, no text, no logos. Must show: bundle passing between two men; both faces. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.4",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.11",
+        "4.12",
+        "4.16",
+        "1.10"
+      ],
+      "longform_beat_id": "4.11",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d039cddbb1f3d35a5c80562506bb8b11b9dc3efd19fa511199801eae4036bc76.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "two prisoners sit close and talk",
+        "supported_setting": "Lubyanka prison cell",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 26, a prisoner talking with a cellmate"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Arnold Susi, an older Estonian lawyer, a fellow prisoner seated beside him"
+          }
+        ],
+        "must_show": [
+          "two men side by side on a bunk",
+          "both faces"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era",
+          "insignia"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "conflicting_events",
+          "years": [
+            1944,
+            1945
+          ]
+        },
+        "fact_ids": [
+          "f291"
+        ],
+        "event_fact_ids": [
+          "f291"
+        ]
+      },
+      "continuity_id": "continuity_20",
+      "fact_ids": [
+        "f291"
+      ],
+      "narration_excerpt": "a man he'd met in a prison cell.",
+      "start_char": 332,
+      "end_char": 364,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "watched work",
+      "focal_anchor": "center_left",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Inside a bare 1945 prison cell, a thin man of 26 and an older grey-haired man sit side by side on an iron bunk in plain worn clothes, leaning close in quiet conversation. A single high barred window casts pale light across the stone wall and a heavy metal door. Sombre muted palette, faces centred, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.1999999999999993,
+      "timeline_start": 23.599000000000004,
+      "source_audio_start": 24.436708333333332,
+      "source_audio_end": 26.63670833333333,
+      "emphasis_word": "original",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.11",
+        "place": "apartment window and street",
+        "camera_angle": "eye_level",
+        "movement": "drift right",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in plain clothes sits at a desk with one small neat stack of pages before him, the desk otherwise bare. Beside the window, a curtain is drawn aside by a hand, and a figure in a dark overcoat and hat watching the building can be seen outside in the street.",
+        "fact_ids": [
+          "f300",
+          "f299"
+        ],
+        "event_fact_ids": [
+          "f300"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_20",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "the subject, aged 47, at a desk with one stack of pages"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a KGB watcher in the street"
+          }
+        ],
+        "supported_action": "working on one stack under watch",
+        "supported_setting": "apartment",
+        "must_show": [
+          "single stack of pages",
+          "watcher outside"
+        ],
+        "may_stage": [
+          "curtain"
+        ],
+        "must_not_show": [
+          "legible text"
+        ],
+        "visual_tension": "watched work",
+        "visual_change": "from listening to method",
+        "composition_hook": "stack at the centre, watcher small",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Aleksandr Solzhenitsyn",
+          "role_summary": "documentary subject: Soviet-Russian author and dissident (1918–2008) (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 25-27",
+          "life_stage": "adult",
+          "role_in_beat": "the subject, aged 26, a prisoner talking with a cellmate"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "Arnold Susi, an older Estonian lawyer, a fellow prisoner seated beside him"
+        }
+      ],
+      "film_visual_prompt": "A dim Moscow apartment. Aleksandr Solzhenitsyn, a man in a plain shirt and trousers, works at a worn desk left of centre over one single stack of pages. Through the curtained window, a small figure in a dark overcoat and hat stands far off in the street below. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d039cddbb1f3d35a5c80562506bb8b11b9dc3efd19fa511199801eae4036bc76.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/e2a2c66b2a2189235150c06537a6d3f9a041640db7f696ee742f9012be87dd66.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. Inside a bare 1945 prison cell, a thin man of 26 and an older grey-haired man sit side by side on an iron bunk in plain worn clothes, leaning close in quiet conversation. A single high barred window casts pale light across the stone wall and a heavy metal door. Sombre muted palette, faces centred, no text, no logos. Must show: two men side by side on a bunk; both faces. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 963920530,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.12",
+        "7.13"
+      ],
+      "longform_beat_id": "7.12",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/2bf4cad72498772e2b5c6ef2452fd5dfd88b14547a12cdbaedb8e594919b47ba.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "pressing a floorboard down over a wrapped bundle",
+        "supported_setting": "Estonian farmhouse room",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Heli Susi, an adult woman of about 40, hiding the manuscript"
+          }
+        ],
+        "must_show": [
+          "woman kneeling",
+          "floorboard",
+          "wrapped bundle"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1965,
+          "end_year": 1969,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f93"
+        ],
+        "event_fact_ids": [
+          "f93"
+        ]
+      },
+      "continuity_id": "continuity_45",
+      "fact_ids": [
+        "f93"
+      ],
+      "narration_excerpt": "Susi's daughter, Heli, kept it hidden from the KGB in Estonia until the Soviet Union itself collapsed.",
+      "start_char": 365,
+      "end_char": 467,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "quiet guardianship",
+      "focal_anchor": "bottom",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. In a simple Estonian farmhouse room, a woman of about 40 in a plain dress and headscarf kneels on a worn wooden floor, pressing a lifted floorboard back down over a bundle wrapped in cloth and string. Her face is alert, glancing toward the window. Low warm side light, rustic furniture, hands and face centred, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 8.040999999999997,
+      "timeline_start": 25.799,
+      "source_audio_start": 27.315708333333333,
+      "source_audio_end": 35.35670833333333,
+      "emphasis_word": "collapsed",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.12",
+        "place": "farmhouse room, Soviet Estonia",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In a timber farmhouse room, a woman in a plain wool dress kneels and presses a loose floorboard down over a cloth-wrapped bundle. A tiled stove and a small window stand behind. She glances toward the window with a steady, careful face.",
+        "fact_ids": [
+          "f93"
+        ],
+        "event_fact_ids": [
+          "f93"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_45",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_005",
+            "role_in_beat": "Heli Susi, aged about 44 in the 1970s, hiding the manuscript"
+          }
+        ],
+        "supported_action": "pressing a floorboard over a wrapped bundle",
+        "supported_setting": "farmhouse room",
+        "must_show": [
+          "woman kneeling",
+          "floorboard",
+          "wrapped bundle"
+        ],
+        "may_stage": [
+          "tiled stove"
+        ],
+        "must_not_show": [
+          "legible text"
+        ],
+        "visual_tension": "quiet guardianship",
+        "visual_change": "from a warehouse to a small room",
+        "composition_hook": "woman at the lower left, window at the right",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "bottom",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_005",
+          "name": "Heli Susi",
+          "role_summary": "hid Solzhenitsyn's original handwritten script from the KGB in Estonia",
+          "gender": "female",
+          "age_display": "about 35-40",
+          "life_stage": "adult",
+          "role_in_beat": "Heli Susi, an adult woman of about 40, hiding the manuscript"
+        }
+      ],
+      "film_visual_prompt": "In a timber farmhouse room, Heli Susi, a woman of about 35 to 40 in a plain wool dress, kneels and presses a loose floorboard down over a cloth-wrapped bundle. A tiled stove and a small window stand behind. She glances toward the window with a steady, careful face. Medium view. Low-key light, deep shadows. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/2bf4cad72498772e2b5c6ef2452fd5dfd88b14547a12cdbaedb8e594919b47ba.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/98b089746be8a2c5344a7ae70dd01af949d366904517a9dddc2b71d295993413.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. In a simple Estonian farmhouse room, a woman of about 40 in a plain dress and headscarf kneels on a worn wooden floor, pressing a lifted floorboard back down over a bundle wrapped in cloth and string. Her face is alert, glancing toward the window. Low warm side light, rustic furniture, hands and face centred, no text, no logos. Must show: woman kneeling; floorboard; wrapped bundle. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.12",
+        "7.13"
+      ],
+      "longform_beat_id": "7.13",
+      "source_asset_id": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d4b70d8faeb76a790a1b7113a664ab62eb1b7119066af7433a88f31dede04d9b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "an empty room with a flush floorboard as light shifts across it over time",
+        "supported_setting": "Estonian farmhouse room",
+        "subject_mode": "environment",
+        "supported_subjects": [],
+        "must_show": [
+          "empty room",
+          "flush floorboard",
+          "light beam"
+        ],
+        "must_not_show": [
+          "legible text",
+          "people",
+          "flags or emblems"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1965,
+          "end_year": 1969,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f93"
+        ],
+        "event_fact_ids": [
+          "f93"
+        ]
+      },
+      "continuity_id": "continuity_45",
+      "fact_ids": [
+        "f93"
+      ],
+      "narration_excerpt": "The state fell apart first.",
+      "start_char": 468,
+      "end_char": 495,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "years of silence",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. An empty Estonian farmhouse room, silent and still, with a plain wooden floor where one board sits perfectly flush with the rest. A single beam of golden afternoon light falls from a small window across the boards, dust drifting in it. Simple rustic chair against the wall, calm and quiet mood, no people, no text, no logos. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 1.6912083333333356,
+      "timeline_start": 33.839999999999996,
+      "source_audio_start": 35.35670833333333,
+      "source_audio_end": 37.047916666666666,
+      "emphasis_word": "collapsed",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.13",
+        "place": "farmhouse room, Soviet Estonia",
+        "camera_angle": "low",
+        "movement": "pull back",
+        "pause_before": null,
+        "atmosphere": "dust",
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "time",
+        "content_prompt": "The same timber farmhouse room, now empty, with a tiled stove, a plain table and a floor of old planks. One plank sits flush in the floor. A beam of window light crosses the room with motes in it. Nothing else moves.",
+        "fact_ids": [
+          "f93"
+        ],
+        "event_fact_ids": [
+          "f93"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_45",
+        "visual_job": "aftermath",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "no one present"
+          }
+        ],
+        "supported_action": "an empty room over time",
+        "supported_setting": "farmhouse room",
+        "must_show": [
+          "empty room",
+          "flush floorboard",
+          "light beam"
+        ],
+        "may_stage": [
+          "tiled stove"
+        ],
+        "must_not_show": [
+          "legible text",
+          "people"
+        ],
+        "visual_tension": "years of silence",
+        "visual_change": "from the woman to the empty room",
+        "composition_hook": "room opening up as the frame pulls back",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "Seen from a low angle, looking up. The same timber farmhouse room, now empty, with a tiled stove, a plain table and a floor of old planks. One plank sits flush in the floor. A beam of window light crosses the room with motes in it. Nothing else moves. Wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/d4b70d8faeb76a790a1b7113a664ab62eb1b7119066af7433a88f31dede04d9b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261210T181830Z-3cbd0c41162d/images/9b604a9345b9ab015853d3faf53741fad7396ef53ad8ec597fc2536e53cc6e2a.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, vertical 9:16. An empty Estonian farmhouse room, silent and still, with a plain wooden floor where one board sits perfectly flush with the rest. A single beam of golden afternoon light falls from a small window across the boards, dust drifting in it. Simple rustic chair against the wall, calm and quiet mood, no people, no text, no logos. Must show: empty room; flush floorboard; light beam. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 35.531,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "The original manuscript, handed to a friend from a prison cell, stayed hidden from the KGB in Estonia by his daughter Heli until the Soviet Union itself collapsed.",
+  "larger_curiosity": "",
+  "word_count": 88,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "Evidence",
+    "source_beat_ids": [
+      "1.10",
+      "4.10",
+      "4.11",
+      "4.12",
+      "4.13",
+      "4.15",
+      "4.16",
+      "5.7",
+      "7.12",
+      "7.13"
+    ],
+    "allowed_fact_ids": [
+      "f291",
+      "f299",
+      "f300",
+      "f301",
+      "f292",
+      "f93",
+      "f305"
+    ],
+    "micro_payoff": "Words on paper are enough to cost him eight years, and in the cell he meets Arnold Susi, a name the film tells us to remember.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 8
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 9,
+    "unchecked": [],
+    "failed": [
+      "short.3.1"
+    ],
+    "remade": [
+      {
+        "id": "short.3.1",
+        "passed": false
+      }
+    ]
+  },
+  "director": {
+    "moving_cuts": 1,
+    "retakes": [
+      {
+        "shot_id": "short.3.1",
+        "note": "The earlier picture failed review. Show him working on a single section of the manuscript, close and bold on a phone, with one clear page or typewriter and no stray details."
+      }
+    ],
+    "applied": [
+      {
+        "shot_id": "short.3.3",
+        "transition": "push",
+        "reason": "The handover of the original to Susi is the story's turn. A push into the next shot, the prison-cell meeting, carries the eye through."
+      },
+      {
+        "shot_id": "short.4.2",
+        "camera": "hold",
+        "reason": "The empty sunlit room carries the loop. A hold gives stillness for 'The state fell apart first'."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "10",
+    "19",
+    "1952",
+    "1953",
+    "1956",
+    "1961",
+    "1965",
+    "256",
+    "5",
+    "8"
+  ],
+  "story": {
+    "micro_payoff": "The original manuscript, handed to a friend from a prison cell, stayed hidden from the KGB in Estonia by his daughter Heli until the Soviet Union itself collapsed.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261210T181830Z-3cbd0c41162d_short_01",
+  "source_video_id": "20261210T181830Z-3cbd0c41162d",
+  "related_video_target": "pending",
+  "static_end_card": false
+}
