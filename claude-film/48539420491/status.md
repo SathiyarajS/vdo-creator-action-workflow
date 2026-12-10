@@ -1,9 +1,9 @@
-# Run status at 2026-12-10 12:31:15 UTC
+# Run status at 2026-12-10 12:31:50 UTC
 
-- Job running for 40m44s
-- Director deadline in 2h04m
-- Film run: running
-- Director: running, 32 asks answered
+- Job running for 41m19s
+- Director deadline in 2h03m
+- Film run: not running
+- Director: ended, 32 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -129,4 +129,5 @@
 2026-12-10 12:26:28,137 INFO Image request ceiling raised from 150 to 170 to hold the plan (87 pictures)
 2026-12-10 12:26:28,149 INFO Director: ask 032-metadata written (177063 chars, 0 attachments); waiting
 2026-12-10 12:27:00,152 INFO Director: ask 032-metadata answered after 32s; notes: ["Title uses the question shape dealt to this film; name last because most viewers will not recognise it. It runs about 75 characters, over the 70 target but under 80, to keep 'Gulag' and 'KGB' in the hook.", "Description leaves out the alleged 1971 poisoning and keeps historians' criticism of the book's method visible."]
+2026-12-10 12:31:36,421 ERROR Main-video job failed: gpt-image-2 failed (500): The server had an error while processing your request. Sorry about that! You can retry your request, or contact us through our help center at help.openai.com if the error persists. (Please include the
 ```
