@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 18:26:08 UTC
+# Run status at 2026-12-10 18:31:12 UTC
 
-- Job running for 25m39s
-- Director deadline in 2h19m
+- Job running for 30m43s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 25 asks answered
-- Waiting asks: 026-shot_cards (waiting 3m36s)
+- Director: running, 28 asks answered
+- Waiting asks: 029-visual_reviewer (waiting 0m20s)
 
 ## Steps
 **film**: in_progress 
@@ -48,12 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:11:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:11:13Z ask 014-repair written (158186 chars, 0 attachments); waiting
-2026-12-10 18:13:55Z ask 014-repair answered after 162s; notes: ['Kept the hook, reveal and title. They raise the hidden-book-in-pieces tension that scenes 4-7 deliver and pay off.', "Kept 'Remember that name.' in scene 1, although it speaks to the audience. It plants Arnold Susi, who pays off in scenes 4 and 7, so it does a job, unlike 'Think of that.'", "Chose to cut the 1990/1994 return rather than reorder it: the film's thread is the book, and the closing line lands best right after the original survives the state.", "Did not change the closing consequence. It is a deliberate callback to 'One arrest could not take it all.' and is supported by f300 and f93.", "Description: 'a typist paid with her life' is a narrator verdict that frames her death as a price. It is replaced with the documented sequence (f293, f116, f294), as the narration tells it.", "The pinned question borrowed the typist's death and the book, so 'closing' gives a question on the same theme that any viewer can answer."]
-2026-12-10 18:14:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:14:42Z ask 015-fact_check written (89730 chars, 0 attachments); waiting
-2026-12-10 18:15:40Z ask 015-fact_check answered after 58s; notes: ["Only one flag: scene 1 gives 'the boss' to both men; the source gives it to Solzhenitsyn alone.", "The 'original' manuscript is typed and proofread in the Susi fact (f292) but handwritten in the Heli Susi fact (f93). Both are in the sources, so I marked the lines supported. The film should not say which kind of original it is."]
 2026-12-10 18:15:56Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
 2026-12-10 18:15:56Z ask 016-fact_check written (89754 chars, 0 attachments); waiting
 2026-12-10 18:16:56Z ask 016-fact_check answered after 60s; notes: ["Only one flag: the Getty line names one historian but says 'historians such as'. The facts cite no other historian who criticizes the method. Fix by saying 'the historian J. Arch Getty'.", "The original manuscript is described two ways. The facts say Susi received the typed original. The article says Susi's daughter Heli kept the original handwritten script. The script treats both as 'the original' and does not contradict the facts, but a stricter edit could say 'a manuscript'."]
@@ -78,6 +72,12 @@
 2026-12-10 18:22:21Z ask 025-character_registry written (21162 chars, 0 attachments); waiting
 2026-12-10 18:22:31Z ask 025-character_registry answered after 10s; notes: ["The source names no lasting visible disability for any listed person. Solzhenitsyn's tumor/cancer and the 1971 poisoning illness are illnesses, not lasting visible conditions."]
 2026-12-10 18:22:31Z ask 026-shot_cards written (61136 chars, 0 attachments); waiting
+2026-12-10 18:30:09Z ask 026-shot_cards answered after 458s; notes: ['Scene 1.12, 3.15, 5.7 and 6.7 reuse earlier pictures as deliberate callbacks (letters, the camp day, the hiding places, the typewriter).', 'Several shots over about 8 spoken words are held as one picture (e.g. 1.5, 4.8, 7.12) because their words stay on one moment.', "Elizaveta Voronyanskaya is shown as a woman because the approved narration says 'she' and 'a woman'. Her death is shown only through the empty stairwell and the building, never the body.", 'The Nobel line 5.4 shows the man at home with a closed foreign envelope, not a ceremony; 7.10 shows the medal in hands, not a ceremony.', 'Politburo and KGB figures are unnamed participants; Rostropovich and Arnold Susi are shown without registry ids.']
+2026-12-10 18:30:09Z ask 027-visual_director written (38086 chars, 0 attachments); waiting
+2026-12-10 18:30:37Z ask 027-visual_director answered after 28s; notes: ['1.10: single fact f291 spans 1944-45 background, so declared representative_period (a friendship over time in the cell) rather than single_moment.', '1.5: changed from medium_close over-the-shoulder to a wide dugout view to break the run of close pictures.', '3.1: changed from wide to a medium group shot to break the run of wides; still grounded in f73.', "5.10: fact_ids now f313 (novels circulated illegally), from this scene's pool; continuity_45 holds the loose floorboard and parcel."]
+2026-12-10 18:30:37Z ask 028-shot_prompts written (12955 chars, 0 attachments); waiting
+2026-12-10 18:30:51Z ask 028-shot_prompts answered after 14s
+2026-12-10 18:30:51Z ask 029-visual_reviewer written (181596 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -109,4 +109,11 @@
 2026-12-10 18:22:21,612 INFO Director: ask 025-character_registry written (21162 chars, 0 attachments); waiting
 2026-12-10 18:22:31,614 INFO Director: ask 025-character_registry answered after 10s; notes: ["The source names no lasting visible disability for any listed person. Solzhenitsyn's tumor/cancer and the 1971 poisoning illness are illnesses, not lasting visible conditions."]
 2026-12-10 18:22:31,619 INFO Director: ask 026-shot_cards written (61136 chars, 0 attachments); waiting
+2026-12-10 18:30:09,677 INFO Director: ask 026-shot_cards answered after 458s; notes: ['Scene 1.12, 3.15, 5.7 and 6.7 reuse earlier pictures as deliberate callbacks (letters, the camp day, the hiding places, the typewriter).', 'Several shots over about 8 spoken words are held as one picture (e.g. 1.5, 4.8, 7.12) because their words stay on one moment.', "Elizaveta Voronyanskaya is shown as a woman because the approved narration says 'she' and 'a woman'. Her death is shown only through the empty stairwell and the building, never the body.", 'The Nobel line 5.4 shows the man at home with a closed foreign envelope, not a ceremony; 7.10 shows the medal in hands, not a ceremony.', 'Politburo and KGB figures are unnamed participants; Rostropovich and Arnold Susi are shown without registry ids.']
+2026-12-10 18:30:09,703 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-12-10 18:30:09,705 INFO Director: ask 027-visual_director written (38086 chars, 0 attachments); waiting
+2026-12-10 18:30:37,708 INFO Director: ask 027-visual_director answered after 28s; notes: ['1.10: single fact f291 spans 1944-45 background, so declared representative_period (a friendship over time in the cell) rather than single_moment.', '1.5: changed from medium_close over-the-shoulder to a wide dugout view to break the run of close pictures.', '3.1: changed from wide to a medium group shot to break the run of wides; still grounded in f73.', "5.10: fact_ids now f313 (novels circulated illegally), from this scene's pool; continuity_45 holds the loose floorboard and parcel."]
+2026-12-10 18:30:37,749 INFO Director: ask 028-shot_prompts written (12955 chars, 0 attachments); waiting
+2026-12-10 18:30:51,751 INFO Director: ask 028-shot_prompts answered after 14s
+2026-12-10 18:30:51,773 INFO Director: ask 029-visual_reviewer written (181596 chars, 0 attachments); waiting
 ```
