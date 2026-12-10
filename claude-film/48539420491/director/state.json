@@ -153,6 +153,55 @@
     "Pinned question replaced: the original borrowed the film's own circumstances (a hidden piece of a banned book, prison). The new one keeps the theme (entrusting what must not be lost) but any viewer can answer it.",
     "Description corrected in the same response as scene 5's body fix ('never lets it exist whole' -> 'never works on it whole') and to stop calling a nineteen-month correspondence 'a few lines'."
    ]
+  },
+  {
+   "ask": "015-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.007,
+   "notes": [
+    "Scene 5 and short 4 say the original went to Susi. The facts say the original typed manuscript went to Susi (f297), and the article says the original handwritten script was kept by Heli Susi. The two sources differ slightly, so I left the wording as supported.",
+    "The year 1991 appears twice (closing and short 5) but is not in the source. Replace it with 'the collapse of the Soviet Union'."
+   ]
+  },
+  {
+   "ask": "016-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.007,
+   "notes": [
+    "Every sentence checked against the facts and article; none is contradicted or invented. Mild glosses (SMERSH as counter-intelligence, The Trail carried in memory) are fair readings of the sources and are marked supported."
+   ]
+  },
+  {
+   "ask": "017-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 42.005,
+   "notes": [
+    "Narration is well supported by the FACTS; no corrections needed. The Gulag Archipelago dispute (Getty, Wheatcroft, Applebaum) is stated once in scene 7 and left as written.",
+    "The KGB poisoning is already told as 'allegedly' in scene 5."
+   ]
+  },
+  {
+   "ask": "018-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 36.004,
+   "notes": [
+    "Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.",
+    "Physical description left empty: none of the facts describe how he looks.",
+    "Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.",
+    "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."
+   ]
   }
  ],
  "vision_calls": []

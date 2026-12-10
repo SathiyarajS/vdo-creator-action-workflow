@@ -1,9 +1,10 @@
-# Run status at 2026-12-10 12:05:54 UTC
+# Run status at 2026-12-10 12:10:58 UTC
 
-- Job running for 15m23s
-- Director deadline in 2h29m
-- Director: running, 14 asks answered
-- Waiting asks: none
+- Job running for 20m27s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 18 asks answered
+- Waiting asks: 019-poster (waiting 0m26s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (407s)
 - 18. Reuse the earlier narration when its facts match: completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (618s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -47,18 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 11:52:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 11:52:24Z ask 002-ledger written (30238 chars, 0 attachments); waiting
-2026-12-10 11:52:24Z ask 003-ledger written (28929 chars, 0 attachments); waiting
-2026-12-10 11:52:24Z ask 004-ledger written (30732 chars, 0 attachments); waiting
-2026-12-10 11:53:04Z ask 002-ledger answered after 40s
-2026-12-10 11:53:04Z ask 005-ledger written (29911 chars, 0 attachments); waiting
-2026-12-10 11:53:42Z ask 003-ledger answered after 78s
-2026-12-10 11:53:42Z ask 006-ledger written (14645 chars, 0 attachments); waiting
-2026-12-10 11:54:20Z ask 004-ledger answered after 116s; notes: ['Extraction only; no taste rules broken.']
-2026-12-10 11:55:00Z ask 005-ledger answered after 116s
-2026-12-10 11:55:22Z ask 006-ledger answered after 100s
-2026-12-10 11:55:22Z ask 007-ledger written (15970 chars, 0 attachments); waiting
 2026-12-10 11:55:38Z ask 007-ledger answered after 16s; notes: ['Extracted conservatively; s212 is attributed to Pipes per CONTEXT s211.']
 2026-12-10 11:55:40Z ask 008-ledger written (12344 chars, 0 attachments); waiting
 2026-12-10 11:56:02Z ask 008-ledger answered after 22s
@@ -77,4 +66,30 @@
 2026-12-10 12:03:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
 2026-12-10 12:03:05Z ask 014-repair written (158382 chars, 0 attachments); waiting
 2026-12-10 12:05:43Z ask 014-repair answered after 158s; notes: ["No optional cuts: scenes 6 and 7 carry the peak choice, the documented KGB response and the necessary method controversy; the library order and the Rostropovich/Odom lines extend the book's survival thread rather than detour.", "Pinned question replaced: the original borrowed the film's own circumstances (a hidden piece of a banned book, prison). The new one keeps the theme (entrusting what must not be lost) but any viewer can answer it.", "Description corrected in the same response as scene 5's body fix ('never lets it exist whole' -> 'never works on it whole') and to stop calling a nineteen-month correspondence 'a few lines'."]
+2026-12-10 12:06:10Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:06:10Z ask 015-fact_check written (92172 chars, 0 attachments); waiting
+2026-12-10 12:07:12Z ask 015-fact_check answered after 62s; notes: ['Scene 5 and short 4 say the original went to Susi. The facts say the original typed manuscript went to Susi (f297), and the article says the original handwritten script was kept by Heli Susi. The two sources differ slightly, so I left the wording as supported.', "The year 1991 appears twice (closing and short 5) but is not in the source. Replace it with 'the collapse of the Soviet Union'."]
+2026-12-10 12:07:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:07:34Z ask 016-fact_check written (92304 chars, 0 attachments); waiting
+2026-12-10 12:08:36Z ask 016-fact_check answered after 62s; notes: ['Every sentence checked against the facts and article; none is contradicted or invented. Mild glosses (SMERSH as counter-intelligence, The Trail carried in memory) are fair readings of the sources and are marked supported.']
+2026-12-10 12:09:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:09:13Z ask 017-idea_check written (165576 chars, 0 attachments); waiting
+2026-12-10 12:09:55Z ask 017-idea_check answered after 42s; notes: ['Narration is well supported by the FACTS; no corrections needed. The Gulag Archipelago dispute (Getty, Wheatcroft, Applebaum) is stated once in scene 7 and left as written.', "The KGB poisoning is already told as 'allegedly' in scene 5."]
+2026-12-10 12:09:55Z ask 018-screenplay written (21365 chars, 0 attachments); waiting
+2026-12-10 12:10:31Z ask 018-screenplay answered after 36s; notes: ["Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.", 'Physical description left empty: none of the facts describe how he looks.', 'Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.', "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."]
+2026-12-10 12:10:31Z ask 019-poster written (244153 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-10 12:09:11,274 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:09:12,205 INFO Run 20261210T120911Z-f2d3b22ea1fa: selected Aleksandr Solzhenitsyn
+2026-12-10 12:09:12,651 INFO Verified Aleksandr Solzhenitsyn -> Aleksandr Solzhenitsyn via wikidata Q34474
+2026-12-10 12:09:13,648 INFO Verified source and portrait; generating grounded script
+2026-12-10 12:09:13,653 INFO Director: ask 017-idea_check written (165576 chars, 0 attachments); waiting
+2026-12-10 12:09:55,658 INFO Director: ask 017-idea_check answered after 42s; notes: ['Narration is well supported by the FACTS; no corrections needed. The Gulag Archipelago dispute (Getty, Wheatcroft, Applebaum) is stated once in scene 7 and left as written.', "The KGB poisoning is already told as 'allegedly' in scene 5."]
+2026-12-10 12:09:55,705 INFO Director: ask 018-screenplay written (21365 chars, 0 attachments); waiting
+2026-12-10 12:10:31,709 INFO Director: ask 018-screenplay answered after 36s; notes: ["Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.", 'Physical description left empty: none of the facts describe how he looks.', 'Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.', "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."]
+2026-12-10 12:10:31,719 INFO Story scope: event_sequence (writer) -- arrest in 1945 for private letters; the camps and exile, writing from memory; One Day published, then the thaw ends and the KGB seizes his papers; The Gulag Archipelago written and hidden in pieces; the typist's interrogation and the decision to publish in Paris; deportation in 1974 -- One linked chain carries the film: words on paper put him in prison, so he learned to keep his great book in pieces, and getting it out cost a life and his country; childhood and the later political views are left out.
+2026-12-10 12:10:31,936 INFO Director: ask 019-poster written (244153 chars, 0 attachments); waiting
 ```
