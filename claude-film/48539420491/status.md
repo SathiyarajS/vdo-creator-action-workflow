@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 12:10:58 UTC
+# Run status at 2026-12-10 12:16:02 UTC
 
-- Job running for 20m27s
-- Director deadline in 2h24m
+- Job running for 25m31s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 18 asks answered
-- Waiting asks: 019-poster (waiting 0m26s)
+- Director: running, 24 asks answered
+- Waiting asks: 025-shot_cards (waiting 2m46s)
 
 ## Steps
 **film**: in_progress 
@@ -48,18 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 11:55:38Z ask 007-ledger answered after 16s; notes: ['Extracted conservatively; s212 is attributed to Pipes per CONTEXT s211.']
-2026-12-10 11:55:40Z ask 008-ledger written (12344 chars, 0 attachments); waiting
-2026-12-10 11:56:02Z ask 008-ledger answered after 22s
-2026-12-10 11:56:02Z ask 009-ledger written (9284 chars, 0 attachments); waiting
-2026-12-10 11:56:18Z ask 009-ledger answered after 16s
-2026-12-10 11:56:18Z ask 010-dossier written (216079 chars, 0 attachments); waiting
-2026-12-10 11:57:48Z ask 010-dossier answered after 90s; notes: ['Ordered list is chronological by when events happened; later-life opinions and reception are grouped at the end where no date is given.', 'The article contradicts itself on his birth year (1917 vs 1918) and on the Gulag Archipelago writing dates; both are flagged as contested rather than resolved.']
-2026-12-10 11:57:49Z ask 011-article_sweep written (70932 chars, 0 attachments); waiting
-2026-12-10 11:58:51Z ask 011-article_sweep answered after 62s
-2026-12-10 11:59:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 11:59:33Z ask 012-ask_source written (52598 chars, 0 attachments); waiting
-2026-12-10 11:59:45Z ask 012-ask_source answered after 12s; notes: ['found=false because the ARTICLE has nothing on a master copy, microfilm, or a first Soviet or Russian publication date. Only the hiding in Estonia is supported.']
 2026-12-10 12:02:21Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
 2026-12-10 12:02:21Z ask 013-table_read written (8876 chars, 0 attachments); waiting
 2026-12-10 12:02:37Z ask 013-table_read answered after 16s
@@ -78,6 +66,18 @@
 2026-12-10 12:09:55Z ask 018-screenplay written (21365 chars, 0 attachments); waiting
 2026-12-10 12:10:31Z ask 018-screenplay answered after 36s; notes: ["Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.", 'Physical description left empty: none of the facts describe how he looks.', 'Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.', "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."]
 2026-12-10 12:10:31Z ask 019-poster written (244153 chars, 0 attachments); waiting
+2026-12-10 12:11:17Z ask 019-poster answered after 46s; notes: ["The film's promise is the book's escape; the hook uses the opening arrest as the curiosity gap and does not resolve it."]
+2026-12-10 12:11:18Z ask 020-montage written (840640 chars, 0 attachments); waiting
+2026-12-10 12:11:54Z ask 020-montage answered after 36s
+2026-12-10 12:12:28Z ask 021-narration written (458 chars, 0 attachments); waiting
+2026-12-10 12:12:42Z ask 021-narration answered after 14s
+2026-12-10 12:12:45Z ask 022-character_registry written (16463 chars, 0 attachments); waiting
+2026-12-10 12:12:57Z ask 022-character_registry answered after 12s
+2026-12-10 12:12:57Z ask 023-character_registry written (20692 chars, 0 attachments); waiting
+2026-12-10 12:13:07Z ask 023-character_registry answered after 10s; notes: ["The source states heritage only for Solzhenitsyn's parents: his father was 'of Russian descent' and 'of Cossack origin', and his mother was 'of Ukrainian descent'. A relative's heritage is not the person's, so he is omitted.", 'No heritage, ethnicity or ancestry is stated for Tvardovsky, Susi, Voronyanskaya, Kopelev, Khrushchev or Vitkevich. Citizenship, profession and place are not heritage.']
+2026-12-10 12:13:07Z ask 024-character_registry written (21162 chars, 0 attachments); waiting
+2026-12-10 12:13:15Z ask 024-character_registry answered after 8s; notes: ["The source mentions Solzhenitsyn's tumor/cancer (went into remission) and a poisoning that left him seriously ill. Both are illnesses and neither is stated as a lasting visible condition. Nothing is stated for the other people, so none are listed."]
+2026-12-10 12:13:15Z ask 025-shot_cards written (65273 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -92,4 +92,19 @@
 2026-12-10 12:10:31,709 INFO Director: ask 018-screenplay answered after 36s; notes: ["Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.", 'Physical description left empty: none of the facts describe how he looks.', 'Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.', "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."]
 2026-12-10 12:10:31,719 INFO Story scope: event_sequence (writer) -- arrest in 1945 for private letters; the camps and exile, writing from memory; One Day published, then the thaw ends and the KGB seizes his papers; The Gulag Archipelago written and hidden in pieces; the typist's interrogation and the decision to publish in Paris; deportation in 1974 -- One linked chain carries the film: words on paper put him in prison, so he learned to keep his great book in pieces, and getting it out cost a life and his country; childhood and the later political views are left out.
 2026-12-10 12:10:31,936 INFO Director: ask 019-poster written (244153 chars, 0 attachments); waiting
+2026-12-10 12:11:17,941 INFO Director: ask 019-poster answered after 46s; notes: ["The film's promise is the book's escape; the hook uses the opening arrest as the curiosity gap and does not resolve it."]
+2026-12-10 12:11:18,324 INFO Director: ask 020-montage written (840640 chars, 0 attachments); waiting
+2026-12-10 12:11:54,328 INFO Director: ask 020-montage answered after 36s
+2026-12-10 12:11:54,334 INFO Length plan: 331 ledger facts -> 1164 words, 300-360s
+2026-12-10 12:12:28,974 INFO Director: ask 021-narration written (458 chars, 0 attachments); waiting
+2026-12-10 12:12:42,976 INFO Director: ask 021-narration answered after 14s
+2026-12-10 12:12:42,977 INFO Name reveal ran 4.90s; using 'Aleksandr Solzhenitsyn was a decorated Red Army captain.'
+2026-12-10 12:12:45,090 WARNING Submitted narration runs 448.1s, outside the 300-360s target; keeping it
+2026-12-10 12:12:45,104 INFO Director: ask 022-character_registry written (16463 chars, 0 attachments); waiting
+2026-12-10 12:12:57,106 INFO Director: ask 022-character_registry answered after 12s
+2026-12-10 12:12:57,952 INFO Director: ask 023-character_registry written (20692 chars, 0 attachments); waiting
+2026-12-10 12:13:07,953 INFO Director: ask 023-character_registry answered after 10s; notes: ["The source states heritage only for Solzhenitsyn's parents: his father was 'of Russian descent' and 'of Cossack origin', and his mother was 'of Ukrainian descent'. A relative's heritage is not the person's, so he is omitted.", 'No heritage, ethnicity or ancestry is stated for Tvardovsky, Susi, Voronyanskaya, Kopelev, Khrushchev or Vitkevich. Citizenship, profession and place are not heritage.']
+2026-12-10 12:13:07,955 INFO Director: ask 024-character_registry written (21162 chars, 0 attachments); waiting
+2026-12-10 12:13:15,957 INFO Director: ask 024-character_registry answered after 8s; notes: ["The source mentions Solzhenitsyn's tumor/cancer (went into remission) and a poisoning that left him seriously ill. Both are illnesses and neither is stated as a lasting visible condition. Nothing is stated for the other people, so none are listed."]
+2026-12-10 12:13:15,962 INFO Director: ask 025-shot_cards written (65273 chars, 0 attachments); waiting
 ```
