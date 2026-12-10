@@ -556,6 +556,8 @@ jobs:
           IMAGE_LIMIT: ${{ vars.IMAGE_LIMIT || '150' }}
           # Depth model: depth_anything_v2 (default) or midas.
           DEPTH_MODEL: ${{ vars.DEPTH_MODEL || 'depth_anything_v2' }}
+          # The languages each film is translated into (codes, e.g. es,pt,hi); empty = all six.
+          TRANSLATION_LANGUAGES: ${{ vars.TRANSLATION_LANGUAGES }}
           AMAZON_AFFILIATE_TAG: ${{ vars.AMAZON_AFFILIATE_TAG }}
           VOICE_BASS: ${{ vars.VOICE_BASS }}
           VOICE_GRAVEL: ${{ vars.VOICE_GRAVEL }}
