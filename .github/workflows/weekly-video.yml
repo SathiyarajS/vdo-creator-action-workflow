@@ -73,7 +73,9 @@ on:
         default: ''
 
 permissions:
-  contents: read
+  # write: the film's story and reports are shipped to the "run-logs" branch, as the
+  # Claude film's are, so a finished film's story can be read and checked afterwards.
+  contents: write
   issues: write
 
 env:
@@ -159,8 +161,9 @@ jobs:
           # the shared effects. The "regular" branch stays frozen as a backup: run it
           # with code_ref=regular.
           ref: ${{ inputs.code_ref || 'main' }}
-          # Read-only deploy key for that one repository.
-          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+          # A write deploy key when there is one: a new validated JSON recipe can be
+          # committed back, and proposals pushed to their own branches (as in claude-film.yml).
+          ssh-key: ${{ secrets.VIDEO_CREATOR_WRITE_KEY || secrets.VIDEO_CREATOR_DEPLOY_KEY }}
 
       - name: Set up Python 3.11
         uses: actions/setup-python@v5
@@ -324,6 +327,43 @@ jobs:
               --body-file work/changes.md
           fi
 
+      # A roster pick's story is made the way the Claude film's is -- pick, research, then the
+      # writer's steps (judge the subject, write the whole film, table read, review, fact
+      # check) -- by this film's own models (code/regular_film/story.py), so the two films
+      # differ only by model. If it cannot finish, the film is written the older way.
+      - name: Write the roster story (pick, research, writer, fact check)
+        id: story
+        if: ${{ !steps.idea.outputs.issue && !inputs.tests_only && !inputs.package_only && inputs.shorts_only != true && inputs.script_only != true }}
+        continue-on-error: true
+        timeout-minutes: 40
+        env:
+          PYTHONUNBUFFERED: '1'
+          PERSON_OVERRIDE: ${{ inputs.person_override }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
+          AZURE_STORAGE_ACCOUNT_KEY: ${{ secrets.AZURE_STORAGE_ACCOUNT_KEY }}
+          AZURE_STORAGE_CONTAINER_NAME: ${{ secrets.AZURE_STORAGE_CONTAINER_NAME }}
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          SUITABILITY_CHECK: ${{ vars.SUITABILITY_CHECK }}
+          PIPELINE: ${{ vars.PIPELINE }}
+          STORY_MODEL: ${{ vars.STORY_MODEL }}
+          WRITER_MODEL: ${{ vars.WRITER_MODEL }}
+          SCRIPT_MODEL: ${{ vars.SCRIPT_MODEL }}
+          UTILITY_MODEL: ${{ vars.UTILITY_MODEL }}
+          LEDGER_MODEL: ${{ vars.LEDGER_MODEL }}
+          ARC_MODEL: ${{ vars.ARC_MODEL }}
+          NARRATION_MODEL: ${{ vars.NARRATION_MODEL }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
+        run: |
+          mkdir -p work
+          python -m code.regular_film.story --work work
+          {
+            echo '## Writer'
+            cat work/writer-report.md 2>/dev/null || echo '(no report)'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Run the video pipeline and upload to Azure
         if: ${{ !inputs.tests_only }}
         # Below the job limit, so the alert step still runs after a timeout.
@@ -334,7 +374,8 @@ jobs:
           BUILD_TEASER_SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
           PERSON_OVERRIDE: ${{ inputs.person_override }}
           # The refined idea when the refinement finished; else the idea as submitted.
-          IDEA_JSON: ${{ steps.refine.outputs.ready == 'true' && format('{0}/work/idea.json', github.workspace) || '' }}
+          # A story already written and checked (a refined idea, or a roster pick's story).
+          IDEA_JSON: ${{ (steps.refine.outputs.ready == 'true' || steps.story.outputs.ready == 'true') && format('{0}/work/idea.json', github.workspace) || '' }}
           IDEA_FILE: ${{ steps.idea.outputs.issue && steps.refine.outputs.ready != 'true' && '/tmp/video-output/idea.md' || '' }}
           PACKAGE_ONLY: ${{ inputs.package_only }}
           SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
@@ -437,6 +478,202 @@ jobs:
             exit $status
           fi
 
+      # What this film's editor authored is kept exactly as the Claude film's is: a validated
+      # declarative recipe joins the library; a new Python effect or a kept HTML animation
+      # goes to its own branch for a person to review, never to main.
+      - name: Keep validated declarative recipes in the library
+        if: ${{ success() && !inputs.tests_only }}
+        env:
+          TARGET_FOLDER: /tmp/video-tests
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+        run: |
+          # Never stage model-written Python, binaries or tracked modifications.
+          # The model and its shell cannot use git; only this deterministic gate can publish.
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=New recipes::Not keeping recipes from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=New recipes::Tracked files changed; no generated changes will be kept"
+            exit 0
+          fi
+          validate_file() {
+            python - "$1" <<'PY_RECIPE'
+          import sys
+          from pathlib import Path
+          from code.effect_recipes import BUILTINS, _read
+          from code.effects_library import REVIEWED_PYTHON
+          path = Path(sys.argv[1])
+          if path.stem in BUILTINS or path.stem in REVIEWED_PYTHON:
+              raise SystemExit("Recipe name is reserved")
+          try:
+              _read(path)
+          except (OSError, ValueError) as exc:
+              raise SystemExit(str(exc))
+          PY_RECIPE
+          }
+          candidates=()
+          while IFS= read -r -d '' p; do
+            if [[ "$p" =~ ^code/custom_effect_recipes/[a-z][a-z0-9_]{2,49}[.]json$ &&
+                  -f "$p" && ! -L "$p" ]]; then
+              name=$(basename "$p" .json)
+              if validate_file "$p" && python -m code.effects_library check "$name"; then
+                candidates+=("$p")
+              else
+                echo "::warning title=New recipes::Rejected $name"
+              fi
+            fi
+          done < <(git ls-files -z --others --exclude-standard -- code/custom_effect_recipes/)
+          if [ "${#candidates[@]}" -eq 0 ]; then exit 0; fi
+          test -f tests/test_effect_recipes.py
+          python -m unittest discover -s tests -p 'test_effect_recipes.py'
+          git config user.name "film-director[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "${candidates[@]}"
+          git diff --cached --check
+          git commit -m "Add validated effects recipes from the regular film"
+          if git push origin HEAD:main; then
+            echo "::notice title=New recipes::Added ${#candidates[@]} checked recipes"
+          else
+            echo "::warning title=New recipes::Could not fast-forward main; generated recipes were not published"
+          fi
+
+      - name: Propose new Python effects for review
+        if: ${{ success() && !inputs.tests_only }}
+        env:
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+          RUN_ID: ${{ github.run_id }}
+          # Optional: a token that may open pull requests on video-creator. Without it
+          # the branch is pushed and a link to open the PR goes to the run summary.
+          GH_TOKEN: ${{ secrets.VIDEO_CREATOR_PR_TOKEN }}
+        run: |
+          # The film never imported or ran a proposal. This step only reads it (static
+          # checks), then puts it on its own branch for a person to review; never main.
+          if [ ! -d work/effect-proposals ]; then exit 0; fi
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=Effect proposals::Not proposing effects from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=Effect proposals::Tracked files changed; no proposal will be pushed"
+            exit 0
+          fi
+          git config user.name "film-director[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          start=$(git rev-parse HEAD)
+          # Later steps run code from this checkout: always come back to it, so the
+          # draft pin on the proposal branch is never loaded here.
+          trap 'git checkout -q --force "$start"' EXIT
+          for dir in work/effect-proposals/*/; do
+            dir=${dir%/}
+            name=$(basename "$dir")
+            if [[ ! "$name" =~ ^[a-z][a-z0-9_]{2,39}$ || -L "$dir" || ! -d "$dir" ]]; then
+              echo "::warning title=Effect proposals::Skipped $name"
+              continue
+            fi
+            if ! python -m code.effect_proposals check "$dir"; then
+              echo "::warning title=Effect proposals::$name failed its static checks; not proposed"
+              continue
+            fi
+            body=$(mktemp)
+            python -m code.effect_proposals describe "$dir" > "$body"
+            branch="effects/${name}-run-${RUN_ID}"
+            git fetch -q origin main
+            git checkout -q --force -B "$branch" FETCH_HEAD
+            mapfile -t staged < <(python -m code.effect_proposals stage "$dir" .)
+            if [ "${#staged[@]}" -ne 3 ]; then
+              echo "::warning title=Effect proposals::Could not stage $name"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git add -- "${staged[@]}"
+            git diff --cached --check
+            git commit -q -m "Propose $name, a Python effect from regular film run $RUN_ID (review before merging)"
+            if ! git push -q origin "HEAD:refs/heads/$branch"; then
+              echo "::warning title=Effect proposals::Could not push $branch"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git checkout -q --force "$start"
+            url=""
+            if [ -n "$GH_TOKEN" ]; then
+              url=$(gh api repos/SathiyarajS/video-creator/pulls -f title="New effect for review: $name" \
+                      -f head="$branch" -f base=main -F draft=true -F body=@"$body" --jq .html_url) || url=""
+            fi
+            if [ -z "$url" ]; then
+              url="https://github.com/SathiyarajS/video-creator/compare/main...${branch}?expand=1"
+            fi
+            echo "::notice title=Effect proposals::Review $name: $url"
+            { echo "## New effect for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
+          done
+
+      - name: Propose kept HTML animations for review
+        if: ${{ success() && !inputs.tests_only }}
+        env:
+          CODE_REF: ${{ inputs.code_ref || 'main' }}
+          RUN_ID: ${{ github.run_id }}
+          GH_TOKEN: ${{ secrets.VIDEO_CREATOR_PR_TOKEN }}
+        run: |
+          # Pages the film drew for its own shots, kept by the final-cut review. They ran
+          # only inside that film; this step re-checks each (static, never run) and puts it
+          # on its own branch as a draft PR so later films can use it by name. Never main.
+          if [ ! -d work/motion-proposals ]; then exit 0; fi
+          if [ "$CODE_REF" != main ]; then
+            echo "::notice title=Motion proposals::Not proposing from a non-main code_ref"
+            exit 0
+          fi
+          if ! git diff --quiet || ! git diff --cached --quiet; then
+            echo "::warning title=Motion proposals::Tracked files changed; nothing will be pushed"
+            exit 0
+          fi
+          git config user.name "film-director[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          start=$(git rev-parse HEAD)
+          trap 'git checkout -q --force "$start"' EXIT
+          for dir in work/motion-proposals/*/; do
+            dir=${dir%/}
+            name=$(basename "$dir")
+            if [[ ! "$name" =~ ^[a-z][a-z0-9_]{2,39}$ || -L "$dir" || ! -d "$dir" ]]; then
+              echo "::warning title=Motion proposals::Skipped $name"
+              continue
+            fi
+            if ! python -m code.motion_proposals check "$dir"; then
+              echo "::warning title=Motion proposals::$name failed its static checks; not proposed"
+              continue
+            fi
+            body=$(mktemp)
+            python -m code.motion_proposals describe "$dir" > "$body"
+            branch="motion/${name}-run-${RUN_ID}"
+            git fetch -q origin main
+            git checkout -q --force -B "$branch" FETCH_HEAD
+            mapfile -t staged < <(python -m code.motion_proposals stage "$dir" .)
+            if [ "${#staged[@]}" -ne 2 ]; then
+              echo "::warning title=Motion proposals::Could not stage $name"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git add -- "${staged[@]}"
+            git diff --cached --check
+            git commit -q -m "Propose $name, an HTML animation from regular film run $RUN_ID (review before merging)"
+            if ! git push -q origin "HEAD:refs/heads/$branch"; then
+              echo "::warning title=Motion proposals::Could not push $branch"
+              git checkout -q --force "$start"
+              continue
+            fi
+            git checkout -q --force "$start"
+            url=""
+            if [ -n "$GH_TOKEN" ]; then
+              url=$(gh api repos/SathiyarajS/video-creator/pulls -f title="New animation for review: $name" \
+                      -f head="$branch" -f base=main -F draft=true -F body=@"$body" --jq .html_url) || url=""
+            fi
+            if [ -z "$url" ]; then
+              url="https://github.com/SathiyarajS/video-creator/compare/main...${branch}?expand=1"
+            fi
+            echo "::notice title=Motion proposals::Review $name: $url"
+            { echo "## New animation for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
+          done
+
+
       - name: Report the idea's result on its issue
         if: ${{ always() && steps.idea.outputs.issue }}
         env:
@@ -465,6 +702,29 @@ jobs:
           fi
 
       # Only a real video run alerts; a tests-only check reports in GitHub alone.
+      # The story, plans and reports of this run, kept where they can be read afterwards
+      # (the run-logs branch, under regular-film/<run id>), as the Claude film keeps its own.
+      - name: Ship the story and reports (to the run-logs branch)
+        if: ${{ always() && !inputs.tests_only }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGS_REPO: ${{ github.repository }}
+          TARGET_FOLDER: /tmp/video-output
+          # Present only so their values are redacted from what is shipped.
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          AZURE_TTS_KEY: ${{ secrets.AZURE_TTS_KEY }}
+          AZURE_STORAGE_ACCOUNT_KEY: ${{ secrets.AZURE_STORAGE_ACCOUNT_KEY }}
+          AZURE_TABLE_CONNECTION_STRING: ${{ secrets.AZURE_TABLE_CONNECTION_STRING }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          mkdir -p work
+          cp /tmp/video-output/run.log work/run.log 2>/dev/null || true
+          python -m code.claude_film.ship_logs --work work --prefix "regular-film/${{ github.run_id }}"
+
       - name: Alert on a failure the run could not report itself
         if: (failure() || cancelled()) && !inputs.tests_only
         env:
