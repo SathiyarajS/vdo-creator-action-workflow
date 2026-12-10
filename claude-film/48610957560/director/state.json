@@ -1,0 +1,101 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": [
+    "Extraction only; no taste rules broken."
+   ]
+  },
+  {
+   "ask": "001-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 64.008,
+   "notes": []
+  },
+  {
+   "ask": "006-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "reused",
+   "answered": true,
+   "seconds": 0.0,
+   "notes": []
+  },
+  {
+   "ask": "009-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 82.011,
+   "notes": []
+  }
+ ],
+ "vision_calls": []
+}
