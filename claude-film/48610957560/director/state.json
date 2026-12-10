@@ -95,6 +95,37 @@
    "answered": true,
    "seconds": 82.011,
    "notes": []
+  },
+  {
+   "ask": "010-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 64.008,
+   "notes": []
+  },
+  {
+   "ask": "011-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "The question assumes Arnold Susi handed the manuscript to his daughter. The article never says so, so the answer states that gap instead of filling it."
+   ]
+  },
+  {
+   "ask": "012-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": [
+    "The article does not mention microfilm copies, so that part of the question is unanswered. Everything else rests on the quoted sentences."
+   ]
   }
  ],
  "vision_calls": []
