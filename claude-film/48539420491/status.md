@@ -1,8 +1,8 @@
-# Run status at 2026-12-10 12:00:50 UTC
+# Run status at 2026-12-10 12:05:54 UTC
 
-- Job running for 10m19s
-- Director deadline in 2h34m
-- Director: running, 12 asks answered
+- Job running for 15m23s
+- Director deadline in 2h29m
+- Director: running, 14 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -47,9 +47,6 @@
 
 ## Last director events
 ```
-2026-12-10 11:52:10Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 11:52:10Z ask 001-suitability written (53547 chars, 0 attachments); waiting
-2026-12-10 11:52:24Z ask 001-suitability answered after 14s; notes: ['Suitable: the Gulag-writing arc is the centre of the film; later political controversies are context and must be handled with care.']
 2026-12-10 11:52:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
 2026-12-10 11:52:24Z ask 002-ledger written (30238 chars, 0 attachments); waiting
 2026-12-10 11:52:24Z ask 003-ledger written (28929 chars, 0 attachments); waiting
@@ -74,4 +71,10 @@
 2026-12-10 11:59:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
 2026-12-10 11:59:33Z ask 012-ask_source written (52598 chars, 0 attachments); waiting
 2026-12-10 11:59:45Z ask 012-ask_source answered after 12s; notes: ['found=false because the ARTICLE has nothing on a master copy, microfilm, or a first Soviet or Russian publication date. Only the hiding in Estonia is supported.']
+2026-12-10 12:02:21Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:02:21Z ask 013-table_read written (8876 chars, 0 attachments); waiting
+2026-12-10 12:02:37Z ask 013-table_read answered after 16s
+2026-12-10 12:03:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 12:03:05Z ask 014-repair written (158382 chars, 0 attachments); waiting
+2026-12-10 12:05:43Z ask 014-repair answered after 158s; notes: ["No optional cuts: scenes 6 and 7 carry the peak choice, the documented KGB response and the necessary method controversy; the library order and the Rostropovich/Odom lines extend the book's survival thread rather than detour.", "Pinned question replaced: the original borrowed the film's own circumstances (a hidden piece of a banned book, prison). The new one keeps the theme (entrusting what must not be lost) but any viewer can answer it.", "Description corrected in the same response as scene 5's body fix ('never lets it exist whole' -> 'never works on it whole') and to stop calling a nineteen-month correspondence 'a few lines'."]
 ```

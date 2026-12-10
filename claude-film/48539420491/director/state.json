@@ -131,6 +131,28 @@
    "notes": [
     "found=false because the ARTICLE has nothing on a master copy, microfilm, or a first Soviet or Russian publication date. Only the hiding in Estonia is supported."
    ]
+  },
+  {
+   "ask": "013-table_read",
+   "stage": "table_read",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "014-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 158.017,
+   "notes": [
+    "No optional cuts: scenes 6 and 7 carry the peak choice, the documented KGB response and the necessary method controversy; the library order and the Rostropovich/Odom lines extend the book's survival thread rather than detour.",
+    "Pinned question replaced: the original borrowed the film's own circumstances (a hidden piece of a banned book, prison). The new one keeps the theme (entrusting what must not be lost) but any viewer can answer it.",
+    "Description corrected in the same response as scene 5's body fix ('never lets it exist whole' -> 'never works on it whole') and to stop calling a nineteen-month correspondence 'a few lines'."
+   ]
   }
  ],
  "vision_calls": []
