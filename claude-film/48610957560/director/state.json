@@ -400,6 +400,38 @@
     "Used the precise-question shape: the title names the central tension (hiding the book in pieces) and puts the name last; 68 characters, hook in the first 43.",
     "Description mentions Getty's methodological criticism to keep doubt visible, as the narration does."
    ]
+  },
+  {
+   "ask": "037-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "038-edit_decisions",
+   "stage": "edit_decisions",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 50.007,
+   "notes": [
+    "No animations chosen: the ask does not specify their anchor parameters, so planned maps fall back to their planned pictures.",
+    "Camera moves left to house defaults."
+   ]
+  },
+  {
+   "ask": "039-edit_decisions",
+   "stage": "edit_decisions",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Repair: the two verdict stamps overlapped each other. Only EXPELLED is kept, since it is the outcome the film follows. The shot weighs, so no extra motion is added."
+   ]
   }
  ],
  "vision_calls": [
@@ -527,6 +559,34 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.173,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.881,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.819,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.065,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.975,
    "success": true
   }
  ]
