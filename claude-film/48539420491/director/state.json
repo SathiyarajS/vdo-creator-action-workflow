@@ -81,6 +81,56 @@
    "notes": [
     "Extracted conservatively; s212 is attributed to Pipes per CONTEXT s211."
    ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
+  },
+  {
+   "ask": "009-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "010-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 90.011,
+   "notes": [
+    "Ordered list is chronological by when events happened; later-life opinions and reception are grouped at the end where no date is given.",
+    "The article contradicts itself on his birth year (1917 vs 1918) and on the Gulag Archipelago writing dates; both are flagged as contested rather than resolved."
+   ]
+  },
+  {
+   "ask": "011-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.007,
+   "notes": []
+  },
+  {
+   "ask": "012-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": [
+    "found=false because the ARTICLE has nothing on a master copy, microfilm, or a first Soviet or Russian publication date. Only the hiding in Estonia is supported."
+   ]
   }
  ],
  "vision_calls": []

@@ -1,9 +1,9 @@
-# Run status at 2026-12-10 11:55:44 UTC
+# Run status at 2026-12-10 12:00:50 UTC
 
-- Job running for 5m13s
-- Director deadline in 2h39m
-- Director: running, 7 asks answered
-- Waiting asks: 008-ledger (waiting 0m03s)
+- Job running for 10m19s
+- Director deadline in 2h34m
+- Director: running, 12 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -23,9 +23,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (7s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration when its facts match: pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (407s)
+- 18. Reuse the earlier narration when its facts match: completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -39,6 +39,7 @@
 - 30. Report the idea's result on its issue: pending 
 - 31. Ship the logs one last time: pending 
 - 32. Alert on a failure the run could not report itself: pending 
+- 62. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 63. Post Set up Python 3.11: pending 
 - 64. Post Check out the pipeline code: pending 
 **route**: completed skipped
@@ -63,4 +64,14 @@
 2026-12-10 11:55:22Z ask 007-ledger written (15970 chars, 0 attachments); waiting
 2026-12-10 11:55:38Z ask 007-ledger answered after 16s; notes: ['Extracted conservatively; s212 is attributed to Pipes per CONTEXT s211.']
 2026-12-10 11:55:40Z ask 008-ledger written (12344 chars, 0 attachments); waiting
+2026-12-10 11:56:02Z ask 008-ledger answered after 22s
+2026-12-10 11:56:02Z ask 009-ledger written (9284 chars, 0 attachments); waiting
+2026-12-10 11:56:18Z ask 009-ledger answered after 16s
+2026-12-10 11:56:18Z ask 010-dossier written (216079 chars, 0 attachments); waiting
+2026-12-10 11:57:48Z ask 010-dossier answered after 90s; notes: ['Ordered list is chronological by when events happened; later-life opinions and reception are grouped at the end where no date is given.', 'The article contradicts itself on his birth year (1917 vs 1918) and on the Gulag Archipelago writing dates; both are flagged as contested rather than resolved.']
+2026-12-10 11:57:49Z ask 011-article_sweep written (70932 chars, 0 attachments); waiting
+2026-12-10 11:58:51Z ask 011-article_sweep answered after 62s
+2026-12-10 11:59:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
+2026-12-10 11:59:33Z ask 012-ask_source written (52598 chars, 0 attachments); waiting
+2026-12-10 11:59:45Z ask 012-ask_source answered after 12s; notes: ['found=false because the ARTICLE has nothing on a master copy, microfilm, or a first Soviet or Russian publication date. Only the hiding in Estonia is supported.']
 ```
