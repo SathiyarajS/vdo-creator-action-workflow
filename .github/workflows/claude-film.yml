@@ -65,7 +65,7 @@ on:
         options: [classic, story]
         default: classic
       reuse_run:
-        description: 'An earlier run of the same film to continue from (its run id): identical asks are answered from it, and its checked narration is reused when the facts match'
+        description: 'An earlier run of the same film to continue from (its run id): identical asks are answered from it, and its checked narration is reused with the facts it was checked against, for the same subject'
         required: false
         default: ''
       attempt:
@@ -404,7 +404,7 @@ jobs:
           # environment variables), through `python -m code.stages overview`.
           FILM_KIND="$SUBJECT_KIND" FILM_FOCUS="${focus:-}" python -c "import json, os; json.dump({'kind': os.environ['FILM_KIND'] if os.environ['FILM_KIND'] in ('person', 'event') else 'person', 'focus': os.environ['FILM_FOCUS']}, open(os.path.join(os.environ['WORK'], 'film.json'), 'w'), ensure_ascii=False)"
 
-      - name: Reuse the earlier narration when its facts match
+      - name: Reuse the earlier narration and its facts (same subject)
         id: reuse_writer
         if: ${{ inputs.reuse_run != '' }}
         run: |
