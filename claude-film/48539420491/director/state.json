@@ -333,6 +333,29 @@
     "6.3 shows the consequence of the five days, the manuscript taken, rather than a second view of the interrogation room; it avoids staging the later death, which the narration does not reach.",
     "1.14 event_time reset to 1945 so ages resolve to about 48 and 27."
    ]
+  },
+  {
+   "ask": "031-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Book covers, the Curie diploma, the 1912 Ragnit castle and the Red Army and bomber footage were left out. They do not show what the beats say, or they show a different person or time."
+   ]
+  },
+  {
+   "ask": "032-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.003,
+   "notes": [
+    "Title uses the question shape dealt to this film; name last because most viewers will not recognise it. It runs about 75 characters, over the 70 target but under 80, to keep 'Gulag' and 'KGB' in the hook.",
+    "Description leaves out the alleged 1971 poisoning and keeps historians' criticism of the book's method visible."
+   ]
   }
  ],
  "vision_calls": [
@@ -446,6 +469,27 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.93,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.919,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.517,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.595,
    "success": true
   }
  ]

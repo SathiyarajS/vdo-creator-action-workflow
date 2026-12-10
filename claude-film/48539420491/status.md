@@ -1,10 +1,10 @@
-# Run status at 2026-12-10 12:26:10 UTC
+# Run status at 2026-12-10 12:31:15 UTC
 
-- Job running for 35m39s
-- Director deadline in 2h09m
+- Job running for 40m44s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 30 asks answered
-- Waiting asks: 031-archive_match (waiting 0m05s)
+- Director: running, 32 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -48,9 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 12:09:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 14:35:31Z
-2026-12-10 12:09:13Z ask 017-idea_check written (165576 chars, 0 attachments); waiting
-2026-12-10 12:09:55Z ask 017-idea_check answered after 42s; notes: ['Narration is well supported by the FACTS; no corrections needed. The Gulag Archipelago dispute (Getty, Wheatcroft, Applebaum) is stated once in scene 7 and left as written.', "The KGB poisoning is already told as 'allegedly' in scene 5."]
 2026-12-10 12:09:55Z ask 018-screenplay written (21365 chars, 0 attachments); waiting
 2026-12-10 12:10:31Z ask 018-screenplay answered after 36s; notes: ["Payoff is scene 6: the decision 'Paris could publish' is the turn the whole film builds toward; scene 7 is its consequence.", 'Physical description left empty: none of the facts describe how he looks.', 'Scene 6 visual world is the Paris presses rather than the interrogation or the death, so the loss is carried by narration and stillness, not depicted.', "Scene 7 keeps doubt visible: Getty's and Wheatcroft's criticism stand beside Applebaum's praise in the micro_payoff."]
 2026-12-10 12:10:31Z ask 019-poster written (244153 chars, 0 attachments); waiting
@@ -78,6 +75,9 @@
 2026-12-10 12:25:06Z ask 030-visual_director written (52330 chars, 0 attachments); waiting
 2026-12-10 12:25:44Z ask 030-visual_director answered after 38s; notes: ['2.1 moves to an earthworks work site and 2.3 to bricklaying at Ekibastuz; neither shows the compound, so 1.16 stays the only camp-overview picture.', '6.3 shows the consequence of the five days, the manuscript taken, rather than a second view of the interrogation room; it avoids staging the later death, which the narration does not reach.', '1.14 event_time reset to 1945 so ages resolve to about 48 and 27.']
 2026-12-10 12:26:04Z ask 031-archive_match written (28756 chars, 0 attachments); waiting
+2026-12-10 12:26:20Z ask 031-archive_match answered after 16s; notes: ['Book covers, the Curie diploma, the 1912 Ragnit castle and the Red Army and bomber footage were left out. They do not show what the beats say, or they show a different person or time.']
+2026-12-10 12:26:28Z ask 032-metadata written (177063 chars, 0 attachments); waiting
+2026-12-10 12:27:00Z ask 032-metadata answered after 32s; notes: ["Title uses the question shape dealt to this film; name last because most viewers will not recognise it. It runs about 75 characters, over the 70 target but under 80, to keep 'Gulag' and 'KGB' in the hook.", "Description leaves out the alleged 1971 poisoning and keeps historians' criticism of the book's method visible."]
 ```
 
 ## End of the run log
@@ -125,4 +125,8 @@
 2026-12-10 12:25:44,446 WARNING Hook narration runs 6.00s, past the 5.3s planned name reveal
 2026-12-10 12:25:50,543 INFO Archive search: story terms ['Arnold Susi', 'Gulag Archipelago', 'Nobel Prize', 'East Prussia', 'Red Army']
 2026-12-10 12:26:04,656 INFO Director: ask 031-archive_match written (28756 chars, 0 attachments); waiting
+2026-12-10 12:26:20,658 INFO Director: ask 031-archive_match answered after 16s; notes: ['Book covers, the Curie diploma, the 1912 Ragnit castle and the Red Army and bomber footage were left out. They do not show what the beats say, or they show a different person or time.']
+2026-12-10 12:26:28,137 INFO Image request ceiling raised from 150 to 170 to hold the plan (87 pictures)
+2026-12-10 12:26:28,149 INFO Director: ask 032-metadata written (177063 chars, 0 attachments); waiting
+2026-12-10 12:27:00,152 INFO Director: ask 032-metadata answered after 32s; notes: ["Title uses the question shape dealt to this film; name last because most viewers will not recognise it. It runs about 75 characters, over the 70 target but under 80, to keep 'Gulag' and 'KGB' in the hook.", "Description leaves out the alleged 1971 poisoning and keeps historians' criticism of the book's method visible."]
 ```
