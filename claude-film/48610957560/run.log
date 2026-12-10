@@ -53,3 +53,12 @@
 2026-12-10 18:35:39,461 INFO Archive search: story terms ['Arnold Susi', 'Gulag Archipelago', 'Nobel Prize', 'East Prussia', 'Nikolai Vitkevich']
 2026-12-10 18:35:53,136 INFO Director: ask 035-archive_match written (25637 chars, 0 attachments); waiting
 2026-12-10 18:36:09,138 INFO Director: ask 035-archive_match answered after 16s; notes: ['Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.', 'Used only 1974 photos of him, for beats set in 1974.']
+2026-12-10 18:36:18,666 INFO Image request ceiling raised from 150 to 164 to hold the plan (83 pictures)
+2026-12-10 18:36:18,678 INFO Director: ask 036-metadata written (162721 chars, 0 attachments); waiting
+2026-12-10 18:36:40,681 INFO Director: ask 036-metadata answered after 22s; notes: ['Used the precise-question shape: the title names the central tension (hiding the book in pieces) and puts the name last; 68 characters, hook in the first 43.', "Description mentions Getty's methodological criticism to keep doubt visible, as the narration does."]
+2026-12-10 18:37:01,710 WARNING Image provider 1 refused beat 1.11; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_940200a6905e44508ca5b2a95ff1c781. safety_violations=[polit
+2026-12-10 18:41:17,167 INFO Face detected at (904,156) 221x221
+2026-12-10 18:41:17,259 INFO Face detected at (657,103) 226x226
+2026-12-10 18:41:17,422 INFO Face detected at (579,347) 136x136
+2026-12-10 18:41:17,508 INFO Face detected at (396,185) 272x272
+2026-12-10 18:41:17,608 INFO Face detected at (953,134) 145x145

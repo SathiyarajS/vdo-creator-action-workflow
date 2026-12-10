@@ -388,6 +388,18 @@
     "Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.",
     "Used only 1974 photos of him, for beats set in 1974."
    ]
+  },
+  {
+   "ask": "036-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": [
+    "Used the precise-question shape: the title names the central tension (hiding the book in pieces) and puts the name last; 68 characters, hook in the first 43.",
+    "Description mentions Getty's methodological criticism to keep doubt visible, as the narration does."
+   ]
   }
  ],
  "vision_calls": [
@@ -508,6 +520,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.499,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.173,
    "success": true
   }
  ]

@@ -1,9 +1,9 @@
-# Run status at 2026-12-10 18:36:17 UTC
+# Run status at 2026-12-10 18:41:21 UTC
 
-- Job running for 35m48s
-- Director deadline in 2h09m
+- Job running for 40m52s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 35 asks answered
+- Director: running, 36 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -48,8 +48,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:20:31Z ask 021-montage written (829386 chars, 0 attachments); waiting
-2026-12-10 18:21:05Z ask 021-montage answered after 34s; notes: ['I did not read parts 9 to 13 of the ask. The tool I would have used to read them was denied, and I only used the Read tool for the parts I opened. The three numbered facts (f299 to f301), the rules and the output format were all in parts 1 and 15, which I did read in full.', "None of the three facts gives a year or an age. I kept the period to 'the 1960s' and gave no age.", 'Each prompt is one beat. Image 1 shows pressure and isolation (f299). Image 2 shows resolve, with the manuscript split into small bundles and a car outside the window for the surveillance (f300). Image 3 shows the parts being handed to a trusted friend in the suburbs (f301).', 'No close-up faces. The shots are a back view, an over-shoulder shot and a profile in shadow.']
 2026-12-10 18:21:39Z ask 022-narration written (463 chars, 0 attachments); waiting
 2026-12-10 18:21:53Z ask 022-narration answered after 14s; notes: ["Kept the name and the book that defines him; used the possessive rather than 'wrote' so it claims no more than the original line says."]
 2026-12-10 18:21:55Z ask 023-character_registry written (14950 chars, 0 attachments); waiting
@@ -78,14 +76,12 @@
 2026-12-10 18:35:31Z ask 034-prompt_writer answered after 20s
 2026-12-10 18:35:53Z ask 035-archive_match written (25637 chars, 0 attachments); waiting
 2026-12-10 18:36:09Z ask 035-archive_match answered after 16s; notes: ['Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.', 'Used only 1974 photos of him, for beats set in 1974.']
+2026-12-10 18:36:18Z ask 036-metadata written (162721 chars, 0 attachments); waiting
+2026-12-10 18:36:40Z ask 036-metadata answered after 22s; notes: ['Used the precise-question shape: the title names the central tension (hiding the book in pieces) and puts the name last; 68 characters, hook in the first 43.', "Description mentions Getty's methodological criticism to keep doubt visible, as the narration does."]
 ```
 
 ## End of the run log
 ```
-2026-12-10 18:18:30,678 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:18:31,715 INFO Run 20261210T181830Z-3cbd0c41162d: selected Aleksandr Solzhenitsyn
-2026-12-10 18:18:32,417 INFO Verified Aleksandr Solzhenitsyn -> Aleksandr Solzhenitsyn via wikidata Q34474
-2026-12-10 18:18:34,064 INFO Verified source and portrait; generating grounded script
 2026-12-10 18:18:34,069 INFO Director: ask 018-idea_check written (163493 chars, 0 attachments); waiting
 2026-12-10 18:19:12,075 INFO Director: ask 018-idea_check answered after 38s; notes: ["No corrections: narration matches the facts; Voronyanskaya's account is already attributed to Solzhenitsyn and Getty's criticism is already stated once.", 'No quotation added: none of the quotation facts fits a scene the narration does not already tell; existing quotes kept.']
 2026-12-10 18:19:12,116 INFO Director: ask 019-screenplay written (19591 chars, 0 attachments); waiting
@@ -137,4 +133,13 @@
 2026-12-10 18:35:39,461 INFO Archive search: story terms ['Arnold Susi', 'Gulag Archipelago', 'Nobel Prize', 'East Prussia', 'Nikolai Vitkevich']
 2026-12-10 18:35:53,136 INFO Director: ask 035-archive_match written (25637 chars, 0 attachments); waiting
 2026-12-10 18:36:09,138 INFO Director: ask 035-archive_match answered after 16s; notes: ['Left out book covers (a0, a2), the Curie diploma (a9, a different person), East Prussia items (a10, a11, a12: not shown to be where he was arrested or from the right time) and earlier beats, since no file shows him then.', 'Used only 1974 photos of him, for beats set in 1974.']
+2026-12-10 18:36:18,666 INFO Image request ceiling raised from 150 to 164 to hold the plan (83 pictures)
+2026-12-10 18:36:18,678 INFO Director: ask 036-metadata written (162721 chars, 0 attachments); waiting
+2026-12-10 18:36:40,681 INFO Director: ask 036-metadata answered after 22s; notes: ['Used the precise-question shape: the title names the central tension (hiding the book in pieces) and puts the name last; 68 characters, hook in the first 43.', "Description mentions Getty's methodological criticism to keep doubt visible, as the narration does."]
+2026-12-10 18:37:01,710 WARNING Image provider 1 refused beat 1.11; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_940200a6905e44508ca5b2a95ff1c781. safety_violations=[polit
+2026-12-10 18:41:17,167 INFO Face detected at (904,156) 221x221
+2026-12-10 18:41:17,259 INFO Face detected at (657,103) 226x226
+2026-12-10 18:41:17,422 INFO Face detected at (579,347) 136x136
+2026-12-10 18:41:17,508 INFO Face detected at (396,185) 272x272
+2026-12-10 18:41:17,608 INFO Face detected at (953,134) 145x145
 ```
