@@ -1,0 +1,103 @@
+{
+ "round": 1,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 1",
+   "sentence": "In Moscow's Lubyanka prison, he was interrogated.",
+   "kind": "code",
+   "issue": "the name \"Moscow's Lubyanka\" is not in the article"
+  },
+  {
+   "part": "scene 3",
+   "sentence": "After Nikita Khrushchev's Secret Speech in 1956, Solzhenitsyn was freed from exile and cleared.",
+   "kind": "code",
+   "issue": "the name \"Nikita Khrushchev's Secret Speech\" is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "In January 1974, Pravda, the Party's newspaper, accused him of \"pathological hatred\" for the country where he was born.",
+   "kind": "code",
+   "issue": "the name \"Party's\" is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Inside the Politburo, the options were prison again, or expulsion.",
+   "kind": "code",
+   "issue": "the name 'Inside' is not in the article"
+  },
+  {
+   "part": "short 2",
+   "sentence": "Owning his new book, The Gulag Archipelago, risked a long prison sentence.",
+   "kind": "code",
+   "issue": "the name 'Owning' is not in the article"
+  },
+  {
+   "part": "scene 1",
+   "sentence": "For nineteen months, he and a friend, Nikolai Vitkevich, had traded letters criticizing Stalin, whom they called \"the boss.\"",
+   "kind": "overstated",
+   "issue": "The source says Solzhenitsyn used the epithet; it does not say both men did.",
+   "evidence": "in which they criticized the Soviet state and the conduct of the war by Joseph Stalin, whom Solzhenitsyn called hozyain ('the boss')"
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 1069,
+  "seconds": 440,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 4,
+  "words": 83,
+  "seconds": 33,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "arrest over private letters (1945)",
+   "camps and exile, writing without paper",
+   "One Day published under Khrushchev (1962)",
+   "the thaw ends; The Gulag Archipelago written and hidden in pieces",
+   "the KGB finds a copy; the typist's death; publication in Paris (1973)",
+   "deportation (1974) and the hidden original outlasting the Soviet Union"
+  ],
+  "fact_ids": [
+   "f40",
+   "f41",
+   "f47",
+   "f62",
+   "f74",
+   "f77",
+   "f88",
+   "f299",
+   "f300",
+   "f301",
+   "f292",
+   "f293",
+   "f294",
+   "f296",
+   "f115",
+   "f93"
+  ],
+  "role": "",
+  "reason": "The film is the life of one forbidden book: why words on paper were dangerous to him, how he hid it, what it cost when a copy was found, and how it outlasted the state.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

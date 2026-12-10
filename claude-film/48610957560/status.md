@@ -1,9 +1,9 @@
-# Run status at 2026-12-10 18:10:56 UTC
+# Run status at 2026-12-10 18:15:59 UTC
 
-- Job running for 10m27s
-- Director deadline in 2h34m
-- Director: running, 12 asks answered
-- Waiting asks: 013-table_read (waiting 0m06s)
+- Job running for 15m30s
+- Director deadline in 2h29m
+- Director: running, 15 asks answered
+- Waiting asks: 016-fact_check (waiting 0m03s)
 
 ## Steps
 **film**: in_progress 
@@ -47,14 +47,6 @@
 
 ## Last director events
 ```
-2026-12-10 18:02:44Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
-2026-12-10 18:02:44Z ask 002-ledger written (28929 chars, 0 attachments); waiting
-2026-12-10 18:02:44Z ask 001-ledger written (30238 chars, 0 attachments); answered from an earlier run (002-ledger)
-2026-12-10 18:02:44Z ask 003-ledger written (30732 chars, 0 attachments); answered from an earlier run (004-ledger)
-2026-12-10 18:02:44Z ask 003-ledger answered after 0s; notes: ['Extraction only; no taste rules broken.']
-2026-12-10 18:02:44Z ask 001-ledger answered after 0s
-2026-12-10 18:02:44Z ask 004-ledger written (29911 chars, 0 attachments); answered from an earlier run (005-ledger)
-2026-12-10 18:02:44Z ask 005-ledger written (14645 chars, 0 attachments); answered from an earlier run (006-ledger)
 2026-12-10 18:02:44Z ask 004-ledger answered after 0s
 2026-12-10 18:02:44Z ask 005-ledger answered after 0s
 2026-12-10 18:03:48Z ask 002-ledger answered after 64s
@@ -76,4 +68,13 @@
 2026-12-10 18:07:33Z ask 012-ask_source answered after 14s; notes: ['The article does not mention microfilm copies, so that part of the question is unanswered. Everything else rests on the quoted sentences.']
 2026-12-10 18:10:49Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
 2026-12-10 18:10:49Z ask 013-table_read written (8921 chars, 0 attachments); waiting
+2026-12-10 18:11:09Z ask 013-table_read answered after 20s
+2026-12-10 18:11:13Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:11:13Z ask 014-repair written (158186 chars, 0 attachments); waiting
+2026-12-10 18:13:55Z ask 014-repair answered after 162s; notes: ['Kept the hook, reveal and title. They raise the hidden-book-in-pieces tension that scenes 4-7 deliver and pay off.', "Kept 'Remember that name.' in scene 1, although it speaks to the audience. It plants Arnold Susi, who pays off in scenes 4 and 7, so it does a job, unlike 'Think of that.'", "Chose to cut the 1990/1994 return rather than reorder it: the film's thread is the book, and the closing line lands best right after the original survives the state.", "Did not change the closing consequence. It is a deliberate callback to 'One arrest could not take it all.' and is supported by f300 and f93.", "Description: 'a typist paid with her life' is a narrator verdict that frames her death as a price. It is replaced with the documented sequence (f293, f116, f294), as the narration tells it.", "The pinned question borrowed the typist's death and the book, so 'closing' gives a question on the same theme that any viewer can answer."]
+2026-12-10 18:14:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:14:42Z ask 015-fact_check written (89730 chars, 0 attachments); waiting
+2026-12-10 18:15:40Z ask 015-fact_check answered after 58s; notes: ["Only one flag: scene 1 gives 'the boss' to both men; the source gives it to Solzhenitsyn alone.", "The 'original' manuscript is typed and proofread in the Susi fact (f292) but handwritten in the Heli Susi fact (f93). Both are in the sources, so I marked the lines supported. The film should not say which kind of original it is."]
+2026-12-10 18:15:56Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-10 20:45:29Z
+2026-12-10 18:15:56Z ask 016-fact_check written (89754 chars, 0 attachments); waiting
 ```

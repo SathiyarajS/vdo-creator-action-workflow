@@ -126,6 +126,43 @@
    "notes": [
     "The article does not mention microfilm copies, so that part of the question is unanswered. Everything else rests on the quoted sentences."
    ]
+  },
+  {
+   "ask": "013-table_read",
+   "stage": "table_read",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": []
+  },
+  {
+   "ask": "014-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 162.02,
+   "notes": [
+    "Kept the hook, reveal and title. They raise the hidden-book-in-pieces tension that scenes 4-7 deliver and pay off.",
+    "Kept 'Remember that name.' in scene 1, although it speaks to the audience. It plants Arnold Susi, who pays off in scenes 4 and 7, so it does a job, unlike 'Think of that.'",
+    "Chose to cut the 1990/1994 return rather than reorder it: the film's thread is the book, and the closing line lands best right after the original survives the state.",
+    "Did not change the closing consequence. It is a deliberate callback to 'One arrest could not take it all.' and is supported by f300 and f93.",
+    "Description: 'a typist paid with her life' is a narrator verdict that frames her death as a price. It is replaced with the documented sequence (f293, f116, f294), as the narration tells it.",
+    "The pinned question borrowed the typist's death and the book, so 'closing' gives a question on the same theme that any viewer can answer."
+   ]
+  },
+  {
+   "ask": "015-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 58.008,
+   "notes": [
+    "Only one flag: scene 1 gives 'the boss' to both men; the source gives it to Solzhenitsyn alone.",
+    "The 'original' manuscript is typed and proofread in the Susi fact (f292) but handwritten in the Heli Susi fact (f93). Both are in the sources, so I marked the lines supported. The film should not say which kind of original it is."
+   ]
   }
  ],
  "vision_calls": []
