@@ -1,9 +1,9 @@
-# Run status at 2026-12-12 17:07:48 UTC
+# Run status at 2026-12-12 17:10:51 UTC
 
-- Job running for 2h41m
-- Director deadline in 3m00s
-- Director: running, 3 asks answered
-- Waiting asks: 004-ledger (waiting 2h39m), 005-ledger (waiting 2h39m)
+- Job running for 2h45m
+- Director deadline has passed
+- Director: stopped, 3 asks answered
+- Waiting asks: 004-ledger (waiting 2h42m), 005-ledger (waiting 2h42m)
 
 ## Steps
 **film**: in_progress 
@@ -23,16 +23,16 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (7s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
-- 26. Stop tier sessions and archive result records: pending 
+- 17. Research the subject: completed failure (9794s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: completed skipped (0s)
+- 20. Report the writer session: completed skipped (0s)
+- 21. Act on the writer's verdict: completed skipped (0s)
+- 22. Check the narration is ready: completed skipped (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed skipped (0s)
+- 25. Wait for the film run: completed skipped (0s)
+- 26. Stop tier sessions and archive result records: in_progress 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
@@ -57,4 +57,6 @@
 2026-12-12 14:28:31Z ask 002-ledger answered after 38s
 2026-12-12 14:28:31Z ask 005-ledger written (26970 chars, 0 attachments); waiting
 2026-12-12 14:29:07Z ask 003-ledger answered after 74s; notes: ['Extraction only; no taste rules broken.']
+2026-12-12 17:10:49Z STOP: Claude did not answer 005-ledger within 162 minutes (the job time limit)
+2026-12-12 17:10:49Z STOP: Claude did not answer 004-ledger within 163 minutes (the job time limit)
 ```

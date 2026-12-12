@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "stopped",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -41,6 +41,22 @@
    "notes": [
     "Extraction only; no taste rules broken."
    ]
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "answered": false,
+   "seconds": 9737.41,
+   "stopped": "Claude did not answer 005-ledger within 162 minutes (the job time limit)"
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "answered": false,
+   "seconds": 9775.418,
+   "stopped": "Claude did not answer 004-ledger within 163 minutes (the job time limit)"
   }
  ],
  "vision_calls": []
