@@ -1,9 +1,9 @@
-# Run status at 2026-12-12 14:51:19 UTC
+# Run status at 2026-12-12 14:56:22 UTC
 
-- Job running for 25m30s
-- Director deadline in 2h19m
+- Job running for 30m33s
+- Director deadline in 2h14m
 - Director: running, 3 asks answered
-- Waiting asks: 004-ledger (waiting 23m25s), 005-ledger (waiting 22m47s)
+- Waiting asks: 004-ledger (waiting 28m28s), 005-ledger (waiting 27m50s)
 
 ## Steps
 **film**: in_progress 
