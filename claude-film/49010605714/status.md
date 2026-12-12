@@ -1,9 +1,9 @@
-# Run status at 2026-12-12 21:14:33 UTC
+# Run status at 2026-12-12 21:17:58 UTC
 
-- Job running for 2h41m
-- Director deadline in 3m23s
-- Director: running, 2 asks answered
-- Waiting asks: 003-ledger (waiting 2h39m), 004-ledger (waiting 2h39m), 005-ledger (waiting 2h39m)
+- Job running for 2h45m
+- Director deadline has passed
+- Director: stopped, 2 asks answered
+- Waiting asks: 003-ledger (waiting 2h43m), 004-ledger (waiting 2h43m), 005-ledger (waiting 2h42m)
 
 ## Steps
 **film**: in_progress 
@@ -56,4 +56,7 @@
 2026-12-12 18:34:54Z ask 004-ledger written (31919 chars, 0 attachments); waiting
 2026-12-12 18:35:30Z ask 002-ledger answered after 36s
 2026-12-12 18:35:30Z ask 005-ledger written (26970 chars, 0 attachments); waiting
+2026-12-12 21:17:58Z STOP: Claude did not answer 005-ledger within 162 minutes (the job time limit)
+2026-12-12 21:17:58Z STOP: Claude did not answer 003-ledger within 163 minutes (the job time limit)
+2026-12-12 21:17:58Z STOP: Claude did not answer 004-ledger within 163 minutes (the job time limit)
 ```

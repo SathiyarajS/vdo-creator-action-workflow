@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "stopped",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -32,6 +32,30 @@
    "answered": true,
    "seconds": 36.005,
    "notes": []
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "answered": false,
+   "seconds": 9747.287,
+   "stopped": "Claude did not answer 005-ledger within 162 minutes (the job time limit)"
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "answered": false,
+   "seconds": 9783.295,
+   "stopped": "Claude did not answer 003-ledger within 163 minutes (the job time limit)"
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "answered": false,
+   "seconds": 9783.295,
+   "stopped": "Claude did not answer 004-ledger within 163 minutes (the job time limit)"
   }
  ],
  "vision_calls": []
