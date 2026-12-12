@@ -21,12 +21,19 @@ name: Claude film
 # redacted), so a run can be followed and troubleshot even if it is cancelled.
 #
 # Starts: an issue labelled "idea:claude" (or "idea:both", which also starts the
-# regular film), the Saturday schedule (the only scheduled film; the regular film
-# runs on demand), or by hand.
+# regular film), the weekly films (the only scheduled ones; the regular film runs on
+# demand), or by hand.
+#
+# The weekly films: an event film on Wednesday, a person's on Saturday. GitHub starts
+# scheduled runs hours late and sometimes drops them (21 Nov and 12 Dec 2026 never
+# ran), so a Claude scheduled task starts each one by hand at about 9:00 IST. The
+# schedule below is the backup: its run steps aside when a film already started
+# within the last 20 hours (the guard job).
 
 on:
   schedule:
-    # Saturday 09:00 IST (03:30 UTC).
+    # Wednesday (an event) and Saturday (a person), 09:00 IST (03:30 UTC).
+    - cron: '30 3 * * 3'
     - cron: '30 3 * * 6'
   issues:
     types: [labeled]
@@ -89,7 +96,7 @@ env:
   # A person or a historic event (code/subject_kind.py): the dispatch input, or an idea
   # issue that also carries the "event" label. A scheduled film takes the roster's next person or event (auto); an issue is a person
   # unless labelled event.
-  SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || (github.event_name == 'issues' && 'person') || 'auto' }}
+  SUBJECT_KIND: ${{ inputs.subject_kind || (contains(github.event.issue.labels.*.name, 'event') && 'event') || (github.event_name == 'issues' && 'person') || (github.event.schedule == '30 3 * * 3' && 'event') || (github.event_name == 'schedule' && 'person') || 'auto' }}
   # The Short's look (code/story_short.py); scheduled runs keep the classic one.
   SHORT_STYLE: ${{ inputs.short_style || 'classic' }}
   # Only the roster's top stories (story_score 5, approved 23 Nov) are picked
@@ -144,17 +151,45 @@ jobs:
           echo "Labels $labels; this event ($LABEL) starts the film: $go"
           echo "go=$go" >> "$GITHUB_OUTPUT"
 
+  # The backup schedule's run makes a film only when none started in the last 20 hours
+  # (the scheduled task's run, or a film started by hand that morning).
+  guard:
+    if: github.event_name == 'schedule'
+    # Pinned: ubuntu-26.04 (ubuntu-latest from Nov 2026) ships an ffmpeg that cuts the intro music's ending.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    permissions:
+      actions: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+    steps:
+      - name: Was a film already started today?
+        id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '20 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          earlier=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/claude-film.yml/runs?created=%3E%3D$since&per_page=50" \
+            --jq "[.workflow_runs[] | select(.id != $GITHUB_RUN_ID and (.event == \"workflow_dispatch\" or .event == \"schedule\"))] | length")
+          if [ "${earlier:-0}" -gt 0 ]; then
+            echo "A film already started since $since: this backup run steps aside."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "No film since $since: the backup schedule makes this one."
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   film:
     # One film at a time across both workflows; at the job level, so a run whose job
     # is skipped (the other workflow's label) never holds or displaces the queue.
     concurrency:
       group: weekly-video-run
       cancel-in-progress: false
-    needs: route
+    needs: [route, guard]
     # Runs whether or not the route job ran (it only runs for issue labels).
     if: >-
       always() &&
-      (github.event_name == 'schedule' ||
+      ((github.event_name == 'schedule' && needs.guard.outputs.go == 'true') ||
        github.event_name == 'workflow_dispatch' ||
        (github.event_name == 'issues' && needs.route.outputs.go == 'true'))
     # Pinned: ubuntu-26.04 (ubuntu-latest from Nov 2026) ships an ffmpeg that cuts the intro music's ending.
