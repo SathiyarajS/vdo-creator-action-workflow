@@ -408,6 +408,15 @@
    "answered": true,
    "seconds": 22.003,
    "notes": []
+  },
+  {
+   "ask": "039-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 36.005,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -654,6 +663,55 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.332,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.135,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.513,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.715,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.426,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.093,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.961,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.887,
    "success": true
   }
  ]

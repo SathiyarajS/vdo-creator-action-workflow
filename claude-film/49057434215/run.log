@@ -59,3 +59,26 @@
 2026-12-13 03:21:41,506 INFO Image request ceiling raised from 150 to 190 to hold the plan (100 pictures)
 2026-12-13 03:21:41,524 INFO Director: ask 038-metadata written (199737 chars, 0 attachments); waiting
 2026-12-13 03:22:03,527 INFO Director: ask 038-metadata answered after 22s
+2026-12-13 03:27:43,730 INFO No face detected; falling back to upper-third framing
+2026-12-13 03:27:56,506 INFO Face detected at (994,155) 279x279
+2026-12-13 03:27:56,705 INFO No face detected; falling back to upper-third framing
+2026-12-13 03:28:08,371 INFO Face detected at (778,278) 348x348
+2026-12-13 03:28:08,473 INFO Face detected at (1254,67) 123x123
+2026-12-13 03:28:08,671 INFO No face detected; falling back to upper-third framing
+2026-12-13 03:28:19,621 INFO Face detected at (810,195) 300x300
+2026-12-13 03:28:19,855 INFO Face detected at (1563,219) 126x126
+2026-12-13 03:28:19,975 INFO Face detected at (228,157) 119x119
+2026-12-13 03:28:20,087 INFO Face detected at (507,162) 156x156
+2026-12-13 03:28:20,300 INFO No face detected; falling back to upper-third framing
+2026-12-13 03:28:32,275 INFO Face detected at (732,157) 395x395
+2026-12-13 03:28:50,233 INFO Director: ask 039-picture_review written (30987 chars, 10 attachments); waiting
+2026-12-13 03:29:26,239 INFO Director: ask 039-picture_review answered after 36s
+2026-12-13 03:29:28,411 INFO Archive focus File:Endurance in Antarctica, 1915 Hurley a090007.jpg: plain (the detail fills too much of the picture to point at)
+2026-12-13 03:29:29,942 INFO Archive focus File:Glimpse of the Endurance Shackleton Expedition 1914-17 Hurley a090018.jpg: pulse (detail matches the narration)
+2026-12-13 03:29:32,735 INFO Archive focus File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg: plain (the detail found is not what the line names)
+2026-12-13 03:29:35,225 INFO Archive focus File:Hurley shackleton at camp.jpg: plain (the detail fills too much of the picture to point at)
+2026-12-13 03:29:37,330 INFO Archive focus File:LaunchingTheJamesCaird2.jpg: plain (the detail fills too much of the picture to point at)
+2026-12-13 03:29:39,306 INFO Archive focus File:Elephant island party.jpg: pulse (detail matches the narration)
+2026-12-13 03:29:41,197 INFO Archive focus File:FrankWild.png: plain (no usable box)
+2026-12-13 03:29:41,466 INFO No face detected; falling back to upper-third framing
+2026-12-13 03:29:44,612 INFO No face detected; falling back to upper-third framing
