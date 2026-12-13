@@ -1,0 +1,88 @@
+{
+ "round": 1,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 2",
+   "sentence": "From the wreck, the crew salvaged about five hundred and fifty of Frank Hurley's photographic plates.",
+   "kind": "code",
+   "issue": "the name \"Frank Hurley's\" is not in the article"
+  },
+  {
+   "part": "scene 3",
+   "sentence": "Twenty-eight men now stood on drifting ice with three lifeboats, far beyond the reach of any radio.",
+   "kind": "code",
+   "issue": "the name 'Twenty-eight' is not in the article"
+  },
+  {
+   "part": "scene 4",
+   "sentence": "Someone had to go for help.",
+   "kind": "code",
+   "issue": "the name 'Someone' is not in the article"
+  },
+  {
+   "part": "scene 5",
+   "sentence": "Stay and wait for a ship that rarely came, or bet six lives on an open boat.",
+   "kind": "code",
+   "issue": "the name 'Stay' is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Walking meant mountains, with no map.",
+   "kind": "code",
+   "issue": "the name 'Walking' is not in the article"
+  },
+  {
+   "part": "scene 7",
+   "sentence": "Wrong turns forced them back again and again.",
+   "kind": "code",
+   "issue": "the name 'Wrong' is not in the article"
+  },
+  {
+   "part": "scene 10",
+   "sentence": "The Chileans agreed.",
+   "kind": "code",
+   "issue": "the name 'Chileans' is not in the article"
+  },
+  {
+   "part": "scene 10",
+   "sentence": "Under Captain Luis Pardo, Yelcho found the sea open this time, and crept close to the island in thick fog.",
+   "kind": "code",
+   "issue": "the name 'Under Captain Luis Pardo' is not in the article"
+  },
+  {
+   "part": "scene 10",
+   "sentence": "Twenty-eight men had been stranded on the ice.",
+   "kind": "code",
+   "issue": "the name 'Twenty-eight' is not in the article"
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 1321,
+  "seconds": 540,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 6,
+  "words": 98,
+  "seconds": 39,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": null,
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

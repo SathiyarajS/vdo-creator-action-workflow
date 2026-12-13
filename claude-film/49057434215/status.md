@@ -1,8 +1,8 @@
-# Run status at 2026-12-13 02:54:22 UTC
+# Run status at 2026-12-13 02:59:26 UTC
 
-- Job running for 15m16s
-- Director deadline in 2h29m
-- Director: running, 13 asks answered
+- Job running for 20m20s
+- Director deadline in 2h24m
+- Director: running, 15 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -48,11 +48,6 @@
 
 ## Last director events
 ```
-2026-12-13 02:40:40Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 02:40:40Z ask 001-suitability written (48565 chars, 0 attachments); waiting
-2026-12-13 02:40:52Z ask 001-suitability answered after 12s
-2026-12-13 02:40:53Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 02:40:53Z ask 004-ledger written (32547 chars, 0 attachments); waiting
 2026-12-13 02:40:53Z ask 002-ledger written (30497 chars, 0 attachments); waiting
 2026-12-13 02:40:53Z ask 003-ledger written (31919 chars, 0 attachments); waiting
 2026-12-13 02:41:31Z ask 002-ledger answered after 38s
@@ -77,4 +72,10 @@
 2026-12-13 02:53:51Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
 2026-12-13 02:53:51Z ask 013-table_read written (11853 chars, 0 attachments); waiting
 2026-12-13 02:54:07Z ask 013-table_read answered after 16s
+2026-12-13 02:54:43Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 02:54:43Z ask 014-repair written (157491 chars, 0 attachments); waiting
+2026-12-13 02:57:03Z ask 014-repair answered after 140s; notes: ['The hook, reveal and title already make the same promise (ship crushed, all 28 home), and the body delivers it with the Yelcho rescue, so there are no hook or reveal changes.', 'No optional cuts: scenes 9 and 10 are the four rescue attempts and the peak, and none of it is a detour.', "The pinned question borrowed the film's own march-or-wait choice. The replacement keeps that theme and any viewer can answer it."]
+2026-12-13 02:58:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 02:58:24Z ask 015-fact_check written (103825 chars, 0 attachments); waiting
+2026-12-13 02:59:26Z ask 015-fact_check answered after 62s; notes: ["Every sentence checked against the cited facts and the article; all are supported. Worsley's 'found one island' leans on the article's statement that the voyage depended on his navigation."]
 ```
