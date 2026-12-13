@@ -1,10 +1,10 @@
-# Run status at 2026-12-13 03:14:37 UTC
+# Run status at 2026-12-13 03:19:40 UTC
 
-- Job running for 35m31s
-- Director deadline in 2h09m
+- Job running for 40m34s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 28 asks answered
-- Waiting asks: 029-shot_cards (waiting 6m15s)
+- Director: running, 32 asks answered
+- Waiting asks: 033-visual_director (waiting 0m24s)
 
 ## Steps
 **film**: in_progress 
@@ -49,14 +49,6 @@
 
 ## Last director events
 ```
-2026-12-13 03:00:06Z ask 016-fact_check written (103869 chars, 0 attachments); waiting
-2026-12-13 03:01:06Z ask 016-fact_check answered after 60s; notes: ["Only one sentence flagged: scene 4's Wild line credits him alone with a find the source gives to Wild and a crew.", "Scene 6's 'Worsley had found one island' follows the source's claim that the voyage depended on his navigation; left supported."]
-2026-12-13 03:01:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 03:01:17Z ask 017-fact_check written (103794 chars, 0 attachments); waiting
-2026-12-13 03:02:19Z ask 017-fact_check answered after 62s
-2026-12-13 03:02:21Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 03:02:21Z ask 018-settle written (48614 chars, 0 attachments); waiting
-2026-12-13 03:02:27Z ask 018-settle answered after 6s
 2026-12-13 03:03:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
 2026-12-13 03:03:19Z ask 019-idea_check written (140749 chars, 0 attachments); waiting
 2026-12-13 03:03:43Z ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
@@ -79,6 +71,14 @@
 2026-12-13 03:08:13Z ask 028-character_registry written (22726 chars, 0 attachments); waiting
 2026-12-13 03:08:21Z ask 028-character_registry answered after 8s; notes: ['The source states a lasting condition only for Aeneas Mackintosh (lost an eye), who is not in the PEOPLE list. No listed person has a stated condition, so all are omitted.']
 2026-12-13 03:08:21Z ask 029-shot_cards written (73708 chars, 0 attachments); waiting
+2026-12-13 03:16:30Z ask 029-shot_cards answered after 488s; notes: ['Shackleton has no registry id, so he is a null-id subject named in role_in_beat; char_001 is the event and is never drawn.', '8.5 draws only the Saturday concert; hunting trips are not given a separate picture, to keep one moment per frame.', 'Callbacks: 6.5 to 6.1, 8.9 to 8.4, 10.5 to 3.1 (the twenty-eight men on the ice pay off at the rescue).', 'Wild has unknown gender in the registry, so Wild is described without pronouns.']
+2026-12-13 03:16:30Z ask 030-visual_director written (30681 chars, 0 attachments); waiting
+2026-12-13 03:17:00Z ask 030-visual_director answered after 30s; notes: ['2.4: put two sailors in the frame at the break so the run of no-person images ends.', "8.8: moved outside the hut (continuity_04) so it is no longer a fourth interior; the candle glow carries the surgery's end.", '7.3 and 9.8: closer sizes (medium, medium_close) to break the run of wides.']
+2026-12-13 03:17:00Z ask 031-shot_prompts written (13128 chars, 0 attachments); waiting
+2026-12-13 03:17:14Z ask 031-shot_prompts answered after 14s
+2026-12-13 03:17:14Z ask 032-visual_reviewer written (174743 chars, 0 attachments); waiting
+2026-12-13 03:19:16Z ask 032-visual_reviewer answered after 122s; notes: ['Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.', 'Montage.1 and montage.3 are truthful to their own facts and left unchanged.']
+2026-12-13 03:19:16Z ask 033-visual_director written (33926 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -116,4 +116,13 @@
 2026-12-13 03:08:13,943 INFO Director: ask 028-character_registry written (22726 chars, 0 attachments); waiting
 2026-12-13 03:08:21,944 INFO Director: ask 028-character_registry answered after 8s; notes: ['The source states a lasting condition only for Aeneas Mackintosh (lost an eye), who is not in the PEOPLE list. No listed person has a stated condition, so all are omitted.']
 2026-12-13 03:08:21,951 INFO Director: ask 029-shot_cards written (73708 chars, 0 attachments); waiting
+2026-12-13 03:16:30,001 INFO Director: ask 029-shot_cards answered after 488s; notes: ['Shackleton has no registry id, so he is a null-id subject named in role_in_beat; char_001 is the event and is never drawn.', '8.5 draws only the Saturday concert; hunting trips are not given a separate picture, to keep one moment per frame.', 'Callbacks: 6.5 to 6.1, 8.9 to 8.4, 10.5 to 3.1 (the twenty-eight men on the ice pay off at the rescue).', 'Wild has unknown gender in the registry, so Wild is described without pronouns.']
+2026-12-13 03:16:30,061 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-12-13 03:16:30,063 INFO Director: ask 030-visual_director written (30681 chars, 0 attachments); waiting
+2026-12-13 03:17:00,066 INFO Director: ask 030-visual_director answered after 30s; notes: ['2.4: put two sailors in the frame at the break so the run of no-person images ends.', "8.8: moved outside the hut (continuity_04) so it is no longer a fourth interior; the candle glow carries the surgery's end.", '7.3 and 9.8: closer sizes (medium, medium_close) to break the run of wides.']
+2026-12-13 03:17:00,164 INFO Director: ask 031-shot_prompts written (13128 chars, 0 attachments); waiting
+2026-12-13 03:17:14,166 INFO Director: ask 031-shot_prompts answered after 14s
+2026-12-13 03:17:14,193 INFO Director: ask 032-visual_reviewer written (174743 chars, 0 attachments); waiting
+2026-12-13 03:19:16,206 INFO Director: ask 032-visual_reviewer answered after 122s; notes: ['Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.', 'Montage.1 and montage.3 are truthful to their own facts and left unchanged.']
+2026-12-13 03:19:16,210 INFO Director: ask 033-visual_director written (33926 chars, 0 attachments); waiting
 ```
