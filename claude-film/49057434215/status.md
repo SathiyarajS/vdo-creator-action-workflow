@@ -1,10 +1,10 @@
-# Run status at 2026-12-13 03:04:29 UTC
+# Run status at 2026-12-13 03:09:33 UTC
 
-- Job running for 25m23s
-- Director deadline in 2h19m
+- Job running for 30m27s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 19 asks answered
-- Waiting asks: 020-screenplay (waiting 0m46s)
+- Director: running, 28 asks answered
+- Waiting asks: 029-shot_cards (waiting 1m11s)
 
 ## Steps
 **film**: in_progress 
@@ -49,24 +49,6 @@
 
 ## Last director events
 ```
-2026-12-13 02:43:52Z ask 009-ledger written (5266 chars, 0 attachments); waiting
-2026-12-13 02:44:02Z ask 009-ledger answered after 10s; notes: ['No fact extracted: both source sentences are pure place description.']
-2026-12-13 02:44:02Z ask 010-ledger written (5694 chars, 0 attachments); waiting
-2026-12-13 02:44:12Z ask 010-ledger answered after 10s
-2026-12-13 02:44:12Z ask 011-dossier written (177087 chars, 0 attachments); waiting
-2026-12-13 02:45:12Z ask 011-dossier answered after 60s
-2026-12-13 02:45:12Z ask 012-article_sweep written (55845 chars, 0 attachments); waiting
-2026-12-13 02:46:28Z ask 012-article_sweep answered after 76s
-2026-12-13 02:53:51Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 02:53:51Z ask 013-table_read written (11853 chars, 0 attachments); waiting
-2026-12-13 02:54:07Z ask 013-table_read answered after 16s
-2026-12-13 02:54:43Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 02:54:43Z ask 014-repair written (157491 chars, 0 attachments); waiting
-2026-12-13 02:57:03Z ask 014-repair answered after 140s; notes: ['The hook, reveal and title already make the same promise (ship crushed, all 28 home), and the body delivers it with the Yelcho rescue, so there are no hook or reveal changes.', 'No optional cuts: scenes 9 and 10 are the four rescue attempts and the peak, and none of it is a detour.', "The pinned question borrowed the film's own march-or-wait choice. The replacement keeps that theme and any viewer can answer it."]
-2026-12-13 02:58:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 02:58:24Z ask 015-fact_check written (103825 chars, 0 attachments); waiting
-2026-12-13 02:59:26Z ask 015-fact_check answered after 62s; notes: ["Every sentence checked against the cited facts and the article; all are supported. Worsley's 'found one island' leans on the article's statement that the voyage depended on his navigation."]
-2026-12-13 03:00:06Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
 2026-12-13 03:00:06Z ask 016-fact_check written (103869 chars, 0 attachments); waiting
 2026-12-13 03:01:06Z ask 016-fact_check answered after 60s; notes: ["Only one sentence flagged: scene 4's Wild line credits him alone with a find the source gives to Wild and a crew.", "Scene 6's 'Worsley had found one island' follows the source's claim that the voyage depended on his navigation; left supported."]
 2026-12-13 03:01:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
@@ -79,6 +61,24 @@
 2026-12-13 03:03:19Z ask 019-idea_check written (140749 chars, 0 attachments); waiting
 2026-12-13 03:03:43Z ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
 2026-12-13 03:03:43Z ask 020-screenplay written (25855 chars, 0 attachments); waiting
+2026-12-13 03:04:41Z ask 020-screenplay answered after 58s; notes: ['physical_description left empty: the facts never describe how Endurance looks (the 22.5-foot length belongs to the James Caird, not Endurance).', "Montage: men cutting at the ice (early concrete moment), South Georgia sighted after 14 days of Worsley's navigation (capability), the Stromness steam whistle (threshold), so the opening shows the rescue is possible without giving away the ending.", "Payoff is scene 10, not the Stromness crossing: the film's question is whether every man comes home, and only the fog lifting answers it.", "Scene 8's emotion is resolve and its arc is struggle: Wild's routine holds the men together while the waiting wears them down."]
+2026-12-13 03:04:41Z ask 021-poster written (252329 chars, 0 attachments); waiting
+2026-12-13 03:05:23Z ask 021-poster answered after 42s
+2026-12-13 03:05:23Z ask 022-poster written (252516 chars, 0 attachments); waiting
+2026-12-13 03:06:03Z ask 022-poster answered after 40s; notes: ['Hook text is 24 characters, well inside the 32 limit, to fix the earlier overflow.', 'Shackleton was born in 1874, so he is shown aged 41 in 1915-16.']
+2026-12-13 03:06:16Z ask 023-montage written (710021 chars, 0 attachments); waiting
+2026-12-13 03:06:50Z ask 023-montage answered after 34s; notes: ['Hook images follow facts f12, f15 and f260 only; each is a different date and place (Weddell Sea Oct 1915, South Georgia 1916, Elephant Island 30 Aug 1916).', 'Shackleton is shown from behind only, as the rules ask for no invented facial likeness; the Elephant Island men are an unnamed distant group.']
+2026-12-13 03:07:26Z ask 024-narration written (2025 chars, 0 attachments); waiting
+2026-12-13 03:07:40Z ask 024-narration answered after 14s
+2026-12-13 03:07:42Z ask 025-narration written (2097 chars, 0 attachments); waiting
+2026-12-13 03:07:50Z ask 025-narration answered after 8s; notes: ["Cut 'on a frozen sea' to fit 6.3s (17 to 13 words); both halves stay intact: the crushed ship and twenty-eight stranded men, then all of them coming home."]
+2026-12-13 03:07:52Z ask 026-character_registry written (14345 chars, 0 attachments); waiting
+2026-12-13 03:08:04Z ask 026-character_registry answered after 12s; notes: ['Names are given as the facts write them: Worsley, Wild, McNish and Hurley appear only by surname in the facts.']
+2026-12-13 03:08:05Z ask 027-character_registry written (22256 chars, 0 attachments); waiting
+2026-12-13 03:08:13Z ask 027-character_registry answered after 8s; notes: ['The source gives nationality, professions and roles only. It states no heritage, ethnicity or ancestry for any listed person, so none are included.']
+2026-12-13 03:08:13Z ask 028-character_registry written (22726 chars, 0 attachments); waiting
+2026-12-13 03:08:21Z ask 028-character_registry answered after 8s; notes: ['The source states a lasting condition only for Aeneas Mackintosh (lost an eye), who is not in the PEOPLE list. No listed person has a stated condition, so all are omitted.']
+2026-12-13 03:08:21Z ask 029-shot_cards written (73708 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -90,4 +90,30 @@
 2026-12-13 03:03:19,436 INFO Director: ask 019-idea_check written (140749 chars, 0 attachments); waiting
 2026-12-13 03:03:43,439 INFO Director: ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
 2026-12-13 03:03:43,489 INFO Director: ask 020-screenplay written (25855 chars, 0 attachments); waiting
+2026-12-13 03:04:41,495 INFO Director: ask 020-screenplay answered after 58s; notes: ['physical_description left empty: the facts never describe how Endurance looks (the 22.5-foot length belongs to the James Caird, not Endurance).', "Montage: men cutting at the ice (early concrete moment), South Georgia sighted after 14 days of Worsley's navigation (capability), the Stromness steam whistle (threshold), so the opening shows the rescue is possible without giving away the ending.", "Payoff is scene 10, not the Stromness crossing: the film's question is whether every man comes home, and only the fog lifting answers it.", "Scene 8's emotion is resolve and its arc is struggle: Wild's routine holds the men together while the waiting wears them down."]
+2026-12-13 03:04:41,605 INFO Director: ask 021-poster written (252329 chars, 0 attachments); waiting
+2026-12-13 03:05:23,610 INFO Director: ask 021-poster answered after 42s
+2026-12-13 03:05:23,622 INFO Director: ask 022-poster written (252516 chars, 0 attachments); waiting
+2026-12-13 03:06:03,627 INFO Director: ask 022-poster answered after 40s; notes: ['Hook text is 24 characters, well inside the 32 limit, to fix the earlier overflow.', 'Shackleton was born in 1874, so he is shown aged 41 in 1915-16.']
+2026-12-13 03:06:03,634 WARNING Poster quote still failing after retry: 6 words — 2 to 3 words reads best at 210px
+2026-12-13 03:06:16,215 INFO Director: ask 023-montage written (710021 chars, 0 attachments); waiting
+2026-12-13 03:06:50,218 INFO Director: ask 023-montage answered after 34s; notes: ['Hook images follow facts f12, f15 and f260 only; each is a different date and place (Weddell Sea Oct 1915, South Georgia 1916, Elephant Island 30 Aug 1916).', 'Shackleton is shown from behind only, as the rules ask for no invented facial likeness; the Elephant Island men are an unnamed distant group.']
+2026-12-13 03:06:50,228 INFO Length plan: 330 ledger facts -> 1302 words, 300-360s
+2026-12-13 03:06:53,981 INFO Estimated timings for 9 untimed word(s): men on a frozen sea Every one came home
+2026-12-13 03:07:22,592 INFO Estimated timings for 6 untimed word(s): to serve in the Great War
+2026-12-13 03:07:23,151 INFO Estimated timings for 13 untimed word(s): the ship named for By endurance we conquer The ice took the ship
+2026-12-13 03:07:26,436 INFO Director: ask 024-narration written (2025 chars, 0 attachments); waiting
+2026-12-13 03:07:40,437 INFO Director: ask 024-narration answered after 14s
+2026-12-13 03:07:40,439 INFO Name reveal ran 4.50s; using "This was Shackleton's Endurance, and the fight home."
+2026-12-13 03:07:42,585 INFO Director: ask 025-narration written (2097 chars, 0 attachments); waiting
+2026-12-13 03:07:50,587 INFO Director: ask 025-narration answered after 8s; notes: ["Cut 'on a frozen sea' to fit 6.3s (17 to 13 words); both halves stay intact: the crushed ship and twenty-eight stranded men, then all of them coming home."]
+2026-12-13 03:07:52,769 INFO Hook ran 6.40s; shortened to 'The ice crushed their ship and stranded twenty-eight men. Every one came home.' (5.30s)
+2026-12-13 03:07:52,783 WARNING Submitted narration runs 507.6s, outside the 300-360s target; keeping it
+2026-12-13 03:07:52,801 INFO Director: ask 026-character_registry written (14345 chars, 0 attachments); waiting
+2026-12-13 03:08:04,802 INFO Director: ask 026-character_registry answered after 12s; notes: ['Names are given as the facts write them: Worsley, Wild, McNish and Hurley appear only by surname in the facts.']
+2026-12-13 03:08:05,939 INFO Director: ask 027-character_registry written (22256 chars, 0 attachments); waiting
+2026-12-13 03:08:13,940 INFO Director: ask 027-character_registry answered after 8s; notes: ['The source gives nationality, professions and roles only. It states no heritage, ethnicity or ancestry for any listed person, so none are included.']
+2026-12-13 03:08:13,943 INFO Director: ask 028-character_registry written (22726 chars, 0 attachments); waiting
+2026-12-13 03:08:21,944 INFO Director: ask 028-character_registry answered after 8s; notes: ['The source states a lasting condition only for Aeneas Mackintosh (lost an eye), who is not in the PEOPLE list. No listed person has a stated condition, so all are omitted.']
+2026-12-13 03:08:21,951 INFO Director: ask 029-shot_cards written (73708 chars, 0 attachments); waiting
 ```
