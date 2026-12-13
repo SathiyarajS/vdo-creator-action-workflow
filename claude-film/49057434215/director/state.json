@@ -155,6 +155,47 @@
    "notes": [
     "Every sentence checked against the cited facts and the article; all are supported. Worsley's 'found one island' leans on the article's statement that the voyage depended on his navigation."
    ]
+  },
+  {
+   "ask": "016-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.007,
+   "notes": [
+    "Only one sentence flagged: scene 4's Wild line credits him alone with a find the source gives to Wild and a crew.",
+    "Scene 6's 'Worsley had found one island' follows the source's claim that the voyage depended on his navigation; left supported."
+   ]
+  },
+  {
+   "ask": "017-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.007,
+   "notes": []
+  },
+  {
+   "ask": "018-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 6.001,
+   "notes": []
+  },
+  {
+   "ask": "019-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 24.003,
+   "notes": [
+    "No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."
+   ]
   }
  ],
  "vision_calls": []

@@ -1,9 +1,10 @@
-# Run status at 2026-12-13 02:59:26 UTC
+# Run status at 2026-12-13 03:04:29 UTC
 
-- Job running for 20m20s
-- Director deadline in 2h24m
-- Director: running, 15 asks answered
-- Waiting asks: none
+- Job running for 25m23s
+- Director deadline in 2h19m
+- Film run: running
+- Director: running, 19 asks answered
+- Waiting asks: 020-screenplay (waiting 0m46s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (352s)
 - 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (1006s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (1s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -48,19 +49,6 @@
 
 ## Last director events
 ```
-2026-12-13 02:40:53Z ask 002-ledger written (30497 chars, 0 attachments); waiting
-2026-12-13 02:40:53Z ask 003-ledger written (31919 chars, 0 attachments); waiting
-2026-12-13 02:41:31Z ask 002-ledger answered after 38s
-2026-12-13 02:41:31Z ask 005-ledger written (26970 chars, 0 attachments); waiting
-2026-12-13 02:42:07Z ask 003-ledger answered after 74s
-2026-12-13 02:42:43Z ask 004-ledger answered after 110s
-2026-12-13 02:43:13Z ask 005-ledger answered after 102s
-2026-12-13 02:43:13Z ask 006-ledger written (10609 chars, 0 attachments); waiting
-2026-12-13 02:43:23Z ask 006-ledger answered after 10s
-2026-12-13 02:43:24Z ask 007-ledger written (7528 chars, 0 attachments); waiting
-2026-12-13 02:43:40Z ask 007-ledger answered after 16s
-2026-12-13 02:43:40Z ask 008-ledger written (5764 chars, 0 attachments); waiting
-2026-12-13 02:43:52Z ask 008-ledger answered after 12s
 2026-12-13 02:43:52Z ask 009-ledger written (5266 chars, 0 attachments); waiting
 2026-12-13 02:44:02Z ask 009-ledger answered after 10s; notes: ['No fact extracted: both source sentences are pure place description.']
 2026-12-13 02:44:02Z ask 010-ledger written (5694 chars, 0 attachments); waiting
@@ -78,4 +66,28 @@
 2026-12-13 02:58:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
 2026-12-13 02:58:24Z ask 015-fact_check written (103825 chars, 0 attachments); waiting
 2026-12-13 02:59:26Z ask 015-fact_check answered after 62s; notes: ["Every sentence checked against the cited facts and the article; all are supported. Worsley's 'found one island' leans on the article's statement that the voyage depended on his navigation."]
+2026-12-13 03:00:06Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 03:00:06Z ask 016-fact_check written (103869 chars, 0 attachments); waiting
+2026-12-13 03:01:06Z ask 016-fact_check answered after 60s; notes: ["Only one sentence flagged: scene 4's Wild line credits him alone with a find the source gives to Wild and a crew.", "Scene 6's 'Worsley had found one island' follows the source's claim that the voyage depended on his navigation; left supported."]
+2026-12-13 03:01:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 03:01:17Z ask 017-fact_check written (103794 chars, 0 attachments); waiting
+2026-12-13 03:02:19Z ask 017-fact_check answered after 62s
+2026-12-13 03:02:21Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 03:02:21Z ask 018-settle written (48614 chars, 0 attachments); waiting
+2026-12-13 03:02:27Z ask 018-settle answered after 6s
+2026-12-13 03:03:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 03:03:19Z ask 019-idea_check written (140749 chars, 0 attachments); waiting
+2026-12-13 03:03:43Z ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
+2026-12-13 03:03:43Z ask 020-screenplay written (25855 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-13 03:03:17,776 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 03:03:18,603 INFO Run 20261213T030317Z-5fce20935bd5: selected Shackleton's Endurance
+2026-12-13 03:03:19,027 INFO Verified Shackleton's Endurance -> Imperial Trans-Antarctic Expedition via wikidata Q1162294
+2026-12-13 03:03:19,429 INFO Verified source and portrait; generating grounded script
+2026-12-13 03:03:19,436 INFO Director: ask 019-idea_check written (140749 chars, 0 attachments); waiting
+2026-12-13 03:03:43,439 INFO Director: ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
+2026-12-13 03:03:43,489 INFO Director: ask 020-screenplay written (25855 chars, 0 attachments); waiting
 ```
