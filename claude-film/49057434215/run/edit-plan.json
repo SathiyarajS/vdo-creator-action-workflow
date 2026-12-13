@@ -1,0 +1,4235 @@
+{
+  "enabled": true,
+  "source": "model",
+  "editor": "edit_decisions",
+  "applied": [
+    {
+      "shot": "scene-1-1#0",
+      "chosen_by": "claude",
+      "reason": "Dates the ice-cutting to 1915 in the opening seconds.",
+      "proposal_ids": [
+        "scene-1-1#0:stamp:0"
+      ]
+    },
+    {
+      "shot": "scene-1-1#1",
+      "chosen_by": "claude",
+      "reason": "Verified Hurley photograph of Endurance held in the ice gives a real picture in the opening half minute.",
+      "proposal_ids": [
+        "scene-1-1#1:archive_image:0",
+        "scene-1-1#1:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-1-1#3",
+      "chosen_by": "claude",
+      "reason": "Planned map: locates Antarctica as the narrator says it, grounded in the 1,800-mile plan.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-2-1#0",
+      "chosen_by": "claude",
+      "reason": "Real photograph of the ship among the hummocks fits the winter drift.",
+      "proposal_ids": [
+        "scene-2-1#0:archive_image:0"
+      ]
+    },
+    {
+      "shot": "scene-2-1#5",
+      "chosen_by": "claude",
+      "reason": "Verified photograph of Hurley at his camera shows the man the words name.",
+      "proposal_ids": [
+        "scene-2-1#5:archive_image:0"
+      ]
+    },
+    {
+      "shot": "scene-3-1#0",
+      "chosen_by": "claude",
+      "reason": "The number of men is the stake of the scene; a quiet callout beside the picture.",
+      "proposal_ids": [
+        "number_c7"
+      ]
+    },
+    {
+      "shot": "scene-3-1#1",
+      "chosen_by": "claude",
+      "reason": "Marks the two roads as spoken.",
+      "proposal_ids": [
+        "number_c9"
+      ]
+    },
+    {
+      "shot": "scene-3-1#2",
+      "chosen_by": "claude",
+      "reason": "Planned map: shows where the hut on Paulet Island lies.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-3-1#3",
+      "chosen_by": "claude",
+      "reason": "Shows the distance as it is spoken.",
+      "proposal_ids": [
+        "number_c10"
+      ]
+    },
+    {
+      "shot": "scene-3-1#7",
+      "chosen_by": "claude",
+      "reason": "Barely two miles in three days: the figure that ends the march.",
+      "proposal_ids": [
+        "number_c12"
+      ]
+    },
+    {
+      "shot": "scene-3-1#11",
+      "chosen_by": "claude",
+      "reason": "Evidence-backed stamp for McNish's refusal.",
+      "proposal_ids": [
+        "scene-3-1#11:verdict:0"
+      ]
+    },
+    {
+      "shot": "scene-3-1#13",
+      "chosen_by": "claude",
+      "reason": "Planned numbers graphic: seven days.",
+      "proposal_ids": [
+        "number_c13"
+      ]
+    },
+    {
+      "shot": "scene-3-1#14",
+      "chosen_by": "claude",
+      "reason": "Planned numbers graphic: the three hundred days Shackleton quotes.",
+      "proposal_ids": [
+        "number_c15"
+      ]
+    },
+    {
+      "shot": "scene-4-1#0",
+      "chosen_by": "claude",
+      "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp.",
+      "proposal_ids": [
+        "scene-4-1#0:archive_image:0",
+        "scene-4-1#0:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-4-1#2",
+      "chosen_by": "claude",
+      "reason": "Three boats, as spoken.",
+      "proposal_ids": [
+        "number_c18"
+      ]
+    },
+    {
+      "shot": "scene-5-1#0",
+      "chosen_by": "claude",
+      "reason": "Planned map: shows where help lies.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-5-1#3",
+      "chosen_by": "claude",
+      "reason": "Six lives bet on an open boat.",
+      "proposal_ids": [
+        "number_c20"
+      ]
+    },
+    {
+      "shot": "scene-5-1#7",
+      "chosen_by": "claude",
+      "reason": "Four weeks of food, the deadline of the voyage.",
+      "proposal_ids": [
+        "number_c22"
+      ]
+    },
+    {
+      "shot": "scene-5-1#10",
+      "chosen_by": "claude",
+      "reason": "Verified photograph of the James Caird launch.",
+      "proposal_ids": [
+        "scene-5-1#10:archive_image:0",
+        "scene-5-1#10:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-6-1#4",
+      "chosen_by": "claude",
+      "reason": "Fourteen days at sea, as spoken.",
+      "proposal_ids": [
+        "number_c26"
+      ]
+    },
+    {
+      "shot": "scene-6-1#6",
+      "chosen_by": "claude",
+      "reason": "Shows King Haakon Bay and why it was the wrong side of the island.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-7-1#1",
+      "chosen_by": "claude",
+      "reason": "Six miles to the easy station versus the mountains.",
+      "proposal_ids": [
+        "number_c28"
+      ]
+    },
+    {
+      "shot": "scene-7-1#12",
+      "chosen_by": "claude",
+      "reason": "Planned quote carrier: Shackleton's words set in type as spoken.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-8-1#0",
+      "chosen_by": "claude",
+      "reason": "Real photograph of the boat hut on Elephant Island.",
+      "proposal_ids": [
+        "scene-8-1#0:archive_image:0",
+        "scene-8-1#0:archive_label:3"
+      ]
+    },
+    {
+      "shot": "scene-8-1#2",
+      "chosen_by": "claude",
+      "reason": "Verified portrait of Frank Wild as he is named.",
+      "proposal_ids": [
+        "scene-8-1#2:archive_image:0",
+        "scene-8-1#2:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-9-1#0",
+      "chosen_by": "claude",
+      "reason": "Four attempts, as spoken.",
+      "proposal_ids": [
+        "number_c35"
+      ]
+    },
+    {
+      "shot": "scene-9-1#2",
+      "chosen_by": "claude",
+      "reason": "Seventy miles short of the island.",
+      "proposal_ids": [
+        "number_c36"
+      ]
+    },
+    {
+      "shot": "scene-10-1#4",
+      "chosen_by": "claude",
+      "reason": "The payoff number, shown quietly as it is said.",
+      "proposal_ids": [
+        "number_c38"
+      ]
+    }
+  ],
+  "refused": [],
+  "proposal_receipts": [
+    {
+      "shot": "scene-1-1#0",
+      "id": "scene-1-1#0:stamp:0",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Dates the ice-cutting to 1915 in the opening seconds."
+    },
+    {
+      "shot": "scene-1-1#1",
+      "id": "scene-1-1#1:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified Hurley photograph of Endurance held in the ice gives a real picture in the opening half minute."
+    },
+    {
+      "shot": "scene-1-1#1",
+      "id": "scene-1-1#1:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified Hurley photograph of Endurance held in the ice gives a real picture in the opening half minute."
+    },
+    {
+      "shot": "scene-1-1#3",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f39"
+        ],
+        "anchors": [
+          "Antarctica"
+        ],
+        "map_style": "atlas"
+      },
+      "chosen_by": "claude",
+      "reason": "Planned map: locates Antarctica as the narrator says it, grounded in the 1,800-mile plan."
+    },
+    {
+      "shot": "scene-2-1#0",
+      "id": "scene-2-1#0:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of the ship among the hummocks fits the winter drift."
+    },
+    {
+      "shot": "scene-2-1#5",
+      "id": "scene-2-1#5:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified photograph of Hurley at his camera shows the man the words name."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "number_c7",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The number of men is the stake of the scene; a quiet callout beside the picture."
+    },
+    {
+      "shot": "scene-3-1#1",
+      "id": "number_c9",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Marks the two roads as spoken."
+    },
+    {
+      "shot": "scene-3-1#2",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f146"
+        ],
+        "anchors": [
+          "Paulet Island"
+        ],
+        "map_style": "atlas"
+      },
+      "chosen_by": "claude",
+      "reason": "Planned map: shows where the hut on Paulet Island lies."
+    },
+    {
+      "shot": "scene-3-1#3",
+      "id": "number_c10",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Shows the distance as it is spoken."
+    },
+    {
+      "shot": "scene-3-1#7",
+      "id": "number_c12",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Barely two miles in three days: the figure that ends the march."
+    },
+    {
+      "shot": "scene-3-1#11",
+      "id": "scene-3-1#11:verdict:0",
+      "kind": "verdict",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Evidence-backed stamp for McNish's refusal."
+    },
+    {
+      "shot": "scene-3-1#13",
+      "id": "number_c13",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Planned numbers graphic: seven days."
+    },
+    {
+      "shot": "scene-3-1#14",
+      "id": "number_c15",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Planned numbers graphic: the three hundred days Shackleton quotes."
+    },
+    {
+      "shot": "scene-4-1#0",
+      "id": "scene-4-1#0:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp."
+    },
+    {
+      "shot": "scene-4-1#0",
+      "id": "scene-4-1#0:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp."
+    },
+    {
+      "shot": "scene-4-1#2",
+      "id": "number_c18",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Three boats, as spoken."
+    },
+    {
+      "shot": "scene-5-1#0",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f202"
+        ],
+        "anchors": [
+          "South Georgia"
+        ],
+        "map_style": "atlas"
+      },
+      "chosen_by": "claude",
+      "reason": "Planned map: shows where help lies."
+    },
+    {
+      "shot": "scene-5-1#3",
+      "id": "number_c20",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Six lives bet on an open boat."
+    },
+    {
+      "shot": "scene-5-1#7",
+      "id": "number_c22",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Four weeks of food, the deadline of the voyage."
+    },
+    {
+      "shot": "scene-5-1#10",
+      "id": "scene-5-1#10:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified photograph of the James Caird launch."
+    },
+    {
+      "shot": "scene-5-1#10",
+      "id": "scene-5-1#10:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified photograph of the James Caird launch."
+    },
+    {
+      "shot": "scene-6-1#4",
+      "id": "number_c26",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Fourteen days at sea, as spoken."
+    },
+    {
+      "shot": "scene-6-1#6",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f215"
+        ],
+        "anchors": [
+          "King Haakon Bay"
+        ],
+        "map_style": "atlas"
+      },
+      "chosen_by": "claude",
+      "reason": "Shows King Haakon Bay and why it was the wrong side of the island."
+    },
+    {
+      "shot": "scene-7-1#1",
+      "id": "number_c28",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Six miles to the easy station versus the mountains."
+    },
+    {
+      "shot": "scene-7-1#12",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f238"
+        ],
+        "anchors": [
+          "it seemed to me often that we were four, not three"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Planned quote carrier: Shackleton's words set in type as spoken."
+    },
+    {
+      "shot": "scene-8-1#0",
+      "id": "scene-8-1#0:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of the boat hut on Elephant Island."
+    },
+    {
+      "shot": "scene-8-1#0",
+      "id": "scene-8-1#0:archive_label:3",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of the boat hut on Elephant Island."
+    },
+    {
+      "shot": "scene-8-1#2",
+      "id": "scene-8-1#2:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified portrait of Frank Wild as he is named."
+    },
+    {
+      "shot": "scene-8-1#2",
+      "id": "scene-8-1#2:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified portrait of Frank Wild as he is named."
+    },
+    {
+      "shot": "scene-9-1#0",
+      "id": "number_c35",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Four attempts, as spoken."
+    },
+    {
+      "shot": "scene-9-1#2",
+      "id": "number_c36",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Seventy miles short of the island."
+    },
+    {
+      "shot": "scene-10-1#4",
+      "id": "number_c38",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The payoff number, shown quietly as it is said."
+    }
+  ],
+  "proposal_ids": [
+    "scene-1-1#0:stamp:0",
+    "scene-1-1#1:archive_image:0",
+    "scene-1-1#1:archive_label:2",
+    "animate_place_locator",
+    "scene-2-1#0:archive_image:0",
+    "scene-2-1#5:archive_image:0",
+    "number_c7",
+    "number_c9",
+    "animate_place_locator",
+    "number_c10",
+    "number_c12",
+    "scene-3-1#11:verdict:0",
+    "number_c13",
+    "number_c15",
+    "scene-4-1#0:archive_image:0",
+    "scene-4-1#0:archive_label:2",
+    "number_c18",
+    "animate_place_locator",
+    "number_c20",
+    "number_c22",
+    "scene-5-1#10:archive_image:0",
+    "scene-5-1#10:archive_label:2",
+    "number_c26",
+    "animate_place_locator",
+    "number_c28",
+    "animate_quote_typography",
+    "scene-8-1#0:archive_image:0",
+    "scene-8-1#0:archive_label:3",
+    "scene-8-1#2:archive_image:0",
+    "scene-8-1#2:archive_label:2",
+    "number_c35",
+    "number_c36",
+    "number_c38"
+  ],
+  "repair_rounds": 0,
+  "moving_cuts": 0,
+  "repeated_images_carried": 0,
+  "archive_choices": {
+    "applied": [
+      {
+        "shot": "scene-1-1#1",
+        "id": "scene-1-1#1:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified Hurley photograph of Endurance held in the ice gives a real picture in the opening half minute."
+      },
+      {
+        "shot": "scene-2-1#0",
+        "id": "scene-2-1#0:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of the ship among the hummocks fits the winter drift."
+      },
+      {
+        "shot": "scene-2-1#5",
+        "id": "scene-2-1#5:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified photograph of Hurley at his camera shows the man the words name."
+      },
+      {
+        "shot": "scene-4-1#0",
+        "id": "scene-4-1#0:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp."
+      },
+      {
+        "shot": "scene-5-1#10",
+        "id": "scene-5-1#10:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified photograph of the James Caird launch."
+      },
+      {
+        "shot": "scene-8-1#0",
+        "id": "scene-8-1#0:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of the boat hut on Elephant Island."
+      },
+      {
+        "shot": "scene-8-1#2",
+        "id": "scene-8-1#2:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified portrait of Frank Wild as he is named."
+      },
+      {
+        "shot": "scene-1-1#0",
+        "id": "scene-1-1#0:stamp:0",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Dates the ice-cutting to 1915 in the opening seconds."
+      },
+      {
+        "shot": "scene-3-1#11",
+        "id": "scene-3-1#11:verdict:0",
+        "kind": "verdict",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Evidence-backed stamp for McNish's refusal."
+      },
+      {
+        "shot": "scene-4-1#0",
+        "id": "scene-4-1#0:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp."
+      },
+      {
+        "shot": "scene-5-1#10",
+        "id": "scene-5-1#10:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified photograph of the James Caird launch."
+      },
+      {
+        "shot": "scene-8-1#0",
+        "id": "scene-8-1#0:archive_label:3",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of the boat hut on Elephant Island."
+      },
+      {
+        "shot": "scene-8-1#2",
+        "id": "scene-8-1#2:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified portrait of Frank Wild as he is named."
+      }
+    ],
+    "rejected": [
+      {
+        "id": "scene-1-1#1:archive_label:2",
+        "reason": "No exact caption phrase in verified archive metadata"
+      }
+    ],
+    "placed": [
+      {
+        "beat": "1.2",
+        "title": "File:Endurance in Antarctica, 1915 Hurley a090007.jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-1.jpg",
+        "shows": "A large three-masted ship is surrounded by ice on a frozen sea.",
+        "narration": "In early 1915, Endurance was held fast in the Weddell Sea, short of Vahsel Bay.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Endurance_in_Antarctica,_1915_Hurley_a090007.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "2.1",
+        "title": "File:Glimpse of the Endurance Shackleton Expedition 1914-17 Hurley a090018.jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-2.jpg",
+        "shows": "A ship’s masts and hull are visible in the distance between large snow-covered ice hummocks.",
+        "narration": "All winter, the ice carried them north.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_Endurance_Shackleton_Expedition_1914-17_Hurley_a090018.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "2.6",
+        "title": "File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-3.jpg",
+        "shows": "A man operates a tripod-mounted camera beneath the snow-covered bow of a ship, amid ice.",
+        "narration": "Hurley kept the best hundred and twenty photographic plates, all that could be carried, and smashed the rest.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Hurley_photographing_under_the_bows_of_the_%27Endurance%27,_1915_(3523860471).jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "4.1",
+        "title": "File:Hurley shackleton at camp.jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-4.jpg",
+        "shows": "Two men sit beside a large stove in front of a tent at a snowy camp, with other camp equipment visible behind them.",
+        "narration": "For more than three months they waited on a floe they named Patience Camp, while the food ran short.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hurley_shackleton_at_camp.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "5.9",
+        "title": "File:LaunchingTheJamesCaird2.jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-7.jpg",
+        "shows": "A group of people launch a small sailing boat from a rocky shore into the water, with ice visible offshore.",
+        "narration": "On the twenty-fourth of April, a boat twenty-two and a half feet long put out into the Southern Ocean.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "8.1",
+        "title": "File:Elephant island party.jpg",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-5.jpg",
+        "shows": "A group of men pose in snowy surroundings beside a low shelter made from a boat.",
+        "narration": "Back on Elephant Island, the men left behind had made a hut of their two remaining boats,",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "8.3",
+        "title": "File:FrankWild.png",
+        "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/media/archive-6.jpg",
+        "shows": "A black-and-white portrait of a seated man in a sweater, resting his head on one hand and holding a pipe in his mouth.",
+        "narration": "Frank Wild expected rescue within a month, and would not let them stockpile meat; to him, that was defeatist.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FrankWild.png",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "recipes": {
+    "applied": [],
+    "refused": [],
+    "created": []
+  },
+  "explainer_walls": {
+    "applied": [],
+    "refused": []
+  },
+  "music_cue_changes": 0,
+  "held_pictures": {
+    "merged": [],
+    "refused": []
+  },
+  "planned_focus": [],
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-2-1#6",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "The crossing is over: a quiet dissolve into the men on the ice."
+      },
+      {
+        "shot": "scene-3-1#14",
+        "move": "push_in",
+        "chosen_by": "claude",
+        "reason": "Three drift_left shots in a row; a slow push on the quote breaks the run."
+      },
+      {
+        "shot": "scene-3-1#15",
+        "move": "pull_out",
+        "chosen_by": "claude",
+        "reason": "Pulling out on 'they stopped, and waited' shows how small the party is on the ice."
+      },
+      {
+        "shot": "scene-8-1#9",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Months pass at the scene join; a dissolve carries the waiting into the rescue attempts."
+      },
+      {
+        "shot": "scene-9-1#9",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Shackleton's last plea gives way to the final voyage and the lifting fog; a soft join."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-5-1#0",
+        "note": "This shot reuses the picture of scene-4-1#7 across a scene break. Show a new moment: Shackleton, a lone figure on the Elephant Island shore, looking out over the open grey Southern Ocean towards the unseen South Georgia. No ships, no other men in the foreground.",
+        "image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/8350d6f9deb83688f3aec30d1716b9c4279bbf2996da975a826de13994c3b004.jpg"
+      },
+      {
+        "shot": "scene-7-1#12",
+        "note": "The picture repeats the whalers on the quay (scene-7-1#11) while the words are Shackleton's line about the 36-hour march of three men. Show only Shackleton, Worsley and Crean, three men roped together on a high snow ridge at dusk, small against the mountains. No whalers, no harbour, and no fourth figure drawn.",
+        "image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/8afed264a4c213cf599feef3dcd0e94d1d310a838e1ad163855c63e781aa43e1.jpg"
+      }
+    ],
+    "screening": {
+      "sheets": 3,
+      "shots": 103,
+      "not_drawn": []
+    },
+    "removed_choices": [
+      {
+        "shot": "scene-3-1#11",
+        "id": "graphic:1",
+        "kind": "graphic",
+        "reason": "The REFUSED stamp sits over McNish's face and chin; the viewer must know his face, and the spoken words carry the refusal."
+      }
+    ],
+    "intro": {
+      "applied": [],
+      "refused": []
+    },
+    "fit_cards": [
+      9
+    ],
+    "dropped_cards": [
+      5
+    ]
+  },
+  "planned_maps": {
+    "maps": [
+      "1.3.2"
+    ],
+    "carried": [],
+    "pictures_made": [
+      "1.3.1",
+      "3.2",
+      "3.2.coverage.2",
+      "5.1",
+      "7.11"
+    ],
+    "failed": []
+  },
+  "explainer_cards": {
+    "placed": [
+      {
+        "scene": 9,
+        "number": "01",
+        "rows": 2,
+        "seconds": 10.3,
+        "dropped_callouts": 0
+      }
+    ],
+    "refused": [
+      {
+        "scene": 5,
+        "why": "the editor dropped it: it added nothing"
+      }
+    ],
+    "trimmed": [
+      {
+        "scene": 9,
+        "rows_left_off": 2
+      }
+    ]
+  },
+  "readability": {
+    "held": [
+      "scene-5-1: number 1.4s -> 1.5s"
+    ],
+    "dropped_short": [],
+    "dropped_repeat": [],
+    "labels_cleared": []
+  },
+  "card_layers": {
+    "layers": 1,
+    "skipped": [],
+    "browser": true
+  },
+  "active_plan": {
+    "stage": "post_readability",
+    "scope": "main_timeline",
+    "render_verified": false,
+    "timing": "segment_local_seconds",
+    "items": [
+      {
+        "kind": "graphic",
+        "name": "name",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "channel_signature",
+        "reason": null,
+        "start": 6.28,
+        "end": 9.15,
+        "text": "SHACKLETON'S ENDURANCE",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_intro_name.wav",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 1.705
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 2.0500000000000003
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 0.0,
+        "end": 2.0500000000000003
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 2.0500000000000003,
+        "end": 4.05
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 2.0500000000000003,
+        "end": 4.05
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 4.05,
+        "end": 5.2
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 4.05,
+        "end": 5.2
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 5.2,
+        "end": 9.3
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "Shackleton's Endurance",
+        "start": 5.2,
+        "end": 9.3
+      },
+      {
+        "kind": "graphic",
+        "name": "split_frame",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": true,
+        "start": 5.2,
+        "end": 9.3
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Dates the ice-cutting to 1915 in the opening seconds.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "1915",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 23.59,
+        "end": 25.47
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 6.63
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.63
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 6.63,
+        "end": 13.549
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.63,
+        "end": 13.549
+      },
+      {
+        "kind": "archive",
+        "name": "File:Endurance in Antarctica, 1915 Hurley a090007.jpg",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Endurance_in_Antarctica,_1915_Hurley_a090007.jpg",
+        "start": 6.63,
+        "end": 13.549
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 13.549,
+        "end": 18.122
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 13.549,
+        "end": 18.122
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 18.122,
+        "end": 24.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 18.122,
+        "end": 24.87
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "claude",
+        "reason": "Planned map: locates Antarctica as the narrator says it, grounded in the 1,800-mile plan.",
+        "value": "place_locator",
+        "start": 18.122,
+        "end": 24.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.87,
+        "end": 31.51
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.87,
+        "end": 31.51
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 31.51,
+        "end": 36.36666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.51,
+        "end": 36.36666666666667
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 8.74,
+        "end": 10.37
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 21.35,
+        "end": 23.24
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 34.55,
+        "end": 35.88
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.885
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.885
+      },
+      {
+        "kind": "archive",
+        "name": "File:Glimpse of the Endurance Shackleton Expedition 1914-17 Hurley a090018.jpg",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Glimpse_of_the_Endurance_Shackleton_Expedition_1914-17_Hurley_a090018.jpg",
+        "start": 0.0,
+        "end": 4.885
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.885,
+        "end": 9.77
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.885,
+        "end": 9.77
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 9.77,
+        "end": 16.34
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.77,
+        "end": 16.34
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 16.34,
+        "end": 22.64
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.34,
+        "end": 22.64
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 22.64,
+        "end": 29.98
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 22.64,
+        "end": 29.98
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 29.98,
+        "end": 35.28
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.98,
+        "end": 35.28
+      },
+      {
+        "kind": "archive",
+        "name": "File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Frank_Hurley_photographing_under_the_bows_of_the_%27Endurance%27,_1915_(3523860471).jpg",
+        "start": 29.98,
+        "end": 35.28
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 35.28,
+        "end": 38.56666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "claude",
+        "reason": "The crossing is over: a quiet dissolve into the men on the ice.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 35.28,
+        "end": 38.56666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The number of men is the stake of the scene; a quiet callout beside the picture.",
+        "start": 0.23,
+        "end": 3.43,
+        "text": "28 MEN",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Marks the two roads as spoken.",
+        "start": 6.51,
+        "end": 8.57,
+        "text": "2 ROADS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Shows the distance as it is spoken.",
+        "start": 14.71,
+        "end": 17.129,
+        "text": "346 MILES",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Barely two miles in three days: the figure that ends the march.",
+        "start": 33.16,
+        "end": 36.36,
+        "text": "2 MILES",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Planned numbers graphic: seven days.",
+        "start": 60.68,
+        "end": 63.88,
+        "text": "7 DAYS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Planned numbers graphic: the three hundred days Shackleton quotes.",
+        "start": 65.48,
+        "end": 68.68,
+        "text": "300 DAYS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 70.229,
+        "end": 71.979
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.335
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.335
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.335,
+        "end": 8.67
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.335,
+        "end": 8.67
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 8.67,
+        "end": 12.9495
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.67,
+        "end": 12.9495
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 12.9495,
+        "end": 17.229
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.9495,
+        "end": 17.229
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 17.229,
+        "end": 20.58
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.229,
+        "end": 20.58
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 20.58,
+        "end": 28.1
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.58,
+        "end": 28.1
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 28.1,
+        "end": 31.171
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.1,
+        "end": 31.171
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 31.171,
+        "end": 37.12
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.171,
+        "end": 37.12
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 37.12,
+        "end": 41.599
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.12,
+        "end": 41.599
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 41.599,
+        "end": 44.799
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 41.599,
+        "end": 44.799
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 44.799,
+        "end": 50.92
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 44.799,
+        "end": 50.92
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 50.92,
+        "end": 55.32
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 50.92,
+        "end": 55.32
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 55.32,
+        "end": 60.68
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 55.32,
+        "end": 60.68
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#13",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 60.68,
+        "end": 64.25
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#13",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 60.68,
+        "end": 64.25
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#14",
+        "chosen_by": "claude",
+        "reason": "Three drift_left shots in a row; a slow push on the quote breaks the run.",
+        "value": "push_in",
+        "start": 64.25,
+        "end": 69.35
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#14",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 64.25,
+        "end": 69.35
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#15",
+        "chosen_by": "claude",
+        "reason": "Pulling out on 'they stopped, and waited' shows how small the party is on the ice.",
+        "value": "pull_out",
+        "start": 69.35,
+        "end": 73.96666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#15",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 69.35,
+        "end": 73.96666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Real photograph of Hurley and Shackleton at camp for Patience Camp.",
+        "start": 0.6,
+        "end": 5.0,
+        "text": "HURLEY SHACKLETON AT CAMP",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Three boats, as spoken.",
+        "start": 15.629,
+        "end": 18.829,
+        "text": "3 BOATS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 6.37,
+        "end": 8.31
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 7.71
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.71
+      },
+      {
+        "kind": "archive",
+        "name": "File:Hurley shackleton at camp.jpg",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Hurley_shackleton_at_camp.jpg",
+        "start": 0.0,
+        "end": 7.71
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 7.71,
+        "end": 15.39
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.71,
+        "end": 15.39
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 15.39,
+        "end": 19.719
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.39,
+        "end": 19.719
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 19.719,
+        "end": 24.59
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.719,
+        "end": 24.59
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.59,
+        "end": 28.913
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.59,
+        "end": 28.913
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 28.913,
+        "end": 33.53
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.913,
+        "end": 33.53
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 33.53,
+        "end": 37.97
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.53,
+        "end": 37.97
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 37.97,
+        "end": 44.0
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.97,
+        "end": 44.0
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Six lives bet on an open boat.",
+        "start": 17.459,
+        "end": 20.659,
+        "text": "6 LIVES",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Four weeks of food, the deadline of the voyage.",
+        "start": 35.22,
+        "end": 36.72,
+        "text": "4 WEEKS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "tag",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Verified photograph of the James Caird launch.",
+        "start": 45.68,
+        "end": 50.08,
+        "text": "LAUNCHINGTHEJAMESCAIRD2",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 13.325,
+        "end": 14.7
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 43.34,
+        "end": 45.68
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 0.0,
+        "end": 4.79
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.79
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 4.79,
+        "end": 8.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.79,
+        "end": 8.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 8.43,
+        "end": 14.1
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.43,
+        "end": 14.1
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 14.1,
+        "end": 20.86
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 14.1,
+        "end": 20.86
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 20.86,
+        "end": 25.632
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.86,
+        "end": 25.632
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 25.632,
+        "end": 28.939
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.632,
+        "end": 28.939
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 28.939,
+        "end": 32.123
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.939,
+        "end": 32.123
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 32.123,
+        "end": 36.76
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 32.123,
+        "end": 36.76
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 36.76,
+        "end": 40.92
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 36.76,
+        "end": 40.92
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 40.92,
+        "end": 45.08
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 40.92,
+        "end": 45.08
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 45.08,
+        "end": 50.46666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 45.08,
+        "end": 50.46666666666667
+      },
+      {
+        "kind": "archive",
+        "name": "File:LaunchingTheJamesCaird2.jpg",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:LaunchingTheJamesCaird2.jpg",
+        "start": 45.08,
+        "end": 50.46666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Fourteen days at sea, as spoken.",
+        "start": 20.89,
+        "end": 24.09,
+        "text": "14 DAYS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 18.9,
+        "end": 21.17
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 6.83
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.83
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 6.83,
+        "end": 10.83
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.83,
+        "end": 10.83
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 10.83,
+        "end": 14.449
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 10.83,
+        "end": 14.449
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 14.449,
+        "end": 20.57
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 14.449,
+        "end": 20.57
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 20.57,
+        "end": 24.69
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.57,
+        "end": 24.69
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.69,
+        "end": 31.77
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.69,
+        "end": 31.77
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 31.77,
+        "end": 39.53
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.77,
+        "end": 39.53
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "claude",
+        "reason": "Shows King Haakon Bay and why it was the wrong side of the island.",
+        "value": "place_locator",
+        "start": 31.77,
+        "end": 39.53
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 39.53,
+        "end": 42.666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.53,
+        "end": 42.666
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 42.666,
+        "end": 47.61
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 42.666,
+        "end": 47.61
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 47.61,
+        "end": 52.5
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 47.61,
+        "end": 52.5
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Six miles to the easy station versus the mountains.",
+        "start": 4.67,
+        "end": 7.44,
+        "text": "6 MILES",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 10.739,
+        "end": 12.169
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 34.16,
+        "end": 35.96
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 54.47,
+        "end": 56.26
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 0.0,
+        "end": 3.51
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.51
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.51,
+        "end": 7.5395
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.51,
+        "end": 7.5395
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 7.5395,
+        "end": 11.569
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.5395,
+        "end": 11.569
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 11.569,
+        "end": 16.28
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.569,
+        "end": 16.28
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 16.28,
+        "end": 19.457
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.28,
+        "end": 19.457
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 19.457,
+        "end": 24.92
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.457,
+        "end": 24.92
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.92,
+        "end": 29.163
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.92,
+        "end": 29.163
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 29.163,
+        "end": 35.36
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.163,
+        "end": 35.36
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 35.36,
+        "end": 39.96
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.36,
+        "end": 39.96
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 39.96,
+        "end": 46.76
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.96,
+        "end": 46.76
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 46.76,
+        "end": 50.28
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 46.76,
+        "end": 50.28
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 50.28,
+        "end": 55.66
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 50.28,
+        "end": 55.66
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 55.66,
+        "end": 62.766666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 55.66,
+        "end": 62.766666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "tag",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Real photograph of the boat hut on Elephant Island.",
+        "start": 0.6,
+        "end": 5.0,
+        "text": "ELEPHANT ISLAND PARTY",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Verified portrait of Frank Wild as he is named.",
+        "start": 12.33,
+        "end": 16.73,
+        "text": "FRANKWILD",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 31.23,
+        "end": 32.58
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "archive",
+        "name": "File:Elephant island party.jpg",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Elephant_island_party.jpg",
+        "start": 0.0,
+        "end": 5.75
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 5.75,
+        "end": 11.73
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.75,
+        "end": 11.73
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 11.73,
+        "end": 18.69
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.73,
+        "end": 18.69
+      },
+      {
+        "kind": "archive",
+        "name": "File:FrankWild.png",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:FrankWild.png",
+        "start": 11.73,
+        "end": 18.69
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 18.69,
+        "end": 22.49
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 18.69,
+        "end": 22.49
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 22.49,
+        "end": 27.72
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 22.49,
+        "end": 27.72
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 27.72,
+        "end": 31.98
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 27.72,
+        "end": 31.98
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 31.98,
+        "end": 35.609
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.98,
+        "end": 35.609
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 35.609,
+        "end": 39.74
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.609,
+        "end": 39.74
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 39.74,
+        "end": 44.06
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.74,
+        "end": 44.06
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 44.06,
+        "end": 48.3
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#9",
+        "chosen_by": "claude",
+        "reason": "Months pass at the scene join; a dissolve carries the waiting into the rescue attempts.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 44.06,
+        "end": 48.3
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Four attempts, as spoken.",
+        "start": 3.51,
+        "end": 6.71,
+        "text": "4 ATTEMPTS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Seventy miles short of the island.",
+        "start": 13.11,
+        "end": 16.31,
+        "text": "70 MILES",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 26.08
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 33.0
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-9-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 47.68,
+        "end": 49.62
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 0.0,
+        "end": 7.19
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.19
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 7.19,
+        "end": 13.11
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.19,
+        "end": 13.11
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 13.11,
+        "end": 17.66
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 13.11,
+        "end": 17.66
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 17.66,
+        "end": 23.66
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.66,
+        "end": 23.66
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 23.66,
+        "end": 28.58
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.66,
+        "end": 28.58
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 28.58,
+        "end": 33.214
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.58,
+        "end": 33.214
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 33.214,
+        "end": 39.62
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.214,
+        "end": 39.62
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 39.62,
+        "end": 43.543
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.62,
+        "end": 43.543
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 43.543,
+        "end": 49.02
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.543,
+        "end": 49.02
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 49.02,
+        "end": 53.86666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-9-1",
+        "shot": "scene-9-1#9",
+        "chosen_by": "claude",
+        "reason": "Shackleton's last plea gives way to the final voyage and the lifting fog; a soft join.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 49.02,
+        "end": 53.86666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-10-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The payoff number, shown quietly as it is said.",
+        "start": 26.05,
+        "end": 28.53,
+        "text": "28",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-10-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-10-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 8.859,
+        "end": 10.97
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-10-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 22.13,
+        "end": 24.05
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.331
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.331
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.331,
+        "end": 10.37
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.331,
+        "end": 10.37
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 10.37,
+        "end": 17.97
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 10.37,
+        "end": 17.97
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 17.97,
+        "end": 23.45
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.97,
+        "end": 23.45
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 23.45,
+        "end": 28.63
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.45,
+        "end": 28.63
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 28.63,
+        "end": 32.0
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-10-1",
+        "shot": "scene-10-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.63,
+        "end": 32.0
+      },
+      {
+        "kind": "music",
+        "name": "bgm_outro.wav",
+        "segment": "outro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 0,
+        "end": 10.9
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 10.9,
+        "end": 16.966666666666665
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "It never took the men.",
+        "start": 10.9,
+        "end": 16.966666666666665
+      },
+      {
+        "kind": "graphic",
+        "name": "text_style",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "question",
+        "start": 10.9,
+        "end": 16.966666666666665
+      }
+    ]
+  },
+  "effects_summary": {
+    "on_screen": {
+      "callout: number": 14,
+      "archive picture": 7,
+      "atmosphere": 7,
+      "card": 3,
+      "callout: archive_caption": 2,
+      "callout: tag": 2,
+      "place_locator": 2,
+      "callout: stamp": 1
+    },
+    "shots": {
+      "total": 97,
+      "with_something_beyond_a_picture": 34,
+      "share": 0.35,
+      "moving_cuts": {
+        "dissolve": 3
+      },
+      "handovers": {}
+    },
+    "planned": [
+      {
+        "shot": "scene-1-1#3",
+        "planned": "map",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#13",
+        "planned": "graphic: numbers",
+        "shown": true,
+        "as": [
+          "callout: number"
+        ]
+      },
+      {
+        "shot": "scene-3-1#14",
+        "planned": "graphic: numbers",
+        "shown": true,
+        "as": [
+          "callout: number"
+        ]
+      },
+      {
+        "shot": "scene-3-1#15",
+        "planned": "graphic: numbers",
+        "shown": false
+      },
+      {
+        "shot": "scene-7-1#6",
+        "planned": "atmosphere: snow",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#7",
+        "planned": "atmosphere: snow",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#12",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#5",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#6",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#7",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#8",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "beat 1.3.1",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      },
+      {
+        "shot": "beat 3.2",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      },
+      {
+        "shot": "beat 3.2.coverage.2",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      },
+      {
+        "shot": "beat 5.1",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      },
+      {
+        "shot": "beat 7.11",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      }
+    ],
+    "refused": [
+      {
+        "stage": "edit",
+        "what": "archive picture",
+        "where": "",
+        "why": "No exact caption phrase in verified archive metadata"
+      },
+      {
+        "stage": "cards",
+        "what": "explainer card",
+        "where": "scene 5",
+        "why": "the editor dropped it: it added nothing"
+      }
+    ],
+    "plain": {
+      "opening": {
+        "story_starts_at": 9.3,
+        "seconds": 30.0,
+        "first_thing_beyond_pictures_after": 0.5
+      },
+      "stretches_with_only_pictures": 5,
+      "longest": [
+        {
+          "scene": "scene-2-1",
+          "from": 0.0,
+          "to": 30.0,
+          "seconds": 30.0
+        },
+        {
+          "scene": "scene-4-1",
+          "from": 15.6,
+          "to": 44.0,
+          "seconds": 28.4
+        },
+        {
+          "scene": "scene-3-1",
+          "from": 33.2,
+          "to": 60.7,
+          "seconds": 27.5
+        }
+      ]
+    },
+    "notes": [],
+    "pauses": 16,
+    "chosen": {
+      "edit_shots_given_choices": 28,
+      "edit_repair_rounds": 0,
+      "final_cut_changes": 5,
+      "final_cut_effects": 0,
+      "final_cut_retakes": 2,
+      "cards_placed": 1,
+      "screening": {
+        "sheets": 3,
+        "shots": 103,
+        "not_drawn": []
+      }
+    },
+    "refused_by_reason": {
+      "No exact caption phrase in verified archive metadata": 1,
+      "the editor dropped it: it added nothing": 1
+    }
+  }
+}
