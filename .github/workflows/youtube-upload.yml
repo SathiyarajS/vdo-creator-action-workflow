@@ -1,0 +1,90 @@
+name: YouTube upload
+
+# Uploads a delivered film and its Short to YouTube as UNLISTED, with tags and every
+# translated title and description, its thumbnails, and the events or biopics
+# playlist. Nothing is made public here: the translated thumbnails, the Short's
+# related video, the pinned comment and going public are done in YouTube Studio.
+#
+# Runs after each Wednesday and Saturday film (claude-film.yml) once the repository
+# variable YOUTUBE_AUTOPUBLISH is "on", and by hand from the Actions tab for any
+# delivered film (blank folder: the newest one). A rerun skips what is already done.
+#
+# Needs the secrets YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN
+# (see scripts/youtube_auth.py in the pipeline code); without them it uploads nothing.
+
+on:
+  workflow_call:
+    inputs:
+      storage_folder:
+        description: The film's folder in storage, as in its Ready for YouTube email
+        type: string
+        required: true
+  workflow_dispatch:
+    inputs:
+      storage_folder:
+        description: Film folder in storage, e.g. youtube/2026-12-17-name (blank = newest film)
+        type: string
+        default: ''
+      dry_run:
+        description: Show what would be sent; upload nothing
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: youtube-upload
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - name: Check out the pipeline code
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: main
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY || secrets.VIDEO_CREATOR_WRITE_KEY }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install the upload's few packages
+        run: pip install azure-storage-blob==12.25.1 requests==2.33.0
+
+      - name: Upload to YouTube as unlisted
+        env:
+          STORAGE_FOLDER: ${{ inputs.storage_folder }}
+          DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_PLAYLIST_EVENTS: ${{ vars.YOUTUBE_PLAYLIST_EVENTS }}
+          YOUTUBE_PLAYLIST_BIOPICS: ${{ vars.YOUTUBE_PLAYLIST_BIOPICS }}
+          YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY }}
+          YOUTUBE_CATEGORY_ID: ${{ vars.YOUTUBE_CATEGORY_ID }}
+          YOUTUBE_SYNTHETIC_MEDIA: ${{ vars.YOUTUBE_SYNTHETIC_MEDIA }}
+          AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
+          AZURE_STORAGE_ACCOUNT_KEY: ${{ secrets.AZURE_STORAGE_ACCOUNT_KEY }}
+          AZURE_STORAGE_CONTAINER_NAME: ${{ secrets.AZURE_STORAGE_CONTAINER_NAME }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: |
+          args=()
+          if [ -n "$STORAGE_FOLDER" ]; then
+            args+=(--storage-folder "$STORAGE_FOLDER")
+          else
+            args+=(--latest)
+          fi
+          if [ "$DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+          python -m code.youtube_publish "${args[@]}"

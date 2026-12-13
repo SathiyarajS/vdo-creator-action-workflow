@@ -196,6 +196,9 @@ jobs:
     runs-on: ubuntu-24.04
     # The whole job closes within 3 hours.
     timeout-minutes: 180
+    outputs:
+      # The delivered film's folder in storage, for the YouTube upload job.
+      storage_folder: ${{ steps.delivered.outputs.storage_folder }}
 
     steps:
       - name: Set the time limits
@@ -859,6 +862,16 @@ jobs:
             { echo "## New animation for review: $name"; echo; echo "$url"; echo; cat "$body"; } >> "$GITHUB_STEP_SUMMARY"
           done
 
+      - name: Note the delivered film's folder
+        id: delivered
+        if: ${{ success() }}
+        run: |
+          done_file=$(ls -t "$TARGET_FOLDER"/runs/*/DONE 2>/dev/null | head -1)
+          if [ -n "$done_file" ]; then
+            folder=$(python3 -c "import json,sys; print(json.load(open(sys.argv[1]))['storage_folder'])" "$done_file")
+            echo "storage_folder=$folder" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Report the idea's result on its issue
         if: ${{ always() && steps.idea.outputs.issue }}
         env:
@@ -909,6 +922,20 @@ jobs:
             python3 -m code.notify "claude film" \
               "The directed film failed or timed out before it could report. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
+
+  # Uploads the delivered film and its Short to YouTube as unlisted, once the repository
+  # variable YOUTUBE_AUTOPUBLISH is "on". The Ready for YouTube email with the storage
+  # links has already gone; this sends a second one with the YouTube links. See
+  # youtube-upload.yml.
+  youtube:
+    needs: film
+    if: >-
+      always() && needs.film.result == 'success' &&
+      needs.film.outputs.storage_folder != '' && vars.YOUTUBE_AUTOPUBLISH == 'on'
+    uses: ./.github/workflows/youtube-upload.yml
+    with:
+      storage_folder: ${{ needs.film.outputs.storage_folder }}
+    secrets: inherit
 
   # GitHub disables scheduled workflows in a public repository after 60 days
   # without repository activity, and this repository rarely changes. A quiet
