@@ -1,8 +1,8 @@
-# Run status at 2026-12-13 02:49:19 UTC
+# Run status at 2026-12-13 02:54:22 UTC
 
-- Job running for 10m13s
-- Director deadline in 2h34m
-- Director: running, 12 asks answered
+- Job running for 15m16s
+- Director deadline in 2h29m
+- Director: running, 13 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -74,4 +74,7 @@
 2026-12-13 02:45:12Z ask 011-dossier answered after 60s
 2026-12-13 02:45:12Z ask 012-article_sweep written (55845 chars, 0 attachments); waiting
 2026-12-13 02:46:28Z ask 012-article_sweep answered after 76s
+2026-12-13 02:53:51Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
+2026-12-13 02:53:51Z ask 013-table_read written (11853 chars, 0 attachments); waiting
+2026-12-13 02:54:07Z ask 013-table_read answered after 16s
 ```

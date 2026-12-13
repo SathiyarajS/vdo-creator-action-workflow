@@ -12,6 +12,140 @@
   "hero_mode": "team"
  },
  "origin": "director",
+ "hook": "The ice crushed their ship and stranded twenty-eight men on a frozen sea. Every one came home.",
+ "hook_shape": "feat",
+ "hook_fact_ids": ["f12", "f15", "f241"],
+ "reveal": "This was Shackleton's Endurance, and the long fight to bring its men home.",
+ "reveal_fact_ids": ["f9", "f15"],
+ "story_scope": {"scope": "event_sequence",
+  "events": ["Endurance trapped and crushed in the Weddell Sea", "the failed marches and the drift on the ice", "the boat journey to Elephant Island", "the James Caird voyage to South Georgia", "the crossing of South Georgia", "the four attempts to rescue the Elephant Island party"],
+  "fact_ids": ["f10", "f106", "f109", "f134", "f137", "f149", "f168", "f185", "f194", "f202", "f208", "f214", "f229", "f233", "f242", "f256", "f260", "f15"],
+  "reason": "The film is one survival run from the trap to the rescue; the fundraising before it and the later lives after it are left out."},
+ "scenes": [
+  {"title": "One bay short",
+   "narration": "The ship was nearly there when the ice took hold. In January 1915, Endurance was pushing south through the Weddell Sea toward Vahsel Bay. From there, Ernest Shackleton meant to lead six men on foot across the whole of Antarctica, eighteen hundred miles, \"from sea to sea.\" He had even renamed the ship for his family motto: \"By endurance we conquer.\"\nNow the pack closed around her. Men climbed down with chisels, saws and picks to cut her free. The ice did not give. By late February, Shackleton knew they would spend the whole winter in its grip.",
+   "fact_ids": ["f2", "f6", "f10", "f23", "f38", "f39", "f56", "f97", "f103", "f104", "f106", "f109"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "where", "words": "toward Vahsel Bay", "why": "The viewer needs to see how deep into the Weddell Sea the ship had come, and how close the goal was."},
+    {"job": "how_much", "words": "eighteen hundred miles, from sea to sea", "why": "The planned crossing across the continent shows the size of the ambition."},
+    {"job": "feeling", "words": "The ice did not give", "why": "Men with saws and picks against a frozen sea; the picture carries the futility."}
+   ],
+   "explainer": null},
+  {"title": "Crushed like an eggshell",
+   "narration": "All winter, the ice carried them north. If the ship were caught in its pressure, Shackleton wrote, \"she would be crushed like an eggshell.\"\nIn late October, she was caught. The pressure bent and splintered the hull, and the sea poured in. Sailors later said the timbers broke with the sound of \"heavy fireworks and the blasting of guns.\" On the twenty-seventh of October 1915, in temperatures below minus twenty-six, Shackleton gave the order to abandon ship.\nFrank Hurley's glass photographic plates were saved, about five hundred and fifty of them. He kept the best hundred and twenty, all that could be carried, and smashed the rest. The crossing was over. Now the only goal was to stay alive.",
+   "fact_ids": ["f11", "f117", "f118", "f134", "f135", "f136", "f137", "f139", "f140", "f141"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "what_it_said", "words": "crushed like an eggshell", "why": "Shackleton's own written fear, shown as he wrote it, before it comes true."},
+    {"job": "feeling", "words": "gave the order to abandon ship", "why": "The crushed, listing ship is the film's defining image; it needs to hold."},
+    {"job": "how_much", "words": "five hundred and fifty ... hundred and twenty", "why": "The count of plates kept against those smashed makes the cost of survival concrete."}
+   ],
+   "explainer": null},
+  {"title": "March, or wait",
+   "narration": "Twenty-eight men now stood on drifting ice with three lifeboats, far beyond the reach of any radio. There were two roads.\nShackleton wanted to march west, dragging the boats, to Paulet Island, three hundred and forty-six miles away, where a hut held food he had ordered left there twelve years before. His captain, Frank Worsley, believed the march too risky. Better to wait for the ice to carry them to open water, then escape in the boats.\nShackleton overruled him.\nIn three days, they made barely two miles. A second march, in December, was worse: men sank to their knees in soft snow, hauling the boats over ridges of ice. The carpenter, Harry McNish, refused to work, arguing that with the ship gone he was no longer under orders. Shackleton brought him to heel.\nSeven days, seven and a half miles. \"It would take us over three hundred days to reach the land,\" Shackleton observed. So they stopped, and waited.",
+   "fact_ids": ["f12", "f111", "f136", "f142", "f143", "f146", "f147", "f148", "f149", "f154", "f163", "f165", "f166", "f167", "f168"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "contrast", "words": "march west ... wait for the ice", "why": "The two choices, Shackleton's and Worsley's, side by side before the decision."},
+    {"job": "where", "words": "Paulet Island, three hundred and forty-six miles away", "why": "The distance to the food hut on a map shows what the march was up against."},
+    {"job": "how_much", "words": "Seven days, seven and a half miles", "why": "The tiny progress against the huge distance is the reason they stop."}
+   ],
+   "explainer": null},
+  {"title": "The floe splits",
+   "narration": "For more than three months they lived on a floe they named Patience Camp, and food ran short. The drift even carried them past Paulet Island. \"It might have been six hundred for all the chance we had of reaching it across the broken sea-ice,\" Shackleton recorded.\nThen, one evening in April 1916, the floe split under the camp. Next day all three boats were in the water, under Shackleton, Worsley and, in practice, Tom Crean. Bitter cold, icy soakings and little food wore the men down, so Shackleton made for the nearest refuge: Elephant Island.\nFrank Wild found them a spit of land to camp on. It was solid ground. But it was uninhabited, and rarely visited by any ship. Someone had to go for help.",
+   "fact_ids": ["f169", "f173", "f176", "f177", "f185", "f188", "f189", "f190", "f193", "f194", "f198", "f199", "f200", "f13", "f201"],
+   "source_paragraphs": [38],
+   "visuals": [
+    {"job": "where", "words": "past Paulet Island, sixty nautical miles", "why": "The camp drifting past the island it had aimed for, shown on the map."},
+    {"job": "who", "words": "Shackleton ... Worsley ... Tom Crean", "why": "Three boats and the three men commanding them; the viewer must hold who led which."},
+    {"job": "where", "words": "Elephant Island", "why": "The boats' route through the ice to a lone island at the end of the peninsula."}
+   ],
+   "explainer": null},
+  {"title": "Eight hundred miles",
+   "narration": "Help lay on South Georgia, eight hundred miles across the Southern Ocean. The Falklands were closer, but the prevailing winds blew against them. Taking everyone to Deception Island was ruled out; too many men were in poor condition. Stay and wait for a ship that rarely came, or bet six lives on an open boat.\nOne boat would go. McNish, the carpenter who had defied orders on the ice, readied the James Caird, improvising tools as he went. Shackleton took Worsley, Crean, McNish and two sailors, John Vincent and Timothy McCarthy, with food for four weeks only. If they found no land by then, he judged, the boat would be lost. Wild would command the men left behind.\nOn the twenty-fourth of April, a boat twenty-two and a half feet long put out into the Southern Ocean.",
+   "fact_ids": ["f202", "f203", "f204", "f205", "f206", "f207", "f208", "f209"],
+   "source_paragraphs": [38],
+   "visuals": [
+    {"job": "where", "words": "eight hundred miles across the Southern Ocean", "why": "The route from Elephant Island to South Georgia, against the closer Falklands, makes the choice clear."},
+    {"job": "who", "words": "Worsley, Crean, McNish ... Vincent and Timothy McCarthy", "why": "The six who sailed, named on their faces."},
+    {"job": "how_much", "words": "twenty-two and a half feet long", "why": "The size of the boat against the ocean is the whole stake."}
+   ],
+   "explainer": {"kind": "checklist", "heading": "Help lay on South Georgia", "question": "",
+    "rows": [
+     {"text": "The Falklands", "status": "failed", "note": "winds against", "change": null},
+     {"text": "Deception Island", "status": "failed", "note": "ruled out", "change": null},
+     {"text": "Stay, and wait", "status": "plain", "note": "rarely came", "change": null},
+     {"text": "an open boat", "status": "done", "note": "One boat", "change": null}
+    ],
+    "pill": "One boat would go",
+    "why": "The viewer sees every way out the men had, and why only the boat was left."}},
+  {"title": "Fourteen days",
+   "narration": "Everything hung on Worsley's navigation, worked out from observations taken in the worst conditions. Ice settled thick on the boat until she rode sluggishly. Then a gale nearly destroyed her, with what Shackleton called the largest waves he had seen in twenty-six years at sea.\nAfter fourteen days, they sighted South Georgia. Think of that.\nTwo more days of hurricane-force winds passed before they struggled ashore at King Haakon Bay, on the wrong side of the island. The whaling stations lay on the northern coast. The boat was in poor condition, and so were Vincent and McNish. The only way left was on foot, across the island's unexplored interior.",
+   "fact_ids": ["f210", "f211", "f212", "f213", "f214", "f215", "f217", "f218"],
+   "source_paragraphs": [41],
+   "visuals": [
+    {"job": "how_it_worked", "words": "fix their position from observations", "why": "Worsley's navigation by sightings from a pitching boat is how they found the island."},
+    {"job": "feeling", "words": "the largest waves he had seen", "why": "The small boat in the gale; picture and sound alone."},
+    {"job": "where", "words": "they had landed on the wrong side", "why": "A map of South Georgia shows King Haakon Bay on one coast and the stations on the other."}
+   ],
+   "explainer": null},
+  {"title": "Four, not three",
+   "narration": "There was a station only six miles away, over easier ground. As far as they knew, it was empty in winter. They did not know that its owners had begun working it all year round.\nSo Shackleton, Worsley and Crean set out for Stromness, leaving the other three at the boat. They had no map, and wrong turns forced them back again and again. To get down a mountainside before nightfall, they risked everything and slid on a makeshift rope sledge, then walked on through the night by moonlight.\nAt seven the next morning, they heard a steam whistle from Stromness, the first sound of the outside world since December 1914. They climbed down through a freezing waterfall and walked in. The whalers had never seen anyone come into the harbour from the mountains.\nShackleton later wrote that on that march of thirty-six hours, \"it seemed to me often that we were four, not three.\"",
+   "fact_ids": ["f220", "f222", "f223", "f224", "f225", "f228", "f229", "f230", "f232", "f233", "f234", "f235", "f238"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "contrast", "words": "a nearer station, only six miles away", "why": "The near station they thought empty against the far one they walked to: the irony must be seen."},
+    {"job": "where", "words": "set out for Stromness", "why": "The route across the mountains, with the backtracking, from the boat to the station."},
+    {"job": "what_it_said", "words": "we were four, not three", "why": "Shackleton's own written words, shown as his account."}
+   ],
+   "explainer": null},
+  {"title": "One month, Wild said",
+   "narration": "Back on Elephant Island, the men left behind had made a hut of their two remaining boats, turned upside down on low stone walls at the suggestion of Marston and Greenstreet. Inside, there was about five feet of headroom.\nFrank Wild expected rescue within a month. He would not let them stockpile seal and penguin meat; to him, that was defeatist. As the weeks ran on, he held them together with routine: a lookout always watching the sea, hunting trips, concerts on Saturdays.\nThe stowaway, Perce Blackborow, could not walk on his frostbitten feet. In June, the surgeons Macklin and McIlroy amputated the toes of his left foot by candlelight in the hut, with the last of their chloroform. It took fifty-five minutes, and it was a complete success.\nBut one month became two, then three, and no ship came.",
+   "fact_ids": ["f261", "f262", "f263", "f264", "f265", "f267", "f268", "f269", "f270", "f271", "f255"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_it_worked", "words": "turned them upside down on low stone walls", "why": "How two boats became a shelter is easier to see than to hear."},
+    {"job": "when", "words": "one month became two, then three", "why": "The wait growing past Wild's forecast is the pressure of the scene."},
+    {"job": "feeling", "words": "a lookout always watching the sea", "why": "An empty sea, watched; the picture and silence carry it."}
+   ],
+   "explainer": null},
+  {"title": "Four attempts",
+   "narration": "A whaler, with Worsley aboard to show the way, had fetched the three men left at the boat. But it would take four attempts to reach Elephant Island.\nThree days after walking into Stromness, Shackleton sailed in a large whaler, the Southern Sky. Seventy miles from the island, pack ice turned her back.\nThe Admiralty had no ship before October. To Shackleton, that was too late. So he found his own. Uruguay lent a tough trawler; the pack stopped her too. In Chile, a British owner, Allan MacDonald, fitted out his schooner, the Emma. The pack beat them a third time.\nOn the island, the food was running out, and no penguins were coming ashore. Wild began planning to take a boat to Deception Island himself.\nShackleton begged the Chilean Navy for one more ship: Yelcho, a small steam tug.",
+   "fact_ids": ["f241", "f242", "f243", "f244", "f245", "f246", "f247", "f248", "f249", "f250", "f251", "f252", "f272", "f273", "f275", "f256"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_much", "words": "Seventy miles out", "why": "How close the first rescue came before the ice stopped it."},
+    {"job": "contrast", "words": "On the island, the food was running out", "why": "The rescuers turned back while the waiting men go hungry: the two threads side by side."}
+   ],
+   "explainer": {"kind": "steps", "heading": "four attempts", "question": "",
+    "rows": [
+     {"text": "the Southern Sky", "status": "failed", "note": "pack ice", "change": null},
+     {"text": "a tough trawler", "status": "failed", "note": "pack stopped her", "change": null},
+     {"text": "the Emma", "status": "failed", "note": "a third time", "change": null},
+     {"text": "Yelcho", "status": "pending", "note": "small steam tug", "change": null}
+    ],
+    "pill": "four attempts",
+    "why": "Three ships, three failures and a fourth try are easier to follow as a running list."}},
+  {"title": "The fog lifts",
+   "narration": "The Chileans agreed. Under Captain Luis Pardo, Yelcho found the sea open this time, and crept close to the island in thick fog.\nAt eleven-forty on the morning of the thirtieth of August, the fog lifted. The camp was spotted.\nWithin an hour, every man on Elephant Island was aboard.\nTwenty-eight men had been stranded on the ice. All twenty-eight came home.\nThey came back to a world at war, and most went straight into it. The expedition failed at its goal. It became, instead, an epic feat of endurance.",
+   "fact_ids": ["f256", "f257", "f259", "f260", "f15", "f12", "f292", "f299", "f310", "f4"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "feeling", "words": "the fog lifted", "why": "The peak: the camp appearing through the fog needs the picture and silence, no graphic."},
+    {"job": "when", "words": "eleven-forty on the morning of the thirtieth of August", "why": "The exact moment the wait ended."},
+    {"job": "how_much", "words": "All twenty-eight came home", "why": "The count of men stranded against the count saved pays off the opening."}
+   ],
+   "explainer": null}
+ ],
+ "payoff_scene": 10,
+ "closing": "In March 2022, the wreck of Endurance was found, three thousand metres down, remarkably preserved: the ship named for \"By endurance we conquer.\" The ice took the ship. It never took the men.",
+ "closing_fact_ids": ["f330", "f16", "f56", "f15", "f12"],
+ "question": "On the ice, would you have marched with Shackleton or waited with Worsley for open water?",
+ "title": "The Ice Crushed Their Ship. All 28 Men Came Home — Shackleton's Endurance",
+ "description": "In 1915 the Antarctic pack ice crushed Ernest Shackleton's ship Endurance and left 28 men on a drifting sea. Months on the ice, an escape in three lifeboats to Elephant Island, an 800-mile voyage in the 22.5-foot James Caird, a mapless crossing of South Georgia and four rescue attempts later, every one of them came home. This is how Shackleton, Frank Worsley, Tom Crean, Frank Wild and their crew did it.",
+ "tags": ["Shackleton", "Endurance", "Ernest Shackleton", "Antarctica", "survival story", "James Caird", "Elephant Island", "Frank Worsley", "Tom Crean", "Frank Wild", "polar exploration", "history documentary"],
+ "thumbnail_text": "NOT ONE MAN LOST",
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition",
   "facts": [
