@@ -1,9 +1,9 @@
-# Run status at 2026-12-13 02:44:17 UTC
+# Run status at 2026-12-13 02:49:19 UTC
 
-- Job running for 5m11s
-- Director deadline in 2h39m
-- Director: running, 10 asks answered
-- Waiting asks: 011-dossier (waiting 0m04s)
+- Job running for 10m13s
+- Director deadline in 2h34m
+- Director: running, 12 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -23,9 +23,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (5s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (352s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -39,6 +39,7 @@
 - 30. Report the idea's result on its issue: pending 
 - 31. Ship the logs one last time: pending 
 - 32. Alert on a failure the run could not report itself: pending 
+- 62. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 63. Post Set up Python 3.11: pending 
 - 64. Post Check out the pipeline code: pending 
 **route**: completed skipped
@@ -70,4 +71,7 @@
 2026-12-13 02:44:02Z ask 010-ledger written (5694 chars, 0 attachments); waiting
 2026-12-13 02:44:12Z ask 010-ledger answered after 10s
 2026-12-13 02:44:12Z ask 011-dossier written (177087 chars, 0 attachments); waiting
+2026-12-13 02:45:12Z ask 011-dossier answered after 60s
+2026-12-13 02:45:12Z ask 012-article_sweep written (55845 chars, 0 attachments); waiting
+2026-12-13 02:46:28Z ask 012-article_sweep answered after 76s
 ```
