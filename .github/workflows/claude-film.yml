@@ -658,6 +658,13 @@ jobs:
             if [ -s "work/logs/session-$tier.json" ]; then
               python -m code.report_session "work/logs/session-$tier.json" "$tier" | tee "work/logs/session-$tier.txt"
             fi
+            # The worker's own messages (a session closed, a crash): kept with the logs
+            # and shown here, so a stopped worker is seen at once (12 Dec 2026).
+            if [ -s "work/session-$tier.stderr" ]; then
+              tail -c 200000 "work/session-$tier.stderr" > "work/logs/worker-$tier.txt"
+              echo "--- $tier worker messages (last 40 lines) ---"
+              tail -n 40 "work/session-$tier.stderr"
+            fi
           done
 
       - name: Keep validated declarative recipes in the library
