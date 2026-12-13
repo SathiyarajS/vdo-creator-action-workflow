@@ -1,10 +1,10 @@
-# Run status at 2026-12-13 03:19:40 UTC
+# Run status at 2026-12-13 03:24:44 UTC
 
-- Job running for 40m34s
-- Director deadline in 2h04m
+- Job running for 45m38s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 32 asks answered
-- Waiting asks: 033-visual_director (waiting 0m24s)
+- Director: running, 38 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -49,17 +49,6 @@
 
 ## Last director events
 ```
-2026-12-13 03:03:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
-2026-12-13 03:03:19Z ask 019-idea_check written (140749 chars, 0 attachments); waiting
-2026-12-13 03:03:43Z ask 019-idea_check answered after 24s; notes: ["No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."]
-2026-12-13 03:03:43Z ask 020-screenplay written (25855 chars, 0 attachments); waiting
-2026-12-13 03:04:41Z ask 020-screenplay answered after 58s; notes: ['physical_description left empty: the facts never describe how Endurance looks (the 22.5-foot length belongs to the James Caird, not Endurance).', "Montage: men cutting at the ice (early concrete moment), South Georgia sighted after 14 days of Worsley's navigation (capability), the Stromness steam whistle (threshold), so the opening shows the rescue is possible without giving away the ending.", "Payoff is scene 10, not the Stromness crossing: the film's question is whether every man comes home, and only the fog lifting answers it.", "Scene 8's emotion is resolve and its arc is struggle: Wild's routine holds the men together while the waiting wears them down."]
-2026-12-13 03:04:41Z ask 021-poster written (252329 chars, 0 attachments); waiting
-2026-12-13 03:05:23Z ask 021-poster answered after 42s
-2026-12-13 03:05:23Z ask 022-poster written (252516 chars, 0 attachments); waiting
-2026-12-13 03:06:03Z ask 022-poster answered after 40s; notes: ['Hook text is 24 characters, well inside the 32 limit, to fix the earlier overflow.', 'Shackleton was born in 1874, so he is shown aged 41 in 1915-16.']
-2026-12-13 03:06:16Z ask 023-montage written (710021 chars, 0 attachments); waiting
-2026-12-13 03:06:50Z ask 023-montage answered after 34s; notes: ['Hook images follow facts f12, f15 and f260 only; each is a different date and place (Weddell Sea Oct 1915, South Georgia 1916, Elephant Island 30 Aug 1916).', 'Shackleton is shown from behind only, as the rules ask for no invented facial likeness; the Elephant Island men are an unnamed distant group.']
 2026-12-13 03:07:26Z ask 024-narration written (2025 chars, 0 attachments); waiting
 2026-12-13 03:07:40Z ask 024-narration answered after 14s
 2026-12-13 03:07:42Z ask 025-narration written (2097 chars, 0 attachments); waiting
@@ -79,11 +68,21 @@
 2026-12-13 03:17:14Z ask 032-visual_reviewer written (174743 chars, 0 attachments); waiting
 2026-12-13 03:19:16Z ask 032-visual_reviewer answered after 122s; notes: ['Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.', 'Montage.1 and montage.3 are truthful to their own facts and left unchanged.']
 2026-12-13 03:19:16Z ask 033-visual_director written (33926 chars, 0 attachments); waiting
+2026-12-13 03:19:50Z ask 033-visual_director answered after 34s; notes: ["1.5 now shows the ship's frosted bow with no person, so it no longer repeats 1.4's man at the rail.", '1.2 shows men cutting at the ice (f106), and 2.1 shows the winter drift past a pressure ridge, so the two no longer repeat the same extreme-wide ship.', '9.1 shows a ship stopped by the pack (f242, f245). It does not stage a whaler fetching three men, which no fact gives.']
+2026-12-13 03:19:50Z ask 034-prompt_writer written (15187 chars, 0 attachments); waiting
+2026-12-13 03:20:04Z ask 034-prompt_writer answered after 14s; notes: ['1.4 gives no age for Shackleton because none was supplied.', '1.3 keeps the chart free of lettering; place names and dates belong to the editorial overlay.']
+2026-12-13 03:20:04Z ask 035-prompt_writer written (17800 chars, 0 attachments); waiting
+2026-12-13 03:20:22Z ask 035-prompt_writer answered after 18s
+2026-12-13 03:20:22Z ask 036-prompt_writer written (20535 chars, 0 attachments); waiting
+2026-12-13 03:20:40Z ask 036-prompt_writer answered after 18s
+2026-12-13 03:20:58Z ask 037-archive_match written (41398 chars, 0 attachments); waiting
+2026-12-13 03:21:22Z ask 037-archive_match answered after 24s; notes: ['Conservative: South Georgia, Southern Ocean and iceberg files are modern or not of the event, so left out.', 'a2 (departure of the James Caird) left unused because a4 fits the launch beat more directly.']
+2026-12-13 03:21:41Z ask 038-metadata written (199737 chars, 0 attachments); waiting
+2026-12-13 03:22:03Z ask 038-metadata answered after 22s
 ```
 
 ## End of the run log
 ```
-2026-12-13 03:03:17,776 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-13 05:24:06Z
 2026-12-13 03:03:18,603 INFO Run 20261213T030317Z-5fce20935bd5: selected Shackleton's Endurance
 2026-12-13 03:03:19,027 INFO Verified Shackleton's Endurance -> Imperial Trans-Antarctic Expedition via wikidata Q1162294
 2026-12-13 03:03:19,429 INFO Verified source and portrait; generating grounded script
@@ -125,4 +124,23 @@
 2026-12-13 03:17:14,193 INFO Director: ask 032-visual_reviewer written (174743 chars, 0 attachments); waiting
 2026-12-13 03:19:16,206 INFO Director: ask 032-visual_reviewer answered after 122s; notes: ['Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.', 'Montage.1 and montage.3 are truthful to their own facts and left unchanged.']
 2026-12-13 03:19:16,210 INFO Director: ask 033-visual_director written (33926 chars, 0 attachments); waiting
+2026-12-13 03:19:50,213 INFO Director: ask 033-visual_director answered after 34s; notes: ["1.5 now shows the ship's frosted bow with no person, so it no longer repeats 1.4's man at the rail.", '1.2 shows men cutting at the ice (f106), and 2.1 shows the winter drift past a pressure ridge, so the two no longer repeat the same extreme-wide ship.', '9.1 shows a ship stopped by the pack (f242, f245). It does not stage a whaler fetching three men, which no fact gives.']
+2026-12-13 03:19:50,300 INFO Director: ask 034-prompt_writer written (15187 chars, 0 attachments); waiting
+2026-12-13 03:20:04,302 INFO Director: ask 034-prompt_writer answered after 14s; notes: ['1.4 gives no age for Shackleton because none was supplied.', '1.3 keeps the chart free of lettering; place names and dates belong to the editorial overlay.']
+2026-12-13 03:20:04,305 INFO Director: ask 035-prompt_writer written (17800 chars, 0 attachments); waiting
+2026-12-13 03:20:22,307 INFO Director: ask 035-prompt_writer answered after 18s
+2026-12-13 03:20:22,310 INFO Director: ask 036-prompt_writer written (20535 chars, 0 attachments); waiting
+2026-12-13 03:20:40,312 INFO Director: ask 036-prompt_writer answered after 18s
+2026-12-13 03:20:40,418 INFO Hero: Ernest Shackleton (team)
+::notice title=Film story::Hero: Ernest Shackleton (team)
+2026-12-13 03:20:40,482 INFO Director pauses placed: 16
+2026-12-13 03:20:40,483 WARNING Hook narration runs 6.20s, past the 5.3s planned name reveal
+2026-12-13 03:20:40,485 WARNING Beat 2.1 runs 7.9s and has no usable split point; holding the frame
+2026-12-13 03:20:40,487 WARNING Beat 3.2 runs 8.5s and has no usable split point; holding the frame
+2026-12-13 03:20:44,439 INFO Archive search: story terms ['Elephant Island', 'Frank Wild', 'South Georgia', 'Southern Ocean', 'Deception Island']
+2026-12-13 03:20:58,224 INFO Director: ask 037-archive_match written (41398 chars, 0 attachments); waiting
+2026-12-13 03:21:22,227 INFO Director: ask 037-archive_match answered after 24s; notes: ['Conservative: South Georgia, Southern Ocean and iceberg files are modern or not of the event, so left out.', 'a2 (departure of the James Caird) left unused because a4 fits the launch beat more directly.']
+2026-12-13 03:21:41,506 INFO Image request ceiling raised from 150 to 190 to hold the plan (100 pictures)
+2026-12-13 03:21:41,524 INFO Director: ask 038-metadata written (199737 chars, 0 attachments); waiting
+2026-12-13 03:22:03,527 INFO Director: ask 038-metadata answered after 22s
 ```
