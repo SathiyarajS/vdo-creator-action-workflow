@@ -1,0 +1,2528 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Shackleton's Endurance",
+  "narration": "Pack ice turned back three rescue ships in a row. Ernest Shackleton's men were stuck on Elephant Island, uninhabited, after the ice crushed their ship. He had sailed for help in an open boat. First a whaler, then a trawler from Uruguay, then a schooner. Each time, the pack stopped them. On the island, the food was running out, and no penguins came ashore. So Shackleton begged the Chilean Navy for one small steam tug, the Yelcho. This time the sea was open. The fog lifted, the camp was spotted, and within an hour, every man was aboard.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "9.1",
+        "9.3",
+        "9.5",
+        "9.7"
+      ],
+      "narration": "Pack ice turned back three rescue ships in a row.",
+      "source_narration": "Pack ice turned back three rescue ships in a row.",
+      "audio_start": 0.027666666666666673,
+      "audio_end": 3.1076666666666664,
+      "actual_seconds": 3.0799999999999996,
+      "estimated_seconds": 3.0799999999999996,
+      "short_role": "hook",
+      "emphasis_word": "three",
+      "beat": {
+        "n": 1,
+        "narration": "Pack ice turned back three rescue ships in a row.",
+        "fact_ids": [
+          "f242",
+          "f245",
+          "f249",
+          "f252"
+        ],
+        "source_beat_ids": [
+          "9.1",
+          "9.3",
+          "9.5",
+          "9.7"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "three",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 49
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "3.1",
+        "4.6",
+        "5.4",
+        "5.9"
+      ],
+      "narration": "Ernest Shackleton's men were stuck on Elephant Island, uninhabited, after the ice crushed their ship. He had sailed for help in an open boat.",
+      "source_narration": "Ernest Shackleton's men were stuck on Elephant Island, uninhabited, after the ice crushed their ship. He had sailed for help in an open boat.",
+      "audio_start": 3.6676666666666664,
+      "audio_end": 12.627666666666666,
+      "actual_seconds": 8.96,
+      "estimated_seconds": 8.96,
+      "short_role": "context",
+      "emphasis_word": "Elephant",
+      "beat": {
+        "n": 2,
+        "narration": "Ernest Shackleton's men were stuck on Elephant Island, uninhabited, after the ice crushed their ship. He had sailed for help in an open boat.",
+        "fact_ids": [
+          "f12",
+          "f183",
+          "f198",
+          "f202",
+          "f209"
+        ],
+        "source_beat_ids": [
+          "3.1",
+          "4.6",
+          "5.4",
+          "5.9"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "Elephant",
+        "caption_treatment": "standard",
+        "start_char": 50,
+        "end_char": 191
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "9.2",
+        "9.3",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "narration": "First a whaler, then a trawler from Uruguay, then a schooner. Each time, the pack stopped them.",
+      "source_narration": "First a whaler, then a trawler from Uruguay, then a schooner. Each time, the pack stopped them.",
+      "audio_start": 12.698333333333334,
+      "audio_end": 20.018333333333334,
+      "actual_seconds": 7.32,
+      "estimated_seconds": 7.32,
+      "short_role": "action",
+      "emphasis_word": "pack",
+      "beat": {
+        "n": 3,
+        "narration": "First a whaler, then a trawler from Uruguay, then a schooner. Each time, the pack stopped them.",
+        "fact_ids": [
+          "f243",
+          "f245",
+          "f249",
+          "f251",
+          "f252"
+        ],
+        "source_beat_ids": [
+          "9.2",
+          "9.3",
+          "9.5",
+          "9.6",
+          "9.7"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "pack",
+        "caption_treatment": "standard",
+        "start_char": 192,
+        "end_char": 287
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "9.9"
+      ],
+      "narration": "On the island, the food was running out, and no penguins came ashore.",
+      "source_narration": "On the island, the food was running out, and no penguins came ashore.",
+      "audio_start": 20.098333333333336,
+      "audio_end": 25.137333333333334,
+      "actual_seconds": 5.038999999999998,
+      "estimated_seconds": 5.038999999999998,
+      "short_role": "pressure",
+      "emphasis_word": "penguins",
+      "beat": {
+        "n": 4,
+        "narration": "On the island, the food was running out, and no penguins came ashore.",
+        "fact_ids": [
+          "f273"
+        ],
+        "source_beat_ids": [
+          "9.9"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "penguins",
+        "caption_treatment": "standard",
+        "start_char": 288,
+        "end_char": 357
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "9.10"
+      ],
+      "narration": "So Shackleton begged the Chilean Navy for one small steam tug, the Yelcho.",
+      "source_narration": "So Shackleton begged the Chilean Navy for one small steam tug, the Yelcho.",
+      "audio_start": 25.217333333333336,
+      "audio_end": 30.738333333333333,
+      "actual_seconds": 5.520999999999997,
+      "estimated_seconds": 5.520999999999997,
+      "short_role": "action",
+      "emphasis_word": "Yelcho",
+      "beat": {
+        "n": 5,
+        "narration": "So Shackleton begged the Chilean Navy for one small steam tug, the Yelcho.",
+        "fact_ids": [
+          "f256"
+        ],
+        "source_beat_ids": [
+          "9.10"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "Yelcho",
+        "caption_treatment": "standard",
+        "start_char": 358,
+        "end_char": 432
+      }
+    },
+    {
+      "order": 5,
+      "global_beat_id": "short.6",
+      "source_beat_id": "short.6",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4"
+      ],
+      "narration": "This time the sea was open. The fog lifted, the camp was spotted, and within an hour, every man was aboard.",
+      "source_narration": "This time the sea was open. The fog lifted, the camp was spotted, and within an hour, every man was aboard.",
+      "audio_start": 31.058333333333334,
+      "audio_end": 39.01599999999999,
+      "actual_seconds": 7.957666666666658,
+      "estimated_seconds": 7.957666666666658,
+      "short_role": "micro_payoff",
+      "emphasis_word": "every",
+      "beat": {
+        "n": 6,
+        "narration": "This time the sea was open. The fog lifted, the camp was spotted, and within an hour, every man was aboard.",
+        "fact_ids": [
+          "f259",
+          "f260"
+        ],
+        "source_beat_ids": [
+          "10.1",
+          "10.2",
+          "10.3",
+          "10.4"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "every",
+        "caption_treatment": "impact",
+        "start_char": 433,
+        "end_char": 540
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.1",
+        "9.3",
+        "9.5",
+        "9.7"
+      ],
+      "longform_beat_id": "9.1",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b704131507ceb140df242600cd22460ffad3af620b77ebfa78a60560e23afdfd.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a small steam vessel is halted by an unbroken barrier of pack ice on the way to Elephant Island",
+        "supported_setting": "Southern Ocean pack ice barrier",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "no person; one rescue vessel of the period halted by the pack"
+          }
+        ],
+        "must_show": [
+          "single steam vessel with funnel",
+          "unbroken barrier of pack ice across the whole horizon"
+        ],
+        "must_not_show": [
+          "readable text",
+          "people close up",
+          "a passage through the ice",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f245",
+          "f242"
+        ],
+        "event_fact_ids": [
+          "f245",
+          "f242"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f245",
+        "f242"
+      ],
+      "narration_excerpt": "Pack ice turned back three",
+      "start_char": 0,
+      "end_char": 26,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a rescue ship halted by a wall of ice",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A small dark steam vessel with a single tall funnel and thin smoke sits low in the lower centre of frame, its bow nosed against a vast unbroken wall of grey-white pack ice stretching across the whole horizon. Cold pewter light, heavy low sky, black water, jagged floes. The ship looks tiny and stopped, no gap in the ice. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.6,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.027666666666666673,
+      "source_audio_end": 1.6276666666666668,
+      "emphasis_word": "three",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.1",
+        "place": "open sea and pack ice of the Southern Ocean, 1916",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A steam vessel with a tall funnel lies stopped on grey swell before an unbroken wall of pack ice stretching across the whole horizon, no land in sight, smoke trailing from the funnel.",
+        "fact_ids": [
+          "f242",
+          "f245"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_10",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "no person; a rescue vessel halted by the pack"
+          }
+        ],
+        "supported_action": "a ship is stopped by the pack ice on the way to Elephant Island",
+        "supported_setting": "Southern Ocean pack ice barrier",
+        "must_show": [
+          "steam vessel with funnel",
+          "unbroken barrier of pack ice"
+        ],
+        "may_stage": [
+          "grey swell"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a rescue at King Haakon Bay",
+          "people close up"
+        ],
+        "visual_tension": "a rescue ship halted by a wall of ice",
+        "visual_change": "from the harbour to the ice barrier at sea",
+        "composition_hook": "ship small at left, ice wall across the horizon",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f242",
+          "f245"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "no person; one rescue vessel of the period halted by the pack"
+        }
+      ],
+      "film_visual_prompt": "A small steam vessel with a single funnel sits at the left of a wide grey sea, its bow turned toward a long unbroken wall of pack ice stretching across the whole horizon. Grey swell rolls between the ship and the ice. Cold, heavy sky above, a thin line of smoke from the funnel, ice floes crowding the water ahead. Wide view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b704131507ceb140df242600cd22460ffad3af620b77ebfa78a60560e23afdfd.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/53675f9d255b9c52b7c0fbd4ed3c911cb1b35f8f1aefd1e4fcab780fa48ad886.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A small dark steam vessel with a single tall funnel and thin smoke sits low in the lower centre of frame, its bow nosed against a vast unbroken wall of grey-white pack ice stretching across the whole horizon. Cold pewter light, heavy low sky, black water, jagged floes. The ship looks tiny and stopped, no gap in the ice. Must show: single steam vessel with funnel; unbroken barrier of pack ice across the whole horizon. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.1.2",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.1",
+        "9.3",
+        "9.5",
+        "9.7"
+      ],
+      "longform_beat_id": "9.3",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b56ea178dc9eb4a663ca417cb53f170ead214c24974df1b277e8aa08a2bf9dd8.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "unnamed crewmen at the rail of a rescue ship look at an ice barrier that blocks them",
+        "supported_setting": "deck of a rescue ship at the edge of the pack",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crewmen in 1916 oilskins at the rail, seen from behind"
+          }
+        ],
+        "must_show": [
+          "ship's rail and bow",
+          "unbroken ice barrier ahead",
+          "crew seen from behind"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a passage through the ice",
+          "clear faces",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f245",
+          "f252"
+        ],
+        "event_fact_ids": [
+          "f245",
+          "f252"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f245",
+        "f252"
+      ],
+      "narration_excerpt": "rescue ships in a row.",
+      "start_char": 27,
+      "end_char": 49,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "extreme_wide",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "close and still blocked",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. View from a ship's deck: three unnamed crewmen in heavy oilskins and woollen caps stand at the weathered rail, seen from behind, hands gripping it, looking toward a solid unbroken wall of pack ice filling the horizon ahead. Grey cold light, dark water lapping the hull, faint breath in the air. Figures sit centred and large. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.4799999999999995,
+      "timeline_start": 1.6,
+      "source_audio_start": 1.6276666666666668,
+      "source_audio_end": 3.1076666666666664,
+      "emphasis_word": "three",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.3",
+        "place": "the pack ice barrier before Elephant Island",
+        "camera_angle": "high",
+        "movement": "pull back",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A large steam whaler is stopped before an unbroken barrier of pack ice that stretches across the whole horizon, her bow against the white edge, smoke rising from her funnel, small figures at the rail.",
+        "fact_ids": [
+          "f245"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_10",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crew at the rail"
+          }
+        ],
+        "supported_action": "the ship is stopped by ice",
+        "supported_setting": "edge of the pack",
+        "must_show": [
+          "ship",
+          "unbroken ice barrier"
+        ],
+        "may_stage": [
+          "smoke"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a passage through"
+        ],
+        "visual_tension": "close and still blocked",
+        "visual_change": "from harbour to the barrier",
+        "composition_hook": "ship small at the lower left, barrier wide",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "extreme_wide",
+        "focal_anchor": "left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f245"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed crewmen in 1916 oilskins at the rail, seen from behind"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. An extreme wide view of grey sea and a continuous, unbroken barrier of pack ice filling the frame from edge to edge. A small steamship with a funnel sits at the lower left, tiny against it, smoke drifting from the funnel, a few crew in oilskins at the rail. Ice floes lie packed tight ahead of the bow. Extreme-wide view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b56ea178dc9eb4a663ca417cb53f170ead214c24974df1b277e8aa08a2bf9dd8.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/262be5018001b22825b2086b5ff860b8063c2e2863245d4e3386713091d24a9c.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. View from a ship's deck: three unnamed crewmen in heavy oilskins and woollen caps stand at the weathered rail, seen from behind, hands gripping it, looking toward a solid unbroken wall of pack ice filling the horizon ahead. Grey cold light, dark water lapping the hull, faint breath in the air. Figures sit centred and large. Must show: ship's rail and bow; unbroken ice barrier ahead; crew seen from behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1520359645,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "4.6",
+        "5.4",
+        "5.9"
+      ],
+      "longform_beat_id": "4.6",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/8350d6f9deb83688f3aec30d1716b9c4279bbf2996da975a826de13994c3b004.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "tiny men stand alone on a desolate shore with hauled-up boats and an empty sea",
+        "supported_setting": "Elephant Island shingle spit",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "small unnamed figures of the stranded party, far from the viewer"
+          }
+        ],
+        "must_show": [
+          "empty sea",
+          "hauled-up boats",
+          "tiny men on the spit",
+          "bleak rock and glacier"
+        ],
+        "must_not_show": [
+          "readable text",
+          "any ship",
+          "close faces",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1915,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f12",
+          "f183"
+        ],
+        "event_fact_ids": [
+          "f12",
+          "f183"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f12",
+        "f183"
+      ],
+      "narration_excerpt": "Ernest Shackleton's men were stuck on Elephant Island,",
+      "start_char": 50,
+      "end_char": 104,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "extreme_wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "alone at the edge of the world",
+      "focal_anchor": "bottom",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A desolate narrow shingle spit on Elephant Island under black cliffs and hanging glaciers. Two lifeboats are hauled up on the stones and a handful of tiny men in worn winter clothing stand beside them, dwarfed by the landscape. Beyond them lies an empty grey sea and low heavy cloud. No ship anywhere, bleak cold light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.16,
+      "timeline_start": 3.079999999999999,
+      "source_audio_start": 3.6676666666666664,
+      "source_audio_end": 6.8276666666666666,
+      "emphasis_word": "Elephant",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.6",
+        "place": "the Elephant Island spit",
+        "camera_angle": "high",
+        "movement": "pull back",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "atmosphere",
+        "content_prompt": "A bleak narrow stony spit with a few tiny men and lifeboats hauled up on the shingle, black cliffs and glacier ice behind them, and an empty grey sea stretching away with no ship anywhere.",
+        "fact_ids": [
+          "f183",
+          "f198"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_constraint",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "small unnamed figures on the spit"
+          }
+        ],
+        "supported_action": "the men are alone on a desolate shore",
+        "supported_setting": "Elephant Island spit",
+        "must_show": [
+          "empty sea",
+          "hauled-up boats",
+          "tiny men"
+        ],
+        "may_stage": [
+          "rocks"
+        ],
+        "must_not_show": [
+          "readable text",
+          "any ship"
+        ],
+        "visual_tension": "alone at the edge of the world",
+        "visual_change": "from the arrival to the emptiness",
+        "composition_hook": "tiny camp low, empty sea high",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "extreme_wide",
+        "focal_anchor": "bottom",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f183",
+          "f198"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "small unnamed figures of the stranded party, far from the viewer"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A bleak narrow stony spit with a few tiny men and lifeboats hauled up on the shingle, black cliffs and glacier ice rising behind them, and an empty grey sea stretching away to a bare horizon under a low sky, the camp small beside the water. Extreme-wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/8350d6f9deb83688f3aec30d1716b9c4279bbf2996da975a826de13994c3b004.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/6815cf19c98101a2733f6f259a6ef0e0f8fb5f3199eddcd65dc7cf62cf0f6af7.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A desolate narrow shingle spit on Elephant Island under black cliffs and hanging glaciers. Two lifeboats are hauled up on the stones and a handful of tiny men in worn winter clothing stand beside them, dwarfed by the landscape. Beyond them lies an empty grey sea and low heavy cloud. No ship anywhere, bleak cold light. Must show: empty sea; hauled-up boats; tiny men on the spit; bleak rock and glacier. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed_after_repair"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "4.6",
+        "5.4",
+        "5.9"
+      ],
+      "longform_beat_id": "3.1",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/53be8ff72915728212f33ed22d32f7ffa988c25c297487282a0ce62761d46dea.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "the stranded crew stands by their lifeboats on the ice after their ship was crushed",
+        "supported_setting": "ice floe with three lifeboats",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "the stranded crew as an unnamed group, in 1915-16 expedition clothing"
+          }
+        ],
+        "must_show": [
+          "three lifeboats on the ice",
+          "a group of men",
+          "empty ice with no ship"
+        ],
+        "must_not_show": [
+          "readable text",
+          "radio equipment",
+          "a ship",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1915,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f12",
+          "f183"
+        ],
+        "event_fact_ids": [
+          "f12",
+          "f183"
+        ]
+      },
+      "continuity_id": "continuity_02",
+      "fact_ids": [
+        "f12",
+        "f183"
+      ],
+      "narration_excerpt": "uninhabited, after the ice crushed their ship.",
+      "start_char": 105,
+      "end_char": 151,
+      "subject_class": "people",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "a small group cut off",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A wide flat ice floe under a pale overcast sky. Three wooden lifeboats rest on the ice, and a group of weary men in patched wool and canvas windproofs stand close together beside them, looking out at the empty ice. Sledges and gear lie scattered. No ship, no mast, only floes and open horizon. Cold muted light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.6399999999999997,
+      "timeline_start": 6.239999999999999,
+      "source_audio_start": 6.8276666666666666,
+      "source_audio_end": 10.467666666666666,
+      "emphasis_word": "Elephant",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.1",
+        "place": "the drifting floe, Weddell Sea",
+        "camera_angle": "eye_level",
+        "movement": "pull back",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Three wooden lifeboats rest on a flat floe with a cluster of men in heavy clothes standing together beside them, crates and sacks stacked nearby, and empty ice running unbroken to the horizon with no ship in sight.",
+        "fact_ids": [
+          "f12",
+          "f136"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_02",
+        "visual_job": "orient",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "the stranded crew as a group"
+          }
+        ],
+        "supported_action": "the crew stands by the lifeboats on the ice",
+        "supported_setting": "floe with three lifeboats",
+        "must_show": [
+          "three lifeboats",
+          "a group of men",
+          "no ship"
+        ],
+        "may_stage": [
+          "supplies"
+        ],
+        "must_not_show": [
+          "readable text",
+          "radio equipment",
+          "a ship"
+        ],
+        "visual_tension": "a small group cut off",
+        "visual_change": "from distant figures to the group and its boats",
+        "composition_hook": "boats and men at the centre, empty ice around",
+        "subject_mode": "environment",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f12",
+          "f136"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "the stranded crew as an unnamed group, in 1915-16 expedition clothing"
+        }
+      ],
+      "film_visual_prompt": "Three wooden lifeboats rest on a flat floe with a cluster of men in heavy clothes standing together beside them, crates and sacks stacked nearby, and empty ice running unbroken to the horizon under a pale sky, the whole group small and alone. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/53be8ff72915728212f33ed22d32f7ffa988c25c297487282a0ce62761d46dea.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/cde822adde2e4504bbe6a94cfdcd1b104310e5a8a400afe0262ef12382ceacdf.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A wide flat ice floe under a pale overcast sky. Three wooden lifeboats rest on the ice, and a group of weary men in patched wool and canvas windproofs stand close together beside them, looking out at the empty ice. Sledges and gear lie scattered. No ship, no mast, only floes and open horizon. Cold muted light. Must show: three lifeboats on the ice; a group of men; empty ice with no ship. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "failed",
+      "director_retake": "Show the wooden ship Endurance being crushed and tilted by pack ice, with a few small figures on the ice, matching 'the ice crushed their ship'. The current picture of men beside boats on ice does not show the crushing."
+    },
+    {
+      "shot_id": "short.2.3",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "4.6",
+        "5.4",
+        "5.9"
+      ],
+      "longform_beat_id": "5.4",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/54311094dfd6b1738d7693ba05595cf4d6d9cb7775b574f2be6f1b57804b61fa.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Shackleton stands at the water's edge looking at the empty sea while the men wait behind him",
+        "supported_setting": "water's edge of the Elephant Island spit",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, aged 41, seen from behind in a heavy windproof coat, weighing the voyage"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed men waiting behind him, gaunt, in worn expedition clothing"
+          }
+        ],
+        "must_show": [
+          "man from behind at the water's edge",
+          "empty sea",
+          "men waiting behind"
+        ],
+        "must_not_show": [
+          "his face",
+          "readable text",
+          "a ship",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1916,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f202",
+          "f209"
+        ],
+        "event_fact_ids": [
+          "f202",
+          "f209"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f202",
+        "f209"
+      ],
+      "narration_excerpt": "He had sailed for help in an open boat.",
+      "start_char": 152,
+      "end_char": 191,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the decision rests on one man",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A man in a heavy windproof coat and woollen hat stands at the water's edge of a shingle spit, seen from behind, looking out over a vast empty grey sea. Behind him, a few gaunt men wait near an upturned boat. Low cloud, cold dim light, a stillness before a decision. No ship. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.16,
+      "timeline_start": 9.879999999999999,
+      "source_audio_start": 10.467666666666666,
+      "source_audio_end": 12.627666666666666,
+      "emphasis_word": "Elephant",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.4",
+        "place": "the water's edge of the spit",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in a heavy windproof jacket and wool hat stands at the water's edge on shingle, seen from behind, looking at an empty grey sea, with a small group of men and hauled-up boats waiting behind him.",
+        "fact_ids": [
+          "f201",
+          "f202"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, seen from behind, weighing the choice"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed men waiting behind"
+          }
+        ],
+        "supported_action": "the leader looks at the sea",
+        "supported_setting": "water's edge of the spit",
+        "must_show": [
+          "man from behind",
+          "empty sea",
+          "men waiting behind"
+        ],
+        "may_stage": [
+          "boats"
+        ],
+        "must_not_show": [
+          "his face",
+          "readable text",
+          "a ship"
+        ],
+        "visual_tension": "the decision rests on one man",
+        "visual_change": "from resting men to the man who must choose",
+        "composition_hook": "figure at the left, sea wide",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f201",
+          "f202"
+        ],
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Ernest Shackleton, aged 41, seen from behind in a heavy windproof coat, weighing the voyage"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed men waiting behind him, gaunt, in worn expedition clothing"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. A man in a heavy windproof jacket and wool hat stands at the water's edge on shingle, seen from behind, looking at an empty grey sea, with a small group of men and hauled-up boats waiting behind him. Medium view. View direction: back; same supported people and action. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/54311094dfd6b1738d7693ba05595cf4d6d9cb7775b574f2be6f1b57804b61fa.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/58f4a5538705d5cba9b6180e76846c360fdbbeb355c76dc2dbcd92b72f0d299b.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A man in a heavy windproof coat and woollen hat stands at the water's edge of a shingle spit, seen from behind, looking out over a vast empty grey sea. Behind him, a few gaunt men wait near an upturned boat. Low cloud, cold dim light, a stillness before a decision. No ship. Must show: man from behind at the water's edge; empty sea; men waiting behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 692894371,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.2",
+        "9.3",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "longform_beat_id": "9.2",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b07c0882dd492e4933d01463005120e7d8fe8ac2fecce85f1e809eab0f2c717b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a large whaler leaves harbour with Shackleton on the bow, seen from behind",
+        "supported_setting": "Husvik Harbour, South Georgia",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, aged 42, on the bow seen from behind in a heavy coat"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed volunteer crewmen at the rail"
+          }
+        ],
+        "must_show": [
+          "large whaler",
+          "man on the bow from behind",
+          "jetty"
+        ],
+        "must_not_show": [
+          "his face",
+          "readable name",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f243"
+        ],
+        "event_fact_ids": [
+          "f243"
+        ]
+      },
+      "continuity_id": "continuity_15",
+      "fact_ids": [
+        "f243"
+      ],
+      "narration_excerpt": "First a whaler, then a trawler from Uruguay,",
+      "start_char": 192,
+      "end_char": 236,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "back to sea straight away",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A large dark steam whaler with a tall funnel slips away from a wooden jetty in a steep snow-streaked harbour on South Georgia. A man in a heavy coat and cap stands on the bow, seen from behind, facing open water. Crewmen in oilskins line the rail. Cold blue dawn light, smoke drifting, calm water. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.1999999999999993,
+      "timeline_start": 12.040000000000003,
+      "source_audio_start": 12.698333333333334,
+      "source_audio_end": 15.898333333333333,
+      "emphasis_word": "pack",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.2",
+        "place": "Husvik Harbour",
+        "camera_angle": "from_behind",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in a heavy coat stands on the bow of a large steam whaler seen from behind, as she moves out past a wooden jetty and iron sheds, mooring lines slack and crewmen at the rail.",
+        "fact_ids": [
+          "f243"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_15",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton on the bow, seen from behind"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crewmen at the rail"
+          }
+        ],
+        "supported_action": "the whaler leaves harbour",
+        "supported_setting": "Husvik Harbour",
+        "must_show": [
+          "large whaler",
+          "man on the bow from behind",
+          "jetty"
+        ],
+        "may_stage": [
+          "mooring lines"
+        ],
+        "must_not_show": [
+          "his face",
+          "readable name"
+        ],
+        "visual_tension": "back to sea straight away",
+        "visual_change": "from the bay to the departure",
+        "composition_hook": "man at the lower left, harbour ahead",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f243"
+        ],
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Ernest Shackleton, aged 42, on the bow seen from behind in a heavy coat"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed volunteer crewmen at the rail"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Ernest Shackleton, a man in oilskins and a wool cap, stands on the bow of a large steam whaler at the lower left, seen entirely from behind, looking out toward the open harbour mouth. A wooden jetty with iron sheds runs along the side, mooring lines slack on the deck, a few crewmen in jerseys at the rail. Medium view. View direction: back; same supported people and action. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/b07c0882dd492e4933d01463005120e7d8fe8ac2fecce85f1e809eab0f2c717b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/33d0c4d8353b799628dc8de274e021bb78b59ccb5501e79b88ac2e40c365bd40.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A large dark steam whaler with a tall funnel slips away from a wooden jetty in a steep snow-streaked harbour on South Georgia. A man in a heavy coat and cap stands on the bow, seen from behind, facing open water. Crewmen in oilskins line the rail. Cold blue dawn light, smoke drifting, calm water. Must show: large whaler; man on the bow from behind; jetty. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.2",
+        "9.3",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "longform_beat_id": "9.6",
+      "source_asset_id": "short.3.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a schooner is loaded on the quay for a rescue attempt while Shackleton and its owner look on",
+        "supported_setting": "quay at Punta Arenas",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Allan MacDonald, the British owner of the schooner Emma, overseeing the loading; age and looks unknown, kept unobtrusive"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, aged 42, beside him"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crewmen loading"
+          }
+        ],
+        "must_show": [
+          "schooner",
+          "sacks and barrels",
+          "men on the quay"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f251",
+          "f252"
+        ],
+        "event_fact_ids": [
+          "f251",
+          "f252"
+        ]
+      },
+      "continuity_id": "continuity_11",
+      "fact_ids": [
+        "f251",
+        "f252"
+      ],
+      "narration_excerpt": "then a schooner.",
+      "start_char": 237,
+      "end_char": 253,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "a new try being prepared",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A wooden two-masted schooner moored at a stone quay in Punta Arenas, 1916. Crewmen carry sacks and roll barrels up the gangplank. In the foreground two men in dark overcoats and hats stand together watching, one gesturing at the cargo, one in a heavy coat with arms folded. Overcast winter light, wet cobbles, no lettering. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.1600000000000037,
+      "timeline_start": 15.239999999999998,
+      "source_audio_start": 15.898333333333333,
+      "source_audio_end": 17.058333333333337,
+      "emphasis_word": "pack",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.6",
+        "place": "the quay at Punta Arenas",
+        "camera_angle": "eye_level",
+        "movement": "drift left",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A small wooden schooner lies at a timber quay while crewmen load sacks and barrels aboard, a man in a long dark coat stands on the quay overseeing the work beside another man in a heavy overcoat.",
+        "fact_ids": [
+          "f251"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_11",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Allan MacDonald, the schooner's owner, overseeing the loading"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton beside him"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crewmen loading"
+          }
+        ],
+        "supported_action": "a schooner is loaded for the attempt",
+        "supported_setting": "quay at Punta Arenas",
+        "must_show": [
+          "schooner",
+          "sacks and barrels",
+          "men on the quay"
+        ],
+        "may_stage": [
+          "low town"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text"
+        ],
+        "visual_tension": "a new try being prepared",
+        "visual_change": "from the ice to a harbour",
+        "composition_hook": "schooner at the centre, men at the left",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f251"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Allan MacDonald, the British owner of the schooner Emma, overseeing the loading; age and looks unknown, kept unobtrusive"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "Ernest Shackleton, aged 42, beside him"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed crewmen loading"
+        }
+      ],
+      "film_visual_prompt": "A wooden schooner with tall masts lies at the centre of a timber quay at Punta Arenas, a low town behind. At the left, Allan MacDonald, the schooner's owner, oversees the work, with Ernest Shackleton beside him in a long wool coat and cap. Crewmen carry sacks and roll barrels up the gangway. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/c5313a7311f7bd5c8b8ce7eaf2d4d16570f407c23ed5a4a7311a4073be626e5b.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A wooden two-masted schooner moored at a stone quay in Punta Arenas, 1916. Crewmen carry sacks and roll barrels up the gangplank. In the foreground two men in dark overcoats and hats stand together watching, one gesturing at the cargo, one in a heavy coat with arms folded. Overcast winter light, wet cobbles, no lettering. Must show: schooner; sacks and barrels; men on the quay. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.2",
+        "9.3",
+        "9.5",
+        "9.6",
+        "9.7"
+      ],
+      "longform_beat_id": "9.5",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/c55f36025cf9c70f33180acd0ee73bbc36ddd56bb651c2b00301aca7dc64619f.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a tough trawler is stopped by packed ice floes",
+        "supported_setting": "edge of the pack ice, Southern Ocean",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crew aboard the trawler, small in the distance"
+          }
+        ],
+        "must_show": [
+          "trawler",
+          "packed ice floes blocking the way"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text",
+          "a passage through the ice",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f249",
+          "f245"
+        ],
+        "event_fact_ids": [
+          "f249",
+          "f245"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f249",
+        "f245"
+      ],
+      "narration_excerpt": "Each time, the pack stopped them.",
+      "start_char": 254,
+      "end_char": 287,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "travel",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a second ship stopped",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A stubby, sturdy steel trawler with a short funnel and a mast sits motionless at the edge of dense packed ice floes that crowd tight against its bow and close off the horizon. A few tiny crewmen on deck look ahead. Dark choppy water behind it, heavy slate sky, cold muted light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.9599999999999973,
+      "timeline_start": 16.400000000000002,
+      "source_audio_start": 17.058333333333337,
+      "source_audio_end": 20.018333333333334,
+      "emphasis_word": "pack",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "film_visual_card": {
+        "beat_id": "9.5",
+        "place": "the pack ice edge in the Southern Ocean",
+        "camera_angle": "low",
+        "movement": "drift right",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A small tough steel trawler with a tall thin funnel noses into a field of close-packed ice floes on a grey sea, her bow ground against the ice, smoke bending from her funnel and ice slabs piled against her side.",
+        "fact_ids": [
+          "f249"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_10",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed crew aboard the trawler"
+          }
+        ],
+        "supported_action": "the trawler is stopped by ice",
+        "supported_setting": "pack ice edge",
+        "must_show": [
+          "trawler",
+          "packed ice floes"
+        ],
+        "may_stage": [
+          "smoke"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text"
+        ],
+        "visual_tension": "a second ship stopped",
+        "visual_change": "from the office to a different ship in the ice",
+        "composition_hook": "trawler at the left, ice wall at right",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "travel",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "left",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f249"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed crew aboard the trawler, small in the distance"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. A small steam trawler with a funnel sits at the left edge of the frame, bow pressed against a wall of packed ice floes rising across the right side. Grey swell laps at the ice, smoke trails from the funnel, and a few crew in oilskins stand on deck under a low cold sky. Wide view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/c55f36025cf9c70f33180acd0ee73bbc36ddd56bb651c2b00301aca7dc64619f.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/c022528e94cd707aa3f204000107b28677da10d0a5678d3a11c9e81ffc3b24e1.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A stubby, sturdy steel trawler with a short funnel and a mast sits motionless at the edge of dense packed ice floes that crowd tight against its bow and close off the horizon. A few tiny crewmen on deck look ahead. Dark choppy water behind it, heavy slate sky, cold muted light. Must show: trawler; packed ice floes blocking the way. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.9"
+      ],
+      "longform_beat_id": "9.9",
+      "source_asset_id": "short.4.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "Wild stands by the boat-hut with a nearly empty food sack, looking at an empty beach where no penguins come",
+        "supported_setting": "Elephant Island spit, late August",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_004",
+            "role_in_beat": "Frank Wild, aged 43, in worn expedition clothing, left in charge of the island party"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "gaunt unnamed men in the distance"
+          }
+        ],
+        "must_show": [
+          "Wild beside the upturned-boat hut",
+          "nearly empty sack",
+          "empty beach"
+        ],
+        "must_not_show": [
+          "penguins",
+          "readable text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f273"
+        ],
+        "event_fact_ids": [
+          "f273"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f273"
+      ],
+      "narration_excerpt": "On the island, the food was running out, and no penguins came ashore.",
+      "start_char": 288,
+      "end_char": 357,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "hunger and a last plan",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A weathered man , hollow-cheeked, in patched wool and a hooded windproof, stands beside a crude hut made of two upturned boats on low stone walls, holding a nearly empty canvas sack. Beyond him a bare shingle beach, empty of any animals, and pack ice on the grey sea. Gaunt men tiny in the distance. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 5.038999999999998,
+      "timeline_start": 19.36,
+      "source_audio_start": 20.098333333333336,
+      "source_audio_end": 25.137333333333334,
+      "emphasis_word": "penguins",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.9",
+        "place": "the Elephant Island spit",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Wild crouches beside a lifeboat on an empty stony beach, a hand testing the planking, a nearly empty sack and bare shingle nearby, no birds on the shore, gaunt men standing in the distance.",
+        "fact_ids": [
+          "f273",
+          "f275"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": "char_004",
+            "role_in_beat": "Wild, inspecting a boat for a journey"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "gaunt unnamed men in the distance"
+          }
+        ],
+        "supported_action": "Wild inspects a lifeboat",
+        "supported_setting": "Elephant Island spit",
+        "must_show": [
+          "Wild at the boat",
+          "nearly empty sack",
+          "empty beach"
+        ],
+        "may_stage": [
+          "shingle"
+        ],
+        "must_not_show": [
+          "penguins",
+          "readable text"
+        ],
+        "visual_tension": "hunger and a last plan",
+        "visual_change": "back to the island",
+        "composition_hook": "Wild and boat at the centre, empty beach around",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f273",
+          "f275"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_004",
+          "name": "Wild",
+          "role_summary": "set off in the Stancomb Wills to explore the coast for a safer camp site",
+          "role_in_beat": "Frank Wild, aged 43, in worn expedition clothing, left in charge of the island party"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "gaunt unnamed men in the distance"
+        }
+      ],
+      "film_visual_prompt": "Wild, in worn heavy wool clothing, windproof jacket and sealskin boots, crouches at the centre of a narrow shingle spit beside a hauled-up lifeboat, running a hand along its hull. A nearly empty sack lies on the stones beside him. Black cliffs and glacier ice rise behind, with gaunt men small in the distance. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/fa7a3c1bf579c72a5f314a8d65054304ad2e530264108dc2de046b8ecb9ec187.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A weathered man , hollow-cheeked, in patched wool and a hooded windproof, stands beside a crude hut made of two upturned boats on low stone walls, holding a nearly empty canvas sack. Beyond him a bare shingle beach, empty of any animals, and pack ice on the grey sea. Gaunt men tiny in the distance. Must show: Wild beside the upturned-boat hut; nearly empty sack; empty beach. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.10"
+      ],
+      "longform_beat_id": "9.10",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/e13c76298c6a7bcd13136e9d16f3ecf2a86421b9d65c750b73fa03d697df894d.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "Shackleton pleads with a naval officer on a dock beside a small steam tug",
+        "supported_setting": "dock beside a small steam tug, Chile",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, aged 42, in a heavy overcoat, begging for the loan of a tug"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed Chilean naval officer in 1916 uniform listening"
+          }
+        ],
+        "must_show": [
+          "clasped hands",
+          "naval officer",
+          "small steam tug"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f256"
+        ],
+        "event_fact_ids": [
+          "f256"
+        ]
+      },
+      "continuity_id": "continuity_11",
+      "fact_ids": [
+        "f256"
+      ],
+      "narration_excerpt": "So Shackleton begged the Chilean Navy for one small steam tug,",
+      "start_char": 358,
+      "end_char": 420,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "one more plea",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. Close two-shot on a harbour dock: a weathered man in a heavy overcoat, hands clasped in earnest appeal, faces a Chilean naval officer in a dark double-breasted uniform and peaked cap who listens gravely. Behind them a small steam tug with a thin funnel moored at the quay. Soft grey overcast light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.4809999999999945,
+      "timeline_start": 24.398999999999994,
+      "source_audio_start": 25.217333333333336,
+      "source_audio_end": 29.69833333333333,
+      "emphasis_word": "Yelcho",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.10",
+        "place": "a harbour dock",
+        "camera_angle": "eye_level",
+        "movement": "drift right",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in a heavy overcoat stands on a dock with hands clasped before a naval officer in a dark uniform, pleading, a small steam tug with a tall thin funnel moored at the quay behind them.",
+        "fact_ids": [
+          "f256"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_11",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton in a heavy overcoat, pleading"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed naval officer listening"
+          }
+        ],
+        "supported_action": "he pleads with the naval officer",
+        "supported_setting": "dock beside the tug",
+        "must_show": [
+          "clasped hands",
+          "naval officer",
+          "small steam tug"
+        ],
+        "may_stage": [
+          "quay"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text"
+        ],
+        "visual_tension": "one more plea",
+        "visual_change": "from the quiet quay to the plea",
+        "composition_hook": "men at the left, tug at the right",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f256"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Ernest Shackleton, aged 42, in a heavy overcoat, begging for the loan of a tug"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "an unnamed Chilean naval officer in 1916 uniform listening"
+        }
+      ],
+      "film_visual_prompt": "At the left of a timber dock, Ernest Shackleton in a heavy overcoat grips the clasped hands of a naval officer in a dark uniform and cap, leaning toward him, the officer standing upright and listening. At the right, a small steam tug with a funnel lies against the quay, with mooring lines and low town behind. Medium view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/e13c76298c6a7bcd13136e9d16f3ecf2a86421b9d65c750b73fa03d697df894d.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/7791445a9bb285578176d5cd8402c7a2653f079537fb4aa8fe56b3e33319552d.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. Close two-shot on a harbour dock: a weathered man in a heavy overcoat, hands clasped in earnest appeal, faces a Chilean naval officer in a dark double-breasted uniform and peaked cap who listens gravely. Behind them a small steam tug with a thin funnel moored at the quay. Soft grey overcast light. Must show: clasped hands; naval officer; small steam tug. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.2",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "9.10"
+      ],
+      "longform_beat_id": "9.10",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/e13c76298c6a7bcd13136e9d16f3ecf2a86421b9d65c750b73fa03d697df894d.jpg",
+      "source_image": null,
+      "coverage_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/e13c76298c6a7bcd13136e9d16f3ecf2a86421b9d65c750b73fa03d697df894d.jpg",
+      "coverage_variant": true,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a small steam tug lies at the quay, with Shackleton watching it from behind",
+        "supported_setting": "quay in a Chilean port",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton, aged 42, seen from behind in a heavy overcoat, looking at the tug he has begged for"
+          }
+        ],
+        "must_show": [
+          "small steam tug with funnel",
+          "man from behind on the quay"
+        ],
+        "must_not_show": [
+          "his face",
+          "readable name",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f256"
+        ],
+        "event_fact_ids": [
+          "f256"
+        ]
+      },
+      "continuity_id": "continuity_11",
+      "fact_ids": [
+        "f256"
+      ],
+      "narration_excerpt": "the Yelcho.",
+      "start_char": 421,
+      "end_char": 432,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "one more plea",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A small, sturdy steam tug with a thin funnel and a wisp of smoke lies alongside a stone quay in cold grey light. In the foreground a man in a heavy overcoat and hat stands on the quay, seen from behind, looking at it. Still water, mooring ropes, distant hills in haze. Quiet resolve. 9:16 vertical composition.",
+      "vertical_strategy": "coverage_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "editorial coverage: same approved instant, different vertical framing",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": true,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.0400000000000027,
+      "timeline_start": 28.87999999999999,
+      "source_audio_start": 29.69833333333333,
+      "source_audio_end": 30.738333333333333,
+      "emphasis_word": "Yelcho",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "9.10",
+        "place": "a harbour dock",
+        "camera_angle": "eye_level",
+        "movement": "drift right",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in a heavy overcoat stands on a dock with hands clasped before a naval officer in a dark uniform, pleading, a small steam tug with a tall thin funnel moored at the quay behind them.",
+        "fact_ids": [
+          "f256"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_11",
+        "visual_job": "show_choice",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Ernest Shackleton in a heavy overcoat, pleading"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed naval officer listening"
+          }
+        ],
+        "supported_action": "he pleads with the naval officer",
+        "supported_setting": "dock beside the tug",
+        "must_show": [
+          "clasped hands",
+          "naval officer",
+          "small steam tug"
+        ],
+        "may_stage": [
+          "quay"
+        ],
+        "must_not_show": [
+          "readable name",
+          "text"
+        ],
+        "visual_tension": "one more plea",
+        "visual_change": "from the quiet quay to the plea",
+        "composition_hook": "men at the left, tug at the right",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": true,
+        "shot_scale": "medium",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f256"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Ernest Shackleton, aged 42, seen from behind in a heavy overcoat, looking at the tug he has begged for"
+        }
+      ],
+      "film_visual_prompt": "At the left of a timber dock, Ernest Shackleton in a heavy overcoat grips the clasped hands of a naval officer in a dark uniform and cap, leaning toward him, the officer standing upright and listening. At the right, a small steam tug with a funnel lies against the quay, with mooring lines and low town behind. Medium view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/092536c12ddc2a9b7ce919adba1030fa6a29ba5ba542e54da0eceb773aed48c4.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. A small, sturdy steam tug with a thin funnel and a wisp of smoke lies alongside a stone quay in cold grey light. In the foreground a man in a heavy overcoat and hat stands on the quay, seen from behind, looking at it. Still water, mooring ropes, distant hills in haze. Quiet resolve. Must show: small steam tug with funnel; man from behind on the quay. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 390494131,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.6.1",
+      "source_beat_id": "short.6",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4"
+      ],
+      "longform_beat_id": "10.3",
+      "source_asset_id": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/55a62eb79f03bba23c1862957c5f1d0f96c54247adc88b06d74d18087382191d.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "fog lifts to reveal the camp of boat-huts as men on the shore wave",
+        "supported_setting": "Elephant Island spit, 30 August 1916",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed men waving on the shore, small in the distance"
+          }
+        ],
+        "must_show": [
+          "fog lifting",
+          "hut of upturned boats",
+          "waving men"
+        ],
+        "must_not_show": [
+          "readable text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1914,
+          "end_year": 1916,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f259",
+          "f260"
+        ],
+        "event_fact_ids": [
+          "f259",
+          "f260"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f259",
+        "f260"
+      ],
+      "narration_excerpt": "This time the sea was open. The fog lifted, the camp was spotted, and within an hour, every man was aboard.",
+      "start_char": 433,
+      "end_char": 540,
+      "subject_class": "environment",
+      "subject_mode": "environment",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the camp found at last",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. Thick white fog parting over open dark sea to reveal a shingle spit on Elephant Island. A crude hut of two upturned boats sits on low stone walls, and a group of small gaunt men in worn clothing wave their arms toward the water. Open sea with no pack ice in the foreground, soft pale light breaking through. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "environment",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 7.957666666666658,
+      "timeline_start": 29.91999999999999,
+      "source_audio_start": 31.058333333333334,
+      "source_audio_end": 39.01599999999999,
+      "emphasis_word": "every",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "10.3",
+        "place": "the Elephant Island spit, seen from the sea",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": "beat",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "pov",
+        "content_prompt": "Fog parts to reveal a narrow stony spit with two upturned boats forming a hut, tiny figures on the shingle waving and running toward the water, black cliffs and glacier ice rising behind.",
+        "fact_ids": [
+          "f260"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "reveal",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed men waving on the shore"
+          }
+        ],
+        "supported_action": "the camp appears as fog lifts",
+        "supported_setting": "Elephant Island spit",
+        "must_show": [
+          "fog lifting",
+          "hut of boats",
+          "waving men"
+        ],
+        "may_stage": [
+          "cliffs"
+        ],
+        "must_not_show": [
+          "readable text"
+        ],
+        "visual_tension": "the camp found at last",
+        "visual_change": "from fog to the camp",
+        "composition_hook": "camp at the centre, fog parting around it",
+        "subject_mode": "environment",
+        "subject_class": "environment",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f260"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed men waving on the shore, small in the distance"
+        }
+      ],
+      "film_visual_prompt": "Fog parts to reveal a narrow stony spit with two upturned boats forming a hut, tiny figures on the shingle waving and running toward the water, black cliffs and glacier ice rising behind. Wide view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/55a62eb79f03bba23c1862957c5f1d0f96c54247adc88b06d74d18087382191d.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/25984ceeeb23024d092ff277da6d25f83f2db43a7b180809dc8e06a3ff2e5d05.jpg",
+      "vertical_prompt": "Vertical cinematic painterly realism, no visible brush strokes, no text, no logos. Thick white fog parting over open dark sea to reveal a shingle spit on Elephant Island. A crude hut of two upturned boats sits on low stone walls, and a group of small gaunt men in worn clothing wave their arms toward the water. Open sea with no pack ice in the foreground, soft pale light breaking through. Must show: fog lifting; hut of upturned boats; waving men. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1238812115,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 37.878,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "On the fourth try, the Chilean tug Yelcho found the sea open; the fog lifted, the camp was spotted, and within an hour every man on Elephant Island was aboard.",
+  "larger_curiosity": "",
+  "word_count": 98,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "One bay short",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9",
+      "7.10",
+      "7.11",
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4",
+      "8.5",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9",
+      "9.1",
+      "9.2",
+      "9.3",
+      "9.4",
+      "9.5",
+      "9.6",
+      "9.7",
+      "9.8",
+      "9.9",
+      "9.10",
+      "10.1",
+      "10.2",
+      "10.3",
+      "10.4",
+      "10.5",
+      "10.6"
+    ],
+    "allowed_fact_ids": [
+      "f106",
+      "f10",
+      "f23",
+      "f38",
+      "f39",
+      "f109",
+      "f56",
+      "f11",
+      "f118",
+      "f134",
+      "f135",
+      "f137",
+      "f140",
+      "f141",
+      "f12",
+      "f136",
+      "f146",
+      "f151",
+      "f148",
+      "f149",
+      "f154",
+      "f163",
+      "f165",
+      "f166",
+      "f167",
+      "f168",
+      "f169",
+      "f170",
+      "f185",
+      "f186",
+      "f189",
+      "f193",
+      "f194",
+      "f198",
+      "f183",
+      "f202",
+      "f204",
+      "f203",
+      "f201",
+      "f206",
+      "f205",
+      "f208",
+      "f207",
+      "f209",
+      "f210",
+      "f212",
+      "f213",
+      "f214",
+      "f215",
+      "f218",
+      "f217",
+      "f225",
+      "f223",
+      "f224",
+      "f220",
+      "f228",
+      "f229",
+      "f230",
+      "f232",
+      "f233",
+      "f234",
+      "f238",
+      "f263",
+      "f265",
+      "f268",
+      "f267",
+      "f269",
+      "f270",
+      "f271",
+      "f242",
+      "f245",
+      "f243",
+      "f248",
+      "f249",
+      "f251",
+      "f252",
+      "f255",
+      "f273",
+      "f275",
+      "f256",
+      "f257",
+      "f259",
+      "f260",
+      "f299"
+    ],
+    "micro_payoff": "The ice will not give: Endurance is held fast in the Weddell Sea, short of where the crossing was to begin.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 11
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 12,
+    "unchecked": [],
+    "failed": [
+      "short.2.2"
+    ],
+    "remade": [
+      {
+        "id": "short.2.1",
+        "passed": true
+      }
+    ]
+  },
+  "director": {
+    "moving_cuts": 1,
+    "retakes": [
+      {
+        "shot_id": "short.2.2",
+        "note": "Show the wooden ship Endurance being crushed and tilted by pack ice, with a few small figures on the ice, matching 'the ice crushed their ship'. The current picture of men beside boats on ice does not show the crushing."
+      }
+    ],
+    "applied": [
+      {
+        "shot_id": "short.3.3",
+        "transition": "push",
+        "reason": "The pack stops the ship: a push into the ice ahead adds pressure on the words 'Each time the pack stopped them'."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "14",
+    "2",
+    "28",
+    "3",
+    "300",
+    "346",
+    "4",
+    "6",
+    "7",
+    "70"
+  ],
+  "story": {
+    "micro_payoff": "On the fourth try, the Chilean tug Yelcho found the sea open; the fog lifted, the camp was spotted, and within an hour every man on Elephant Island was aboard.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261213T030317Z-5fce20935bd5_short_01",
+  "source_video_id": "20261213T030317Z-5fce20935bd5",
+  "related_video_target": "pending",
+  "static_end_card": false
+}

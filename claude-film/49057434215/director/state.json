@@ -475,6 +475,32 @@
     "Beat 2: 'uninhabited' rests on f183/f198 (source beat 4.6); 'the ice crushed their ship' on f12; 'sailed for help in an open boat' on f202/f209.",
     "Closure: the rescue in beat 6 is the last beat and is the payoff the hook promises. Opening emotion is 'serious' because the hook is about repeated failure while men starve."
    ]
+  },
+  {
+   "ask": "045-short_visuals",
+   "stage": "short_visuals",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.021,
+   "notes": [
+    "short.4.1: the card's 'inspecting a boat for a journey' is not in the facts; I show Wild at the boat-hut with a nearly empty sack and an empty beach, which the line and f273 support.",
+    "short.5.2: the card repeated 5.1; I varied it to the tug itself with Shackleton from behind, so neighbouring shots differ.",
+    "Unknown looks of Allan MacDonald are kept unobtrusive; no names or text are rendered."
+   ]
+  },
+  {
+   "ask": "046-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "No animation offered, so none added.",
+    "Hook and loop shots left plain on purpose.",
+    "Only short.2.2 is retaken: it failed review and does not show the ship being crushed."
+   ]
   }
  ],
  "vision_calls": [
@@ -770,6 +796,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.887,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 5.519,
+   "success": true
+  },
+  {
+   "stage": "dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.833,
    "success": true
   }
  ]

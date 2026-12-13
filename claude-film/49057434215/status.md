@@ -1,9 +1,9 @@
-# Run status at 2026-12-13 03:39:56 UTC
+# Run status at 2026-12-13 03:45:03 UTC
 
-- Job running for 1h00m
-- Director deadline in 1h44m
+- Job running for 1h05m
+- Director deadline in 1h39m
 - Film run: running
-- Director: running, 44 asks answered
+- Director: running, 46 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -49,10 +49,6 @@
 
 ## Last director events
 ```
-2026-12-13 03:16:30Z ask 030-visual_director written (30681 chars, 0 attachments); waiting
-2026-12-13 03:17:00Z ask 030-visual_director answered after 30s; notes: ['2.4: put two sailors in the frame at the break so the run of no-person images ends.', "8.8: moved outside the hut (continuity_04) so it is no longer a fourth interior; the candle glow carries the surgery's end.", '7.3 and 9.8: closer sizes (medium, medium_close) to break the run of wides.']
-2026-12-13 03:17:00Z ask 031-shot_prompts written (13128 chars, 0 attachments); waiting
-2026-12-13 03:17:14Z ask 031-shot_prompts answered after 14s
 2026-12-13 03:17:14Z ask 032-visual_reviewer written (174743 chars, 0 attachments); waiting
 2026-12-13 03:19:16Z ask 032-visual_reviewer answered after 122s; notes: ['Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.', 'Montage.1 and montage.3 are truthful to their own facts and left unchanged.']
 2026-12-13 03:19:16Z ask 033-visual_director written (33926 chars, 0 attachments); waiting
@@ -79,68 +75,72 @@
 2026-12-13 03:38:59Z ask 043-translations answered after 38s
 2026-12-13 03:39:14Z ask 044-short written (214355 chars, 0 attachments); waiting
 2026-12-13 03:39:50Z ask 044-short answered after 36s; notes: ["Hook 'three rescue ships in a row' rests on f242 (four attempts in all) plus the three separate refusals by the pack (f245 Southern Sky, f249 Uruguayan trawler, f252 Emma), so the fourth ship, Yelcho, is the one that gets through.", "Beat 2: 'uninhabited' rests on f183/f198 (source beat 4.6); 'the ice crushed their ship' on f12; 'sailed for help in an open boat' on f202/f209.", "Closure: the rescue in beat 6 is the last beat and is the payoff the hook promises. Opening emotion is 'serious' because the hook is about repeated failure while men starve."]
+2026-12-13 03:40:04Z ask 045-short_visuals written (116073 chars, 0 attachments); waiting
+2026-12-13 03:40:58Z ask 045-short_visuals answered after 54s; notes: ["short.4.1: the card's 'inspecting a boat for a journey' is not in the facts; I show Wild at the boat-hut with a nearly empty sack and an empty beach, which the line and f273 support.", 'short.5.2: the card repeated 5.1; I varied it to the tug itself with Shackleton from behind, so neighbouring shots differ.', 'Unknown looks of Allan MacDonald are kept unobtrusive; no names or text are rendered.']
+2026-12-13 03:44:09Z ask 046-short_cut written (3367 chars, 2 attachments); waiting
+2026-12-13 03:44:25Z ask 046-short_cut answered after 16s; notes: ['No animation offered, so none added.', 'Hook and loop shots left plain on purpose.', 'Only short.2.2 is retaken: it failed review and does not show the ship being crushed.']
 ```
 
 ## End of the run log
 ```
-2026-12-13 03:35:02,945 INFO Director: ask 041-final_cut written (57904 chars, 5 attachments); waiting
-2026-12-13 03:35:54,951 INFO Director: ask 041-final_cut answered after 52s; notes: ['I read all three screening sheets, the shots file and the catalogue before deciding.', 'Scene 5 card dropped: its rows run under the 6 LIVES graphic and over 16 s, so it would clutter. The Falklands/Deception Island choice is carried by the narration and pictures.', 'Scene 9 card shown as its fitting rows only (a tough trawler, the Emma). They are spoken in adjacent shots with no other graphic.', 'Scene 3 numbers graphics (7 DAYS, 300 DAYS) are already planned and shown, so I added nothing; I only varied the camera moves.', 'Feeling moments (floe splitting, fog lifting, lookout on the sea, waves) are left plain on purpose: picture, music and silence only.', "Intro left as today's: the hook and title already read as the event, and no other opening or reveal earns more.", 'No handovers used. The only repeating pictures in scene 3 are the map-in-hands shots, held on one spoken moment, and no person is clearly shown for world_change.', "Two retakes: scene-5-1#0 repeats a picture across a scene break; scene-7-1#12 shows whalers under Shackleton's quote about the three marchers."]
-2026-12-13 03:37:41,304 INFO Description chapters: 11
-2026-12-13 03:37:41,427 INFO Face detected at (723,99) 304x304
-2026-12-13 03:37:41,508 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail.jpg (left text)
-2026-12-13 03:37:41,515 INFO Director: ask 042-translations written (5756 chars, 0 attachments); waiting
-2026-12-13 03:38:21,519 INFO Director: ask 042-translations answered after 40s
-2026-12-13 03:38:21,522 INFO Director: ask 043-translations written (5788 chars, 0 attachments); waiting
-2026-12-13 03:38:59,527 INFO Director: ask 043-translations answered after 38s
-2026-12-13 03:38:59,653 INFO Face detected at (723,99) 304x304
-2026-12-13 03:38:59,728 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_es.jpg (left text)
-2026-12-13 03:38:59,851 INFO Face detected at (723,99) 304x304
-2026-12-13 03:38:59,926 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_pt.jpg (left text)
-2026-12-13 03:39:00,049 INFO Face detected at (723,99) 304x304
-2026-12-13 03:39:00,127 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_hi.jpg (left text)
-2026-12-13 03:39:00,250 INFO Face detected at (723,99) 304x304
-2026-12-13 03:39:00,324 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_id.jpg (left text)
-2026-12-13 03:39:00,447 INFO Face detected at (723,99) 304x304
-2026-12-13 03:39:00,523 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_de.jpg (left text)
-2026-12-13 03:39:00,656 INFO Face detected at (723,99) 304x304
-2026-12-13 03:39:00,734 INFO Thumbnail written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/thumbnail_fr.jpg (left text)
-2026-12-13 03:39:00,734 INFO Language versions: es, pt, hi, id, de, fr
-2026-12-13 03:39:14,683 INFO Effects on screen: 34 of 97 shots show something beyond a picture and its camera move (35%).
-2026-12-13 03:39:14,683 INFO   By kind: 14 callout: number, 7 archive picture, 7 atmosphere, 3 card, 2 callout: archive_caption, 2 callout: tag, 2 place_locator, 1 callout: stamp
-2026-12-13 03:39:14,683 INFO   Moving cuts and handovers: 3 dissolve
-2026-12-13 03:39:14,683 INFO Planned in the shot cards: 16 (10 reached the screen), and 16 pauses.
-2026-12-13 03:39:14,684 INFO   not shown: graphic: numbers on scene-3-1#15
-2026-12-13 03:39:14,684 INFO   not shown: map, archive or quote on beat 1.3.1 (no carrier was placed; its own picture was made instead)
-2026-12-13 03:39:14,684 INFO   not shown: map, archive or quote on beat 3.2 (no carrier was placed; its own picture was made instead)
-2026-12-13 03:39:14,684 INFO   not shown: map, archive or quote on beat 3.2.coverage.2 (no carrier was placed; its own picture was made instead)
-2026-12-13 03:39:14,684 INFO   not shown: map, archive or quote on beat 5.1 (no carrier was placed; its own picture was made instead)
-2026-12-13 03:39:14,684 INFO   not shown: map, archive or quote on beat 7.11 (no carrier was placed; its own picture was made instead)
-2026-12-13 03:39:14,684 INFO Chosen: the edit gave 28 shots choices (0 repair rounds); the final cut made 5 changes, 0 effects, 2 retakes; 1 cards placed.
-2026-12-13 03:39:14,684 INFO Asked for but not shown: 2.
-2026-12-13 03:39:14,684 INFO   1x No exact caption phrase in verified archive metadata -- archive picture
-2026-12-13 03:39:14,684 INFO   1x the editor dropped it: it added nothing -- explainer card scene 5
-2026-12-13 03:39:14,684 INFO Opening: something beyond pictures arrives 0.5 s into the story.
-2026-12-13 03:39:14,684 INFO Plain stretches (25 s or more of only pictures): 5, longest 30 s in scene-2-1, 28.4 s in scene-4-1, 27.5 s in scene-3-1.
-::notice title=Film effects::Effects on screen: 34 of 97 shots show something beyond a picture and its camera move (35%25).%0A  By kind: 14 callout: number, 7 archive picture, 7 atmosphere, 3 card, 2 callout: archive_caption, 2 callout: tag, 2 place_locator, 1 callout: stamp%0A  Moving cuts and handovers: 3 dissolve%0APlanned in the shot cards: 16 (10 reached the screen), and 16 pauses.%0A  not shown: graphic: numbers on scene-3-1#15%0A  not shown: map, archive or quote on beat 1.3.1 (no carrier was placed; its own picture was made instead)%0A  not shown: map, archive or quote on beat 3.2 (no carrier was placed; its own picture was made instead)%0A  not shown: map, archive or quote on beat 3.2.coverage.2 (no carrier was placed; its own picture was made instead)%0A  not shown: map, archive or quote on beat 5.1 (no carrier was placed; its own picture was made instead)%0A  not shown: map, archive or quote on beat 7.11 (no carrier was placed; its own picture was made instead)%0AChosen: the edit gave 28 shots choices (0 repair rounds); the final cut made 5 changes, 0 effects, 2 retakes; 1 cards placed.%0AAsked for but not shown: 2.%0A  1x No exact caption phrase in verified archive metadata -- archive picture%0A  1x the editor dropped it: it added nothing -- explainer card scene 5%0AOpening: something beyond pictures arrives 0.5 s into the story.%0APlain stretches (25 s or more of only pictures): 5, longest 30 s in scene-2-1, 28.4 s in scene-4-1, 27.5 s in scene-3-1.
-2026-12-13 03:39:14,737 INFO Rendering 103 shots over 519.1 seconds
-2026-12-13 03:39:14,737 INFO Rendering 12 segments with 3 workers
-2026-12-13 03:39:14,745 INFO Short episode: scene 9 (Four attempts), beats 9.4, 9.5, 9.6, 9.7, 9.8, 9.9, 9.10
-2026-12-13 03:39:14,753 INFO Director: ask 044-short written (214355 chars, 0 attachments); waiting
-2026-12-13 03:39:15,786 - INFO - render_main.py:376 - Rendering segment 1/12: intro (9.30s)
-2026-12-13 03:39:15,904 - INFO - render_main.py:376 - Rendering segment 2/12: scene-1-1 (36.37s)
-2026-12-13 03:39:15,915 - INFO - render_main.py:376 - Rendering segment 3/12: scene-2-1 (38.57s)
-2026-12-13 03:39:16,143 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:16,486 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:20,166 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:22,864 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:25,722 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:31,424 - INFO - face_placement.py:63 - Face detected at (1597,222) 199x199
-2026-12-13 03:39:37,469 - INFO - face_placement.py:63 - Face detected at (262,182) 550x550
-2026-12-13 03:39:37,622 - INFO - render_main.py:802 - Completed segment 1/12
-2026-12-13 03:39:37,633 - INFO - render_main.py:376 - Rendering segment 4/12: scene-3-1 (73.97s)
-2026-12-13 03:39:38,331 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:40,119 - INFO - face_placement.py:63 - Face detected at (446,43) 131x131
-2026-12-13 03:39:48,997 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:49,435 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:39:50,775 INFO Director: ask 044-short answered after 36s; notes: ["Hook 'three rescue ships in a row' rests on f242 (four attempts in all) plus the three separate refusals by the pack (f245 Southern Sky, f249 Uruguayan trawler, f252 Emma), so the fourth ship, Yelcho, is the one that gets through.", "Beat 2: 'uninhabited' rests on f183/f198 (source beat 4.6); 'the ice crushed their ship' on f12; 'sailed for help in an open boat' on f202/f209.", "Closure: the rescue in beat 6 is the last beat and is the payoff the hook promises. Opening emotion is 'serious' because the hook is about repeated failure while men starve."]
+2026-12-13 03:41:40,803 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:43,430 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:46,511 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:46,805 - INFO - render_main.py:802 - Completed segment 4/12
+2026-12-13 03:41:46,811 - INFO - render_main.py:376 - Rendering segment 8/12: scene-7-1 (62.77s)
+2026-12-13 03:41:47,424 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:51,598 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:52,523 - INFO - face_placement.py:63 - Face detected at (980,364) 124x124
+2026-12-13 03:41:59,633 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:41:59,706 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:01,732 - INFO - render_main.py:802 - Completed segment 6/12
+2026-12-13 03:42:01,735 - INFO - render_main.py:376 - Rendering segment 9/12: scene-8-1 (48.30s)
+2026-12-13 03:42:04,032 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:07,972 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:10,157 - INFO - face_placement.py:63 - Face detected at (431,213) 178x178
+2026-12-13 03:42:13,489 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:15,001 - INFO - face_placement.py:63 - Face detected at (1300,360) 218x218
+2026-12-13 03:42:17,815 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:22,795 - INFO - face_placement.py:63 - Face detected at (899,191) 133x133
+2026-12-13 03:42:31,583 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:33,196 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:37,911 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:44,106 - INFO - face_placement.py:63 - Face detected at (613,385) 135x135
+2026-12-13 03:42:45,498 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:50,656 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:42:57,455 - INFO - face_placement.py:63 - Face detected at (692,362) 355x355
+2026-12-13 03:42:58,288 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:02,823 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:02,846 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:07,749 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:09,566 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:09,787 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:13,597 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:21,837 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:22,175 - INFO - render_main.py:802 - Completed segment 7/12
+2026-12-13 03:43:22,233 - INFO - render_main.py:376 - Rendering segment 10/12: scene-9-1 (53.87s)
+2026-12-13 03:43:22,565 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:25,496 - INFO - render_main.py:802 - Completed segment 8/12
+2026-12-13 03:43:25,504 - INFO - render_main.py:376 - Rendering segment 11/12: scene-10-1 (32.00s)
+2026-12-13 03:43:25,780 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:30,010 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:33,497 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:33,769 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:40,440 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:40,773 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:43,666 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:46,176 - INFO - render_main.py:802 - Completed segment 9/12
+2026-12-13 03:43:46,230 - INFO - render_main.py:376 - Rendering segment 12/12: outro (16.97s)
+2026-12-13 03:43:46,960 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:50,310 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:43:53,551 - INFO - face_placement.py:63 - Face detected at (1253,285) 129x129
+2026-12-13 03:43:58,984 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:44:02,529 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:44:08,703 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:44:09,193 INFO Director: ask 046-short_cut written (3367 chars, 2 attachments); waiting
+2026-12-13 03:44:15,760 - INFO - render_main.py:802 - Completed segment 11/12
+2026-12-13 03:44:17,376 - INFO - render_main.py:802 - Completed segment 12/12
+2026-12-13 03:44:25,195 INFO Director: ask 046-short_cut answered after 16s; notes: ['No animation offered, so none added.', 'Hook and loop shots left plain on purpose.', 'Only short.2.2 is retaken: it failed review and does not show the ship being crushed.']
+2026-12-13 03:44:41,153 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:44:45,084 INFO Short music bed at -21.7 dB (24.0 LU under the narration)
 ```
