@@ -34,7 +34,8 @@
     "Archive image at beat 4.1: File:Hurley shackleton at camp.jpg (shows: Two men sit beside a large stove in front of a tent at a snowy camp, with other camp equipment visible behind them.). Check it matches the narration before publishing.",
     "Archive image at beat 5.9: File:LaunchingTheJamesCaird2.jpg (shows: A group of people launch a small sailing boat from a rocky shore into the water, with ice visible offshore.). Check it matches the narration before publishing.",
     "Archive image at beat 8.1: File:Elephant island party.jpg (shows: A group of men pose in snowy surroundings beside a low shelter made from a boat.). Check it matches the narration before publishing.",
-    "Archive image at beat 8.3: File:FrankWild.png (shows: A black-and-white portrait of a seated man in a sweater, resting his head on one hand and holding a pipe in his mouth.). Check it matches the narration before publishing."
+    "Archive image at beat 8.3: File:FrankWild.png (shows: A black-and-white portrait of a seated man in a sweater, resting his head on one hand and holding a pipe in his mouth.). Check it matches the narration before publishing.",
+    "Grip images failed: short.2.2"
   ],
   "style_notes": [
     "narration repeats 'stranded twenty eight men' across scenes 1, 11",
@@ -969,8 +970,81 @@
     "answered": 46,
     "unanswered": []
   },
-  "elapsed_seconds": 2613.6271725180004,
+  "elapsed_seconds": 2848.441,
   "peak_rss_mib": 7887.2734375,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 519.5,
+    "still_share": 0.215,
+    "blank": [],
+    "frozen": [
+      {
+        "from": 503.0,
+        "to": 513.0,
+        "scene": "outro"
+      }
+    ]
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 98,
+  "short_story_warnings": [
+    "Short picture short.2.3: removed unsupported age",
+    "Short picture short.4.1: removed unsupported age",
+    "Short picture short.5.1: removed unsupported age",
+    "Grip images failed: short.2.2"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 37.878,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 120,
+        "cached": 0,
+        "billable": 120,
+        "usd": 0.5760000000000017,
+        "unpriced": 0
+      }
+    ],
+    "images": 120,
+    "billable_images": 120,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.576,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 22.072,
+    "scene_images": 410.773,
+    "picture_review": 53.965,
+    "final_cut": 98.647,
+    "main_render": 457.768,
+    "short_teaser_build": 500.044,
+    "kit_pack": 0.131
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2580,
+      "chapter_count": 11,
+      "batches_planned": 3,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2877,
+      "chapter_count": 11,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }

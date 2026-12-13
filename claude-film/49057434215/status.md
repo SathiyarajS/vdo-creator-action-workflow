@@ -1,9 +1,9 @@
-# Run status at 2026-12-13 03:50:07 UTC
+# Run status at 2026-12-13 03:51:37 UTC
 
-- Job running for 1h11m
-- Director deadline in 1h33m
-- Film run: running
-- Director: running, 46 asks answered
+- Job running for 1h12m
+- Director deadline in 1h32m
+- Film run: not running
+- Director: ended, 46 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -32,9 +32,9 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
-- 27. Keep validated declarative recipes in the library: pending 
+- 25. Wait for the film run: completed success (2900s)
+- 26. Stop tier sessions and archive result records: completed success (1s)
+- 27. Keep validated declarative recipes in the library: in_progress 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
 - 30. Report the idea's result on its issue: pending 
@@ -83,25 +83,6 @@
 
 ## End of the run log
 ```
-2026-12-13 03:42:10,157 - INFO - face_placement.py:63 - Face detected at (431,213) 178x178
-2026-12-13 03:42:13,489 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:15,001 - INFO - face_placement.py:63 - Face detected at (1300,360) 218x218
-2026-12-13 03:42:17,815 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:22,795 - INFO - face_placement.py:63 - Face detected at (899,191) 133x133
-2026-12-13 03:42:31,583 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:33,196 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:37,911 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:44,106 - INFO - face_placement.py:63 - Face detected at (613,385) 135x135
-2026-12-13 03:42:45,498 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:50,656 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:57,455 - INFO - face_placement.py:63 - Face detected at (692,362) 355x355
-2026-12-13 03:42:58,288 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:02,823 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:02,846 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:07,749 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:09,566 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:09,787 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:43:13,597 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-13 03:43:21,837 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-13 03:43:22,175 - INFO - render_main.py:802 - Completed segment 7/12
 2026-12-13 03:43:22,233 - INFO - render_main.py:376 - Rendering segment 10/12: scene-9-1 (53.87s)
@@ -143,4 +124,23 @@
 2026-12-13 03:47:34,297 INFO Derived mini-story Short written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/teaser_short.mp4 (37.9s, 12 shots)
 2026-12-13 03:47:34,325 INFO Grip Short built: /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/teaser_short.mp4
 2026-12-13 03:47:34,596 INFO No face detected; falling back to upper-third framing
+::warning title=Cut check::Still for 22%25 of the film%0ANothing moves at 503.0-513.0s (outro)
+2026-12-13 03:50:47,315 INFO Short kit packed: 122 files, 83.0 MiB in 0.13s
+2026-12-13 03:50:47,485 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-13 03:50:47,486 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-13 03:50:47,486 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-13 03:50:47,493 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-13 03:50:47,493 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-13 03:51:18,122 INFO Short kit uploaded in 11.23s
+2026-12-13 03:51:19,527 INFO Ready for YouTube: youtube/2026-12-13-shackleton-s-endurance
+::warning title=Review note::Idea correction in scene 2: 'He kept the best hundred and twenty, all that could be carried, and smashed the rest.' -> 'Hurley kept the best hundred and twenty photographic plates, all that could be carried, and smashed the rest.'
+::warning title=Review note::Idea note (scene 4): tells a claim the source records as doubted (f186, f189, f193, f194) with no attribution
+::warning title=Review note::Idea note (scene 7): tells a claim the source records as doubted (f238) with no attribution
+::warning title=Review note::Idea note (scene 9): tells a claim the source records as doubted (f242, f243, f245) with no attribution
+::warning title=Review note::Idea hook still has 17 words for a 10-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 2.4: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)
+::warning title=Review note::visual direction repair requested: 8.8: fourth image in a row in the same kind of place (inside the boat hut); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 7.3: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::visual direction repair requested: 9.8: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::8.1: compiled prompt has 64 words; preferred range is 65-105
 ```
