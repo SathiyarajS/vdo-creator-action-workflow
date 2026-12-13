@@ -1,0 +1,976 @@
+{
+  "run_id": "20261213T030317Z-5fce20935bd5",
+  "warnings": [
+    "Idea correction in scene 2: 'He kept the best hundred and twenty, all that could be carried, and smashed the rest.' -> 'Hurley kept the best hundred and twenty photographic plates, all that could be carried, and smashed the rest.'",
+    "Idea note (scene 4): tells a claim the source records as doubted (f186, f189, f193, f194) with no attribution",
+    "Idea note (scene 7): tells a claim the source records as doubted (f238) with no attribution",
+    "Idea note (scene 9): tells a claim the source records as doubted (f242, f243, f245) with no attribution",
+    "Idea hook still has 17 words for a 10-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 2.4: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)",
+    "visual direction repair requested: 8.8: fourth image in a row in the same kind of place (inside the boat hut); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 7.3: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "visual direction repair requested: 9.8: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "8.1: compiled prompt has 64 words; preferred range is 65-105",
+    "10.2: compiled prompt has 62 words; preferred range is 65-105",
+    "10.3: compiled prompt has 63 words; preferred range is 65-105",
+    "scene 1: unsupported year/number 1915",
+    "scene 4: unsupported year/number 1916",
+    "montage.2: replaced after visual review: Its fact (f15) says only that Shackleton arranged a rescue and brought the men home without loss of life. It does not set that in a South Georgia whaling harbour with Shackleton facing a whaler, so the place and moment are invented. The replacement shows the men brought home.",
+    "Staging from behind is used heavily (1.4, 2.5, 5.2, 5.4, 5.8, 8.4, 9.2, 9.4, 9.8) and 'seen from behind' also appears in 7.2. Faces rarely appear, which is a deliberate choice but is worth varying.",
+    "Section 7 shows three men on snow in nearly every beat (7.1, 7.2, 7.4, 7.5, 7.6, 7.7, 7.9, 7.11). The actions differ (ridge, slope, slide, moonlight, listening, waterfall, glacier), but 7.1, 7.6 and 7.11 are all extreme-wide shots of three tiny figures on snow. Vary scale or place.",
+    "The Elephant Island spit and hut recur many times (4.5, 4.6, 5.3, 5.4, 5.5, 5.6, 5.8, 8.1, 8.2, 8.8, 9.9, 10.3). 8.8 looks like 8.1 again, the hut outside with dark cliffs, lit differently. The actions differ, so this is a warning only.",
+    "2.7 and 3.1 are adjacent beats of a small group of men on vast ice. They differ in whether the ship and the three lifeboats are shown, but the pictures lean on each other. 3.10 and 4.1 are also adjacent camp pictures of men sitting outside tents on a floe.",
+    "6.6 and 6.7 are adjacent beats at King Haakon Bay, the battered boat and the exhausted men on the shingle. They show different phases (landing and the toll), so this is a warning only.",
+    "Emotional intensity sits at 2-3 for long stretches (sections 1, 3, 5, 8, 9). The peaks at 2.5, 6.4, 7.8 and 10.3 do the lifting. The middle of section 9 is flat, with four defeats in a row (9.3, 9.5, 9.7, 9.8) in the same low-key ice and quay register.",
+    "event_time values on 7.7, 7.8, 7.9, 7.11 and 8.1-8.8 read 1914 or 1914-1916, while the events are 1916. This made 7.7's resolved ages (about 41-42, 36-37) differ from the role text (about 44, 38). The prompts state no ages, so there is no harm now, but any later retake must use the 1916 ages.",
+    "In 7.3 the picture, a whaler at work beside a smoking chimney, only loosely carries the line that the station now ran all year. It is acceptable as interpretive staging.",
+    "In 9.4, the Admiralty office with an official is staging from the card's setting. The facts say only that the Admiralty informed him.",
+    "9.8: compiled prompt has 109 words; preferred range is 65-105",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 1.2: File:Endurance in Antarctica, 1915 Hurley a090007.jpg (shows: A large three-masted ship is surrounded by ice on a frozen sea.). Check it matches the narration before publishing.",
+    "Archive image at beat 2.1: File:Glimpse of the Endurance Shackleton Expedition 1914-17 Hurley a090018.jpg (shows: A ship’s masts and hull are visible in the distance between large snow-covered ice hummocks.). Check it matches the narration before publishing.",
+    "Archive image at beat 2.6: File:Frank Hurley photographing under the bows of the 'Endurance', 1915 (3523860471).jpg (shows: A man operates a tripod-mounted camera beneath the snow-covered bow of a ship, amid ice.). Check it matches the narration before publishing.",
+    "Archive image at beat 4.1: File:Hurley shackleton at camp.jpg (shows: Two men sit beside a large stove in front of a tent at a snowy camp, with other camp equipment visible behind them.). Check it matches the narration before publishing.",
+    "Archive image at beat 5.9: File:LaunchingTheJamesCaird2.jpg (shows: A group of people launch a small sailing boat from a rocky shore into the water, with ice visible offshore.). Check it matches the narration before publishing.",
+    "Archive image at beat 8.1: File:Elephant island party.jpg (shows: A group of men pose in snowy surroundings beside a low shelter made from a boat.). Check it matches the narration before publishing.",
+    "Archive image at beat 8.3: File:FrankWild.png (shows: A black-and-white portrait of a seated man in a sweater, resting his head on one hand and holding a pipe in his mouth.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'stranded twenty eight men' across scenes 1, 11",
+    "narration repeats 'more than three months' across scenes 5, 10",
+    "narration repeats 'the men left behind' across scenes 6, 9",
+    "narration repeats 'twenty eight men' across scenes 1, 4, 11",
+    "narration repeats 'on the twenty' across scenes 3, 6",
+    "narration repeats 'six miles away' across scenes 4, 8",
+    "narration repeats 'and a half' across scenes 4, 6",
+    "narration repeats 'it would take' across scenes 4, 10",
+    "narration repeats 'eight hundred miles' across scenes 6, 7",
+    "narration repeats 'to deception island' across scenes 6, 10",
+    "narration repeats 'in poor condition' across scenes 6, 7",
+    "narration repeats 'at the boat' across scenes 8, 10",
+    "narration repeats 'on elephant island' across scenes 9, 11",
+    "narration repeats 'the chilean navy' across scenes 10, 11",
+    "narration repeats 'stranded twenty eight men' across scenes 1, 11",
+    "narration repeats 'more than three months' across scenes 5, 10",
+    "narration repeats 'the men left behind' across scenes 6, 9",
+    "narration repeats 'twenty eight men' across scenes 1, 4, 11",
+    "narration repeats 'on the twenty' across scenes 3, 6",
+    "narration repeats 'six miles away' across scenes 4, 8",
+    "narration repeats 'and a half' across scenes 4, 6",
+    "narration repeats 'it would take' across scenes 4, 10",
+    "narration repeats 'eight hundred miles' across scenes 6, 7",
+    "narration repeats 'to deception island' across scenes 6, 10",
+    "narration repeats 'in poor condition' across scenes 6, 7",
+    "narration repeats 'at the boat' across scenes 8, 10",
+    "narration repeats 'on elephant island' across scenes 9, 11",
+    "narration repeats 'the chilean navy' across scenes 10, 11"
+  ],
+  "first_scene_seconds": 9.3,
+  "average_shot_seconds": 5.0394822006472495,
+  "generated_images": 100,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261213T030317Z-5fce20935bd5/images/64e1c8354edb4228cc242e3f4f8570f71230eca911e5cb1c6c06311172b200e1.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical thumbnail of Shackleton's Endurance, an illustrative reconstruction of its defining moment: Eventually the ice crushed the ship, and it sank, stranding its complement of 28 men on the ice. The only realistic way this could be done was to adapt one of the lifeboats for an 800-mile (1,300 km) voyage across the Southern Ocean, to South Georgia. The 22.5-foot (6.9 m) James Caird was launched on 24 April 1916. The curator's thumbnail moment: the ship Endurance crushed and listing in Antarctic pack ice.. Ernest Shackleton, a real person at the heart of it, is the dominant subject in the foreground, with the team around them, framed chest-up or closer, face large and sharp enough to read on a phone; age, clothing and setting fit that moment. Express resolve through purposeful posture, a steady natural expression and a clear directional light. Behind them, the event itself fills the frame edge to edge, OUT OF FOCUS with strong shallow depth of field, so it reads as the moment behind the person. No empty, plain or black areas. Visual concept: Shackleton, weathered and resolute, before a hazy montage of the crushed ship, a tiny open boat on huge seas, and the men's camp.. Details: Chest-up portrait of Ernest Shackleton aged 41, weathered face, frost in his stubble, wool balaclava and heavy canvas jacket, steady resolute gaze just off camera. Behind him, softly blurred and overlapping: Endurance tilted in pack ice, a small open boat on towering grey waves, upturned boats on a rocky shore, jagged snowy mountains. Cold blue and grey light.. camera: chest-up, slightly low angle. lighting: cold blue-grey dusk with a warm rim light on the face. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle",
+      "lighting": "cold blue-grey dusk with a warm rim light on the face",
+      "reason": "A resolute face set against the ice, the sea and the island camp carries the impossible distance in the words.",
+      "life_elements": [
+        "ship tilted in pack ice",
+        "small open boat on huge waves",
+        "upturned boats on a stony shore",
+        "jagged snowy mountains"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [
+      {
+        "beat_id": "3.2",
+        "template": "place_locator",
+        "why": "animation anchor has no exact Azure word timing"
+      },
+      {
+        "beat_id": "5.1",
+        "template": "place_locator",
+        "why": "place 'South Georgia' could not be resolved unambiguously"
+      },
+      {
+        "beat_id": "7.11",
+        "template": "quote_typography",
+        "why": "the narrator does not speak the quotation word for word"
+      }
+    ],
+    "resolved": [
+      {
+        "beat_id": "1.3.2",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "6.6",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 2
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 519.0666666666667,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.007,
+        "notes": []
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 74.009,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 110.011,
+        "notes": []
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 102.008,
+        "notes": []
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "009-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "No fact extracted: both source sentences are pure place description."
+        ]
+      },
+      {
+        "ask": "010-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "011-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": []
+      },
+      {
+        "ask": "012-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 76.008,
+        "notes": []
+      },
+      {
+        "ask": "013-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "014-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 140.015,
+        "notes": [
+          "The hook, reveal and title already make the same promise (ship crushed, all 28 home), and the body delivers it with the Yelcho rescue, so there are no hook or reveal changes.",
+          "No optional cuts: scenes 9 and 10 are the four rescue attempts and the peak, and none of it is a detour.",
+          "The pinned question borrowed the film's own march-or-wait choice. The replacement keeps that theme and any viewer can answer it."
+        ]
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 62.007,
+        "notes": [
+          "Every sentence checked against the cited facts and the article; all are supported. Worsley's 'found one island' leans on the article's statement that the voyage depended on his navigation."
+        ]
+      },
+      {
+        "ask": "016-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": [
+          "Only one sentence flagged: scene 4's Wild line credits him alone with a find the source gives to Wild and a crew.",
+          "Scene 6's 'Worsley had found one island' follows the source's claim that the voyage depended on his navigation; left supported."
+        ]
+      },
+      {
+        "ask": "017-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 62.007,
+        "notes": []
+      },
+      {
+        "ask": "018-settle",
+        "stage": "settle",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 6.001,
+        "notes": []
+      },
+      {
+        "ask": "019-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": [
+          "No quotation added: f122 'we must wait' is undated and does not clearly sit in a scene the narration already tells."
+        ]
+      },
+      {
+        "ask": "020-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 58.006,
+        "notes": [
+          "physical_description left empty: the facts never describe how Endurance looks (the 22.5-foot length belongs to the James Caird, not Endurance).",
+          "Montage: men cutting at the ice (early concrete moment), South Georgia sighted after 14 days of Worsley's navigation (capability), the Stromness steam whistle (threshold), so the opening shows the rescue is possible without giving away the ending.",
+          "Payoff is scene 10, not the Stromness crossing: the film's question is whether every man comes home, and only the fog lifting answers it.",
+          "Scene 8's emotion is resolve and its arc is struggle: Wild's routine holds the men together while the waiting wears them down."
+        ]
+      },
+      {
+        "ask": "021-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.004,
+        "notes": []
+      },
+      {
+        "ask": "022-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": [
+          "Hook text is 24 characters, well inside the 32 limit, to fix the earlier overflow.",
+          "Shackleton was born in 1874, so he is shown aged 41 in 1915-16."
+        ]
+      },
+      {
+        "ask": "023-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 34.004,
+        "notes": [
+          "Hook images follow facts f12, f15 and f260 only; each is a different date and place (Weddell Sea Oct 1915, South Georgia 1916, Elephant Island 30 Aug 1916).",
+          "Shackleton is shown from behind only, as the rules ask for no invented facial likeness; the Elephant Island men are an unnamed distant group."
+        ]
+      },
+      {
+        "ask": "024-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "025-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "Cut 'on a frozen sea' to fit 6.3s (17 to 13 words); both halves stay intact: the crushed ship and twenty-eight stranded men, then all of them coming home."
+        ]
+      },
+      {
+        "ask": "026-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": [
+          "Names are given as the facts write them: Worsley, Wild, McNish and Hurley appear only by surname in the facts."
+        ]
+      },
+      {
+        "ask": "027-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source gives nationality, professions and roles only. It states no heritage, ethnicity or ancestry for any listed person, so none are included."
+        ]
+      },
+      {
+        "ask": "028-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source states a lasting condition only for Aeneas Mackintosh (lost an eye), who is not in the PEOPLE list. No listed person has a stated condition, so all are omitted."
+        ]
+      },
+      {
+        "ask": "029-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 488.051,
+        "notes": [
+          "Shackleton has no registry id, so he is a null-id subject named in role_in_beat; char_001 is the event and is never drawn.",
+          "8.5 draws only the Saturday concert; hunting trips are not given a separate picture, to keep one moment per frame.",
+          "Callbacks: 6.5 to 6.1, 8.9 to 8.4, 10.5 to 3.1 (the twenty-eight men on the ice pay off at the rescue).",
+          "Wild has unknown gender in the registry, so Wild is described without pronouns."
+        ]
+      },
+      {
+        "ask": "030-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.003,
+        "notes": [
+          "2.4: put two sailors in the frame at the break so the run of no-person images ends.",
+          "8.8: moved outside the hut (continuity_04) so it is no longer a fourth interior; the candle glow carries the surgery's end.",
+          "7.3 and 9.8: closer sizes (medium, medium_close) to break the run of wides."
+        ]
+      },
+      {
+        "ask": "031-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "032-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 122.013,
+        "notes": [
+          "Reuse beats 6.5, 8.9 and 10.5 are deliberate callbacks and are not raised as repetition.",
+          "Montage.1 and montage.3 are truthful to their own facts and left unchanged."
+        ]
+      },
+      {
+        "ask": "033-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 34.003,
+        "notes": [
+          "1.5 now shows the ship's frosted bow with no person, so it no longer repeats 1.4's man at the rail.",
+          "1.2 shows men cutting at the ice (f106), and 2.1 shows the winter drift past a pressure ridge, so the two no longer repeat the same extreme-wide ship.",
+          "9.1 shows a ship stopped by the pack (f242, f245). It does not stage a whaler fetching three men, which no fact gives."
+        ]
+      },
+      {
+        "ask": "034-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": [
+          "1.4 gives no age for Shackleton because none was supplied.",
+          "1.3 keeps the chart free of lettering; place names and dates belong to the editorial overlay."
+        ]
+      },
+      {
+        "ask": "035-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "036-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "037-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": [
+          "Conservative: South Georgia, Southern Ocean and iceberg files are modern or not of the event, so left out.",
+          "a2 (departure of the James Caird) left unused because a4 fits the launch beat more directly."
+        ]
+      },
+      {
+        "ask": "038-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "039-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 36.005,
+        "notes": []
+      },
+      {
+        "ask": "040-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 50.006,
+        "notes": []
+      },
+      {
+        "ask": "041-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.006,
+        "notes": [
+          "I read all three screening sheets, the shots file and the catalogue before deciding.",
+          "Scene 5 card dropped: its rows run under the 6 LIVES graphic and over 16 s, so it would clutter. The Falklands/Deception Island choice is carried by the narration and pictures.",
+          "Scene 9 card shown as its fitting rows only (a tough trawler, the Emma). They are spoken in adjacent shots with no other graphic.",
+          "Scene 3 numbers graphics (7 DAYS, 300 DAYS) are already planned and shown, so I added nothing; I only varied the camera moves.",
+          "Feeling moments (floe splitting, fog lifting, lookout on the sea, waves) are left plain on purpose: picture, music and silence only.",
+          "Intro left as today's: the hook and title already read as the event, and no other opening or reveal earns more.",
+          "No handovers used. The only repeating pictures in scene 3 are the map-in-hands shots, held on one spoken moment, and no person is clearly shown for world_change.",
+          "Two retakes: scene-5-1#0 repeats a picture across a scene break; scene-7-1#12 shows whalers under Shackleton's quote about the three marchers."
+        ]
+      },
+      {
+        "ask": "042-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": []
+      },
+      {
+        "ask": "043-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.004,
+        "notes": []
+      },
+      {
+        "ask": "044-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 36.022,
+        "notes": [
+          "Hook 'three rescue ships in a row' rests on f242 (four attempts in all) plus the three separate refusals by the pack (f245 Southern Sky, f249 Uruguayan trawler, f252 Emma), so the fourth ship, Yelcho, is the one that gets through.",
+          "Beat 2: 'uninhabited' rests on f183/f198 (source beat 4.6); 'the ice crushed their ship' on f12; 'sailed for help in an open boat' on f202/f209.",
+          "Closure: the rescue in beat 6 is the last beat and is the payoff the hook promises. Opening emotion is 'serious' because the hook is about repeated failure while men starve."
+        ]
+      },
+      {
+        "ask": "045-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.021,
+        "notes": [
+          "short.4.1: the card's 'inspecting a boat for a journey' is not in the facts; I show Wild at the boat-hut with a nearly empty sack and an empty beach, which the line and f273 support.",
+          "short.5.2: the card repeated 5.1; I varied it to the tug itself with Shackleton from behind, so neighbouring shots differ.",
+          "Unknown looks of Allan MacDonald are kept unobtrusive; no names or text are rendered."
+        ]
+      },
+      {
+        "ask": "046-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "No animation offered, so none added.",
+          "Hook and loop shots left plain on purpose.",
+          "Only short.2.2 is retaken: it failed review and does not show the ship being crushed."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.81,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.208,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.547,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.723,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.202,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.293,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.45,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.109,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.746,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.725,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.415,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.638,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 0.794,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.274,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.184,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.295,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.057,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.217,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.33,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 0.955,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.709,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.879,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.065,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.55,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.279,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.424,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.789,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.892,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.155,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.327,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.405,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.707,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.198,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.043,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.332,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.135,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.513,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.715,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.426,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.093,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.961,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.887,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 5.519,
+        "success": true
+      },
+      {
+        "stage": "dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.833,
+        "success": true
+      }
+    ],
+    "answered": 46,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2613.6271725180004,
+  "peak_rss_mib": 7887.2734375,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}

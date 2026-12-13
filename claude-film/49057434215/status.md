@@ -1,7 +1,7 @@
-# Run status at 2026-12-13 03:45:03 UTC
+# Run status at 2026-12-13 03:50:07 UTC
 
-- Job running for 1h05m
-- Director deadline in 1h39m
+- Job running for 1h11m
+- Director deadline in 1h33m
 - Film run: running
 - Director: running, 46 asks answered
 - Waiting asks: none
@@ -83,20 +83,6 @@
 
 ## End of the run log
 ```
-2026-12-13 03:41:40,803 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:43,430 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:46,511 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:46,805 - INFO - render_main.py:802 - Completed segment 4/12
-2026-12-13 03:41:46,811 - INFO - render_main.py:376 - Rendering segment 8/12: scene-7-1 (62.77s)
-2026-12-13 03:41:47,424 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:51,598 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:52,523 - INFO - face_placement.py:63 - Face detected at (980,364) 124x124
-2026-12-13 03:41:59,633 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:41:59,706 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:01,732 - INFO - render_main.py:802 - Completed segment 6/12
-2026-12-13 03:42:01,735 - INFO - render_main.py:376 - Rendering segment 9/12: scene-8-1 (48.30s)
-2026-12-13 03:42:04,032 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-13 03:42:07,972 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-13 03:42:10,157 - INFO - face_placement.py:63 - Face detected at (431,213) 178x178
 2026-12-13 03:42:13,489 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-13 03:42:15,001 - INFO - face_placement.py:63 - Face detected at (1300,360) 218x218
@@ -143,4 +129,18 @@
 2026-12-13 03:44:25,195 INFO Director: ask 046-short_cut answered after 16s; notes: ['No animation offered, so none added.', 'Hook and loop shots left plain on purpose.', 'Only short.2.2 is retaken: it failed review and does not show the ship being crushed.']
 2026-12-13 03:44:41,153 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-13 03:44:45,084 INFO Short music bed at -21.7 dB (24.0 LU under the narration)
+2026-12-13 03:45:29,230 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:45:51,405 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:45:55,002 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:45:59,514 - INFO - face_placement.py:63 - Face detected at (732,157) 395x395
+2026-12-13 03:46:02,965 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-13 03:46:05,812 - INFO - render_main.py:802 - Completed segment 10/12
+2026-12-13 03:46:52,504 INFO Main final assembly and verification: 46.45s
+::notice title=Film edit::Edit (edit_decisions, from model): 28 shots given choices, 0 text recipes, 13 archive photos, 0 cut-ins, 1 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 2 made (place_locator, place_locator), 3 rejected: 1x animation anchor has no exact Azure word timing | 1x place 'South Georgia' could not be resolved unambiguously | 1x the narrator does not speak the quotation word for word%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-13 03:47:28,007 INFO Short video encode and mix: 162.92s
+2026-12-13 03:47:34,297 INFO Short mastered to -14.0 LUFS
+2026-12-13 03:47:34,297 INFO Short mastering timing: measure 1.85s, encode 4.12s, verify 0.32s, correction 0.00s
+2026-12-13 03:47:34,297 INFO Derived mini-story Short written to /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/teaser_short.mp4 (37.9s, 12 shots)
+2026-12-13 03:47:34,325 INFO Grip Short built: /tmp/video-output/runs/20261213T030317Z-5fce20935bd5/teaser_short.mp4
+2026-12-13 03:47:34,596 INFO No face detected; falling back to upper-third framing
 ```
