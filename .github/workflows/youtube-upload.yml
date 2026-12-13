@@ -29,6 +29,10 @@ on:
         description: Show what would be sent; upload nothing
         type: boolean
         default: false
+      test_only:
+        description: Upload only a 5-second blank clip, unlisted, titled "test" (checks the sign-in)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -57,10 +61,18 @@ jobs:
       - name: Install the upload's few packages
         run: pip install azure-storage-blob==12.25.1 requests==2.33.0
 
+      - name: Make the 5-second test clip
+        if: ${{ inputs.test_only }}
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          ffmpeg -loglevel error -f lavfi -i color=c=black:s=1080x1920:d=5 -f lavfi -i anullsrc=r=48000:cl=stereo \
+            -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac /tmp/test.mp4
+
       - name: Upload to YouTube as unlisted
         env:
           STORAGE_FOLDER: ${{ inputs.storage_folder }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
+          TEST_ONLY: ${{ inputs.test_only && 'true' || 'false' }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
@@ -79,7 +91,9 @@ jobs:
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
         run: |
           args=()
-          if [ -n "$STORAGE_FOLDER" ]; then
+          if [ "$TEST_ONLY" = "true" ]; then
+            args+=(--test /tmp/test.mp4)
+          elif [ -n "$STORAGE_FOLDER" ]; then
             args+=(--storage-folder "$STORAGE_FOLDER")
           else
             args+=(--latest)
