@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 film, font_path, out = Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3])
 REVEAL_START, REVEAL_END = 6.37, 10.17      # the reveal shot in today's cut
-WIDE_AT = 12.3                              # scene 1's opening shot: the Everest massif
+WIDE_AT = 14.2                              # scene 1 opening shot, after its circled 1953 callout ends (13.96 s)
 DATE, NAME = '29 MAY 1953', 'THE FIRST ASCENT OF EVEREST'
 W, H, FPS = 1920, 1080, 30
 out.mkdir(parents=True, exist_ok=True)
