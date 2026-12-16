@@ -1,0 +1,40 @@
+{
+ "round": 2,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 1",
+   "sentence": "Only the year before, a Swiss team climbing from Nepal had set a new altitude record, about 28,199 feet up, and still came home without the summit.",
+   "kind": "code",
+   "issue": "the number '28,199' is in neither its facts nor the article"
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 1049,
+  "seconds": 432,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 86,
+  "seconds": 34,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": null,
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

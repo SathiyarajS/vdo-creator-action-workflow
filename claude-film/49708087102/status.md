@@ -1,9 +1,9 @@
-# Run status at 2026-12-16 03:23:32 UTC
+# Run status at 2026-12-16 03:28:36 UTC
 
-- Job running for 10m26s
-- Director deadline in 2h34m
-- Director: running, 12 asks answered
-- Waiting asks: 013-repair (waiting 0m16s)
+- Job running for 15m30s
+- Director deadline in 2h29m
+- Director: running, 15 asks answered
+- Waiting asks: none
 
 ## Steps
 **route**: completed skipped
@@ -49,12 +49,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:15:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
-2026-12-16 03:15:11Z ask 001-suitability written (18427 chars, 0 attachments); waiting
-2026-12-16 03:15:23Z ask 001-suitability answered after 12s
-2026-12-16 03:15:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
-2026-12-16 03:15:24Z ask 002-ledger written (14034 chars, 0 attachments); waiting
-2026-12-16 03:15:24Z ask 003-ledger written (29997 chars, 0 attachments); waiting
 2026-12-16 03:15:44Z ask 002-ledger answered after 20s; notes: ['Extraction only; no taste rules broken.']
 2026-12-16 03:16:18Z ask 003-ledger answered after 54s; notes: ['Extraction only; no taste rules were at stake.']
 2026-12-16 03:16:18Z ask 004-ledger written (11926 chars, 0 attachments); waiting
@@ -78,4 +72,11 @@
 2026-12-16 03:22:42Z ask 012-table_read answered after 16s
 2026-12-16 03:23:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
 2026-12-16 03:23:16Z ask 013-repair written (87388 chars, 0 attachments); waiting
+2026-12-16 03:25:42Z ask 013-repair answered after 146s; notes: ["The hook, title and thumbnail all promise the coded 'snow conditions bad' message. The closing pays it off, so the packaging stays as it is.", "The pinned question borrowed Bourdillon and Evans's circumstances. The replacement keeps the film's theme, the many people behind two men on top, and any viewer can answer it.", "The description said Hillary and Tenzing were 'roped together after a crevasse rescue', which reads as if the rescue came just before the summit. It now states the summit and, separately, the earlier rescue. 'Three days later' is 26 to 29 May, both sourced.", 'No optional cuts. The photo exchange, the dispute over who was first and the runner chain are all essential or part of the payoff.', "No closing fix. 'It read like a team in retreat' is a fair reading of the message's literal words, and it sets up the final line."]
+2026-12-16 03:26:07Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:26:07Z ask 014-fact_check written (51081 chars, 0 attachments); waiting
+2026-12-16 03:27:01Z ask 014-fact_check answered after 54s
+2026-12-16 03:27:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:27:34Z ask 015-fact_check written (51111 chars, 0 attachments); waiting
+2026-12-16 03:28:32Z ask 015-fact_check answered after 58s
 ```
