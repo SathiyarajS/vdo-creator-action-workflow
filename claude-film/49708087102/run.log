@@ -58,3 +58,15 @@
 2026-12-16 03:47:13,989 INFO Archive film search (Tenzing Norgay) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
 2026-12-16 03:47:20,302 INFO Director: ask 034-archive_match written (19024 chars, 0 attachments); waiting
 2026-12-16 03:47:28,303 INFO Director: ask 034-archive_match answered after 8s; notes: ['The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it.']
+2026-12-16 03:49:53,770 WARNING Image provider 1 refused beat 5.4.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_0b2df6674592468294533df54a587dcb. safety_violations=[viole
+2026-12-16 03:52:45,649 INFO Face detected at (515,196) 356x356
+2026-12-16 03:52:45,736 INFO Face detected at (491,162) 243x243
+2026-12-16 03:52:45,857 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:52:59,975 INFO Face detected at (832,176) 295x295
+2026-12-16 03:53:00,050 INFO Face detected at (991,215) 253x253
+2026-12-16 03:53:00,176 INFO Face detected at (1153,136) 275x275
+2026-12-16 03:53:00,318 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:53:14,648 INFO Face detected at (750,214) 340x340
+2026-12-16 03:53:14,798 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:53:29,359 INFO Face detected at (834,210) 308x308
+2026-12-16 03:53:39,233 INFO Director: ask 035-picture_review written (23419 chars, 7 attachments); waiting

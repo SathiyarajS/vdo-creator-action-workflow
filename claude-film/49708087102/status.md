@@ -1,10 +1,10 @@
-# Run status at 2026-12-16 03:48:50 UTC
+# Run status at 2026-12-16 03:53:53 UTC
 
-- Job running for 35m44s
-- Director deadline in 2h09m
+- Job running for 40m47s
+- Director deadline in 2h04m
 - Film run: running
 - Director: running, 34 asks answered
-- Waiting asks: none
+- Waiting asks: 035-picture_review (waiting 0m14s)
 
 ## Steps
 **route**: completed skipped
@@ -50,7 +50,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:31:37Z ask 020-poster written (157050 chars, 0 attachments); waiting
 2026-12-16 03:32:09Z ask 020-poster answered after 32s; notes: ['Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15.']
 2026-12-16 03:32:11Z ask 021-montage written (323857 chars, 0 attachments); waiting
 2026-12-16 03:32:41Z ask 021-montage answered after 30s; notes: ['Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places.']
@@ -80,22 +79,11 @@
 2026-12-16 03:46:34Z ask 033-prompt_writer answered after 24s
 2026-12-16 03:47:20Z ask 034-archive_match written (19024 chars, 0 attachments); waiting
 2026-12-16 03:47:28Z ask 034-archive_match answered after 8s; notes: ['The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it.']
+2026-12-16 03:53:39Z ask 035-picture_review written (23419 chars, 7 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-12-16 03:30:31,108 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
-2026-12-16 03:30:31,917 INFO Run 20261216T033031Z-cfb72ae5398b: selected The First Ascent of Everest
-2026-12-16 03:30:32,460 INFO Verified The First Ascent of Everest -> 1953 British Mount Everest expedition via wikidata Q4567715
-2026-12-16 03:30:33,255 WARNING No free Commons portrait for The First Ascent of Everest (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
-2026-12-16 03:30:33,256 INFO Verified source and portrait; generating grounded script
-2026-12-16 03:30:33,259 INFO Director: ask 018-idea_check written (70298 chars, 0 attachments); waiting
-2026-12-16 03:30:59,263 INFO Director: ask 018-idea_check answered after 26s; notes: ['No contradictions with the facts found; the narration already lands, so no edits.', "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).", "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."]
-2026-12-16 03:30:59,282 INFO Director: ask 019-screenplay written (18775 chars, 0 attachments); waiting
-2026-12-16 03:31:37,287 INFO Director: ask 019-screenplay answered after 38s; notes: ['Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.', 'Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak.']
-2026-12-16 03:31:37,539 INFO Director: ask 020-poster written (157050 chars, 0 attachments); waiting
-2026-12-16 03:32:09,543 INFO Director: ask 020-poster answered after 32s; notes: ['Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15.']
-2026-12-16 03:32:11,261 INFO Director: ask 021-montage written (323857 chars, 0 attachments); waiting
 2026-12-16 03:32:41,266 INFO Director: ask 021-montage answered after 30s; notes: ['Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places.']
 2026-12-16 03:32:41,271 INFO Length plan: 132 ledger facts -> 1022 words, 300-360s
 2026-12-16 03:32:55,397 INFO Estimated timings for 6 untimed word(s): called a third and last attempt
@@ -144,4 +132,16 @@
 2026-12-16 03:47:13,989 INFO Archive film search (Tenzing Norgay) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
 2026-12-16 03:47:20,302 INFO Director: ask 034-archive_match written (19024 chars, 0 attachments); waiting
 2026-12-16 03:47:28,303 INFO Director: ask 034-archive_match answered after 8s; notes: ['The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it.']
+2026-12-16 03:49:53,770 WARNING Image provider 1 refused beat 5.4.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_0b2df6674592468294533df54a587dcb. safety_violations=[viole
+2026-12-16 03:52:45,649 INFO Face detected at (515,196) 356x356
+2026-12-16 03:52:45,736 INFO Face detected at (491,162) 243x243
+2026-12-16 03:52:45,857 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:52:59,975 INFO Face detected at (832,176) 295x295
+2026-12-16 03:53:00,050 INFO Face detected at (991,215) 253x253
+2026-12-16 03:53:00,176 INFO Face detected at (1153,136) 275x275
+2026-12-16 03:53:00,318 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:53:14,648 INFO Face detected at (750,214) 340x340
+2026-12-16 03:53:14,798 INFO No face detected; falling back to upper-third framing
+2026-12-16 03:53:29,359 INFO Face detected at (834,210) 308x308
+2026-12-16 03:53:39,233 INFO Director: ask 035-picture_review written (23419 chars, 7 attachments); waiting
 ```
