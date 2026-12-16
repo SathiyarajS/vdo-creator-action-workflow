@@ -1,9 +1,9 @@
-# Run status at 2026-12-16 03:18:29 UTC
+# Run status at 2026-12-16 03:23:32 UTC
 
-- Job running for 5m23s
-- Director deadline in 2h39m
-- Director: running, 10 asks answered
-- Waiting asks: 011-article_sweep (waiting 0m05s)
+- Job running for 10m26s
+- Director deadline in 2h34m
+- Director: running, 12 asks answered
+- Waiting asks: 013-repair (waiting 0m16s)
 
 ## Steps
 **route**: completed skipped
@@ -24,9 +24,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (9s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (240s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -41,6 +41,7 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 64. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **guard**: completed skipped
@@ -71,4 +72,10 @@
 2026-12-16 03:17:43Z ask 010-dossier written (84185 chars, 0 attachments); waiting
 2026-12-16 03:18:23Z ask 010-dossier answered after 40s; notes: ["Facts f93, f111 and f113 are placed late as aftermath; f113 'later that year' is kept with the honours.", "Tenzing is counted sixth in f33 but 'six times previously' in f103; the writer should avoid a number."]
 2026-12-16 03:18:23Z ask 011-article_sweep written (29423 chars, 0 attachments); waiting
+2026-12-16 03:19:07Z ask 011-article_sweep answered after 44s
+2026-12-16 03:22:26Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:22:26Z ask 012-table_read written (9920 chars, 0 attachments); waiting
+2026-12-16 03:22:42Z ask 012-table_read answered after 16s
+2026-12-16 03:23:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:23:16Z ask 013-repair written (87388 chars, 0 attachments); waiting
 ```
