@@ -1,10 +1,10 @@
-# Run status at 2026-12-16 03:38:43 UTC
+# Run status at 2026-12-16 03:43:46 UTC
 
-- Job running for 25m37s
-- Director deadline in 2h19m
+- Job running for 30m40s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 24 asks answered
-- Waiting asks: 025-shot_cards (waiting 5m05s)
+- Director: running, 27 asks answered
+- Waiting asks: 028-visual_reviewer (waiting 0m48s)
 
 ## Steps
 **route**: completed skipped
@@ -50,12 +50,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:23:16Z ask 013-repair written (87388 chars, 0 attachments); waiting
-2026-12-16 03:25:42Z ask 013-repair answered after 146s; notes: ["The hook, title and thumbnail all promise the coded 'snow conditions bad' message. The closing pays it off, so the packaging stays as it is.", "The pinned question borrowed Bourdillon and Evans's circumstances. The replacement keeps the film's theme, the many people behind two men on top, and any viewer can answer it.", "The description said Hillary and Tenzing were 'roped together after a crevasse rescue', which reads as if the rescue came just before the summit. It now states the summit and, separately, the earlier rescue. 'Three days later' is 26 to 29 May, both sourced.", 'No optional cuts. The photo exchange, the dispute over who was first and the runner chain are all essential or part of the payoff.', "No closing fix. 'It read like a team in retreat' is a fair reading of the message's literal words, and it sets up the final line."]
-2026-12-16 03:26:07Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
-2026-12-16 03:26:07Z ask 014-fact_check written (51081 chars, 0 attachments); waiting
-2026-12-16 03:27:01Z ask 014-fact_check answered after 54s
-2026-12-16 03:27:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
 2026-12-16 03:27:34Z ask 015-fact_check written (51111 chars, 0 attachments); waiting
 2026-12-16 03:28:32Z ask 015-fact_check answered after 58s
 2026-12-16 03:28:37Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
@@ -80,6 +74,12 @@
 2026-12-16 03:33:29Z ask 024-character_registry written (18479 chars, 0 attachments); waiting
 2026-12-16 03:33:37Z ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
 2026-12-16 03:33:37Z ask 025-shot_cards written (59765 chars, 0 attachments); waiting
+2026-12-16 03:41:01Z ask 025-shot_cards answered after 444s; notes: ['Tenzing, Hillary and Hunt have no registry ids, so they carry character_id null and are named in role_in_beat.', "Scene 2 reuses earlier pictures for the lines about Shipton's fate and the loyal climbers to avoid a run of identical committee rooms.", "Scene 6 holds the summit as one beat (intensity 5) as the film's payoff."]
+2026-12-16 03:41:01Z ask 026-visual_director written (77051 chars, 0 attachments); waiting
+2026-12-16 03:42:37Z ask 026-visual_director answered after 96s; notes: ['2.4 and 8.9 now own new images instead of reusing beats that own none.', '1.4 now shows small roped climbers under the flank; 3.9, 4.3 and 7.3 change scale.']
+2026-12-16 03:42:37Z ask 027-shot_prompts written (23973 chars, 0 attachments); waiting
+2026-12-16 03:42:58Z ask 027-shot_prompts answered after 20s
+2026-12-16 03:42:58Z ask 028-visual_reviewer written (151228 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -110,4 +110,11 @@
 2026-12-16 03:33:29,843 INFO Director: ask 024-character_registry written (18479 chars, 0 attachments); waiting
 2026-12-16 03:33:37,844 INFO Director: ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
 2026-12-16 03:33:37,849 INFO Director: ask 025-shot_cards written (59765 chars, 0 attachments); waiting
+2026-12-16 03:41:01,908 INFO Director: ask 025-shot_cards answered after 444s; notes: ['Tenzing, Hillary and Hunt have no registry ids, so they carry character_id null and are named in role_in_beat.', "Scene 2 reuses earlier pictures for the lines about Shipton's fate and the loyal climbers to avoid a run of identical committee rooms.", "Scene 6 holds the summit as one beat (intensity 5) as the film's payoff."]
+2026-12-16 03:41:01,936 WARNING Visual direction validation found 17 issue(s); running one bounded Director repair
+2026-12-16 03:41:01,939 INFO Director: ask 026-visual_director written (77051 chars, 0 attachments); waiting
+2026-12-16 03:42:37,952 INFO Director: ask 026-visual_director answered after 96s; notes: ['2.4 and 8.9 now own new images instead of reusing beats that own none.', '1.4 now shows small roped climbers under the flank; 3.9, 4.3 and 7.3 change scale.']
+2026-12-16 03:42:37,998 INFO Director: ask 027-shot_prompts written (23973 chars, 0 attachments); waiting
+2026-12-16 03:42:58,001 INFO Director: ask 027-shot_prompts answered after 20s
+2026-12-16 03:42:58,019 INFO Director: ask 028-visual_reviewer written (151228 chars, 0 attachments); waiting
 ```

@@ -268,6 +268,40 @@
    "notes": [
     "The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."
    ]
+  },
+  {
+   "ask": "025-shot_cards",
+   "stage": "shot_cards",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 444.059,
+   "notes": [
+    "Tenzing, Hillary and Hunt have no registry ids, so they carry character_id null and are named in role_in_beat.",
+    "Scene 2 reuses earlier pictures for the lines about Shipton's fate and the loyal climbers to avoid a run of identical committee rooms.",
+    "Scene 6 holds the summit as one beat (intensity 5) as the film's payoff."
+   ]
+  },
+  {
+   "ask": "026-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 96.013,
+   "notes": [
+    "2.4 and 8.9 now own new images instead of reusing beats that own none.",
+    "1.4 now shows small roped climbers under the flank; 3.9, 4.3 and 7.3 change scale."
+   ]
+  },
+  {
+   "ask": "027-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": []
   }
  ],
  "vision_calls": []
