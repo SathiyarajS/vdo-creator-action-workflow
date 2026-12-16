@@ -1,0 +1,44 @@
+name: Demo - event name reveal
+
+# Runs only on the claude/event-reveal-demo branch. Renders today's Everest reveal as it
+# is and full screen over the film's own wide shot, and commits the results to this
+# branch under demo/out. Not part of the pipeline; delete the branch when done.
+
+on:
+  push:
+    branches: [claude/event-reveal-demo]
+    paths: [demo/render_reveal_demo.py, .github/workflows/demo-reveal.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the font the reveal uses
+        uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: main
+          path: vc
+          sparse-checkout: assets/fonts
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Render
+        run: |
+          command -v ffmpeg >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; }
+          pip install -q pillow numpy
+          curl -sSf -o /tmp/film.mp4 "https://ssblobytdata.blob.core.windows.net/public-uploads/youtube/2026-12-16-the-first-ascent-of-everest/motivational_video.mp4"
+          python demo/render_reveal_demo.py /tmp/film.mp4 vc/assets/fonts/BebasNeue-Bold.ttf demo/out
+      - name: Commit the results to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add demo/out
+          git commit -m "Demo renders"
+          git push
