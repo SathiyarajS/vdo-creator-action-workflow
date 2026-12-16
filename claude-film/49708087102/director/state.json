@@ -372,6 +372,49 @@
    "notes": [
     "The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it."
    ]
+  },
+  {
+   "ask": "035-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": []
+  },
+  {
+   "ask": "036-edit_decisions",
+   "stage": "edit_decisions",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
+  },
+  {
+   "ask": "037-final_cut",
+   "stage": "final_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 36.005,
+   "notes": [
+    "Opening: freeze, since the film's first picture is the two climbers on top; reveal: date_strike 29 MAY 1953, the day is the event.",
+    "Cards: scene 4 shown only as its two fitting rows (the third pair is spoken too late); scene 8 kept whole.",
+    "Feeling shots (the fall and the hold, the summit) get no graphic. Quote animations and existing year/number callouts kept.",
+    "One retake: modern puffer jackets in scene-4-1#0 are the wrong era."
+   ]
+  },
+  {
+   "ask": "038-final_cut",
+   "stage": "final_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The ask gave no narration or shot timings. The one failed effect was a year on scene-1-1#2 spoken too late to read. I can't correct it without the words, so I left effects out."
+   ]
   }
  ],
  "vision_calls": [
@@ -394,6 +437,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 3.239,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.456,
    "success": true
   }
  ]
