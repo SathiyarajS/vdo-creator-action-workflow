@@ -31,3 +31,30 @@
 2026-12-16 03:42:37,998 INFO Director: ask 027-shot_prompts written (23973 chars, 0 attachments); waiting
 2026-12-16 03:42:58,001 INFO Director: ask 027-shot_prompts answered after 20s
 2026-12-16 03:42:58,019 INFO Director: ask 028-visual_reviewer written (151228 chars, 0 attachments); waiting
+2026-12-16 03:44:20,030 INFO Director: ask 028-visual_reviewer answered after 82s
+2026-12-16 03:44:20,033 INFO Director: ask 029-visual_director written (52615 chars, 0 attachments); waiting
+2026-12-16 03:45:12,040 INFO Director: ask 029-visual_director answered after 52s; notes: ["1.1 moves to a porters' hillside trail, 1.3 becomes an empty valley view of the distant peak, 1.4 becomes a 1924 rope and ice axe object, so the first four beats no longer repeat small roped climbers.", '2.4 becomes a close object shot of a single sheet and pen, not Shipton at the table again.', '6.6 becomes the axe biting a step; 6.8 becomes the lump seen wider with the figure going round it.', '8.3 shows the men waiting at Advance Base; 8.9 shows the wireless set at Namche, so neither repeats the previous picture.']
+2026-12-16 03:45:12,078 INFO Director: ask 030-prompt_writer written (15144 chars, 0 attachments); waiting
+2026-12-16 03:45:26,080 INFO Director: ask 030-prompt_writer answered after 14s
+2026-12-16 03:45:26,082 INFO Director: ask 031-prompt_writer written (19453 chars, 0 attachments); waiting
+2026-12-16 03:45:52,085 INFO Director: ask 031-prompt_writer answered after 26s
+2026-12-16 03:45:52,088 INFO Director: ask 032-prompt_writer written (19581 chars, 0 attachments); waiting
+2026-12-16 03:46:10,090 INFO Director: ask 032-prompt_writer answered after 18s
+2026-12-16 03:46:10,092 INFO Director: ask 033-prompt_writer written (18889 chars, 0 attachments); waiting
+2026-12-16 03:46:34,095 INFO Director: ask 033-prompt_writer answered after 24s
+2026-12-16 03:46:50,467 WARNING Image provider 1 refused beat ?; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_75a688e87180436e82ca79c0fdd699d7.
+2026-12-16 03:47:09,195 INFO Generated portrait for The First Ascent of Everest from the story's identity
+2026-12-16 03:47:09,202 INFO Director pauses placed: 3
+2026-12-16 03:47:09,202 WARNING Hook narration runs 7.35s, past the 5.3s planned name reveal
+2026-12-16 03:47:09,204 WARNING Beat 2.5 runs 8.1s and has no usable split point; holding the frame
+2026-12-16 03:47:09,205 WARNING Beat 3.1 runs 7.6s and has no usable split point; holding the frame
+2026-12-16 03:47:10,622 INFO Archive search (story 'South Summit') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:10,867 INFO Archive search (story 'Hillary and Tenzing') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:11,986 INFO Archive search (story 'George Mallory') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:12,237 INFO Archive search (story 'Tenzing Norgay') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:12,237 INFO Archive search: story terms ['South Summit', 'Hillary and Tenzing', 'George Band', 'George Mallory', 'Tenzing Norgay']
+2026-12-16 03:47:12,692 INFO Archive film search (1953 British Mount Everest expedition) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:13,825 INFO Archive film search (George Mallory) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:13,989 INFO Archive film search (Tenzing Norgay) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-16 03:47:20,302 INFO Director: ask 034-archive_match written (19024 chars, 0 attachments); waiting
+2026-12-16 03:47:28,303 INFO Director: ask 034-archive_match answered after 8s; notes: ['The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it.']

@@ -302,7 +302,99 @@
    "answered": true,
    "seconds": 20.003,
    "notes": []
+  },
+  {
+   "ask": "028-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 82.011,
+   "notes": []
+  },
+  {
+   "ask": "029-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.007,
+   "notes": [
+    "1.1 moves to a porters' hillside trail, 1.3 becomes an empty valley view of the distant peak, 1.4 becomes a 1924 rope and ice axe object, so the first four beats no longer repeat small roped climbers.",
+    "2.4 becomes a close object shot of a single sheet and pen, not Shipton at the table again.",
+    "6.6 becomes the axe biting a step; 6.8 becomes the lump seen wider with the figure going round it.",
+    "8.3 shows the men waiting at Advance Base; 8.9 shows the wireless set at Namche, so neither repeats the previous picture."
+   ]
+  },
+  {
+   "ask": "030-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
+  },
+  {
+   "ask": "031-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 26.003,
+   "notes": []
+  },
+  {
+   "ask": "032-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
+  },
+  {
+   "ask": "033-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 24.003,
+   "notes": []
+  },
+  {
+   "ask": "034-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.652,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.291,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.239,
+   "success": true
+  }
+ ]
 }
