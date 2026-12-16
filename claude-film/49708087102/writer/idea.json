@@ -9,69 +9,202 @@
  "origin": "director",
  "hook": "Two men reached the highest point on Earth. The message sent home began: snow conditions bad.",
  "hook_shape": "feat",
- "hook_fact_ids": ["f105", "f57", "f63"],
+ "hook_fact_ids": [
+  "f105",
+  "f57",
+  "f63"
+ ],
  "reveal": "This was the first ascent of Everest.",
- "reveal_fact_ids": ["f1"],
+ "reveal_fact_ids": [
+  "f1"
+ ],
  "story_scope": {
   "scope": "event_sequence",
-  "events": ["Britain's last chance and the change of leader", "the approach and the crevasse rescue", "Hunt's three-assault plan", "Bourdillon and Evans turned back at the South Summit", "Hillary and Tenzing reach the summit", "the coded message reaches London"],
-  "fact_ids": ["f15", "f11", "f56", "f13", "f16", "f17", "f12", "f14", "f20", "f33", "f34", "f91", "f104", "f37", "f39", "f40", "f48", "f129", "f50", "f52", "f53", "f54", "f57", "f81", "f82", "f83", "f85", "f58", "f59", "f61", "f62", "f63", "f64", "f65"],
+  "events": [
+   "Britain's last chance and the change of leader",
+   "the approach and the crevasse rescue",
+   "Hunt's three-assault plan",
+   "Bourdillon and Evans turned back at the South Summit",
+   "Hillary and Tenzing reach the summit",
+   "the coded message reaches London"
+  ],
+  "fact_ids": [
+   "f15",
+   "f11",
+   "f56",
+   "f13",
+   "f16",
+   "f17",
+   "f12",
+   "f14",
+   "f20",
+   "f33",
+   "f34",
+   "f91",
+   "f104",
+   "f37",
+   "f39",
+   "f40",
+   "f48",
+   "f129",
+   "f50",
+   "f52",
+   "f53",
+   "f54",
+   "f57",
+   "f81",
+   "f82",
+   "f83",
+   "f85",
+   "f58",
+   "f59",
+   "f61",
+   "f62",
+   "f63",
+   "f64",
+   "f65"
+  ],
   "reason": "The film is one climb with a deadline: the stakes, the plan, the near miss, the summit and the message that carried it out; nothing before 1952 is needed beyond one line of context."
  },
  "scenes": [
   {
    "title": "One year left",
-   "narration": "It was 1953, and the British had one year left. The French had permission for the next year, and the Swiss for the year after. Fail now, and the British would not get another chance until 1956 or later. Eight expeditions had already tried the mountain. One of them ended with George Mallory vanishing on its slopes. Only the year before, a Swiss team climbing from Nepal had set a new altitude record, about 8,595 metres up, and still came home without the summit. Climbing with them was a Sherpa named Tenzing Norgay.",
-   "fact_ids": ["f15", "f1", "f8", "f11", "f56", "f101"],
+   "narration": "It was 1953, and the British had one year left. The French had permission for the next year, and the Swiss for the year after. Fail now, and the British would not get another chance until 1956 or later. Eight expeditions had already tried the mountain. One of them ended with George Mallory vanishing on its slopes. Climbing with them was a Sherpa named Tenzing Norgay.",
+   "fact_ids": [
+    "f15",
+    "f1",
+    "f8",
+    "f11",
+    "f56",
+    "f101"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "when", "words": "not get another chance until 1956", "why": "The deadline is the stakes: France next, then Switzerland, Britain not until 1956."},
-    {"job": "how_much", "words": "about 28,199 feet up", "why": "The Swiss record shows how close others had already come."},
-    {"job": "who", "words": "a Sherpa named Tenzing Norgay", "why": "Plants Tenzing's face before he returns as the sirdar."}
+    {
+     "job": "when",
+     "words": "not get another chance until 1956",
+     "why": "The deadline is the stakes: France next, then Switzerland, Britain not until 1956."
+    },
+    {
+     "job": "who",
+     "words": "a Sherpa named Tenzing Norgay",
+     "why": "Plants Tenzing's face before he returns as the sirdar."
+    }
    ],
    "explainer": null
   },
   {
    "title": "The wrong leader",
    "narration": "Eric Shipton was widely expected to lead. He had led the British reconnaissance from Nepal in 1951, and most of the climbers came from his last team. But the summer after, Shipton told the committee of his \"abhorrence of a competitive element in mountaineering\". That line, the climber George Band said, \"sealed his own fate\". The invitation went instead to John Hunt, an army colonel on the staff of Allied headquarters in Europe. Hunt was surprised. The committee wanted his experience of military leadership, together with his record as a climber. Several climbers, loyal to Shipton, were unhappy he had been replaced. Among those most opposed was a New Zealander, Edmund Hillary. Hunt won him over, with his personality, and by admitting the change had been badly handled.",
-   "fact_ids": ["f13", "f16", "f17", "f12", "f14", "f18", "f20"],
+   "fact_ids": [
+    "f13",
+    "f16",
+    "f17",
+    "f12",
+    "f14",
+    "f18",
+    "f20"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "what_it_said", "words": "abhorrence of a competitive element in mountaineering", "why": "Shipton's own written words are what cost him the job."},
-    {"job": "contrast", "words": "an invitation went instead to John Hunt", "why": "The expected leader and the surprise choice side by side."},
-    {"job": "who", "words": "a New Zealander, Edmund Hillary", "why": "Introduces Hillary as a doubter before he becomes the climber."}
+    {
+     "job": "what_it_said",
+     "words": "abhorrence of a competitive element in mountaineering",
+     "why": "Shipton's own written words are what cost him the job."
+    },
+    {
+     "job": "contrast",
+     "words": "an invitation went instead to John Hunt",
+     "why": "The expected leader and the surprise choice side by side."
+    },
+    {
+     "job": "who",
+     "words": "a New Zealander, Edmund Hillary",
+     "why": "Introduces Hillary as a doubter before he becomes the climber."
+    }
    ],
    "explainer": null
   },
   {
    "title": "The rope and the ice axe",
    "narration": "In Kathmandu, twenty Sherpas arrived to carry loads high onto the mountain. Their leader, their sirdar, was Tenzing. He had first come to Everest in 1935, at twenty, as a porter. By then, according to George Band, he was \"a mountaineer of world standing\". The embassy offered Tenzing a bed. The other Sherpas were expected to sleep on the floor of the embassy garage. The next day, in protest at the lack of respect, they urinated in front of the embassy. Then the column moved out: in the end, over four hundred men, with ten thousand pounds of baggage. On the mountain, Hillary fell into a crevasse. Tenzing secured the rope with his ice axe, and stopped him before he hit the bottom. From then on, Hillary wanted Tenzing as his partner for any summit attempt.",
-   "fact_ids": ["f33", "f95", "f98", "f34", "f35", "f91", "f104"],
+   "fact_ids": [
+    "f33",
+    "f95",
+    "f98",
+    "f34",
+    "f35",
+    "f91",
+    "f104"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "contrast", "words": "a bed... the floor of the embassy garage", "why": "One Sherpa honoured, the rest slighted: the team's inequality in one picture."},
-    {"job": "how_much", "words": "over four hundred men, with ten thousand pounds of baggage", "why": "The scale of what it took to put two people high on the mountain."},
-    {"job": "feeling", "words": "Tenzing secured the rope with his ice axe", "why": "The moment the partnership is born; no graphic, just the fall and the hold."}
+    {
+     "job": "contrast",
+     "words": "a bed... the floor of the embassy garage",
+     "why": "One Sherpa honoured, the rest slighted: the team's inequality in one picture."
+    },
+    {
+     "job": "how_much",
+     "words": "over four hundred men, with ten thousand pounds of baggage",
+     "why": "The scale of what it took to put two people high on the mountain."
+    },
+    {
+     "job": "feeling",
+     "words": "Tenzing secured the rope with his ice axe",
+     "why": "The moment the partnership is born; no graphic, just the fall and the hold."
+    }
    ],
    "explainer": null
   },
   {
    "title": "Three assaults",
    "narration": "Camp by camp, the team pushed higher, until Wilfrid Noyce and the Sherpa Annullu stood above the South Col, the saddle just under 26,000 feet. Below them lay the scene of the Swiss drama. Above them rose the final pyramid of Everest itself. Now everything rode on Hunt's pairs. Tom Bourdillon and Charles Evans would go first, on experimental oxygen sets that only Bourdillon could cope with. Their goal was the South Summit, and the top if they could. The strongest pair, Hillary and Tenzing, would go second. After them, Noyce and Mike Ward. But if the first two pairs failed, the team would need days to recover its strength before what Hunt called \"a third and last attempt\".",
-   "fact_ids": ["f44", "f48", "f128", "f129", "f37", "f39", "f40"],
+   "fact_ids": [
+    "f44",
+    "f48",
+    "f128",
+    "f129",
+    "f37",
+    "f39",
+    "f40"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "where", "words": "stood above the South Col", "why": "The viewer needs to see where the last camp sits below the summit."},
-    {"job": "contrast", "words": "Below them lay the scene of the Swiss drama", "why": "Where the Swiss stopped, and what still rose above."}
+    {
+     "job": "where",
+     "words": "stood above the South Col",
+     "why": "The viewer needs to see where the last camp sits below the summit."
+    },
+    {
+     "job": "contrast",
+     "words": "Below them lay the scene of the Swiss drama",
+     "why": "Where the Swiss stopped, and what still rose above."
+    }
    ],
    "explainer": {
     "kind": "steps",
     "heading": "Hunt's pairs",
     "question": "",
     "rows": [
-     {"text": "Tom Bourdillon and Charles Evans", "status": "plain", "note": "go first", "change": null},
-     {"text": "Hillary and Tenzing", "status": "plain", "note": "strongest pair", "change": null},
-     {"text": "Noyce and Mike Ward", "status": "plain", "note": "", "change": null}
+     {
+      "text": "Tom Bourdillon and Charles Evans",
+      "status": "plain",
+      "note": "go first",
+      "change": null
+     },
+     {
+      "text": "Hillary and Tenzing",
+      "status": "plain",
+      "note": "strongest pair",
+      "change": null
+     },
+     {
+      "text": "Noyce and Mike Ward",
+      "status": "plain",
+      "note": "",
+      "change": null
+     }
     ],
     "pill": "Hunt's pairs",
     "why": "The viewer must hold the order of the pairs to feel what the first pair's result means."
@@ -80,56 +213,146 @@
   {
    "title": "Three hundred feet",
    "narration": "On 26 May, the first pair set out. Before they could start, a damaged valve on Evans' oxygen set took over an hour to fix. Then they climbed at almost a thousand feet an hour, a rate no one had managed before. At 28,000 feet, as they changed canisters, Evans' set failed again. Bourdillon could not fix it. Evans kept going, his breathing painfully laboured. At one in the afternoon they stood on the South Summit, at that time the highest summit ever climbed. They could see the way: a thin crest of snow and ice, and a step of rock. Twenty minutes later, beaten by their oxygen sets and by the clock, they turned back, exhausted. The top had been within 300 feet.",
-   "fact_ids": ["f49", "f52", "f53", "f50", "f54", "f51"],
+   "fact_ids": [
+    "f49",
+    "f52",
+    "f53",
+    "f50",
+    "f54",
+    "f51"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "how_much", "words": "The top had been within 300 feet", "why": "The gap between the South Summit and the top is the whole heartbreak."},
-    {"job": "when", "words": "At one in the afternoon", "why": "1 pm on the South Summit, turned back at 1.20: the clock beat them."},
-    {"job": "how_it_worked", "words": "a thin crest of snow and ice, and a step of rock", "why": "Shows what still lay between them and the top."}
+    {
+     "job": "how_much",
+     "words": "The top had been within 300 feet",
+     "why": "The gap between the South Summit and the top is the whole heartbreak."
+    },
+    {
+     "job": "when",
+     "words": "At one in the afternoon",
+     "why": "1 pm on the South Summit, turned back at 1.20: the clock beat them."
+    },
+    {
+     "job": "how_it_worked",
+     "words": "a thin crest of snow and ice, and a step of rock",
+     "why": "Shows what still lay between them and the top."
+    }
    ],
    "explainer": null
   },
   {
    "title": "On a tight rope",
    "narration": "Now it fell to the second pair. On 29 May, at half past six in the morning, Hillary and Tenzing left Camp Nine. By nine they were on the South Summit, where Bourdillon and Evans had stopped. You already know what lay ahead. They went on. Below the top stood a forty-foot step of rock, now called the Hillary Step. Above it, Hillary wrote, he kept \"cutting steadily\", over \"bump after bump and cornice after cornice\". \"It seemed impossible to pick it,\" he wrote, \"and time was running out.\" Then he cut around the back of one extra large lump and, \"on a tight rope from Tenzing\", climbed a gentle snow ridge to its top. It was 11:30 in the morning. They were on top of Everest.",
-   "fact_ids": ["f57", "f80", "f81", "f82", "f83", "f84", "f85", "f105"],
+   "fact_ids": [
+    "f57",
+    "f80",
+    "f81",
+    "f82",
+    "f83",
+    "f84",
+    "f85",
+    "f105"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "when", "words": "at half past six in the morning", "why": "The clock that beat the first pair now runs for the second."},
-    {"job": "what_it_said", "words": "bump after bump and cornice after cornice", "why": "Hillary's own written account, read on screen."},
-    {"job": "feeling", "words": "They were on top of Everest", "why": "The peak: hold the picture in silence."}
+    {
+     "job": "when",
+     "words": "at half past six in the morning",
+     "why": "The clock that beat the first pair now runs for the second."
+    },
+    {
+     "job": "what_it_said",
+     "words": "bump after bump and cornice after cornice",
+     "why": "Hillary's own written account, read on screen."
+    },
+    {
+     "job": "feeling",
+     "words": "They were on top of Everest",
+     "why": "The peak: hold the picture in silence."
+    }
    ],
    "explainer": null
   },
   {
    "title": "What they left on top",
    "narration": "They stayed long enough to take photographs, and to bury some sweets and a small cross in the snow. After ten minutes with his oxygen set off, Hillary said he was \"becoming rather clumsy-fingered and slow-moving\". As Tenzing told it in his autobiography, he motioned that he would take Hillary's picture. Hillary shook his head. Soon the world wanted to know which of them had stepped onto the summit first. A banner in Kathmandu showed Tenzing pulling a \"semi-conscious\" Hillary to the top. Hillary and Tenzing called it the work of the whole team. Hunt said simply, \"They reached it together, as a team.\" In 1955, in a ghost-written autobiography, Tenzing said Hillary was first. And ever after the climb, Tenzing celebrated his birthday on the 29th of May, the day they reached the top.",
-   "fact_ids": ["f58", "f59", "f106", "f107", "f77", "f78", "f110", "f79", "f93"],
+   "fact_ids": [
+    "f58",
+    "f59",
+    "f106",
+    "f107",
+    "f77",
+    "f78",
+    "f110",
+    "f79",
+    "f93"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "what_it_said", "words": "some sweets and a small cross in the snow", "why": "The small offerings left on the summit, seen up close."},
-    {"job": "contrast", "words": "Tenzing pulling a semi-conscious Hillary", "why": "The street banner against Tenzing's own account."},
-    {"job": "what_it_said", "words": "They reached it together, as a team", "why": "Hunt's answer to the question the press kept asking."}
+    {
+     "job": "what_it_said",
+     "words": "some sweets and a small cross in the snow",
+     "why": "The small offerings left on the summit, seen up close."
+    },
+    {
+     "job": "contrast",
+     "words": "Tenzing pulling a semi-conscious Hillary",
+     "why": "The street banner against Tenzing's own account."
+    },
+    {
+     "job": "what_it_said",
+     "words": "They reached it together, as a team",
+     "why": "Hunt's answer to the question the press kept asking."
+    }
    ],
    "explainer": null
   },
   {
    "title": "Snow conditions bad",
    "narration": "Back on the mountain, far below the summit, Hunt waited at Advance Base in agony and suspense. The cameraman, Tom Stobart, had the climbers coming down give no sign of success. Not until he was close enough to catch the moment on film. On 30 May, at Base Camp, the Times correspondent Jan Morris heard the news, and wrote it in code. A runner carried the message to Namche Bazaar. There, a wireless sent it on as a telegram to the British Embassy in Kathmandu. It reached London in time. By coincidence, the news was released on the morning of the coronation of Queen Elizabeth the Second, the 2nd of June. It was perhaps the last major news item delivered to the world by a runner.",
-   "fact_ids": ["f61", "f62", "f65", "f66"],
+   "fact_ids": [
+    "f61",
+    "f62",
+    "f65",
+    "f66"
+   ],
    "source_paragraphs": [],
    "visuals": [
-    {"job": "where", "words": "A runner carried the message to Namche Bazaar", "why": "The route from Base Camp on foot to Namche, by wireless to Kathmandu, then London."},
-    {"job": "when", "words": "the morning of Queen Elizabeth the Second's coronation", "why": "The news lands on the most watched morning of the year in Britain."}
+    {
+     "job": "where",
+     "words": "A runner carried the message to Namche Bazaar",
+     "why": "The route from Base Camp on foot to Namche, by wireless to Kathmandu, then London."
+    },
+    {
+     "job": "when",
+     "words": "the morning of Queen Elizabeth the Second's coronation",
+     "why": "The news lands on the most watched morning of the year in Britain."
+    }
    ],
    "explainer": {
     "kind": "steps",
     "heading": "the message",
     "question": "",
     "rows": [
-     {"text": "a runner", "status": "plain", "note": "Namche Bazaar", "change": null},
-     {"text": "a wireless", "status": "plain", "note": "Kathmandu", "change": null},
-     {"text": "London", "status": "done", "note": "in time", "change": null}
+     {
+      "text": "a runner",
+      "status": "plain",
+      "note": "Namche Bazaar",
+      "change": null
+     },
+     {
+      "text": "a wireless",
+      "status": "plain",
+      "note": "Kathmandu",
+      "change": null
+     },
+     {
+      "text": "London",
+      "status": "done",
+      "note": "in time",
+      "change": null
+     }
     ],
     "pill": "delivered by a runner",
     "why": "The relay from a mountain with no wire to a London morning is easier to follow as steps."
@@ -138,22 +361,74 @@
  ],
  "payoff_scene": 6,
  "closing": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing. It read like a team in retreat. It meant over four hundred people had put two men on top of Everest.",
- "closing_fact_ids": ["f63", "f64", "f91", "f77"],
+ "closing_fact_ids": [
+  "f63",
+  "f64",
+  "f91",
+  "f77"
+ ],
  "question": "Bourdillon and Evans turned back 300 feet from the top of Everest. Would you have turned back too?",
  "title": "The Message Said 'Snow Conditions Bad' — The First Ascent of Everest",
  "description": "In 1953 Britain had one year left before the French and the Swiss took their turns on Everest. A first pair came within 300 feet of the top and turned back. Three days later, Edmund Hillary and Tenzing Norgay, partners since Tenzing's ice axe stopped Hillary's fall into a crevasse, reached the summit at 11:30 a.m. And the message that carried the news down the mountain was written in code.",
- "tags": ["Everest", "1953 Everest expedition", "Tenzing Norgay", "Edmund Hillary", "John Hunt", "first ascent of Everest", "Sherpa", "mountaineering history", "Himalaya", "documentary", "Jan Morris", "coronation 1953"],
+ "tags": [
+  "Everest",
+  "1953 Everest expedition",
+  "Tenzing Norgay",
+  "Edmund Hillary",
+  "John Hunt",
+  "first ascent of Everest",
+  "Sherpa",
+  "mountaineering history",
+  "Himalaya",
+  "documentary",
+  "Jan Morris",
+  "coronation 1953"
+ ],
  "thumbnail_text": "HIDDEN IN BAD NEWS",
  "short": {
   "title": "The Code That Hid Everest's Summit",
   "description": "In 1953 the news that Everest had been climbed left the mountain as a weather report. Here is what each word meant.",
   "pinned_comment": "Would you have guessed what 'snow conditions bad' really meant?",
   "beats": [
-   {"label": "hook", "narration": "The news from Everest began: snow conditions bad.", "fact_ids": ["f63"]},
-   {"label": "context", "narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.", "fact_ids": ["f57", "f105", "f62"]},
-   {"label": "action", "narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.", "fact_ids": ["f62"]},
-   {"label": "pressure", "narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.", "fact_ids": ["f62", "f65"]},
-   {"label": "payoff", "narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.", "fact_ids": ["f63", "f64"]}
+   {
+    "label": "hook",
+    "narration": "The news from Everest began: snow conditions bad.",
+    "fact_ids": [
+     "f63"
+    ]
+   },
+   {
+    "label": "context",
+    "narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+    "fact_ids": [
+     "f57",
+     "f105",
+     "f62"
+    ]
+   },
+   {
+    "label": "action",
+    "narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.",
+    "fact_ids": [
+     "f62"
+    ]
+   },
+   {
+    "label": "pressure",
+    "narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.",
+    "fact_ids": [
+     "f62",
+     "f65"
+    ]
+   },
+   {
+    "label": "payoff",
+    "narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+    "fact_ids": [
+     "f63",
+     "f64"
+    ]
+   }
   ]
  },
  "ledger": {

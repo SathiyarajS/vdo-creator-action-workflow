@@ -172,6 +172,102 @@
    "answered": true,
    "seconds": 58.008,
    "notes": []
+  },
+  {
+   "ask": "016-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.008,
+   "notes": []
+  },
+  {
+   "ask": "017-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "018-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 26.004,
+   "notes": [
+    "No contradictions with the facts found; the narration already lands, so no edits.",
+    "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).",
+    "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."
+   ]
+  },
+  {
+   "ask": "019-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 38.005,
+   "notes": [
+    "Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.",
+    "Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak."
+   ]
+  },
+  {
+   "ask": "020-poster",
+   "stage": "poster",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": [
+    "Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15."
+   ]
+  },
+  {
+   "ask": "021-montage",
+   "stage": "montage",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 30.004,
+   "notes": [
+    "Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places."
+   ]
+  },
+  {
+   "ask": "022-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
+  },
+  {
+   "ask": "023-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "Only Annullu is described with an ethnic group in the source (\"the Sherpa Annullu\"). Everyone else is given only a nationality, a profession or nothing, so they are omitted."
+   ]
+  },
+  {
+   "ask": "024-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."
+   ]
   }
  ],
  "vision_calls": []

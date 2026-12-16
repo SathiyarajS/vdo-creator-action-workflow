@@ -1,9 +1,10 @@
-# Run status at 2026-12-16 03:28:36 UTC
+# Run status at 2026-12-16 03:33:39 UTC
 
-- Job running for 15m30s
-- Director deadline in 2h29m
-- Director: running, 15 asks answered
-- Waiting asks: none
+- Job running for 20m33s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 24 asks answered
+- Waiting asks: 025-shot_cards (waiting 0m01s)
 
 ## Steps
 **route**: completed skipped
@@ -26,13 +27,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (240s)
 - 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (681s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -49,28 +50,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:15:44Z ask 002-ledger answered after 20s; notes: ['Extraction only; no taste rules broken.']
-2026-12-16 03:16:18Z ask 003-ledger answered after 54s; notes: ['Extraction only; no taste rules were at stake.']
-2026-12-16 03:16:18Z ask 004-ledger written (11926 chars, 0 attachments); waiting
-2026-12-16 03:16:30Z ask 004-ledger answered after 12s; notes: ['Extraction only; no story choices made. s3 and s92 are kept as event/cost facts although they are marginal to the climb.']
-2026-12-16 03:16:31Z ask 005-ledger written (12205 chars, 0 attachments); waiting
-2026-12-16 03:16:51Z ask 005-ledger answered after 20s; notes: ['Extraction only; no taste rules broken.']
-2026-12-16 03:16:51Z ask 006-ledger written (7706 chars, 0 attachments); waiting
-2026-12-16 03:17:03Z ask 006-ledger answered after 12s; notes: ['Extraction only. No taste rules were broken.']
-2026-12-16 03:17:03Z ask 007-ledger written (8405 chars, 0 attachments); waiting
-2026-12-16 03:17:19Z ask 007-ledger answered after 16s; notes: ['Extraction only; no taste rules broken.']
-2026-12-16 03:17:19Z ask 008-ledger written (7891 chars, 0 attachments); waiting
-2026-12-16 03:17:33Z ask 008-ledger answered after 14s; notes: ['Extraction only; no story choices made.']
-2026-12-16 03:17:33Z ask 009-ledger written (6358 chars, 0 attachments); waiting
-2026-12-16 03:17:43Z ask 009-ledger answered after 10s; notes: ['Returned no facts on purpose. Extracting from pure place or route description would invent events the sources do not state.']
-2026-12-16 03:17:43Z ask 010-dossier written (84185 chars, 0 attachments); waiting
-2026-12-16 03:18:23Z ask 010-dossier answered after 40s; notes: ["Facts f93, f111 and f113 are placed late as aftermath; f113 'later that year' is kept with the honours.", "Tenzing is counted sixth in f33 but 'six times previously' in f103; the writer should avoid a number."]
-2026-12-16 03:18:23Z ask 011-article_sweep written (29423 chars, 0 attachments); waiting
-2026-12-16 03:19:07Z ask 011-article_sweep answered after 44s
-2026-12-16 03:22:26Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
-2026-12-16 03:22:26Z ask 012-table_read written (9920 chars, 0 attachments); waiting
-2026-12-16 03:22:42Z ask 012-table_read answered after 16s
-2026-12-16 03:23:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
 2026-12-16 03:23:16Z ask 013-repair written (87388 chars, 0 attachments); waiting
 2026-12-16 03:25:42Z ask 013-repair answered after 146s; notes: ["The hook, title and thumbnail all promise the coded 'snow conditions bad' message. The closing pays it off, so the packaging stays as it is.", "The pinned question borrowed Bourdillon and Evans's circumstances. The replacement keeps the film's theme, the many people behind two men on top, and any viewer can answer it.", "The description said Hillary and Tenzing were 'roped together after a crevasse rescue', which reads as if the rescue came just before the summit. It now states the summit and, separately, the earlier rescue. 'Three days later' is 26 to 29 May, both sourced.", 'No optional cuts. The photo exchange, the dispute over who was first and the runner chain are all essential or part of the payoff.', "No closing fix. 'It read like a team in retreat' is a fair reading of the message's literal words, and it sets up the final line."]
 2026-12-16 03:26:07Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
@@ -79,4 +58,56 @@
 2026-12-16 03:27:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
 2026-12-16 03:27:34Z ask 015-fact_check written (51111 chars, 0 attachments); waiting
 2026-12-16 03:28:32Z ask 015-fact_check answered after 58s
+2026-12-16 03:28:37Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:28:37Z ask 016-fact_check written (51112 chars, 0 attachments); waiting
+2026-12-16 03:29:31Z ask 016-fact_check answered after 54s
+2026-12-16 03:29:33Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:29:33Z ask 017-settle written (17995 chars, 0 attachments); waiting
+2026-12-16 03:29:43Z ask 017-settle answered after 10s
+2026-12-16 03:30:31Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:30:33Z ask 018-idea_check written (70298 chars, 0 attachments); waiting
+2026-12-16 03:30:59Z ask 018-idea_check answered after 26s; notes: ['No contradictions with the facts found; the narration already lands, so no edits.', "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).", "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."]
+2026-12-16 03:30:59Z ask 019-screenplay written (18775 chars, 0 attachments); waiting
+2026-12-16 03:31:37Z ask 019-screenplay answered after 38s; notes: ['Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.', 'Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak.']
+2026-12-16 03:31:37Z ask 020-poster written (157050 chars, 0 attachments); waiting
+2026-12-16 03:32:09Z ask 020-poster answered after 32s; notes: ['Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15.']
+2026-12-16 03:32:11Z ask 021-montage written (323857 chars, 0 attachments); waiting
+2026-12-16 03:32:41Z ask 021-montage answered after 30s; notes: ['Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places.']
+2026-12-16 03:33:07Z ask 022-character_registry written (17934 chars, 0 attachments); waiting
+2026-12-16 03:33:19Z ask 022-character_registry answered after 12s
+2026-12-16 03:33:21Z ask 023-character_registry written (18009 chars, 0 attachments); waiting
+2026-12-16 03:33:29Z ask 023-character_registry answered after 8s; notes: ['Only Annullu is described with an ethnic group in the source ("the Sherpa Annullu"). Everyone else is given only a nationality, a profession or nothing, so they are omitted.']
+2026-12-16 03:33:29Z ask 024-character_registry written (18479 chars, 0 attachments); waiting
+2026-12-16 03:33:37Z ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
+2026-12-16 03:33:37Z ask 025-shot_cards written (59765 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-16 03:30:31,108 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:30:31,917 INFO Run 20261216T033031Z-cfb72ae5398b: selected The First Ascent of Everest
+2026-12-16 03:30:32,460 INFO Verified The First Ascent of Everest -> 1953 British Mount Everest expedition via wikidata Q4567715
+2026-12-16 03:30:33,255 WARNING No free Commons portrait for The First Ascent of Everest (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-12-16 03:30:33,256 INFO Verified source and portrait; generating grounded script
+2026-12-16 03:30:33,259 INFO Director: ask 018-idea_check written (70298 chars, 0 attachments); waiting
+2026-12-16 03:30:59,263 INFO Director: ask 018-idea_check answered after 26s; notes: ['No contradictions with the facts found; the narration already lands, so no edits.', "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).", "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."]
+2026-12-16 03:30:59,282 INFO Director: ask 019-screenplay written (18775 chars, 0 attachments); waiting
+2026-12-16 03:31:37,287 INFO Director: ask 019-screenplay answered after 38s; notes: ['Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.', 'Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak.']
+2026-12-16 03:31:37,539 INFO Director: ask 020-poster written (157050 chars, 0 attachments); waiting
+2026-12-16 03:32:09,543 INFO Director: ask 020-poster answered after 32s; notes: ['Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15.']
+2026-12-16 03:32:11,261 INFO Director: ask 021-montage written (323857 chars, 0 attachments); waiting
+2026-12-16 03:32:41,266 INFO Director: ask 021-montage answered after 30s; notes: ['Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places.']
+2026-12-16 03:32:41,271 INFO Length plan: 132 ledger facts -> 1022 words, 300-360s
+2026-12-16 03:32:55,397 INFO Estimated timings for 6 untimed word(s): called a third and last attempt
+2026-12-16 03:32:55,413 INFO Estimated timings for 9 untimed word(s): and by admitting the change had been badly handled
+2026-12-16 03:33:05,366 INFO Estimated timings for 7 untimed word(s): put two men on top of Everest
+2026-12-16 03:33:07,377 INFO Estimated timings for 13 untimed word(s): his birthday on the 29th of May the day they reached the top
+2026-12-16 03:33:07,885 WARNING Submitted narration runs 373.1s, outside the 300-360s target; keeping it
+2026-12-16 03:33:07,899 INFO Director: ask 022-character_registry written (17934 chars, 0 attachments); waiting
+2026-12-16 03:33:19,901 INFO Director: ask 022-character_registry answered after 12s
+2026-12-16 03:33:21,838 INFO Director: ask 023-character_registry written (18009 chars, 0 attachments); waiting
+2026-12-16 03:33:29,840 INFO Director: ask 023-character_registry answered after 8s; notes: ['Only Annullu is described with an ethnic group in the source ("the Sherpa Annullu"). Everyone else is given only a nationality, a profession or nothing, so they are omitted.']
+2026-12-16 03:33:29,843 INFO Director: ask 024-character_registry written (18479 chars, 0 attachments); waiting
+2026-12-16 03:33:37,844 INFO Director: ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
+2026-12-16 03:33:37,849 INFO Director: ask 025-shot_cards written (59765 chars, 0 attachments); waiting
 ```

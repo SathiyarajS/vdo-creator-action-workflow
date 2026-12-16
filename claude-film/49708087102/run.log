@@ -1,0 +1,26 @@
+2026-12-16 03:30:31,108 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:30:31,917 INFO Run 20261216T033031Z-cfb72ae5398b: selected The First Ascent of Everest
+2026-12-16 03:30:32,460 INFO Verified The First Ascent of Everest -> 1953 British Mount Everest expedition via wikidata Q4567715
+2026-12-16 03:30:33,255 WARNING No free Commons portrait for The First Ascent of Everest (tier commons_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-12-16 03:30:33,256 INFO Verified source and portrait; generating grounded script
+2026-12-16 03:30:33,259 INFO Director: ask 018-idea_check written (70298 chars, 0 attachments); waiting
+2026-12-16 03:30:59,263 INFO Director: ask 018-idea_check answered after 26s; notes: ['No contradictions with the facts found; the narration already lands, so no edits.', "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).", "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."]
+2026-12-16 03:30:59,282 INFO Director: ask 019-screenplay written (18775 chars, 0 attachments); waiting
+2026-12-16 03:31:37,287 INFO Director: ask 019-screenplay answered after 38s; notes: ['Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.', 'Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak.']
+2026-12-16 03:31:37,539 INFO Director: ask 020-poster written (157050 chars, 0 attachments); waiting
+2026-12-16 03:32:09,543 INFO Director: ask 020-poster answered after 32s; notes: ['Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15.']
+2026-12-16 03:32:11,261 INFO Director: ask 021-montage written (323857 chars, 0 attachments); waiting
+2026-12-16 03:32:41,266 INFO Director: ask 021-montage answered after 30s; notes: ['Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places.']
+2026-12-16 03:32:41,271 INFO Length plan: 132 ledger facts -> 1022 words, 300-360s
+2026-12-16 03:32:55,397 INFO Estimated timings for 6 untimed word(s): called a third and last attempt
+2026-12-16 03:32:55,413 INFO Estimated timings for 9 untimed word(s): and by admitting the change had been badly handled
+2026-12-16 03:33:05,366 INFO Estimated timings for 7 untimed word(s): put two men on top of Everest
+2026-12-16 03:33:07,377 INFO Estimated timings for 13 untimed word(s): his birthday on the 29th of May the day they reached the top
+2026-12-16 03:33:07,885 WARNING Submitted narration runs 373.1s, outside the 300-360s target; keeping it
+2026-12-16 03:33:07,899 INFO Director: ask 022-character_registry written (17934 chars, 0 attachments); waiting
+2026-12-16 03:33:19,901 INFO Director: ask 022-character_registry answered after 12s
+2026-12-16 03:33:21,838 INFO Director: ask 023-character_registry written (18009 chars, 0 attachments); waiting
+2026-12-16 03:33:29,840 INFO Director: ask 023-character_registry answered after 8s; notes: ['Only Annullu is described with an ethnic group in the source ("the Sherpa Annullu"). Everyone else is given only a nationality, a profession or nothing, so they are omitted.']
+2026-12-16 03:33:29,843 INFO Director: ask 024-character_registry written (18479 chars, 0 attachments); waiting
+2026-12-16 03:33:37,844 INFO Director: ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
+2026-12-16 03:33:37,849 INFO Director: ask 025-shot_cards written (59765 chars, 0 attachments); waiting

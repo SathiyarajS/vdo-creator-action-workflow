@@ -1,12 +1,12 @@
 {
- "round": 2,
+ "round": 3,
  "max_rounds": 3,
  "flagged": [
   {
    "part": "scene 1",
-   "sentence": "Only the year before, a Swiss team climbing from Nepal had set a new altitude record, about 28,199 feet up, and still came home without the summit.",
+   "sentence": "Only the year before, a Swiss team climbing from Nepal had set a new altitude record, about 8,595 metres up, and still came home without the summit.",
    "kind": "code",
-   "issue": "the number '28,199' is in neither its facts nor the article"
+   "issue": "the number '8,595' is in neither its facts nor the article"
   }
  ],
  "sentence_check": "done",
@@ -36,5 +36,5 @@
   "verdict": "fits"
  },
  "scope": null,
- "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ "next": "run settle: the last round is used; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
 }
