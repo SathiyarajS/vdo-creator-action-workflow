@@ -1,0 +1,1895 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "The First Ascent of Everest",
+  "narration": "The news from Everest began: snow conditions bad. The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth. At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar. There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second. Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "8.4"
+      ],
+      "narration": "The news from Everest began: snow conditions bad.",
+      "source_narration": "The news from Everest began: snow conditions bad.",
+      "audio_start": 0.08820833333333335,
+      "audio_end": 3.2872083333333335,
+      "actual_seconds": 3.1990000000000003,
+      "estimated_seconds": 3.1990000000000003,
+      "short_role": "hook",
+      "emphasis_word": "bad",
+      "beat": {
+        "n": 1,
+        "narration": "The news from Everest began: snow conditions bad.",
+        "fact_ids": [
+          "f63",
+          "f62"
+        ],
+        "source_beat_ids": [
+          "8.4"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "bad",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 49
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "6.2",
+        "6.10",
+        "8.4"
+      ],
+      "narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+      "source_narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+      "audio_start": 3.2872083333333335,
+      "audio_end": 7.608208333333333,
+      "actual_seconds": 4.321,
+      "estimated_seconds": 4.321,
+      "short_role": "context",
+      "emphasis_word": "highest",
+      "beat": {
+        "n": 2,
+        "narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+        "fact_ids": [
+          "f57",
+          "f105",
+          "f62"
+        ],
+        "source_beat_ids": [
+          "6.2",
+          "6.10",
+          "8.4"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "highest",
+        "caption_treatment": "standard",
+        "start_char": 50,
+        "end_char": 139
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "8.4",
+        "8.5"
+      ],
+      "narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.",
+      "source_narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.",
+      "audio_start": 7.501708333333333,
+      "audio_end": 14.821708333333333,
+      "actual_seconds": 7.32,
+      "estimated_seconds": 7.32,
+      "short_role": "action",
+      "emphasis_word": "code",
+      "beat": {
+        "n": 3,
+        "narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.",
+        "fact_ids": [
+          "f62"
+        ],
+        "source_beat_ids": [
+          "8.4",
+          "8.5"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "code",
+        "caption_treatment": "standard",
+        "start_char": 140,
+        "end_char": 255
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.",
+      "source_narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.",
+      "audio_start": 15.021708333333335,
+      "audio_end": 23.661708333333333,
+      "actual_seconds": 8.639999999999999,
+      "estimated_seconds": 8.639999999999999,
+      "short_role": "pressure",
+      "emphasis_word": "coronation",
+      "beat": {
+        "n": 4,
+        "narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.",
+        "fact_ids": [
+          "f62",
+          "f65"
+        ],
+        "source_beat_ids": [
+          "8.6",
+          "8.7",
+          "8.8"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "coronation",
+        "caption_treatment": "standard",
+        "start_char": 256,
+        "end_char": 396
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "8.4"
+      ],
+      "narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+      "source_narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+      "audio_start": 23.76170833333333,
+      "audio_end": 32.38695833333333,
+      "actual_seconds": 8.625250000000001,
+      "estimated_seconds": 8.625250000000001,
+      "short_role": "micro_payoff",
+      "emphasis_word": "summit",
+      "beat": {
+        "n": 5,
+        "narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+        "fact_ids": [
+          "f64",
+          "f63",
+          "f62"
+        ],
+        "source_beat_ids": [
+          "8.4"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "summit",
+        "caption_treatment": "impact",
+        "start_char": 397,
+        "end_char": 520
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.4"
+      ],
+      "longform_beat_id": "8.4",
+      "source_asset_id": "short.1.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a young correspondent writes a short coded message with a pencil",
+        "supported_setting": "canvas tent at Everest Base Camp, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "must_show": [
+          "pencil and notepad",
+          "folding table",
+          "face and writing hand in centre"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f63"
+        ],
+        "event_fact_ids": [
+          "f63"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f63"
+      ],
+      "narration_excerpt": "The news from Everest began: snow conditions bad.",
+      "start_char": 0,
+      "end_char": 49,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the news held in a pencil",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Inside a canvas tent at Everest Base Camp in 1953, a young correspondent in a heavy wool jacket sits at a small folding table, head bowed, pencil moving across a notepad of unreadable scribbles. Cold blue daylight glows through the tent wall, a tin mug and a lantern beside the pad. Face, hand and pencil sit in the centre, with room around them. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.1990000000000003,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.08820833333333335,
+      "source_audio_end": 3.2872083333333335,
+      "emphasis_word": "bad",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.4",
+        "place": "Base Camp, 30 May 1953",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A correspondent in a wool jacket sits at a folding table inside a canvas tent, seen over the shoulder, a pencil in hand writing slowly on a notepad, a hurricane lamp beside it, a canvas wall behind.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "supported_action": "the correspondent writes the message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "must_show": [
+          "pencil and notepad",
+          "folding table"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the news held in a pencil",
+        "visual_change": "a different camp, writing",
+        "composition_hook": "hand and notepad, lamp glow",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_009",
+          "name": "Jan Morris",
+          "role_summary": "Times correspondent who sent the coded news by runner (context only; wardrobe comes from the scene, not this role)",
+          "gender": "trans woman",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Inside a canvas tent at Base Camp, Jan Morris, a trans woman of about twenty-six, sits at a folding table in wool clothing, her pencil hand and an open notepad in the centre right of the frame. A lamp beside the table gives a warm glow on her hand and the paper, the tent walls dark behind. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/0a6b020ce8140bfdf91e19260ef82acb156a7d4833f4419d8ed97e5511d350f4.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Inside a canvas tent at Everest Base Camp in 1953, a young correspondent in a heavy wool jacket sits at a small folding table, head bowed, pencil moving across a notepad of unreadable scribbles. Cold blue daylight glows through the tent wall, a tin mug and a lantern beside the pad. Face, hand and pencil sit in the centre, with room around them. Must show: pencil and notepad; folding table; face and writing hand in centre. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "6.2",
+        "6.10",
+        "8.4"
+      ],
+      "longform_beat_id": "6.10",
+      "source_asset_id": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/28ae3cbd2b061e65813304db5f5c3d5256a98c8b0d2685cad52a9bac6b7b6335.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "two climbers stand together on the highest point of the summit",
+        "supported_setting": "summit of Everest, 29 May 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Edmund Hillary, aged 33, on the summit in 1953 mountaineering gear"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Tenzing Norgay, aged 39, on the summit in 1953 mountaineering gear"
+          }
+        ],
+        "must_show": [
+          "two climbers on highest point",
+          "open sky",
+          "ice axes"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era",
+          "other climbers"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f57",
+          "f105"
+        ],
+        "event_fact_ids": [
+          "f57",
+          "f105"
+        ]
+      },
+      "continuity_id": "continuity_06",
+      "fact_ids": [
+        "f57",
+        "f105"
+      ],
+      "narration_excerpt": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+      "start_char": 50,
+      "end_char": 139,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "two tiny figures at the top of the world",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Two climbers in 1953 expedition down jackets, oxygen masks, goggles and mittens stand close together on a narrow snowy summit, ice axes planted, the whole world falling away beneath them. Clear deep-blue sky, thin wind-blown snow plumes off the ridge, bright late-morning light. Both figures fully visible in the centre, wide sky above. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.321,
+      "timeline_start": 3.1990000000000003,
+      "source_audio_start": 3.2872083333333335,
+      "source_audio_end": 7.608208333333333,
+      "emphasis_word": "highest",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "6.10",
+        "place": "The summit of Everest",
+        "camera_angle": "low",
+        "movement": "static",
+        "pause_before": "beat",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Two climbers in down jackets and goggles stand together on the very highest point of the snow, small against a vast empty sky, ice axes and rope at their feet, the whole range sunk far below them.",
+        "fact_ids": [
+          "f57",
+          "f85"
+        ],
+        "event_fact_ids": [
+          "f57",
+          "f85"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_06",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "Edmund Hillary on the summit"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "Tenzing Norgay on the summit"
+          }
+        ],
+        "supported_action": "two climbers stand on the highest point",
+        "supported_setting": "summit of Everest, 29 May 1953",
+        "must_show": [
+          "two climbers on highest point",
+          "open sky"
+        ],
+        "may_stage": [
+          "ice axes"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "two tiny figures at the top of the world",
+        "visual_change": "the climax: held still",
+        "composition_hook": "two figures centred, vast sky",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 5,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "Edmund Hillary, aged 33, on the summit in 1953 mountaineering gear"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "Tenzing Norgay, aged 39, on the summit in 1953 mountaineering gear"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Edmund Hillary and Tenzing Norgay stand together on the highest point of a snow summit, two tiny figures centred under a vast open sky, faces visible and clearly apart. Down suits, oxygen masks, goggles, ice axes held upright. The snow ridge falls away in all directions below them. Wide view. Hard side light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/28ae3cbd2b061e65813304db5f5c3d5256a98c8b0d2685cad52a9bac6b7b6335.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/b0923acf4930f6149f81a97ffd3a78d64543222e87a4b60fcf51923965d529b0.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Two climbers in 1953 expedition down jackets, oxygen masks, goggles and mittens stand close together on a narrow snowy summit, ice axes planted, the whole world falling away beneath them. Clear deep-blue sky, thin wind-blown snow plumes off the ridge, bright late-morning light. Both figures fully visible in the centre, wide sky above. Must show: two climbers on highest point; open sky; ice axes. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.4",
+        "8.5"
+      ],
+      "longform_beat_id": "8.4",
+      "source_asset_id": "short.3.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the correspondent writes the news in code",
+        "supported_setting": "tent at Base Camp, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "must_show": [
+          "pencil and notepad",
+          "folding table",
+          "writer's face"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f62"
+      ],
+      "narration_excerpt": "At Base Camp, the Times correspondent Jan Morris wrote the news in code.",
+      "start_char": 140,
+      "end_char": 212,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the news held in a pencil",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Three-quarter view of a young Times correspondent in a wool jacket and scarf at a folding table in a Base Camp tent, 1953, pencil poised over a notepad of illegible marks, glancing up in careful thought. Warm lantern light against cold blue canvas, a thermos and a folded map on the table. Face, hands and pad centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.48,
+      "timeline_start": 7.52,
+      "source_audio_start": 7.501708333333333,
+      "source_audio_end": 11.981708333333334,
+      "emphasis_word": "code",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "whip",
+      "transition_seconds": 0.25,
+      "film_visual_card": {
+        "beat_id": "8.4",
+        "place": "Base Camp, 30 May 1953",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A correspondent in a wool jacket sits at a folding table inside a canvas tent, seen over the shoulder, a pencil in hand writing slowly on a notepad, a hurricane lamp beside it, a canvas wall behind.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "supported_action": "the correspondent writes the message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "must_show": [
+          "pencil and notepad",
+          "folding table"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the news held in a pencil",
+        "visual_change": "a different camp, writing",
+        "composition_hook": "hand and notepad, lamp glow",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_009",
+          "name": "Jan Morris",
+          "role_summary": "Times correspondent who sent the coded news by runner (context only; wardrobe comes from the scene, not this role)",
+          "gender": "trans woman",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Inside a canvas tent at Base Camp, Jan Morris, a trans woman of about twenty-six, sits at a folding table in wool clothing, her pencil hand and an open notepad in the centre right of the frame. A lamp beside the table gives a warm glow on her hand and the paper, the tent walls dark behind. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/63f50438613acae5d39dd214b92a589d1136d1fba1079f4690caabc6e1113578.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Three-quarter view of a young Times correspondent in a wool jacket and scarf at a folding table in a Base Camp tent, 1953, pencil poised over a notepad of illegible marks, glancing up in careful thought. Warm lantern light against cold blue canvas, a thermos and a folded map on the table. Face, hands and pad centred. Must show: pencil and notepad; folding table; writer's face. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed",
+      "transition_direction": "right"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.4",
+        "8.5"
+      ],
+      "longform_beat_id": "8.4",
+      "source_asset_id": "short.3.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a runner carries the message down the mountain trail toward Namche Bazaar",
+        "supported_setting": "Himalayan trail below Base Camp, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed runner carrying the message"
+          }
+        ],
+        "must_show": [
+          "lone runner on a mountain trail",
+          "mountains behind",
+          "small folded message in hand"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era",
+          "vehicles"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f62"
+      ],
+      "narration_excerpt": "A runner carried it down to Namche Bazaar.",
+      "start_char": 213,
+      "end_char": 255,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the news held in a pencil",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. A lone runner in simple wool clothing and sturdy boots hurries down a rocky Himalayan trail in 1953, a small folded paper held in one hand, body leaning into the descent. Steep stony slopes and snow peaks rise behind him in cool morning haze. Figure full and centred, trail curving below. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.84,
+      "timeline_start": 12.0,
+      "source_audio_start": 11.981708333333334,
+      "source_audio_end": 14.821708333333333,
+      "emphasis_word": "code",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.4",
+        "place": "Base Camp, 30 May 1953",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A correspondent in a wool jacket sits at a folding table inside a canvas tent, seen over the shoulder, a pencil in hand writing slowly on a notepad, a hurricane lamp beside it, a canvas wall behind.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "supported_action": "the correspondent writes the message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "must_show": [
+          "pencil and notepad",
+          "folding table"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the news held in a pencil",
+        "visual_change": "a different camp, writing",
+        "composition_hook": "hand and notepad, lamp glow",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "an unnamed runner carrying the message"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Inside a canvas tent at Base Camp, Jan Morris, a trans woman of about twenty-six, sits at a folding table in wool clothing, her pencil hand and an open notepad in the centre right of the frame. A lamp beside the table gives a warm glow on her hand and the paper, the tent walls dark behind. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/c20bdebf5f9da6bcdee5febbf1b6b53f55cb3df720d2752b01457f2f04823b0e.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. A lone runner in simple wool clothing and sturdy boots hurries down a rocky Himalayan trail in 1953, a small folded paper held in one hand, body leaning into the descent. Steep stony slopes and snow peaks rise behind him in cool morning haze. Figure full and centred, trail curving below. Must show: lone runner on a mountain trail; mountains behind; small folded message in hand. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "longform_beat_id": "8.8",
+      "source_asset_id": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/3dcaa71237160b6e3e495ffdcf8d3a9260ef4545630b9ac78a048c817f7efffb.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a crowd gathers beneath flags and bunting on a decorated street",
+        "supported_setting": "London street, coronation week, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed Londoners, a crowd"
+          }
+        ],
+        "must_show": [
+          "decorated street",
+          "crowd",
+          "flags and bunting"
+        ],
+        "must_not_show": [
+          "the Queen",
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f65"
+        ],
+        "event_fact_ids": [
+          "f65"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f65"
+      ],
+      "narration_excerpt": "There,",
+      "start_char": 256,
+      "end_char": 262,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "a national celebration with the news",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Close view of a London street in 1953, strings of red, white and blue bunting and Union flags fluttering overhead, a crowd of men, women and children in period coats and hats looking up in anticipation. Soft overcast morning light, brick terraces behind. Faces in the central band, flags framing the top. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 0.5990000000000002,
+      "timeline_start": 14.839999999999998,
+      "source_audio_start": 15.021708333333335,
+      "source_audio_end": 15.620708333333335,
+      "emphasis_word": "coronation",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.8",
+        "place": "A London street, 2 June 1953",
+        "camera_angle": "eye_level",
+        "movement": "drift left",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Crowds of Londoners in 1953 coats and hats line a decorated London street under strings of bunting and flags, many holding folded newspapers, faces turned toward the procession route.",
+        "fact_ids": [
+          "f65"
+        ],
+        "event_fact_ids": [
+          "f65"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_10",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed Londoners, a crowd"
+          }
+        ],
+        "supported_action": "crowds line a decorated street",
+        "supported_setting": "London street, coronation day, 1953",
+        "must_show": [
+          "decorated street",
+          "crowd",
+          "flags and bunting"
+        ],
+        "may_stage": [
+          "newspapers"
+        ],
+        "must_not_show": [
+          "the Queen",
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "a national celebration with the news",
+        "visual_change": "a festive crowd",
+        "composition_hook": "crowd under bunting",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed Londoners, a crowd"
+        }
+      ],
+      "film_visual_prompt": "Wide view down a London street hung with flags and strings of bunting across stone facades. A dense crowd of men in overcoats and hats and women in coats fills the pavement and road beneath, faces turned up the street, a few folded newspapers in hands. Buses stand at the edges. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/3dcaa71237160b6e3e495ffdcf8d3a9260ef4545630b9ac78a048c817f7efffb.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/4f7312af1f05b3d478609e6288ccd4b547d20ba7639c2de5207cb3555953a1d7.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Close view of a London street in 1953, strings of red, white and blue bunting and Union flags fluttering overhead, a crowd of men, women and children in period coats and hats looking up in anticipation. Soft overcast morning light, brick terraces behind. Faces in the central band, flags framing the top. Must show: decorated street; crowd; flags and bunting. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "longform_beat_id": "8.6",
+      "source_asset_id": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8c84c36df4d8b7986fdfc607e78bde77c9ac68cfeccf52950fb900a6662e3d1b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "an operator taps a wireless key to send the telegram",
+        "supported_setting": "wireless station at Namche Bazaar, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed wireless operator"
+          }
+        ],
+        "must_show": [
+          "wireless set",
+          "headset",
+          "operator",
+          "hand on key"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ]
+      },
+      "continuity_id": "continuity_09",
+      "fact_ids": [
+        "f62"
+      ],
+      "narration_excerpt": "a wireless sent it on as a telegram to Kathmandu.",
+      "start_char": 263,
+      "end_char": 312,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "news leaving the mountains",
+      "focal_anchor": "right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. A wireless operator in a plain wool jacket and 1950s headphones sits at a bulky metal wireless transmitter with dials and valves in a simple wooden room at Namche Bazaar, one hand tapping the key. Warm lamp light, mountain-lit window behind. Face, headset, hand and set centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.6809999999999956,
+      "timeline_start": 15.439000000000002,
+      "source_audio_start": 15.620708333333335,
+      "source_audio_end": 19.30170833333333,
+      "emphasis_word": "coronation",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.6",
+        "place": "Namche Bazaar, 1953",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In a stone-walled room of a mountain village a man in wool clothing wearing a headset taps a key on a field wireless set, dials and a coil of wire before him, a lamp glowing.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_09",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed wireless operator"
+          }
+        ],
+        "supported_action": "an operator taps a wireless key",
+        "supported_setting": "Namche Bazaar, 1953",
+        "must_show": [
+          "wireless set",
+          "headset",
+          "operator"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "news leaving the mountains",
+        "visual_change": "inside, a wireless",
+        "composition_hook": "operator right, set central",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "an unnamed wireless operator"
+        }
+      ],
+      "film_visual_prompt": "Inside a stone-walled room in Namche Bazaar, a wireless operator in a quilted jacket and headset sits at the right of the frame, one hand on the key of a field wireless set at the centre of a timber table. A lamp casts a warm glow over the set, dials and the operator's hand. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8c84c36df4d8b7986fdfc607e78bde77c9ac68cfeccf52950fb900a6662e3d1b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/401246d0af9bb51e666cc4cafff8b908586ea4937afc3f642371730859f08a1b.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. A wireless operator in a plain wool jacket and 1950s headphones sits at a bulky metal wireless transmitter with dials and valves in a simple wooden room at Namche Bazaar, one hand tapping the key. Warm lamp light, mountain-lit window behind. Face, headset, hand and set centred. Must show: wireless set; headset; operator; hand on key. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.3",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "longform_beat_id": "8.8",
+      "source_asset_id": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/3dcaa71237160b6e3e495ffdcf8d3a9260ef4545630b9ac78a048c817f7efffb.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "crowds line a decorated London street",
+        "supported_setting": "London street, coronation day, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed Londoners, a crowd"
+          }
+        ],
+        "must_show": [
+          "decorated street",
+          "crowd",
+          "flags and bunting"
+        ],
+        "must_not_show": [
+          "the Queen",
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f65"
+        ],
+        "event_fact_ids": [
+          "f65"
+        ]
+      },
+      "continuity_id": "continuity_10",
+      "fact_ids": [
+        "f65"
+      ],
+      "narration_excerpt": "It reached London in time for the coronation",
+      "start_char": 313,
+      "end_char": 357,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "a national celebration with the news",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Wide street-level view of a London avenue on coronation day, 1953, both pavements packed with people in period coats, hats and rain capes, some holding small flags, bunting and banners of colour strung across the road. Grey-gold morning light, expectant mood. Crowd gathered in the centre, bunting above. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.3200000000000003,
+      "timeline_start": 19.11999999999999,
+      "source_audio_start": 19.30170833333333,
+      "source_audio_end": 21.62170833333333,
+      "emphasis_word": "coronation",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "film_visual_card": {
+        "beat_id": "8.8",
+        "place": "A London street, 2 June 1953",
+        "camera_angle": "eye_level",
+        "movement": "drift left",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Crowds of Londoners in 1953 coats and hats line a decorated London street under strings of bunting and flags, many holding folded newspapers, faces turned toward the procession route.",
+        "fact_ids": [
+          "f65"
+        ],
+        "event_fact_ids": [
+          "f65"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_10",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed Londoners, a crowd"
+          }
+        ],
+        "supported_action": "crowds line a decorated street",
+        "supported_setting": "London street, coronation day, 1953",
+        "must_show": [
+          "decorated street",
+          "crowd",
+          "flags and bunting"
+        ],
+        "may_stage": [
+          "newspapers"
+        ],
+        "must_not_show": [
+          "the Queen",
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "a national celebration with the news",
+        "visual_change": "a festive crowd",
+        "composition_hook": "crowd under bunting",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed Londoners, a crowd"
+        }
+      ],
+      "film_visual_prompt": "Wide view down a London street hung with flags and strings of bunting across stone facades. A dense crowd of men in overcoats and hats and women in coats fills the pavement and road beneath, faces turned up the street, a few folded newspapers in hands. Buses stand at the edges. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/3dcaa71237160b6e3e495ffdcf8d3a9260ef4545630b9ac78a048c817f7efffb.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/3495080d2d8c19ba093dc3827508f6a2a8a0103f870fca3141b812e77e329cfa.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Wide street-level view of a London avenue on coronation day, 1953, both pavements packed with people in period coats, hats and rain capes, some holding small flags, bunting and banners of colour strung across the road. Grey-gold morning light, expectant mood. Crowd gathered in the centre, bunting above. Must show: decorated street; crowd; flags and bunting. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 641015282,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "longform_beat_id": "8.6",
+      "source_asset_id": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8c84c36df4d8b7986fdfc607e78bde77c9ac68cfeccf52950fb900a6662e3d1b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "London wakes on the morning of the coronation under flags",
+        "supported_setting": "London rooftops and decorated street at dawn, 2 June 1953",
+        "subject_mode": "environment",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed Londoners, a crowd"
+          }
+        ],
+        "must_show": [
+          "flags and bunting",
+          "morning light over London",
+          "small early crowd below"
+        ],
+        "must_not_show": [
+          "the Queen",
+          "legible text",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f65"
+        ],
+        "event_fact_ids": [
+          "f65"
+        ]
+      },
+      "continuity_id": "continuity_09",
+      "fact_ids": [
+        "f65"
+      ],
+      "narration_excerpt": "morning of Queen Elizabeth the Second.",
+      "start_char": 358,
+      "end_char": 396,
+      "subject_class": "person",
+      "subject_mode": "environment",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "news leaving the mountains",
+      "focal_anchor": "right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Elevated view down a London street at dawn on coronation morning, 1953, Union flags and bunting strung between brick buildings, chimney pots and rooftops catching pale gold light, a small crowd of early onlookers in period coats gathering on the pavement below. Calm, hopeful mood, street centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.0400000000000027,
+      "timeline_start": 21.439999999999998,
+      "source_audio_start": 21.62170833333333,
+      "source_audio_end": 23.661708333333333,
+      "emphasis_word": "coronation",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.6",
+        "place": "Namche Bazaar, 1953",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In a stone-walled room of a mountain village a man in wool clothing wearing a headset taps a key on a field wireless set, dials and a coil of wire before him, a lamp glowing.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_09",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed wireless operator"
+          }
+        ],
+        "supported_action": "an operator taps a wireless key",
+        "supported_setting": "Namche Bazaar, 1953",
+        "must_show": [
+          "wireless set",
+          "headset",
+          "operator"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text",
+          "anything from a later era"
+        ],
+        "visual_tension": "news leaving the mountains",
+        "visual_change": "inside, a wireless",
+        "composition_hook": "operator right, set central",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed Londoners, a crowd"
+        }
+      ],
+      "film_visual_prompt": "Inside a stone-walled room in Namche Bazaar, a wireless operator in a quilted jacket and headset sits at the right of the frame, one hand on the key of a field wireless set at the centre of a timber table. A lamp casts a warm glow over the set, dials and the operator's hand. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8c84c36df4d8b7986fdfc607e78bde77c9ac68cfeccf52950fb900a6662e3d1b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8f4e20f34ad5b2e60abc4ebec72daa759af7953b8ad0ca08bfdff494b66ce446.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Elevated view down a London street at dawn on coronation morning, 1953, Union flags and bunting strung between brick buildings, chimney pots and rooftops catching pale gold light, a small crowd of early onlookers in period coats gathering on the pavement below. Calm, hopeful mood, street centred. Must show: flags and bunting; morning light over London; small early crowd below. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 345864452,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.4"
+      ],
+      "longform_beat_id": "8.4",
+      "source_asset_id": "short.5.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the correspondent's hand writes the coded message that stands for the summit",
+        "supported_setting": "tent at Base Camp, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "must_show": [
+          "pencil and notepad",
+          "folding table",
+          "writing hand"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64",
+          "f63"
+        ],
+        "event_fact_ids": [
+          "f64",
+          "f63"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f64",
+        "f63"
+      ],
+      "narration_excerpt": "Snow conditions bad meant the summit was reached.",
+      "start_char": 397,
+      "end_char": 446,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the news held in a pencil",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Close view over the shoulder of a young correspondent in a wool jacket, 1953, a hand gripping a pencil over a notepad on a folding table, lines of unreadable marks, a lantern glowing and canvas tent wall behind. The correspondent's profile and writing hand in the centre, soft blue and amber light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.5600000000000023,
+      "timeline_start": 23.479999999999997,
+      "source_audio_start": 23.76170833333333,
+      "source_audio_end": 27.321708333333333,
+      "emphasis_word": "summit",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.4",
+        "place": "Base Camp, 30 May 1953",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A correspondent in a wool jacket sits at a folding table inside a canvas tent, seen over the shoulder, a pencil in hand writing slowly on a notepad, a hurricane lamp beside it, a canvas wall behind.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "supported_action": "the correspondent writes the message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "must_show": [
+          "pencil and notepad",
+          "folding table"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the news held in a pencil",
+        "visual_change": "a different camp, writing",
+        "composition_hook": "hand and notepad, lamp glow",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_009",
+          "name": "Jan Morris",
+          "role_summary": "Times correspondent who sent the coded news by runner (context only; wardrobe comes from the scene, not this role)",
+          "gender": "trans woman",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Inside a canvas tent at Base Camp, Jan Morris, a trans woman of about twenty-six, sits at a folding table in wool clothing, her pencil hand and an open notepad in the centre right of the frame. A lamp beside the table gives a warm glow on her hand and the paper, the tent walls dark behind. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8d3613dfe3bf59fac41fa6de38dc99d15a481bec557c94ef830fe5de491f1aa5.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Close view over the shoulder of a young correspondent in a wool jacket, 1953, a hand gripping a pencil over a notepad on a folding table, lines of unreadable marks, a lantern glowing and canvas tent wall behind. The correspondent's profile and writing hand in the centre, soft blue and amber light. Must show: pencil and notepad; folding table; writing hand. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.2",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "8.4"
+      ],
+      "longform_beat_id": "8.4",
+      "source_asset_id": "short.5.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "the correspondent pauses over the notepad, finishing the coded message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "must_show": [
+          "pencil and notepad",
+          "folding table",
+          "writer's face"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1953,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f64",
+          "f63"
+        ],
+        "event_fact_ids": [
+          "f64",
+          "f63"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f64",
+        "f63"
+      ],
+      "narration_excerpt": "Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+      "start_char": 447,
+      "end_char": 520,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the news held in a pencil",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Front view of a young Times correspondent in a wool jacket seated at a folding table in a Base Camp tent, 1953, pencil resting on a notepad of unreadable lines, looking up with a quiet, knowing expression. Lantern light on the face, cold daylight on the canvas behind. Face and pad centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 5.065249999999999,
+      "timeline_start": 27.04,
+      "source_audio_start": 27.321708333333333,
+      "source_audio_end": 32.38695833333333,
+      "emphasis_word": "summit",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "8.4",
+        "place": "Base Camp, 30 May 1953",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": "flicker",
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A correspondent in a wool jacket sits at a folding table inside a canvas tent, seen over the shoulder, a pencil in hand writing slowly on a notepad, a hurricane lamp beside it, a canvas wall behind.",
+        "fact_ids": [
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_009",
+            "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+          }
+        ],
+        "supported_action": "the correspondent writes the message",
+        "supported_setting": "tent at Base Camp, 1953",
+        "must_show": [
+          "pencil and notepad",
+          "folding table"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "legible text on the notepad",
+          "anything from a later era"
+        ],
+        "visual_tension": "the news held in a pencil",
+        "visual_change": "a different camp, writing",
+        "composition_hook": "hand and notepad, lamp glow",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_009",
+          "name": "Jan Morris",
+          "role_summary": "Times correspondent who sent the coded news by runner (context only; wardrobe comes from the scene, not this role)",
+          "gender": "trans woman",
+          "age_display": "about 26-27",
+          "life_stage": "adult",
+          "role_in_beat": "Jan Morris, aged 26 or 27, writing the message"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Inside a canvas tent at Base Camp, Jan Morris, a trans woman of about twenty-six, sits at a folding table in wool clothing, her pencil hand and an open notepad in the centre right of the frame. A lamp beside the table gives a warm glow on her hand and the paper, the tent walls dark behind. Medium-close view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/e101e17009fde1bddd989543592226615986db44444b2a0ef0fbca1b65da7978.jpg",
+      "vertical_prompt": "Smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Vertical 9:16. Front view of a young Times correspondent in a wool jacket seated at a folding table in a Base Camp tent, 1953, pencil resting on a notepad of unreadable lines, looking up with a quiet, knowing expression. Lantern light on the face, cold daylight on the canvas behind. Face and pad centred. Must show: pencil and notepad; folding table; writer's face. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 390494131,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 32.105,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "The coded words 'snow conditions bad' meant the summit was reached: Hillary and Tenzing had made it.",
+  "larger_curiosity": "",
+  "word_count": 86,
+  "episode": {
+    "source_scene_index": 6,
+    "scene_title": "On a tight rope",
+    "source_beat_ids": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.10",
+      "8.4",
+      "8.5",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9"
+    ],
+    "allowed_fact_ids": [
+      "f57",
+      "f85",
+      "f62",
+      "f65",
+      "f66",
+      "f63",
+      "f105",
+      "f64"
+    ],
+    "micro_payoff": "At 11:30 in the morning on 29 May, Hillary and Tenzing are on top of Everest.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 10
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 10,
+    "unchecked": [],
+    "failed": [],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 2,
+    "retakes": [],
+    "applied": [
+      {
+        "shot_id": "short.3.1",
+        "direction": "right",
+        "transition": "whip",
+        "reason": "The code is handed to a runner: a whip right carries the news down the mountain into the running shot."
+      },
+      {
+        "shot_id": "short.4.3",
+        "transition": "push",
+        "reason": "A push into the coronation streets lifts the arrival in London."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "1935",
+    "1951",
+    "1953",
+    "1955",
+    "20",
+    "26000",
+    "28000",
+    "40",
+    "8"
+  ],
+  "story": {
+    "micro_payoff": "The coded words 'snow conditions bad' meant the summit was reached: Hillary and Tenzing had made it.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261216T033031Z-cfb72ae5398b_short_01",
+  "source_video_id": "20261216T033031Z-cfb72ae5398b",
+  "related_video_target": "pending",
+  "static_end_card": false
+}

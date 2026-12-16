@@ -1,0 +1,725 @@
+{
+  "run_id": "20261216T033031Z-cfb72ae5398b",
+  "warnings": [
+    "Idea hook still has 16 words for a 15-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 2.1: cites separate dated events [1951, 1952] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 2.4: reuse_beat_id '2.3' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'",
+    "visual direction repair requested: 8.9: reuse_beat_id '8.5' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'",
+    "visual direction repair requested: 1.1: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 1.3: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 1.4: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 1.6: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 3.10: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 3.11: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 3.4: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 3.8: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 3.9: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 7.9: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "visual direction repair requested: 1.4: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)",
+    "visual direction repair requested: 7.3: fourth image in a row in the same kind of place (the summit of everest); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 3.9: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "visual direction repair requested: 4.3: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "continuity profile still joins places after repair: 1.1: continuity profile 'continuity_14' joins separate places ('The moraine approach to Everest in Nepal, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.",
+    "image rhythm after repair: 1.4: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)",
+    "image rhythm after repair: 7.3: fourth image in a row in the same kind of place (the summit of everest); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "2.6: compiled prompt has 55 words; preferred range is 65-105",
+    "2.7: compiled prompt has 59 words; preferred range is 65-105",
+    "4.10: compiled prompt has 64 words; preferred range is 65-105",
+    "5.2: compiled prompt has 58 words; preferred range is 65-105",
+    "5.7: compiled prompt has 62 words; preferred range is 65-105",
+    "5.9: compiled prompt has 56 words; preferred range is 65-105",
+    "6.7: compiled prompt has 59 words; preferred range is 65-105",
+    "7.1: compiled prompt has 62 words; preferred range is 65-105",
+    "7.2: compiled prompt has 60 words; preferred range is 65-105",
+    "7.8: compiled prompt has 63 words; preferred range is 65-105",
+    "8.2: compiled prompt has 64 words; preferred range is 65-105",
+    "8.3: compiled prompt has 61 words; preferred range is 65-105",
+    "8.5: compiled prompt has 62 words; preferred range is 65-105",
+    "montage.2: replaced after visual review: Jan Morris is visible but the prose omits her supplied gender and age.",
+    "Many beats from behind with small figures on snow (1.x, 4.x, 5.x, 6.x); close or face-forward framing is rare, but the film's emotional contour sits at 2-3 for long stretches before the peak at 6.10.",
+    "4.2, 4.3 and 4.4 are three views of one place, the South Col and the final pyramid. The actions differ slightly, so this is a warning only.",
+    "5.7, 5.9 and 6.4 all hold the same crest picture; the film returns to it twice. Both returns are deliberate callbacks.",
+    "5.6 and 6.3 (summit pair at the South Summit) and 5.1 and 6.2 (pair walking out of camp) are deliberate parallels between first and second assault parties.",
+    "4.6, 4.7 and 4.8 are camp-based pair shots with similar framing, but the people and actions differ.",
+    "Hillary, Tenzing, Noyce, Annullu, Bourdillon and Evans appear unnamed in many later beats (6.x, 5.x, 4.2), so the image model cannot hold their ages and appearance across the film. Naming them by full name on first visible use would help continuity.",
+    "7.6 stages a shoulder-to-shoulder embrace the facts do not state; the words only say the two called it a team effort. It is ordinary staging, so a warning only.",
+    "7.9 shows only Tenzing looking at Everest; the birthday itself is not visible. It is interpretive and acceptable.",
+    "2.8 and 2.9 stage the Hillary and Hunt exchange in a generic meeting room the facts do not place. It is ordinary staging.",
+    "whole-film visual-world review: setting_mode 'exterior_place' runs for 15 consecutive beats; compare the sequence with the narration",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'snow conditions bad' across scenes 1, 10",
+    "narration repeats 'over four hundred' across scenes 4, 10",
+    "narration repeats 'hillary and tenzing' across scenes 5, 7, 8",
+    "narration repeats 'a team in' across scenes 8, 10",
+    "scene 8 frame 1: hedge 'perhaps'",
+    "narration repeats 'snow conditions bad' across scenes 1, 10",
+    "narration repeats 'over four hundred' across scenes 4, 10",
+    "narration repeats 'hillary and tenzing' across scenes 5, 7, 8",
+    "narration repeats 'a team in' across scenes 8, 10"
+  ],
+  "first_scene_seconds": 10.166666666666666,
+  "average_shot_seconds": 5.104504504504504,
+  "generated_images": 69,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/8cd897772feaa0c3fbb333390a97f346c8d3447ee95b9f80e97e835e1ba50050.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical thumbnail of The First Ascent of Everest, an illustrative reconstruction of its defining moment: The 1953 British Mount Everest expedition was the ninth mountaineering expedition to attempt the first ascent of Mount Everest, and the first confirmed to have succeeded when Tenzing Norgay and Edmund Hillary reached the summit on 29 May 1953 at 11:30 a.m. Led by Colonel John Hunt, it was organised and financed by the Joint Himalayan Committee. The British felt under particular pressure, as the French had received permission to mount a similar expedition in 1954, and the Swiss another in 1955, meaning that the British would not have another chance at Everest until 1956 or later.. Tom Bourdillon, a real person at the heart of it, is the dominant subject in the foreground, framed chest-up or closer, face large and sharp enough to read on a phone; age, clothing and setting fit that moment. Express pressure through compressed shadow, a concentrated natural expression and a tense surrounding situation. Behind them, the event itself fills the frame edge to edge, OUT OF FOCUS with strong shallow depth of field, so it reads as the moment behind the person. No empty, plain or black areas. Visual concept: Tenzing Norgay, tense and watchful, in front of a blurred layered montage of the Everest expedition.. Details: Chest-up portrait of Tenzing Norgay in 1953, a Sherpa mountaineer in a weathered down jacket and woollen cap, jaw set, eyes fixed on the far peak, cold side light on his face. Behind him, soft out-of-focus haze layers a Sherpa porter column, the Khumbu Icefall, the South Col pyramid and Kathmandu rooftops.. camera: chest-up, slightly low angle. lighting: cold blue-white snow light with a warm rim on the face. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle",
+      "lighting": "cold blue-white snow light with a warm rim on the face",
+      "reason": "A tight, unsmiling face under pressure matches the numbers on the left.",
+      "life_elements": [
+        "line of Sherpa porters with loads",
+        "Khumbu Icefall ice towers",
+        "final pyramid of Everest above the South Col",
+        "Kathmandu rooftops"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [],
+    "resolved": [
+      {
+        "beat_id": "2.3",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "6.7.1",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "7.7",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 3
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 377.73333333333335,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": [
+          "Extraction only; no taste rules broken."
+        ]
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.007,
+        "notes": [
+          "Extraction only; no taste rules were at stake."
+        ]
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "Extraction only; no story choices made. s3 and s92 are kept as event/cost facts although they are marginal to the climb."
+        ]
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": [
+          "Extraction only; no taste rules broken."
+        ]
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "Extraction only. No taste rules were broken."
+        ]
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "Extraction only; no taste rules broken."
+        ]
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": [
+          "Extraction only; no story choices made."
+        ]
+      },
+      {
+        "ask": "009-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.002,
+        "notes": [
+          "Returned no facts on purpose. Extracting from pure place or route description would invent events the sources do not state."
+        ]
+      },
+      {
+        "ask": "010-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": [
+          "Facts f93, f111 and f113 are placed late as aftermath; f113 'later that year' is kept with the honours.",
+          "Tenzing is counted sixth in f33 but 'six times previously' in f103; the writer should avoid a number."
+        ]
+      },
+      {
+        "ask": "011-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.007,
+        "notes": []
+      },
+      {
+        "ask": "012-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "013-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 146.018,
+        "notes": [
+          "The hook, title and thumbnail all promise the coded 'snow conditions bad' message. The closing pays it off, so the packaging stays as it is.",
+          "The pinned question borrowed Bourdillon and Evans's circumstances. The replacement keeps the film's theme, the many people behind two men on top, and any viewer can answer it.",
+          "The description said Hillary and Tenzing were 'roped together after a crevasse rescue', which reads as if the rescue came just before the summit. It now states the summit and, separately, the earlier rescue. 'Three days later' is 26 to 29 May, both sourced.",
+          "No optional cuts. The photo exchange, the dispute over who was first and the runner chain are all essential or part of the payoff.",
+          "No closing fix. 'It read like a team in retreat' is a fair reading of the message's literal words, and it sets up the final line."
+        ]
+      },
+      {
+        "ask": "014-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.007,
+        "notes": []
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 58.008,
+        "notes": []
+      },
+      {
+        "ask": "016-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 54.008,
+        "notes": []
+      },
+      {
+        "ask": "017-settle",
+        "stage": "settle",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "018-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.004,
+        "notes": [
+          "No contradictions with the facts found; the narration already lands, so no edits.",
+          "Kept the existing reveal 'This was the first ascent of Everest.' (already 7 words, names the event).",
+          "No quotation of Hillary's or Tenzing's added: scene 6 and 7 already carry their documented words, and the 'knocked the bastard off' line fits no scene that is shown."
+        ]
+      },
+      {
+        "ask": "019-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 38.005,
+        "notes": [
+          "Montage stops at the South Summit (f50) rather than the summit itself, so the opening shows the threshold and the 300 feet still to go, and saves the summit for scene 6.",
+          "Scene 7 runs past 1955 before scene 8 returns to 30 May; I kept scene 8 at triumph/recognition so the news reaching the world comes as a second, quieter high after the scene 6 peak."
+        ]
+      },
+      {
+        "ask": "020-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "Eight earlier expeditions is taken from f1 (the ninth expedition) and the draft. The one year left comes from f15."
+        ]
+      },
+      {
+        "ask": "021-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.004,
+        "notes": [
+          "Moment 1 is a wide back-view of the two summiters on the ridge; moment 2 is Morris handing the coded message to a runner at Base Camp (30 May, per the facts); moment 3 shows the wireless relay at Namche Bazaar that forwarded it, with no exact date since the facts give none. No faces, no text, three separate dates and places."
+        ]
+      },
+      {
+        "ask": "022-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "023-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "Only Annullu is described with an ethnic group in the source (\"the Sherpa Annullu\"). Everyone else is given only a nationality, a profession or nothing, so they are omitted."
+        ]
+      },
+      {
+        "ask": "024-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."
+        ]
+      },
+      {
+        "ask": "025-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 444.059,
+        "notes": [
+          "Tenzing, Hillary and Hunt have no registry ids, so they carry character_id null and are named in role_in_beat.",
+          "Scene 2 reuses earlier pictures for the lines about Shipton's fate and the loyal climbers to avoid a run of identical committee rooms.",
+          "Scene 6 holds the summit as one beat (intensity 5) as the film's payoff."
+        ]
+      },
+      {
+        "ask": "026-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 96.013,
+        "notes": [
+          "2.4 and 8.9 now own new images instead of reusing beats that own none.",
+          "1.4 now shows small roped climbers under the flank; 3.9, 4.3 and 7.3 change scale."
+        ]
+      },
+      {
+        "ask": "027-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": []
+      },
+      {
+        "ask": "028-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 82.011,
+        "notes": []
+      },
+      {
+        "ask": "029-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.007,
+        "notes": [
+          "1.1 moves to a porters' hillside trail, 1.3 becomes an empty valley view of the distant peak, 1.4 becomes a 1924 rope and ice axe object, so the first four beats no longer repeat small roped climbers.",
+          "2.4 becomes a close object shot of a single sheet and pen, not Shipton at the table again.",
+          "6.6 becomes the axe biting a step; 6.8 becomes the lump seen wider with the figure going round it.",
+          "8.3 shows the men waiting at Advance Base; 8.9 shows the wireless set at Namche, so neither repeats the previous picture."
+        ]
+      },
+      {
+        "ask": "030-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "031-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.003,
+        "notes": []
+      },
+      {
+        "ask": "032-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "033-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": []
+      },
+      {
+        "ask": "034-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The only file (a0) is a 2023 Wikipedia collage of several unrelated 1953 events. It is a modern composite, not an archive photograph of the climb, so no beat is paired with it."
+        ]
+      },
+      {
+        "ask": "035-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": []
+      },
+      {
+        "ask": "036-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": []
+      },
+      {
+        "ask": "037-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 36.005,
+        "notes": [
+          "Opening: freeze, since the film's first picture is the two climbers on top; reveal: date_strike 29 MAY 1953, the day is the event.",
+          "Cards: scene 4 shown only as its two fitting rows (the third pair is spoken too late); scene 8 kept whole.",
+          "Feeling shots (the fall and the hold, the summit) get no graphic. Quote animations and existing year/number callouts kept.",
+          "One retake: modern puffer jackets in scene-4-1#0 are the wrong era."
+        ]
+      },
+      {
+        "ask": "038-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The ask gave no narration or shot timings. The one failed effect was a year on scene-1-1#2 spoken too late to read. I can't correct it without the words, so I left effects out."
+        ]
+      },
+      {
+        "ask": "039-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.006,
+        "notes": []
+      },
+      {
+        "ask": "040-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 28.014,
+        "notes": [
+          "The micro_payoff is beat 5, not the summit line: the hook promises a puzzle ('snow conditions bad') and beat 5 answers it, so the Short's result is the code being cracked. Beat 2 states the summit only as context.",
+          "Facts f63 and f64 (the message text and what it meant) are not carried by any source beat. Each beat that rests on them also cites f62 and source beat 8.4 ('wrote it in code'), the nearest source beat.",
+          "Beat 2's 'the day before' rests on f57 (summit 29 May) plus f62 (news heard at Base Camp 30 May).",
+          "opening_emotion is 'surprised', a restrained choice: the hook's bad-weather line hides good news, and the reveal stays calm."
+        ]
+      },
+      {
+        "ask": "041-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.023,
+        "notes": [
+          "short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.",
+          "Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen."
+        ]
+      },
+      {
+        "ask": "042-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.008,
+        "notes": [
+          "Pictures match their words on the contact sheet, so no retakes.",
+          "Hook and loop shot left plain; no animations offered."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.652,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.291,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.239,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.456,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.334,
+        "success": true
+      }
+    ],
+    "answered": 42,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2195.109,
+  "peak_rss_mib": 7040.30078125,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 378.0,
+    "still_share": 0.302,
+    "blank": [],
+    "frozen": [
+      {
+        "from": 359.5,
+        "to": 369.5,
+        "scene": "outro"
+      }
+    ]
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 86,
+  "short_story_warnings": [
+    "Closing may repeat the hook; review the claim, not shared entity names."
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 32.105,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 83,
+        "cached": 0,
+        "billable": 83,
+        "usd": 0.39840000000000075,
+        "unpriced": 0
+      },
+      {
+        "provider": "pollinations",
+        "model": "x-ai/grok-imagine-image",
+        "quality": null,
+        "images": 2,
+        "cached": 0,
+        "billable": 2,
+        "usd": 0.0,
+        "unpriced": 2
+      }
+    ],
+    "images": 85,
+    "billable_images": 85,
+    "cached_images": 0,
+    "unpriced_images": 2,
+    "known_usd": 0.3984,
+    "total_is_partial": true
+  },
+  "stage_seconds": {
+    "narration_packaging": 0.0,
+    "scene_images": 357.563,
+    "picture_review": 59.008,
+    "final_cut": 71.572,
+    "main_render": 277.298,
+    "short_teaser_build": 375.144,
+    "kit_pack": 0.068
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 942,
+      "chapter_count": 9,
+      "batches_planned": 1,
+      "asks": 1,
+      "valid_locales": 6,
+      "status": "completed"
+    },
+    "localization": {
+      "path": "grouped",
+      "asks": 0,
+      "chapter_count": 9,
+      "valid_locales": 6
+    }
+  }
+}

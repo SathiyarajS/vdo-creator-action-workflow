@@ -1,9 +1,9 @@
-# Run status at 2026-12-16 04:04:01 UTC
+# Run status at 2026-12-16 04:07:50 UTC
 
-- Job running for 50m55s
-- Director deadline in 1h54m
-- Film run: running
-- Director: running, 41 asks answered
+- Job running for 54m44s
+- Director deadline in 1h50m
+- Film run: not running
+- Director: ended, 42 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -33,9 +33,9 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
-- 27. Keep validated declarative recipes in the library: pending 
+- 25. Wait for the film run: completed success (2241s)
+- 26. Stop tier sessions and archive result records: completed success (0s)
+- 27. Keep validated declarative recipes in the library: in_progress 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
 - 30. Note the delivered film's folder: pending 
@@ -50,8 +50,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:42:37Z ask 027-shot_prompts written (23973 chars, 0 attachments); waiting
-2026-12-16 03:42:58Z ask 027-shot_prompts answered after 20s
 2026-12-16 03:42:58Z ask 028-visual_reviewer written (151228 chars, 0 attachments); waiting
 2026-12-16 03:44:20Z ask 028-visual_reviewer answered after 82s
 2026-12-16 03:44:20Z ask 029-visual_director written (52615 chars, 0 attachments); waiting
@@ -80,43 +78,12 @@
 2026-12-16 04:00:43Z ask 040-short answered after 28s; notes: ["The micro_payoff is beat 5, not the summit line: the hook promises a puzzle ('snow conditions bad') and beat 5 answers it, so the Short's result is the code being cracked. Beat 2 states the summit only as context.", "Facts f63 and f64 (the message text and what it meant) are not carried by any source beat. Each beat that rests on them also cites f62 and source beat 8.4 ('wrote it in code'), the nearest source beat.", "Beat 2's 'the day before' rests on f57 (summit 29 May) plus f62 (news heard at Base Camp 30 May).", "opening_emotion is 'surprised', a restrained choice: the hook's bad-weather line hides good news, and the reveal stays calm."]
 2026-12-16 04:00:53Z ask 041-short_visuals written (76144 chars, 0 attachments); waiting
 2026-12-16 04:01:37Z ask 041-short_visuals answered after 44s; notes: ['short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.', 'Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen.']
+2026-12-16 04:04:26Z ask 042-short_cut written (3277 chars, 2 attachments); waiting
+2026-12-16 04:04:38Z ask 042-short_cut answered after 12s; notes: ['Pictures match their words on the contact sheet, so no retakes.', 'Hook and loop shot left plain; no animations offered.']
 ```
 
 ## End of the run log
 ```
-2026-12-16 04:01:07,647 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:09,957 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:12,885 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:15,419 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:16,889 - INFO - face_placement.py:63 - Face detected at (1153,136) 275x275
-2026-12-16 04:01:19,031 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:22,088 - INFO - render_main.py:802 - Completed segment 3/10
-2026-12-16 04:01:22,098 - INFO - render_main.py:376 - Rendering segment 6/10: scene-5-1 (41.17s)
-2026-12-16 04:01:22,413 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:22,859 - INFO - face_placement.py:63 - Face detected at (834,172) 158x158
-2026-12-16 04:01:25,490 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:26,257 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:29,867 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:29,945 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:34,456 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:35,576 - INFO - render_main.py:802 - Completed segment 4/10
-2026-12-16 04:01:35,581 - INFO - render_main.py:376 - Rendering segment 7/10: scene-6-1 (49.40s)
-2026-12-16 04:01:35,689 - INFO - face_placement.py:63 - Face detected at (750,214) 340x340
-2026-12-16 04:01:37,472 INFO Director: ask 041-short_visuals answered after 44s; notes: ['short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.', 'Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen.']
-2026-12-16 04:01:40,205 - INFO - face_placement.py:63 - Face detected at (834,210) 308x308
-2026-12-16 04:01:40,349 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:44,582 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:44,864 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:48,898 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:51,801 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:52,623 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:01:54,746 - INFO - face_placement.py:63 - Face detected at (1339,134) 249x249
-2026-12-16 04:01:57,732 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-16 04:02:00,230 - INFO - face_placement.py:63 - Face detected at (750,214) 340x340
-2026-12-16 04:02:01,564 - INFO - face_placement.py:63 - Face detected at (281,292) 371x371
-2026-12-16 04:02:02,643 - INFO - render_main.py:802 - Completed segment 6/10
-2026-12-16 04:02:02,649 - INFO - render_main.py:376 - Rendering segment 8/10: scene-7-1 (46.37s)
-2026-12-16 04:02:02,933 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-16 04:02:07,700 - INFO - face_placement.py:63 - Face detected at (723,9) 384x384
 2026-12-16 04:02:12,208 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-16 04:02:16,440 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
@@ -144,4 +111,37 @@
 2026-12-16 04:03:29,627 - INFO - face_placement.py:63 - Face detected at (716,342) 252x252
 2026-12-16 04:03:49,924 - INFO - face_placement.py:63 - Face detected at (1357,321) 132x132
 2026-12-16 04:03:54,065 - INFO - render_main.py:802 - Completed segment 5/10
+2026-12-16 04:04:20,178 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:04:26,638 INFO Director: ask 042-short_cut written (3277 chars, 2 attachments); waiting
+2026-12-16 04:04:28,949 - INFO - face_placement.py:63 - Face detected at (353,191) 210x210
+2026-12-16 04:04:31,642 - INFO - render_main.py:802 - Completed segment 9/10
+2026-12-16 04:04:38,646 INFO Director: ask 042-short_cut answered after 12s; notes: ['Pictures match their words on the contact sheet, so no retakes.', 'Hook and loop shot left plain; no animations offered.']
+2026-12-16 04:04:42,365 INFO Short music bed at -20.6 dB (24.0 LU under the narration)
+2026-12-16 04:04:52,588 INFO Main final assembly and verification: 20.78s
+::notice title=Film edit::Edit (edit_decisions, from model): 15 shots given choices, 0 text recipes, 1 archive photos, 0 cut-ins, 2 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 3 made (quote_typography, quote_typography, quote_typography), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-16 04:06:26,586 INFO Short video encode and mix: 104.22s
+2026-12-16 04:06:30,200 INFO Short mastered to -14.0 LUFS
+2026-12-16 04:06:30,200 INFO Short mastering timing: measure 0.94s, encode 2.49s, verify 0.18s, correction 0.00s
+2026-12-16 04:06:30,200 INFO Derived mini-story Short written to /tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/teaser_short.mp4 (32.1s, 10 shots)
+2026-12-16 04:06:30,253 INFO Grip Short built: /tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/teaser_short.mp4
+2026-12-16 04:06:30,357 INFO Face detected at (263,737) 169x169
+::warning title=Cut check::Still for 30%25 of the film%0ANothing moves at 359.5-369.5s (outro)
+2026-12-16 04:07:07,235 INFO Short kit packed: 83 files, 54.8 MiB in 0.07s
+2026-12-16 04:07:07,336 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-16 04:07:07,336 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-16 04:07:07,336 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-16 04:07:07,345 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-16 04:07:07,345 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-16 04:07:25,819 INFO Short kit uploaded in 3.85s
+2026-12-16 04:07:27,378 INFO Ready for YouTube: youtube/2026-12-16-the-first-ascent-of-everest
+::warning title=Review note::Idea hook still has 16 words for a 15-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 2.1: cites separate dated events [1951, 1952] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 2.4: reuse_beat_id '2.3' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'
+::warning title=Review note::visual direction repair requested: 8.9: reuse_beat_id '8.5' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'
+::warning title=Review note::visual direction repair requested: 1.1: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 1.3: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 1.4: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 1.6: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 3.10: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 3.11: continuity profile 'continuity_04' joins separate places ('The Nepal approach and Khumbu glacier below Everest, 1953'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
 ```

@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "ended",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -450,6 +450,18 @@
     "short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.",
     "Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen."
    ]
+  },
+  {
+   "ask": "042-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.008,
+   "notes": [
+    "Pictures match their words on the contact sheet, so no retakes.",
+    "Hook and loop shot left plain; no animations offered."
+   ]
   }
  ],
  "vision_calls": [
@@ -479,6 +491,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 3.456,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.334,
    "success": true
   }
  ]
