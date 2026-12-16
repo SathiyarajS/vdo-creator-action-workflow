@@ -1,0 +1,2735 @@
+{
+  "enabled": true,
+  "source": "model",
+  "editor": "edit_decisions",
+  "applied": [
+    {
+      "shot": "scene-1-1#0",
+      "chosen_by": "claude",
+      "reason": "The year and the deadline are the stakes; circle 1953 as it is spoken.",
+      "proposal_ids": [
+        "number_c1:circle"
+      ]
+    },
+    {
+      "shot": "scene-1-1#3",
+      "chosen_by": "claude",
+      "reason": "Eight failed expeditions shown as the number is spoken.",
+      "proposal_ids": [
+        "number_c3"
+      ]
+    },
+    {
+      "shot": "scene-2-1#1",
+      "chosen_by": "claude",
+      "reason": "1951 reconnaissance is spoken.",
+      "proposal_ids": [
+        "number_c4"
+      ]
+    },
+    {
+      "shot": "scene-2-1#2",
+      "chosen_by": "claude",
+      "reason": "Shipton's verbatim words, spoken word for word, set in type.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-3-1#0",
+      "chosen_by": "claude",
+      "reason": "Twenty Sherpas counted as spoken.",
+      "proposal_ids": [
+        "number_c5"
+      ]
+    },
+    {
+      "shot": "scene-3-1#2",
+      "chosen_by": "claude",
+      "reason": "1935 marks Tenzing's first Everest.",
+      "proposal_ids": [
+        "number_c6"
+      ]
+    },
+    {
+      "shot": "scene-3-1#7",
+      "chosen_by": "claude",
+      "reason": "Ten thousand pounds of baggage shows the scale of the column.",
+      "proposal_ids": [
+        "number_c9"
+      ]
+    },
+    {
+      "shot": "scene-4-1#1",
+      "chosen_by": "claude",
+      "reason": "Altitude of the South Col as spoken.",
+      "proposal_ids": [
+        "number_c10"
+      ]
+    },
+    {
+      "shot": "scene-5-1#3",
+      "chosen_by": "claude",
+      "reason": "Altitude where the oxygen set failed.",
+      "proposal_ids": [
+        "number_c12"
+      ]
+    },
+    {
+      "shot": "scene-5-1#7",
+      "chosen_by": "claude",
+      "reason": "Twenty minutes: the clock that beat them.",
+      "proposal_ids": [
+        "number_c13"
+      ]
+    },
+    {
+      "shot": "scene-6-1#0",
+      "chosen_by": "claude",
+      "reason": "Date stamp for the summit day, grounded in fact f57.",
+      "proposal_ids": [
+        "scene-6-1#0:stamp:0"
+      ]
+    },
+    {
+      "shot": "scene-6-1#4",
+      "chosen_by": "claude",
+      "reason": "The forty-foot step, as spoken.",
+      "proposal_ids": [
+        "number_c17"
+      ]
+    },
+    {
+      "shot": "scene-6-1#6",
+      "chosen_by": "claude",
+      "reason": "Hillary's own written words, spoken verbatim.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-7-1#5",
+      "chosen_by": "claude",
+      "reason": "Hunt's verbatim line closes the question of who was first.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-7-1#6",
+      "chosen_by": "claude",
+      "reason": "1955 date of Tenzing's account.",
+      "proposal_ids": [
+        "number_c21"
+      ]
+    }
+  ],
+  "refused": [],
+  "proposal_receipts": [
+    {
+      "shot": "scene-1-1#0",
+      "id": "number_c1:circle",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The year and the deadline are the stakes; circle 1953 as it is spoken."
+    },
+    {
+      "shot": "scene-1-1#3",
+      "id": "number_c3",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Eight failed expeditions shown as the number is spoken."
+    },
+    {
+      "shot": "scene-2-1#1",
+      "id": "number_c4",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "1951 reconnaissance is spoken."
+    },
+    {
+      "shot": "scene-2-1#2",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f16"
+        ],
+        "anchors": [
+          "abhorrence of a competitive element in mountaineering"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Shipton's verbatim words, spoken word for word, set in type."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "number_c5",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Twenty Sherpas counted as spoken."
+    },
+    {
+      "shot": "scene-3-1#2",
+      "id": "number_c6",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "1935 marks Tenzing's first Everest."
+    },
+    {
+      "shot": "scene-3-1#7",
+      "id": "number_c9",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Ten thousand pounds of baggage shows the scale of the column."
+    },
+    {
+      "shot": "scene-4-1#1",
+      "id": "number_c10",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Altitude of the South Col as spoken."
+    },
+    {
+      "shot": "scene-5-1#3",
+      "id": "number_c12",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Altitude where the oxygen set failed."
+    },
+    {
+      "shot": "scene-5-1#7",
+      "id": "number_c13",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Twenty minutes: the clock that beat them."
+    },
+    {
+      "shot": "scene-6-1#0",
+      "id": "scene-6-1#0:stamp:0",
+      "kind": "stamp",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Date stamp for the summit day, grounded in fact f57."
+    },
+    {
+      "shot": "scene-6-1#4",
+      "id": "number_c17",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The forty-foot step, as spoken."
+    },
+    {
+      "shot": "scene-6-1#6",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f82"
+        ],
+        "anchors": [
+          "It seemed impossible to pick it"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Hillary's own written words, spoken verbatim."
+    },
+    {
+      "shot": "scene-7-1#5",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f110"
+        ],
+        "anchors": [
+          "They reached it together, as a team."
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Hunt's verbatim line closes the question of who was first."
+    },
+    {
+      "shot": "scene-7-1#6",
+      "id": "number_c21",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "1955 date of Tenzing's account."
+    }
+  ],
+  "proposal_ids": [
+    "number_c1:circle",
+    "number_c3",
+    "number_c4",
+    "animate_quote_typography",
+    "number_c5",
+    "number_c6",
+    "number_c9",
+    "number_c10",
+    "number_c12",
+    "number_c13",
+    "scene-6-1#0:stamp:0",
+    "number_c17",
+    "animate_quote_typography",
+    "animate_quote_typography",
+    "number_c21"
+  ],
+  "repair_rounds": 0,
+  "moving_cuts": 0,
+  "repeated_images_carried": 0,
+  "archive_choices": {
+    "applied": [
+      {
+        "shot": "scene-6-1#0",
+        "id": "scene-6-1#0:stamp:0",
+        "kind": "stamp",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Date stamp for the summit day, grounded in fact f57."
+      }
+    ],
+    "rejected": [],
+    "placed": []
+  },
+  "recipes": {
+    "applied": [],
+    "refused": [],
+    "created": []
+  },
+  "explainer_walls": {
+    "applied": [],
+    "refused": []
+  },
+  "music_cue_changes": 0,
+  "held_pictures": {
+    "merged": [],
+    "refused": []
+  },
+  "planned_focus": [],
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-5-1#8",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "The first pair turns back, then the film moves to the second pair; a soft dissolve marks the turn from loss to the climb that succeeds."
+      },
+      {
+        "shot": "scene-6-1#9",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "The summit line is the peak; let it breathe into the quiet summit scene instead of cutting hard."
+      },
+      {
+        "shot": "scene-7-1#7",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Moves from the summit's aftermath to the waiting camp far below; a dissolve eases the change of place."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-4-1#0",
+        "note": "Noyce and the Sherpa Annullu in 1953 are drawn in modern bright puffer jackets; they must wear period 1953 clothing (windproof cotton anoraks, wool, leather boots, period oxygen-free kit), no modern gear.",
+        "image": "/tmp/video-output/runs/20261216T033031Z-cfb72ae5398b/images/860800d3f231b0c3225ed66794392c94652360166dc10db1b51d92af77e98e1a.jpg"
+      }
+    ],
+    "screening": {
+      "sheets": 2,
+      "shots": 74,
+      "not_drawn": []
+    },
+    "intro": {
+      "applied": [
+        {
+          "reveal": "date_strike",
+          "date": "29 MAY 1953"
+        },
+        {
+          "opening": "freeze"
+        }
+      ],
+      "refused": []
+    },
+    "fit_cards": [
+      4
+    ],
+    "effects": {
+      "applied": [],
+      "refused": [
+        {
+          "effect": "story",
+          "shot": "scene-1-1#2",
+          "why": "year: spoken too late in the shot to be read"
+        }
+      ]
+    },
+    "effects_repair": {
+      "applied": [],
+      "refused": [],
+      "declined": true
+    }
+  },
+  "planned_maps": {
+    "maps": [],
+    "carried": [
+      "2.3",
+      "6.7.1",
+      "7.7"
+    ],
+    "pictures_made": [
+      "6.7.2"
+    ],
+    "failed": []
+  },
+  "explainer_cards": {
+    "placed": [
+      {
+        "scene": 4,
+        "number": "01",
+        "rows": 2,
+        "seconds": 14.8,
+        "dropped_callouts": 0
+      },
+      {
+        "scene": 8,
+        "number": "02",
+        "rows": 3,
+        "seconds": 12.8,
+        "dropped_callouts": 0,
+        "notes": [
+          "pill not spoken: 'delivered by a runner'"
+        ]
+      }
+    ],
+    "refused": [],
+    "trimmed": [
+      {
+        "scene": 4,
+        "rows_left_off": 1
+      }
+    ]
+  },
+  "readability": {
+    "held": [],
+    "dropped_short": [],
+    "dropped_repeat": [],
+    "labels_cleared": []
+  },
+  "card_layers": {
+    "layers": 2,
+    "skipped": [],
+    "browser": true
+  },
+  "active_plan": {
+    "stage": "post_readability",
+    "scope": "main_timeline",
+    "render_verified": false,
+    "timing": "segment_local_seconds",
+    "items": [
+      {
+        "kind": "graphic",
+        "name": "name",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "channel_signature",
+        "reason": null,
+        "start": 7.817,
+        "end": 10.016666666666666,
+        "text": "THE FIRST ASCENT OF EVEREST",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "hit_low",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 5.85
+      },
+      {
+        "kind": "music",
+        "name": "bgm_intro_name.wav",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 2.871667
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.2166666666666663
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 0.0,
+        "end": 3.2166666666666663
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.2166666666666663,
+        "end": 5.216666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 3.2166666666666663,
+        "end": 5.216666666666666
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 5.216666666666666,
+        "end": 6.366666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 5.216666666666666,
+        "end": 6.366666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "opening",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "freeze",
+        "start": 5.216666666666666,
+        "end": 6.366666666666666
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.366666666666666,
+        "end": 10.166666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "split_frame",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": true,
+        "start": 6.366666666666666,
+        "end": 10.166666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The year and the deadline are the stakes; circle 1953 as it is spoken.",
+        "start": 0.59,
+        "end": 3.79,
+        "text": "1953",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Eight failed expeditions shown as the number is spoken.",
+        "start": 13.51,
+        "end": 16.56,
+        "text": "8 EXPEDITIONS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 15.865,
+        "end": 17.26
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 0.0,
+        "end": 4.27
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.27
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 4.27,
+        "end": 8.469
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.27,
+        "end": 8.469
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 8.469,
+        "end": 12.564499999999999
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.469,
+        "end": 12.564499999999999
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 12.564499999999999,
+        "end": 16.66
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.564499999999999,
+        "end": 16.66
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 16.66,
+        "end": 20.5
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.66,
+        "end": 20.5
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 20.5,
+        "end": 23.666666666666668
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.5,
+        "end": 23.666666666666668
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "1951 reconnaissance is spoken.",
+        "start": 6.556,
+        "end": 9.756,
+        "text": "1951",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.19
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.19
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 3.19,
+        "end": 10.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.19,
+        "end": 10.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 10.87,
+        "end": 17.59
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 10.87,
+        "end": 17.59
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "claude",
+        "reason": "Shipton's verbatim words, spoken word for word, set in type.",
+        "value": "quote_typography",
+        "start": 10.87,
+        "end": 17.59
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 17.59,
+        "end": 22.55
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.59,
+        "end": 22.55
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 22.55,
+        "end": 27.009500000000003
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 22.55,
+        "end": 27.009500000000003
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 27.009500000000003,
+        "end": 31.469
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 27.009500000000003,
+        "end": 31.469
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 31.469,
+        "end": 37.15
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.469,
+        "end": 37.15
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 37.15,
+        "end": 42.83
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.15,
+        "end": 42.83
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 42.83,
+        "end": 47.27
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 42.83,
+        "end": 47.27
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 47.27,
+        "end": 53.56666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 47.27,
+        "end": 53.56666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Twenty Sherpas counted as spoken.",
+        "start": 1.71,
+        "end": 4.075,
+        "text": "20 SHERPAS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "1935 marks Tenzing's first Everest.",
+        "start": 10.104,
+        "end": 12.73,
+        "text": "1935",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Ten thousand pounds of baggage shows the scale of the column.",
+        "start": 33.59,
+        "end": 36.79,
+        "text": "10,000 POUNDS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.175
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.175
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.175,
+        "end": 8.35
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.175,
+        "end": 8.35
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 8.35,
+        "end": 12.83
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.35,
+        "end": 12.83
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 12.83,
+        "end": 19.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.83,
+        "end": 19.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 19.87,
+        "end": 24.23
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.87,
+        "end": 24.23
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 24.23,
+        "end": 29.43
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.23,
+        "end": 29.43
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 29.43,
+        "end": 33.51
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.43,
+        "end": 33.51
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 33.51,
+        "end": 38.749
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.51,
+        "end": 38.749
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 38.749,
+        "end": 43.709
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 38.749,
+        "end": 43.709
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 43.709,
+        "end": 48.06666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.709,
+        "end": 48.06666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Altitude of the South Col as spoken.",
+        "start": 7.47,
+        "end": 10.67,
+        "text": "26,000 FEET",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 19.07
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 30.51
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 0.0,
+        "end": 6.909
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.909
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 6.909,
+        "end": 11.87
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.909,
+        "end": 11.87
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 11.87,
+        "end": 18.89
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.87,
+        "end": 18.89
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 18.89,
+        "end": 25.97
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 18.89,
+        "end": 25.97
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 25.97,
+        "end": 29.21
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.97,
+        "end": 29.21
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 29.21,
+        "end": 35.59
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.21,
+        "end": 35.59
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 35.59,
+        "end": 42.1
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.59,
+        "end": 42.1
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Altitude where the oxygen set failed.",
+        "start": 13.229,
+        "end": 16.429,
+        "text": "28,000 FEET",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Twenty minutes: the clock that beat them.",
+        "start": 33.18,
+        "end": 36.38,
+        "text": "20 MINUTES",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 38.21,
+        "end": 39.92
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.0945
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.0945
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.0945,
+        "end": 8.189
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.0945,
+        "end": 8.189
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 8.189,
+        "end": 13.149
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.189,
+        "end": 13.149
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 13.149,
+        "end": 17.879
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 13.149,
+        "end": 17.879
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 17.879,
+        "end": 23.24
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.879,
+        "end": 23.24
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 23.24,
+        "end": 28.48
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.24,
+        "end": 28.48
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 28.48,
+        "end": 33.18
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.48,
+        "end": 33.18
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 33.18,
+        "end": 37.364
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.18,
+        "end": 37.364
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 37.364,
+        "end": 41.166666666666664
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "claude",
+        "reason": "The first pair turns back, then the film moves to the second pair; a soft dissolve marks the turn from loss to the climb that succeeds.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 37.364,
+        "end": 41.166666666666664
+      },
+      {
+        "kind": "graphic",
+        "name": "stamp",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Date stamp for the summit day, grounded in fact f57.",
+        "start": 0.5,
+        "end": 4.1,
+        "text": "MAY 1953",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The forty-foot step, as spoken.",
+        "start": 19.9,
+        "end": 23.1,
+        "text": "40-FOOT",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 44.119,
+        "end": 45.849
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.752
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.752
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.752,
+        "end": 9.03
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.752,
+        "end": 9.03
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 9.03,
+        "end": 15.229
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.03,
+        "end": 15.229
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 15.229,
+        "end": 18.82
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.229,
+        "end": 18.82
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 18.82,
+        "end": 24.02
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 18.82,
+        "end": 24.02
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 24.02,
+        "end": 30.94
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 24.02,
+        "end": 30.94
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 30.94,
+        "end": 35.257
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 30.94,
+        "end": 35.257
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "claude",
+        "reason": "Hillary's own written words, spoken verbatim.",
+        "value": "quote_typography",
+        "start": 30.94,
+        "end": 35.257
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 35.257,
+        "end": 38.95
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.257,
+        "end": 38.95
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 38.95,
+        "end": 45.249
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 38.95,
+        "end": 45.249
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 45.249,
+        "end": 49.4
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "claude",
+        "reason": "The summit line is the peak; let it breathe into the quiet summit scene instead of cutting hard.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 45.249,
+        "end": 49.4
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "1955 date of Tenzing's account.",
+        "start": 35.52,
+        "end": 38.72,
+        "text": "1955",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 0.0,
+        "end": 5.95
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 5.95
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 5.95,
+        "end": 12.91
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.95,
+        "end": 12.91
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 12.91,
+        "end": 19.859
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.91,
+        "end": 19.859
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 19.859,
+        "end": 23.98
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.859,
+        "end": 23.98
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_up",
+        "start": 23.98,
+        "end": 31.3
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.98,
+        "end": 31.3
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 31.3,
+        "end": 35.0
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.3,
+        "end": 35.0
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "claude",
+        "reason": "Hunt's verbatim line closes the question of who was first.",
+        "value": "quote_typography",
+        "start": 31.3,
+        "end": 35.0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 35.0,
+        "end": 40.56
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.0,
+        "end": 40.56
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 40.56,
+        "end": 46.36666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "claude",
+        "reason": "Moves from the summit's aftermath to the waiting camp far below; a dissolve eases the change of place.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 40.56,
+        "end": 46.36666666666667
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 22.83
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 26.829
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 32.23
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 6.71
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.71
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 6.71,
+        "end": 12.469
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.71,
+        "end": 12.469
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 12.469,
+        "end": 15.67
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.469,
+        "end": 15.67
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 15.67,
+        "end": 20.824
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.67,
+        "end": 20.824
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 20.824,
+        "end": 25.93
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.824,
+        "end": 25.93
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 25.93,
+        "end": 33.41
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.93,
+        "end": 33.41
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 33.41,
+        "end": 40.47
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.41,
+        "end": 40.47
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 40.47,
+        "end": 44.36666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 40.47,
+        "end": 44.36666666666667
+      },
+      {
+        "kind": "music",
+        "name": "bgm_outro.wav",
+        "segment": "outro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 0,
+        "end": 10.6
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 10.6,
+        "end": 18.866666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "It meant over four hundred people had put two men on top of Everest.",
+        "start": 10.6,
+        "end": 18.866666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "text_style",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "question",
+        "start": 10.6,
+        "end": 18.866666666666667
+      }
+    ]
+  },
+  "effects_summary": {
+    "on_screen": {
+      "callout: number": 7,
+      "card": 7,
+      "atmosphere": 4,
+      "callout: year": 4,
+      "quote_typography": 3,
+      "callout: stamp": 1
+    },
+    "shots": {
+      "total": 68,
+      "with_something_beyond_a_picture": 24,
+      "share": 0.35,
+      "moving_cuts": {
+        "dissolve": 3
+      },
+      "handovers": {}
+    },
+    "planned": [
+      {
+        "shot": "scene-1-1#2",
+        "planned": "graphic: time",
+        "shown": false
+      },
+      {
+        "shot": "scene-1-1#4",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-2-1#2",
+        "planned": "quote",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#6",
+        "planned": "graphic: numbers",
+        "shown": false
+      },
+      {
+        "shot": "scene-3-1#7",
+        "planned": "graphic: numbers",
+        "shown": true,
+        "as": [
+          "callout: number"
+        ]
+      },
+      {
+        "shot": "scene-6-1#6",
+        "planned": "quote",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#5",
+        "planned": "quote",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#3",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#4",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#5",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "beat 6.7.2",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      }
+    ],
+    "refused": [
+      {
+        "stage": "final cut",
+        "what": "story",
+        "where": "scene-1-1#2",
+        "why": "year: spoken too late in the shot to be read"
+      }
+    ],
+    "plain": {
+      "opening": {
+        "story_starts_at": 10.2,
+        "seconds": 30.0,
+        "first_thing_beyond_pictures_after": 0.6
+      },
+      "stretches_with_only_pictures": 2,
+      "longest": [
+        {
+          "scene": "scene-2-1",
+          "from": 10.9,
+          "to": 53.6,
+          "seconds": 42.7
+        },
+        {
+          "scene": "scene-7-1",
+          "from": 0.0,
+          "to": 31.3,
+          "seconds": 31.3
+        }
+      ]
+    },
+    "notes": [],
+    "pauses": 3,
+    "chosen": {
+      "edit_shots_given_choices": 15,
+      "edit_repair_rounds": 0,
+      "final_cut_changes": 3,
+      "final_cut_effects": 0,
+      "final_cut_retakes": 1,
+      "cards_placed": 2,
+      "screening": {
+        "sheets": 2,
+        "shots": 74,
+        "not_drawn": []
+      }
+    },
+    "refused_by_reason": {
+      "year: spoken too late in the shot to be read": 1
+    }
+  }
+}

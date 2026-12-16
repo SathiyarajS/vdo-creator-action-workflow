@@ -1,0 +1,138 @@
+{
+  "short_title": "The Code That Hid Everest's Summit",
+  "story_warnings": [
+    "Closing may repeat the hook; review the claim, not shared entity names."
+  ],
+  "mode": "hybrid_loop",
+  "person_name": "The First Ascent of Everest",
+  "narration": "The news from Everest began: snow conditions bad. The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth. At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar. There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second. Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "The news from Everest began: snow conditions bad.",
+      "fact_ids": [
+        "f63",
+        "f62"
+      ],
+      "source_beat_ids": [
+        "8.4"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "bad",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 49
+    },
+    {
+      "n": 2,
+      "narration": "The day before, Edmund Hillary and Tenzing Norgay had reached the highest point on Earth.",
+      "fact_ids": [
+        "f57",
+        "f105",
+        "f62"
+      ],
+      "source_beat_ids": [
+        "6.2",
+        "6.10",
+        "8.4"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "highest",
+      "caption_treatment": "standard",
+      "start_char": 50,
+      "end_char": 139
+    },
+    {
+      "n": 3,
+      "narration": "At Base Camp, the Times correspondent Jan Morris wrote the news in code. A runner carried it down to Namche Bazaar.",
+      "fact_ids": [
+        "f62"
+      ],
+      "source_beat_ids": [
+        "8.4",
+        "8.5"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "code",
+      "caption_treatment": "standard",
+      "start_char": 140,
+      "end_char": 255
+    },
+    {
+      "n": 4,
+      "narration": "There, a wireless sent it on as a telegram to Kathmandu. It reached London in time for the coronation morning of Queen Elizabeth the Second.",
+      "fact_ids": [
+        "f62",
+        "f65"
+      ],
+      "source_beat_ids": [
+        "8.6",
+        "8.7",
+        "8.8"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "coronation",
+      "caption_treatment": "standard",
+      "start_char": 256,
+      "end_char": 396
+    },
+    {
+      "n": 5,
+      "narration": "Snow conditions bad meant the summit was reached. Advance base abandoned meant Hillary. Awaiting improvement meant Tenzing.",
+      "fact_ids": [
+        "f64",
+        "f63",
+        "f62"
+      ],
+      "source_beat_ids": [
+        "8.4"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "summit",
+      "caption_treatment": "impact",
+      "start_char": 397,
+      "end_char": 520
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "The coded words 'snow conditions bad' meant the summit was reached: Hillary and Tenzing had made it.",
+  "larger_curiosity": "",
+  "word_count": 86,
+  "episode": {
+    "source_scene_index": 6,
+    "scene_title": "On a tight rope",
+    "source_beat_ids": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.10",
+      "8.4",
+      "8.5",
+      "8.6",
+      "8.7",
+      "8.8",
+      "8.9"
+    ],
+    "allowed_fact_ids": [
+      "f57",
+      "f85",
+      "f62",
+      "f65",
+      "f66",
+      "f63",
+      "f105",
+      "f64"
+    ],
+    "micro_payoff": "At 11:30 in the morning on 29 May, Hillary and Tenzing are on top of Everest.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "surprised",
+  "authored": true,
+  "story_attempts": 1
+}

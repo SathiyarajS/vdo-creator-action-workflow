@@ -1,10 +1,10 @@
-# Run status at 2026-12-16 03:58:57 UTC
+# Run status at 2026-12-16 04:04:01 UTC
 
-- Job running for 45m51s
-- Director deadline in 1h59m
+- Job running for 50m55s
+- Director deadline in 1h54m
 - Film run: running
-- Director: running, 38 asks answered
-- Waiting asks: 039-translations (waiting 0m07s)
+- Director: running, 41 asks answered
+- Waiting asks: none
 
 ## Steps
 **route**: completed skipped
@@ -50,11 +50,6 @@
 
 ## Last director events
 ```
-2026-12-16 03:33:37Z ask 024-character_registry answered after 8s; notes: ["The source states no lasting visible physical condition for any listed person. Bourdillon's antrum infection and Evans' laboured breathing were temporary, so they are left out."]
-2026-12-16 03:33:37Z ask 025-shot_cards written (59765 chars, 0 attachments); waiting
-2026-12-16 03:41:01Z ask 025-shot_cards answered after 444s; notes: ['Tenzing, Hillary and Hunt have no registry ids, so they carry character_id null and are named in role_in_beat.', "Scene 2 reuses earlier pictures for the lines about Shipton's fate and the loyal climbers to avoid a run of identical committee rooms.", "Scene 6 holds the summit as one beat (intensity 5) as the film's payoff."]
-2026-12-16 03:41:01Z ask 026-visual_director written (77051 chars, 0 attachments); waiting
-2026-12-16 03:42:37Z ask 026-visual_director answered after 96s; notes: ['2.4 and 8.9 now own new images instead of reusing beats that own none.', '1.4 now shows small roped climbers under the flank; 3.9, 4.3 and 7.3 change scale.']
 2026-12-16 03:42:37Z ask 027-shot_prompts written (23973 chars, 0 attachments); waiting
 2026-12-16 03:42:58Z ask 027-shot_prompts answered after 20s
 2026-12-16 03:42:58Z ask 028-visual_reviewer written (151228 chars, 0 attachments); waiting
@@ -80,68 +75,73 @@
 2026-12-16 03:58:12Z ask 038-final_cut written (4295 chars, 0 attachments); waiting
 2026-12-16 03:58:20Z ask 038-final_cut answered after 8s; notes: ["The ask gave no narration or shot timings. The one failed effect was a year on scene-1-1#2 spoken too late to read. I can't correct it without the words, so I left effects out."]
 2026-12-16 03:58:49Z ask 039-translations written (9703 chars, 0 attachments); waiting
+2026-12-16 03:59:31Z ask 039-translations answered after 42s
+2026-12-16 04:00:15Z ask 040-short written (30168 chars, 0 attachments); waiting
+2026-12-16 04:00:43Z ask 040-short answered after 28s; notes: ["The micro_payoff is beat 5, not the summit line: the hook promises a puzzle ('snow conditions bad') and beat 5 answers it, so the Short's result is the code being cracked. Beat 2 states the summit only as context.", "Facts f63 and f64 (the message text and what it meant) are not carried by any source beat. Each beat that rests on them also cites f62 and source beat 8.4 ('wrote it in code'), the nearest source beat.", "Beat 2's 'the day before' rests on f57 (summit 29 May) plus f62 (news heard at Base Camp 30 May).", "opening_emotion is 'surprised', a restrained choice: the hook's bad-weather line hides good news, and the reveal stays calm."]
+2026-12-16 04:00:53Z ask 041-short_visuals written (76144 chars, 0 attachments); waiting
+2026-12-16 04:01:37Z ask 041-short_visuals answered after 44s; notes: ['short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.', 'Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen.']
 ```
 
 ## End of the run log
 ```
-2026-12-16 03:55:01,165 INFO Face detected at (1153,136) 275x275
-2026-12-16 03:55:03,010 INFO Face detected at (163,291) 166x166
-2026-12-16 03:55:05,068 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:07,118 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:09,261 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:11,393 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:13,524 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:15,636 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:17,713 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:19,722 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:21,777 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:23,835 INFO Face detected at (343,185) 274x274
-2026-12-16 03:55:25,927 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:27,928 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:29,904 INFO Face detected at (834,172) 158x158
-2026-12-16 03:55:31,934 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:33,878 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:35,905 INFO Face detected at (1357,321) 132x132
-2026-12-16 03:55:37,790 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:39,747 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:41,703 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:43,711 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:45,763 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:47,775 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:49,757 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:51,763 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:53,726 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:55:55,635 INFO Face detected at (750,214) 340x340
-2026-12-16 03:55:57,518 INFO Face detected at (834,210) 308x308
-2026-12-16 03:55:59,519 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:01,470 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:03,460 INFO Face detected at (1339,134) 249x249
-2026-12-16 03:56:05,460 INFO Face detected at (281,292) 371x371
-2026-12-16 03:56:11,228 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:13,174 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:15,133 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:17,111 INFO Face detected at (723,9) 384x384
-2026-12-16 03:56:19,106 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:21,126 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:23,204 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:27,037 INFO Face detected at (1197,251) 164x164
-2026-12-16 03:56:29,067 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:31,075 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:33,084 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:35,095 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:37,071 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:38,987 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:40,811 INFO Face detected at (716,342) 252x252
-2026-12-16 03:56:42,664 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:56:44,704 INFO Face detected at (353,191) 210x210
-2026-12-16 03:56:46,666 INFO Director: ask 036-edit_decisions written (163511 chars, 0 attachments); waiting
-2026-12-16 03:57:08,669 INFO Director: ask 036-edit_decisions answered after 22s
-2026-12-16 03:57:08,836 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:57:09,077 INFO No face detected; falling back to upper-third framing
-2026-12-16 03:57:09,338 INFO Face detected at (1565,486) 195x195
-2026-12-16 03:57:19,160 INFO Director: ask 037-final_cut written (47807 chars, 4 attachments); waiting
-2026-12-16 03:57:55,165 INFO Director: ask 037-final_cut answered after 36s; notes: ["Opening: freeze, since the film's first picture is the two climbers on top; reveal: date_strike 29 MAY 1953, the day is the event.", 'Cards: scene 4 shown only as its two fitting rows (the third pair is spoken too late); scene 8 kept whole.', 'Feeling shots (the fall and the hold, the summit) get no graphic. Quote animations and existing year/number callouts kept.', 'One retake: modern puffer jackets in scene-4-1#0 are the wrong era.']
-2026-12-16 03:58:12,244 INFO Director: ask 038-final_cut written (4295 chars, 0 attachments); waiting
-2026-12-16 03:58:20,245 INFO Director: ask 038-final_cut answered after 8s; notes: ["The ask gave no narration or shot timings. The one failed effect was a year on scene-1-1#2 spoken too late to read. I can't correct it without the words, so I left effects out."]
-2026-12-16 03:58:49,786 INFO Director: ask 039-translations written (9703 chars, 0 attachments); waiting
+2026-12-16 04:01:07,647 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:09,957 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:12,885 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:15,419 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:16,889 - INFO - face_placement.py:63 - Face detected at (1153,136) 275x275
+2026-12-16 04:01:19,031 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:22,088 - INFO - render_main.py:802 - Completed segment 3/10
+2026-12-16 04:01:22,098 - INFO - render_main.py:376 - Rendering segment 6/10: scene-5-1 (41.17s)
+2026-12-16 04:01:22,413 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:22,859 - INFO - face_placement.py:63 - Face detected at (834,172) 158x158
+2026-12-16 04:01:25,490 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:26,257 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:29,867 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:29,945 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:34,456 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:35,576 - INFO - render_main.py:802 - Completed segment 4/10
+2026-12-16 04:01:35,581 - INFO - render_main.py:376 - Rendering segment 7/10: scene-6-1 (49.40s)
+2026-12-16 04:01:35,689 - INFO - face_placement.py:63 - Face detected at (750,214) 340x340
+2026-12-16 04:01:37,472 INFO Director: ask 041-short_visuals answered after 44s; notes: ['short.3.2, 4.1 and 4.4: the supplied cards repeated neighbouring pictures, so I wrote new views (a runner on the trail, a close flags-and-crowd view, a dawn rooftop view) that match each line.', 'Narration lines 4.1 and 4.4 are fragments of one sentence; pictures stay on the London coronation morning without the Queen.']
+2026-12-16 04:01:40,205 - INFO - face_placement.py:63 - Face detected at (834,210) 308x308
+2026-12-16 04:01:40,349 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:44,582 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:44,864 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:48,898 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:51,801 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:52,623 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:01:54,746 - INFO - face_placement.py:63 - Face detected at (1339,134) 249x249
+2026-12-16 04:01:57,732 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:00,230 - INFO - face_placement.py:63 - Face detected at (750,214) 340x340
+2026-12-16 04:02:01,564 - INFO - face_placement.py:63 - Face detected at (281,292) 371x371
+2026-12-16 04:02:02,643 - INFO - render_main.py:802 - Completed segment 6/10
+2026-12-16 04:02:02,649 - INFO - render_main.py:376 - Rendering segment 8/10: scene-7-1 (46.37s)
+2026-12-16 04:02:02,933 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:07,700 - INFO - face_placement.py:63 - Face detected at (723,9) 384x384
+2026-12-16 04:02:12,208 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:16,440 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:19,522 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:19,740 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:23,286 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:28,424 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:31,445 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:33,329 - INFO - render_main.py:802 - Completed segment 7/10
+2026-12-16 04:02:33,331 - INFO - render_main.py:376 - Rendering segment 9/10: scene-8-1 (44.37s)
+2026-12-16 04:02:33,560 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:34,384 - INFO - face_placement.py:63 - Face detected at (1197,251) 164x164
+2026-12-16 04:02:38,629 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:40,979 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:43,860 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:46,332 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:46,931 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:02:49,238 - INFO - render_main.py:802 - Completed segment 8/10
+2026-12-16 04:02:49,241 - INFO - render_main.py:376 - Rendering segment 10/10: outro (18.87s)
+2026-12-16 04:02:49,557 - INFO - face_placement.py:63 - Face detected at (353,191) 210x210
+2026-12-16 04:02:54,115 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:03:03,553 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:03:07,540 - INFO - render_main.py:802 - Completed segment 10/10
+2026-12-16 04:03:26,598 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-16 04:03:29,627 - INFO - face_placement.py:63 - Face detected at (716,342) 252x252
+2026-12-16 04:03:49,924 - INFO - face_placement.py:63 - Face detected at (1357,321) 132x132
+2026-12-16 04:03:54,065 - INFO - render_main.py:802 - Completed segment 5/10
 ```

@@ -1,0 +1,128 @@
+{
+ "on_screen": {
+  "callout: number": 7,
+  "card": 7,
+  "atmosphere": 4,
+  "callout: year": 4,
+  "quote_typography": 3,
+  "callout: stamp": 1
+ },
+ "shots": {
+  "total": 68,
+  "with_something_beyond_a_picture": 24,
+  "share": 0.35,
+  "moving_cuts": {
+   "dissolve": 3
+  },
+  "handovers": {}
+ },
+ "planned": [
+  {
+   "shot": "scene-1-1#2",
+   "planned": "graphic: time",
+   "shown": false
+  },
+  {
+   "shot": "scene-1-1#4",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-2-1#2",
+   "planned": "quote",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#6",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "scene-3-1#7",
+   "planned": "graphic: numbers",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-6-1#6",
+   "planned": "quote",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#5",
+   "planned": "quote",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#3",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#4",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#5",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "beat 6.7.2",
+   "planned": "map, archive or quote",
+   "shown": false,
+   "note": "no carrier was placed; its own picture was made instead"
+  }
+ ],
+ "refused": [
+  {
+   "stage": "final cut",
+   "what": "story",
+   "where": "scene-1-1#2",
+   "why": "year: spoken too late in the shot to be read"
+  }
+ ],
+ "plain": {
+  "opening": {
+   "story_starts_at": 10.2,
+   "seconds": 30.0,
+   "first_thing_beyond_pictures_after": 0.6
+  },
+  "stretches_with_only_pictures": 2,
+  "longest": [
+   {
+    "scene": "scene-2-1",
+    "from": 10.9,
+    "to": 53.6,
+    "seconds": 42.7
+   },
+   {
+    "scene": "scene-7-1",
+    "from": 0.0,
+    "to": 31.3,
+    "seconds": 31.3
+   }
+  ]
+ },
+ "notes": [],
+ "pauses": 3,
+ "chosen": {
+  "edit_shots_given_choices": 15,
+  "edit_repair_rounds": 0,
+  "final_cut_changes": 3,
+  "final_cut_effects": 0,
+  "final_cut_retakes": 1,
+  "cards_placed": 2,
+  "screening": {
+   "sheets": 2,
+   "shots": 74,
+   "not_drawn": []
+  }
+ },
+ "refused_by_reason": {
+  "year: spoken too late in the shot to be read": 1
+ }
+}
