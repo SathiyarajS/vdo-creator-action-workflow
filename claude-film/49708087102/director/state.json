@@ -1,0 +1,127 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-suitability",
+   "stage": "suitability",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": [
+    "Extraction only; no taste rules broken."
+   ]
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 54.007,
+   "notes": [
+    "Extraction only; no taste rules were at stake."
+   ]
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Extraction only; no story choices made. s3 and s92 are kept as event/cost facts although they are marginal to the climb."
+   ]
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": [
+    "Extraction only; no taste rules broken."
+   ]
+  },
+  {
+   "ask": "006-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "Extraction only. No taste rules were broken."
+   ]
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Extraction only; no taste rules broken."
+   ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": [
+    "Extraction only; no story choices made."
+   ]
+  },
+  {
+   "ask": "009-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.002,
+   "notes": [
+    "Returned no facts on purpose. Extracting from pure place or route description would invent events the sources do not state."
+   ]
+  },
+  {
+   "ask": "010-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 40.005,
+   "notes": [
+    "Facts f93, f111 and f113 are placed late as aftermath; f113 'later that year' is kept with the honours.",
+    "Tenzing is counted sixth in f33 but 'six times previously' in f103; the writer should avoid a number."
+   ]
+  }
+ ],
+ "vision_calls": []
+}

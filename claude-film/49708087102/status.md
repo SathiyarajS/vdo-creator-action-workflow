@@ -1,8 +1,9 @@
-# Run status at 2026-12-16 03:13:26 UTC
+# Run status at 2026-12-16 03:18:29 UTC
 
-- Job running for 0m20s
-- Director deadline in 2h44m
-- Waiting asks: none
+- Job running for 5m23s
+- Director deadline in 2h39m
+- Director: running, 10 asks answered
+- Waiting asks: 011-article_sweep (waiting 0m05s)
 
 ## Steps
 **route**: completed skipped
@@ -12,18 +13,18 @@
 - 3. Check out the pipeline code: completed success (10s)
 - 4. Set up Python 3.11: completed success (9s)
 - 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
-- 6. Install system dependencies and fonts: in_progress 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Save the scene vision models: pending 
-- 12. Offline regression gate before paid work: pending 
-- 13. Read the submitted idea: pending 
-- 14. Install Claude Code for OAuth-only tier sessions: pending 
-- 15. Fetch an earlier run's work to reuse: pending 
-- 16. Start the Opus, Sonnet and Haiku workers: pending 
-- 17. Research the subject: pending 
+- 6. Install system dependencies and fonts: completed success (40s)
+- 7. Install Python dependencies: completed success (32s)
+- 8. Restore the scene vision models: completed success (6s)
+- 9. Download the scene vision models: completed skipped (0s)
+- 10. Check the scene vision models: completed success (0s)
+- 11. Save the scene vision models: completed skipped (0s)
+- 12. Offline regression gate before paid work: completed success (14s)
+- 13. Read the submitted idea: completed skipped (0s)
+- 14. Install Claude Code for OAuth-only tier sessions: completed success (9s)
+- 15. Fetch an earlier run's work to reuse: completed skipped (0s)
+- 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
+- 17. Research the subject: in_progress 
 - 18. Reuse the earlier narration and its facts (same subject): pending 
 - 19. Writer (Claude Opus) writes and checks the narration: pending 
 - 20. Report the writer session: pending 
@@ -44,3 +45,30 @@
 - 66. Post Check out the pipeline code: pending 
 **guard**: completed skipped
 **keepalive**: completed skipped
+
+## Last director events
+```
+2026-12-16 03:15:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:15:11Z ask 001-suitability written (18427 chars, 0 attachments); waiting
+2026-12-16 03:15:23Z ask 001-suitability answered after 12s
+2026-12-16 03:15:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-16 05:58:06Z
+2026-12-16 03:15:24Z ask 002-ledger written (14034 chars, 0 attachments); waiting
+2026-12-16 03:15:24Z ask 003-ledger written (29997 chars, 0 attachments); waiting
+2026-12-16 03:15:44Z ask 002-ledger answered after 20s; notes: ['Extraction only; no taste rules broken.']
+2026-12-16 03:16:18Z ask 003-ledger answered after 54s; notes: ['Extraction only; no taste rules were at stake.']
+2026-12-16 03:16:18Z ask 004-ledger written (11926 chars, 0 attachments); waiting
+2026-12-16 03:16:30Z ask 004-ledger answered after 12s; notes: ['Extraction only; no story choices made. s3 and s92 are kept as event/cost facts although they are marginal to the climb.']
+2026-12-16 03:16:31Z ask 005-ledger written (12205 chars, 0 attachments); waiting
+2026-12-16 03:16:51Z ask 005-ledger answered after 20s; notes: ['Extraction only; no taste rules broken.']
+2026-12-16 03:16:51Z ask 006-ledger written (7706 chars, 0 attachments); waiting
+2026-12-16 03:17:03Z ask 006-ledger answered after 12s; notes: ['Extraction only. No taste rules were broken.']
+2026-12-16 03:17:03Z ask 007-ledger written (8405 chars, 0 attachments); waiting
+2026-12-16 03:17:19Z ask 007-ledger answered after 16s; notes: ['Extraction only; no taste rules broken.']
+2026-12-16 03:17:19Z ask 008-ledger written (7891 chars, 0 attachments); waiting
+2026-12-16 03:17:33Z ask 008-ledger answered after 14s; notes: ['Extraction only; no story choices made.']
+2026-12-16 03:17:33Z ask 009-ledger written (6358 chars, 0 attachments); waiting
+2026-12-16 03:17:43Z ask 009-ledger answered after 10s; notes: ['Returned no facts on purpose. Extracting from pure place or route description would invent events the sources do not state.']
+2026-12-16 03:17:43Z ask 010-dossier written (84185 chars, 0 attachments); waiting
+2026-12-16 03:18:23Z ask 010-dossier answered after 40s; notes: ["Facts f93, f111 and f113 are placed late as aftermath; f113 'later that year' is kept with the honours.", "Tenzing is counted sixth in f33 but 'six times previously' in f103; the writer should avoid a number."]
+2026-12-16 03:18:23Z ask 011-article_sweep written (29423 chars, 0 attachments); waiting
+```
