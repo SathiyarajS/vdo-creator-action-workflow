@@ -29,7 +29,7 @@ on:
         default: 'music-prototype'
 
 permissions:
-  contents: read
+  contents: write   # the auditions also go to the run-logs branch
 
 jobs:
   audition:
@@ -92,3 +92,17 @@ jobs:
             previews/*.mp3
             previews/*.retimed.json
           retention-days: 14
+
+      - name: Put the auditions on the run-logs branch (music-audition/<run id>)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 --branch run-logs \
+            "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" /tmp/logs
+          dest="/tmp/logs/music-audition/${{ github.run_id }}"
+          mkdir -p "$dest" && cp previews/*.mp3 previews/*.retimed.json "$dest/"
+          cd /tmp/logs
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add music-audition && git commit -qm "Music audition ${{ github.run_id }}"
+          for i in 1 2 3; do git push -q origin run-logs && break; git pull -q --rebase origin run-logs; done
+          echo "::notice title=Auditions::run-logs branch, music-audition/${{ github.run_id }}"
