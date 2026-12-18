@@ -1,0 +1,442 @@
+{
+ "film": "1 Boy Denied Water vs. Caste: Who Drafts India's Law? - B. R. Ambedkar (run 46142674963)",
+ "span": "scene 1 and the start of scene 2: 0.0-62.0 s after scene 1 starts (film 9.9 s)",
+ "tempo_map": {
+  "bpm": 66,
+  "meter": "4/4",
+  "grid_origin": {
+   "word": "going",
+   "at": 33.177
+  },
+  "note": "free time before 'He kept going'; the grid starts with the pulse"
+ },
+ "theme": {
+  "idea": "the boy's motif: a small rising figure that cannot finish its climb",
+  "shape": "D-F-G-A falling back to G (minor); F-G-A-C completed (major); two notes at the fall"
+ },
+ "arc": "Near-silent grief for the boy (energy 1-3), the music dropping out entirely for 'No peon, no water'; a pulse from 'He kept going' that grows through school, the scholarship and New York to the minute's peak on London (7-8); then it stops on 'But in 1917' and leaves a low, open question.",
+ "cues": [
+  {
+   "id": "M1",
+   "title": "Outside the classroom",
+   "in": {
+    "word": "Bhimrao",
+    "at": 0.06
+   },
+   "out": {
+    "word": "him",
+    "at": 11.314,
+    "how": "thin out"
+   },
+   "job": "establish the boy's world and the weight he carries, without pity",
+   "emotion": "grief, restraint",
+   "energy": [
+    2,
+    2
+   ],
+   "tempo": 66,
+   "key": "D",
+   "mode": "bhairavi (D Eb F G A Bb C)",
+   "pedal": "D",
+   "chords": [
+    "Dm",
+    "Gm",
+    "Eb",
+    "Dm"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura"
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.9
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.8
+    }
+   ],
+   "under_voice": "flute silent while he speaks; strings stay low",
+   "theme": {
+    "at": 7.209,
+    "after_word": "class",
+    "instrument": "flute",
+    "notes": [
+     "D5",
+     "F5",
+     "G5",
+     "A5",
+     "G5"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     1.5,
+     2
+    ],
+    "use": "first statement, unfinished: climbs and falls back"
+   },
+   "hits": [],
+   "silences": [],
+   "dynamics": "pp throughout"
+  },
+  {
+   "id": "M2",
+   "title": "Water from a height",
+   "in": {
+    "word": "When",
+    "at": 11.675
+   },
+   "out": {
+    "word": "peon",
+    "at": 21.765,
+    "how": "thin out"
+   },
+   "job": "make the viewer feel the indignity of the poured water, quietly",
+   "emotion": "unease, shame",
+   "energy": [
+    3,
+    3
+   ],
+   "tempo": 66,
+   "key": "D",
+   "mode": "bhairavi",
+   "pedal": "D",
+   "chords": [
+    "D5",
+    "Ebsus2",
+    "D5"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura",
+     "level": 0.8
+    },
+    {
+     "role": "pad",
+     "instrument": "violins",
+     "register": "high",
+     "level": 0.7
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.7
+    }
+   ],
+   "under_voice": "only the high violins and the drone",
+   "hits": [
+    {
+     "near_word": "poured",
+     "at": 14.399,
+     "kind": "drops",
+     "size": 1,
+     "what": "six falling celesta drops, not a drum"
+    }
+   ],
+   "silences": [],
+   "dynamics": "pp, the Eb swelling slightly on 'never touched'"
+  },
+  {
+   "id": "M3",
+   "title": "No peon, no water",
+   "in": {
+    "word": "When",
+    "at": 22.957
+   },
+   "out": {
+    "word": "words",
+    "at": 28.406,
+    "how": "cut"
+   },
+   "job": "step back so the quote stands alone",
+   "emotion": "absence",
+   "energy": [
+    1,
+    0.5
+   ],
+   "tempo": 66,
+   "key": "D",
+   "mode": "bhairavi",
+   "pedal": "D",
+   "chords": [
+    "D5"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura",
+     "level": 0.7
+    },
+    {
+     "role": "bass",
+     "instrument": "celli",
+     "level": 0.8
+    }
+   ],
+   "under_voice": "everything",
+   "hits": [],
+   "silences": [
+    {
+     "from_word": "words",
+     "from_at": 28.406,
+     "to_word": "water",
+     "to_at": 31.198,
+     "back_after": 0.6
+    }
+   ],
+   "dynamics": "ppp to nothing; complete silence, reverb included, until 0.6 s after 'water'"
+  },
+  {
+   "id": "M4",
+   "title": "He kept going",
+   "in": {
+    "word": "going",
+    "at": 33.177
+   },
+   "out": {
+    "word": "Bombay",
+    "at": 43.569,
+    "how": "cut"
+   },
+   "job": "turn the film: from what was done to him to what he did",
+   "emotion": "resolve, quiet hope",
+   "energy": [
+    3,
+    5
+   ],
+   "tempo": 66,
+   "key": "F",
+   "mode": "major",
+   "pedal": "F",
+   "chords": [
+    "Bb",
+    "F",
+    "Gm",
+    "Eb"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "strings",
+     "pattern": "8ths",
+     "level": 0.8
+    },
+    {
+     "role": "arpeggio",
+     "instrument": "harp",
+     "pattern": "8ths",
+     "level": 0.45
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.7
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "groove",
+     "pattern": "1-3",
+     "from_bar": 3,
+     "kit": false
+    }
+   ],
+   "under_voice": "strings short and low; flute only between sentences",
+   "theme": {
+    "at": 37.439,
+    "after_word": "exams",
+    "instrument": "flute",
+    "notes": [
+     "F5",
+     "G5",
+     "A5",
+     "C6"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "use": "completed for the first time, in major"
+   },
+   "hits": [],
+   "silences": [],
+   "dynamics": "p -> mp"
+  },
+  {
+   "id": "M5",
+   "title": "New York, London",
+   "in": {
+    "word": "Bombay",
+    "at": 43.569
+   },
+   "out": {
+    "word": "But",
+    "at": 60.847,
+    "how": "cut"
+   },
+   "job": "the world opens to him: the minute's peak",
+   "emotion": "aspiration, breadth",
+   "energy": [
+    6,
+    8
+   ],
+   "tempo": 66,
+   "key": "F",
+   "mode": "major",
+   "pedal": "F",
+   "chords": [
+    "Bb",
+    "F",
+    "C",
+    "Bb"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "strings",
+     "pattern": "8ths",
+     "level": 0.85
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split"
+    },
+    {
+     "role": "choir",
+     "instrument": "choir",
+     "register": "high",
+     "level": 0.6
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "groove",
+     "pattern": "dhol",
+     "fill": true,
+     "fill_every": 2
+    }
+   ],
+   "under_voice": "choir and strings sustain; brass only in the gaps",
+   "theme": {
+    "at": 54.411,
+    "after_word": "York",
+    "instrument": "horns",
+    "notes": [
+     "F4",
+     "G4",
+     "A4",
+     "C5"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     2
+    ],
+    "use": "broad, on horns, in the gap after 'New York'"
+   },
+   "hits": [
+    {
+     "near_word": "patron",
+     "at": 45.45,
+     "kind": "drum",
+     "size": 2,
+     "what": "downbeat: low drum, crash, low brass"
+    },
+    {
+     "near_word": "Columbia",
+     "at": 52.891,
+     "kind": "glissando",
+     "size": 1,
+     "what": "harp glissando into the word"
+    }
+   ],
+   "silences": [],
+   "dynamics": "mf -> f, the loudest of the minute on 'London'"
+  },
+  {
+   "id": "M6",
+   "title": "The scholarship runs out",
+   "in": {
+    "word": "But",
+    "at": 60.847
+   },
+   "out": {
+    "word": "out",
+    "at": 63.27,
+    "how": "ring out"
+   },
+   "job": "the fall: undo the lift in one stroke and leave a question",
+   "emotion": "setback",
+   "energy": [
+    3,
+    2
+   ],
+   "tempo": 66,
+   "key": "D",
+   "mode": "minor",
+   "pedal": "D",
+   "chords": [
+    "D5"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "tremolo",
+     "instrument": "tremolo strings",
+     "register": "low",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "everything but the low D and the tremolo",
+   "theme": {
+    "at": 62.27,
+    "after_word": "ran",
+    "instrument": "cello",
+    "notes": [
+     "D3",
+     "F3"
+    ],
+    "beats": [
+     1,
+     2.5
+    ],
+    "use": "two notes, minor -- unfinished again"
+   },
+   "hits": [
+    {
+     "near_word": "But",
+     "at": 60.847,
+     "kind": "stop",
+     "size": 3,
+     "what": "everything stops; one low drum and low brass"
+    }
+   ],
+   "silences": [],
+   "dynamics": "f cut to pp"
+  }
+ ]
+}
