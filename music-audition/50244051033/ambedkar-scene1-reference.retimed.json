@@ -1,0 +1,448 @@
+{
+ "film": "1 Boy Denied Water vs. Caste: Who Drafts India's Law? - B. R. Ambedkar (run 46142674963)",
+ "span": "scene 1 and the start of scene 2: 0.0-62.0 s after scene 1 starts (film 9.9 s)",
+ "style": "after the user's reference track: 108 bpm, a one-bar vi-IV-I-V loop, a low repeated-note 16th ostinato alone at first, a held-tone melody answered by 8ths when the full band enters (kit with hats and backbeat, strings, brass), a breakdown to the ostinato. Our own melody notes; the mood map follows the narration.",
+ "tempo_map": {
+  "bpm": 108,
+  "meter": "4/4",
+  "grid_origin": {
+   "word": "going",
+   "at": 33.558
+  }
+ },
+ "theme": {
+  "idea": "held guide tones, each answered by a short stepwise run into the next",
+  "shape": "E5 E5 D5 D5 over Em C G D; at the peak G5 G5 B5 A5"
+ },
+ "arc": "Ostinato alone under the boy (2-3), high strings join for the water, silence for 'No peon, no water'; from 'He kept going' the ostinato alone for two bars, then the full band and the melody (5-7); the peak strain an octave up with choir and brass under Columbia, New York, London (8-9); 'But in 1917' cuts it.",
+ "cues": [
+  {
+   "id": "M1",
+   "title": "The boy outside",
+   "in": {
+    "word": "Bhimrao",
+    "at": 0.1
+   },
+   "out": {
+    "word": "him",
+    "at": 12.318,
+    "how": "thin out"
+   },
+   "job": "the intro texture: motion without hope yet",
+   "emotion": "wistful",
+   "energy": [
+    2,
+    3
+   ],
+   "tempo": 108,
+   "key": "G",
+   "mode": "major",
+   "pedal": "E",
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "ostinato",
+     "instrument": "strings",
+     "register": "low",
+     "level": 0.8
+    },
+    {
+     "role": "ostinato",
+     "instrument": "piano",
+     "register": "mid",
+     "level": 0.45
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "ostinato and bass only, as in the reference's intro",
+   "hits": [],
+   "silences": [],
+   "dynamics": "p"
+  },
+  {
+   "id": "M2",
+   "title": "Water from a height",
+   "in": {
+    "word": "When",
+    "at": 12.961
+   },
+   "out": {
+    "word": "peon",
+    "at": 23.215,
+    "how": "thin out"
+   },
+   "job": "the indignity: the loop darkens to the minor dominant",
+   "emotion": "unease",
+   "energy": [
+    3,
+    3
+   ],
+   "tempo": 108,
+   "key": "E",
+   "mode": "harmonic minor",
+   "pedal": "E",
+   "chords": [
+    "Em",
+    "C",
+    "Am",
+    "B"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "ostinato",
+     "instrument": "strings",
+     "register": "low",
+     "level": 0.75
+    },
+    {
+     "role": "pad",
+     "instrument": "violins",
+     "register": "high",
+     "level": 0.5
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "ostinato low, violins high and thin",
+   "hits": [
+    {
+     "near_word": "poured",
+     "at": 15.7,
+     "kind": "drops",
+     "size": 1,
+     "what": "falling celesta, the water"
+    }
+   ],
+   "silences": [],
+   "dynamics": "p"
+  },
+  {
+   "id": "M3",
+   "title": "No peon, no water",
+   "in": {
+    "word": "When",
+    "at": 24.167
+   },
+   "out": {
+    "word": "words",
+    "at": 29.42,
+    "how": "cut"
+   },
+   "job": "the breakdown: let the quote stand alone",
+   "emotion": "absence",
+   "energy": [
+    2,
+    1
+   ],
+   "tempo": 108,
+   "key": "E",
+   "mode": "minor",
+   "pedal": "E",
+   "chords": [
+    "Em"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.5
+    }
+   ],
+   "under_voice": "everything",
+   "hits": [],
+   "silences": [
+    {
+     "from_word": "words",
+     "from_at": 29.42,
+     "to_word": "water",
+     "to_at": 32.136,
+     "back_after": 0.6
+    }
+   ],
+   "dynamics": "pp to silence"
+  },
+  {
+   "id": "M4",
+   "title": "He kept going",
+   "in": {
+    "word": "going",
+    "at": 33.558
+   },
+   "out": {
+    "word": "Bombay",
+    "at": 44.12,
+    "how": "cut"
+   },
+   "job": "the rebuild: ostinato alone for two bars, then the band and the melody enter",
+   "emotion": "resolve",
+   "energy": [
+    4,
+    6
+   ],
+   "tempo": 108,
+   "key": "G",
+   "mode": "major",
+   "pedal": "G",
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "ostinato",
+     "instrument": "strings",
+     "register": "low",
+     "level": 0.85
+    },
+    {
+     "role": "ostinato",
+     "instrument": "piano",
+     "register": "mid",
+     "level": 0.5
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.6
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "melody",
+     "instrument": "piano",
+     "tones": [
+      "E5",
+      "E5",
+      "D5",
+      "D5"
+     ],
+     "hold": 2.5,
+     "from_chord": 3,
+     "level": 0.9
+    },
+    {
+     "role": "groove",
+     "pattern": "drive",
+     "from_bar": 3,
+     "kit": true,
+     "snare": true,
+     "hats": true
+    }
+   ],
+   "under_voice": "melody held tones sit between phrases; answers fall in the gaps",
+   "hits": [
+    {
+     "near_word": "Bombay",
+     "at": 44.12,
+     "kind": "swell",
+     "size": 2,
+     "what": "swell into the full strain"
+    }
+   ],
+   "silences": [],
+   "dynamics": "mp -> f"
+  },
+  {
+   "id": "M5",
+   "title": "The world opens",
+   "in": {
+    "word": "Bombay",
+    "at": 44.12
+   },
+   "out": {
+    "word": "But",
+    "at": 59.561,
+    "how": "cut"
+   },
+   "job": "the full strain, an octave up, under Columbia, New York, London",
+   "emotion": "triumph",
+   "energy": [
+    7,
+    9
+   ],
+   "tempo": 108,
+   "key": "G",
+   "mode": "major",
+   "pedal": "G",
+   "chords": [
+    "Em",
+    "C",
+    "G",
+    "D",
+    "Bm",
+    "C",
+    "G",
+    "D"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "ostinato",
+     "instrument": "strings",
+     "register": "low",
+     "level": 0.85,
+     "octaves": true
+    },
+    {
+     "role": "pad",
+     "instrument": "low brass",
+     "register": "low",
+     "level": 0.7
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.75
+    },
+    {
+     "role": "choir",
+     "instrument": "choir",
+     "register": "high",
+     "level": 0.5
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "melody",
+     "instrument": "violins",
+     "tones": [
+      "G5",
+      "G5",
+      "B5",
+      "A5"
+     ],
+     "hold": 2.5,
+     "level": 1.0
+    },
+    {
+     "role": "melody",
+     "instrument": "horns",
+     "tones": [
+      "G4",
+      "G4",
+      "B4",
+      "A4"
+     ],
+     "hold": 2.5,
+     "level": 0.8
+    },
+    {
+     "role": "groove",
+     "pattern": "drive",
+     "kit": true,
+     "snare": true,
+     "hats": true,
+     "fill": true,
+     "fill_every": 4
+    }
+   ],
+   "under_voice": "the answers land in the gaps between names",
+   "hits": [
+    {
+     "near_word": "patron",
+     "at": 45.98,
+     "kind": "drum",
+     "size": 2,
+     "what": "downbeat: crash and low brass"
+    },
+    {
+     "near_word": "Columbia",
+     "at": 52.48,
+     "kind": "glissando",
+     "size": 1,
+     "what": "harp into the word"
+    }
+   ],
+   "silences": [],
+   "dynamics": "f -> ff on 'London'"
+  },
+  {
+   "id": "M6",
+   "title": "The scholarship runs out",
+   "in": {
+    "word": "But",
+    "at": 59.561
+   },
+   "out": {
+    "word": "out",
+    "at": 61.9,
+    "how": "ring out"
+   },
+   "job": "the fall: the band stops dead; the ostinato's root alone",
+   "emotion": "setback",
+   "energy": [
+    3,
+    2
+   ],
+   "tempo": 108,
+   "key": "E",
+   "mode": "minor",
+   "pedal": "E",
+   "chords": [
+    "Em"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "tremolo",
+     "instrument": "tremolo strings",
+     "register": "low",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "everything but the low tremolo",
+   "theme": {
+    "at": 60.94,
+    "after_word": "ran",
+    "instrument": "piano",
+    "notes": [
+     "E5",
+     "D5"
+    ],
+    "beats": [
+     2,
+     3
+    ],
+    "use": "the melody's first two tones, unresolved"
+   },
+   "hits": [
+    {
+     "near_word": "But",
+     "at": 59.561,
+     "kind": "stop",
+     "size": 3,
+     "what": "everything stops"
+    }
+   ],
+   "silences": [],
+   "dynamics": "ff cut to pp"
+  }
+ ]
+}
