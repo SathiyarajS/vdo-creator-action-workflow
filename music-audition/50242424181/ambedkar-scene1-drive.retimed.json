@@ -1,0 +1,468 @@
+{
+ "film": "1 Boy Denied Water vs. Caste: Who Drafts India's Law? - B. R. Ambedkar (run 46142674963)",
+ "span": "scene 1 and the start of scene 2: 0.0-62.0 s after scene 1 starts (film 9.9 s)",
+ "style": "modern motivational (reference: a 108 bpm track with a 16th-note piano ostinato, a big entrance of drums and brass with a syncopated push, a breakdown and a rebuild), following the narration's mood",
+ "tempo_map": {
+  "bpm": 108,
+  "meter": "4/4",
+  "grid_origin": {
+   "word": "going",
+   "at": 33.178
+  },
+  "note": "one grid for the whole minute: the piano ostinato and the drums share it"
+ },
+ "theme": {
+  "idea": "a short four-note lift that resolves upward",
+  "shape": "A-C-D-E (minor colour, piano) -> E-G-A-C (major, strings, horns)"
+ },
+ "arc": "A soft piano ostinato under the boy's story keeps time moving without drums (2-3); it breaks down to nothing for 'No peon, no water'; from 'He kept going' the ostinato returns alone, then drums and brass enter with the syncopated push (5-6); the full drive under Columbia, New York and London (8-9); 'But in 1917' cuts it.",
+ "cues": [
+  {
+   "id": "M1",
+   "title": "The boy outside",
+   "in": {
+    "word": "Bhimrao",
+    "at": 0.06
+   },
+   "out": {
+    "word": "him",
+    "at": 11.798,
+    "how": "thin out"
+   },
+   "job": "keep the story moving under the boy's world, wistful but not pitiful",
+   "emotion": "wistful",
+   "energy": [
+    2,
+    3
+   ],
+   "tempo": 108,
+   "key": "A",
+   "mode": "minor",
+   "pedal": "A",
+   "chords": [
+    "Am",
+    "F",
+    "C",
+    "G"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "piano",
+     "pattern": "16ths",
+     "level": 0.6
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "the piano figure and low strings only; no drums",
+   "theme": {
+    "at": 7.645,
+    "after_word": "class",
+    "instrument": "piano",
+    "level": 0.9,
+    "notes": [
+     "A5",
+     "C6",
+     "D6",
+     "E6"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     3
+    ],
+    "use": "first statement, quiet"
+   },
+   "hits": [],
+   "silences": [],
+   "dynamics": "p"
+  },
+  {
+   "id": "M2",
+   "title": "Water from a height",
+   "in": {
+    "word": "When",
+    "at": 12.362
+   },
+   "out": {
+    "word": "peon",
+    "at": 22.536,
+    "how": "thin out"
+   },
+   "job": "the indignity: the same motion, darker chords",
+   "emotion": "unease",
+   "energy": [
+    3,
+    3
+   ],
+   "tempo": 108,
+   "key": "A",
+   "mode": "minor",
+   "pedal": "A",
+   "chords": [
+    "Am",
+    "F",
+    "Dm",
+    "E"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "piano",
+     "pattern": "16ths",
+     "level": 0.55
+    },
+    {
+     "role": "pad",
+     "instrument": "violins",
+     "register": "high",
+     "level": 0.55
+    },
+    {
+     "role": "bass",
+     "instrument": "celli",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "piano and high violins",
+   "hits": [
+    {
+     "near_word": "poured",
+     "at": 14.97,
+     "kind": "drops",
+     "size": 1,
+     "what": "falling celesta, the water"
+    }
+   ],
+   "silences": [],
+   "dynamics": "p"
+  },
+  {
+   "id": "M3",
+   "title": "No peon, no water",
+   "in": {
+    "word": "When",
+    "at": 23.727
+   },
+   "out": {
+    "word": "words",
+    "at": 28.74,
+    "how": "cut"
+   },
+   "job": "the breakdown: let the quote stand alone",
+   "emotion": "absence",
+   "energy": [
+    2,
+    1
+   ],
+   "tempo": 108,
+   "key": "A",
+   "mode": "minor",
+   "pedal": "A",
+   "chords": [
+    "Am"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.5
+    }
+   ],
+   "under_voice": "everything",
+   "hits": [],
+   "silences": [
+    {
+     "from_word": "words",
+     "from_at": 28.74,
+     "to_word": "water",
+     "to_at": 31.891,
+     "back_after": 0.6
+    }
+   ],
+   "dynamics": "pp to silence"
+  },
+  {
+   "id": "M4",
+   "title": "He kept going",
+   "in": {
+    "word": "going",
+    "at": 33.178
+   },
+   "out": {
+    "word": "Bombay",
+    "at": 43.741,
+    "how": "cut"
+   },
+   "job": "the rebuild: ostinato alone for two bars, then the entrance",
+   "emotion": "resolve",
+   "energy": [
+    4,
+    6
+   ],
+   "tempo": 108,
+   "key": "C",
+   "mode": "major",
+   "pedal": "C",
+   "chords": [
+    "C",
+    "G",
+    "Am",
+    "F"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "piano",
+     "pattern": "16ths",
+     "level": 0.7
+    },
+    {
+     "role": "pulse",
+     "instrument": "strings",
+     "pattern": "8ths",
+     "level": 0.6
+    },
+    {
+     "role": "pad",
+     "instrument": "low brass",
+     "register": "low",
+     "level": 0.5
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "groove",
+     "pattern": "drive",
+     "from_bar": 3,
+     "kit": true,
+     "snare": true
+    }
+   ],
+   "under_voice": "piano and strings short; brass held soft",
+   "theme": {
+    "at": 37.519,
+    "after_word": "exams",
+    "instrument": "violins",
+    "notes": [
+     "E5",
+     "G5",
+     "A5",
+     "C6"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     4
+    ],
+    "use": "the lift, now in major"
+   },
+   "hits": [
+    {
+     "near_word": "Bombay",
+     "at": 43.741,
+     "kind": "swell",
+     "size": 2,
+     "what": "swell into the full drive"
+    }
+   ],
+   "silences": [],
+   "dynamics": "mp -> f"
+  },
+  {
+   "id": "M5",
+   "title": "The world opens",
+   "in": {
+    "word": "Bombay",
+    "at": 43.741
+   },
+   "out": {
+    "word": "But",
+    "at": 59.23,
+    "how": "cut"
+   },
+   "job": "the full drive under Columbia, New York, London",
+   "emotion": "triumph",
+   "energy": [
+    7,
+    9
+   ],
+   "tempo": 108,
+   "key": "C",
+   "mode": "major",
+   "pedal": "C",
+   "chords": [
+    "F",
+    "C",
+    "G",
+    "Am",
+    "F",
+    "C",
+    "G",
+    "G"
+   ],
+   "chord_rate": "bar",
+   "parts": [
+    {
+     "role": "pulse",
+     "instrument": "piano",
+     "pattern": "16ths",
+     "level": 0.75
+    },
+    {
+     "role": "pulse",
+     "instrument": "strings",
+     "pattern": "16ths",
+     "level": 0.7
+    },
+    {
+     "role": "pad",
+     "instrument": "low brass",
+     "register": "low",
+     "level": 0.7
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.7
+    },
+    {
+     "role": "choir",
+     "instrument": "choir",
+     "register": "high",
+     "level": 0.5
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "on": "downbeats"
+    },
+    {
+     "role": "groove",
+     "pattern": "drive",
+     "kit": true,
+     "snare": true,
+     "fill": true,
+     "fill_every": 4
+    }
+   ],
+   "under_voice": "the tune only in the gaps",
+   "theme": {
+    "at": 53.707,
+    "after_word": "York",
+    "instrument": "horns",
+    "level": 1.3,
+    "notes": [
+     "E4",
+     "G4",
+     "A4",
+     "C5"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     4
+    ],
+    "use": "the lift on horns, at the top"
+   },
+   "hits": [
+    {
+     "near_word": "patron",
+     "at": 45.69,
+     "kind": "drum",
+     "size": 2,
+     "what": "downbeat: crash and low brass"
+    },
+    {
+     "near_word": "Columbia",
+     "at": 52.153,
+     "kind": "glissando",
+     "size": 1,
+     "what": "harp glissando into the word"
+    }
+   ],
+   "silences": [],
+   "dynamics": "f -> ff on 'London'"
+  },
+  {
+   "id": "M6",
+   "title": "The scholarship runs out",
+   "in": {
+    "word": "But",
+    "at": 59.23
+   },
+   "out": {
+    "word": "out",
+    "at": 62.17,
+    "how": "ring out"
+   },
+   "job": "the fall: the drive stops dead",
+   "emotion": "setback",
+   "energy": [
+    3,
+    2
+   ],
+   "tempo": 108,
+   "key": "A",
+   "mode": "minor",
+   "pedal": "A",
+   "chords": [
+    "Am"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "tremolo",
+     "instrument": "tremolo strings",
+     "register": "low",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "everything but the low tremolo",
+   "theme": {
+    "at": 61.13,
+    "after_word": "ran",
+    "instrument": "piano",
+    "notes": [
+     "A4",
+     "C5",
+     "D5"
+    ],
+    "beats": [
+     1,
+     1,
+     3
+    ],
+    "use": "the lift again, and it stops short"
+   },
+   "hits": [
+    {
+     "near_word": "But",
+     "at": 59.23,
+     "kind": "stop",
+     "size": 3,
+     "what": "everything stops; one big low hit"
+    }
+   ],
+   "silences": [],
+   "dynamics": "ff cut to pp"
+  }
+ ]
+}
