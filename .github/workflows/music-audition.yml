@@ -78,6 +78,7 @@ jobs:
           SHEET: ${{ inputs.sheet }}
           SCENES: ${{ inputs.scenes }}
           SECONDS: ${{ inputs.seconds }}
+          TARGET_FOLDER: ${{ runner.temp }}/target
         run: |
           case "$SHEET" in */*|*..*) echo 'sheet must be a file name'; exit 1;; esac
           PYTHONPATH=. python prototypes/music/audition_narrated.py timeline.json \
