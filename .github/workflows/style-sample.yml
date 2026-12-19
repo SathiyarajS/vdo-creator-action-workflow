@@ -100,13 +100,15 @@ jobs:
           rm -f sample/audio/*.wav sample/audio/*.mid
 
       - name: Put the sample on the run-logs branch (style-sample/<run id>)
+        if: always()   # the pictures are kept even when a later step failed
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git clone -q --depth 1 --branch run-logs \
             "https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}" /tmp/logs
           dest="/tmp/logs/style-sample/${{ github.run_id }}"
-          mkdir -p "$dest" && cp -r sample/pictures sample/audio "$dest/"
+          mkdir -p "$dest" && cp -r sample/. "$dest/" 2>/dev/null || true
+          [ -n "$(ls -A "$dest")" ] || { echo 'Nothing to keep'; exit 0; }
           cd /tmp/logs
           git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
           git add style-sample && git commit -qm "Style sample ${{ github.run_id }}"
