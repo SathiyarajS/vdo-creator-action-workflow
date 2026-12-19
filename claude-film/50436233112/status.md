@@ -1,10 +1,10 @@
-# Run status at 2026-12-19 03:38:36 UTC
+# Run status at 2026-12-19 03:43:40 UTC
 
-- Job running for 25m31s
-- Director deadline in 2h19m
+- Job running for 30m35s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 18 asks answered
-- Waiting asks: 019-poster (waiting 0m16s)
+- Director: running, 24 asks answered
+- Waiting asks: 025-shot_cards (waiting 2m42s)
 
 ## Steps
 **film**: in_progress 
@@ -50,18 +50,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:17:57Z ask 007-ledger written (7549 chars, 0 attachments); waiting
-2026-12-19 03:18:07Z ask 007-ledger answered after 10s; notes: ['Returned an empty fact list on purpose: every sentence is either about Berndt or a reference-list entry, and inventing Ramanujan facts is forbidden.']
-2026-12-19 03:18:07Z ask 008-ledger written (7619 chars, 0 attachments); waiting
-2026-12-19 03:18:17Z ask 008-ledger answered after 10s; notes: ['Returned an empty fact list on purpose: every source sentence is about Berndt or is a reference entry, and inventing a Ramanujan event would break the no-invention rule.']
-2026-12-19 03:18:17Z ask 009-ledger written (3681 chars, 0 attachments); waiting
-2026-12-19 03:18:27Z ask 009-ledger answered after 10s; notes: ['Extraction only; no taste rules applied.']
-2026-12-19 03:18:27Z ask 010-ledger written (3464 chars, 0 attachments); waiting
-2026-12-19 03:18:37Z ask 010-ledger answered after 10s; notes: ['Returned no facts: s3 is a description of an institution, which the brief says to skip.']
-2026-12-19 03:18:38Z ask 011-dossier written (151562 chars, 0 attachments); waiting
-2026-12-19 03:20:20Z ask 011-dossier answered after 102s; notes: ['Ordered by the life; undated overview and legacy facts sit near their moment (f6, f7, f8, f14) or at the end.', 'The article gives his age as 23 in 1910 for a man born December 1887; the writer should avoid stating that age.', "f291 and f292 are Wikiquote items: f292 is placed beside the 'thought of God' facts; show on screen only if verified.", 'Doubt is kept in the contested list so the writer can keep it visible.']
-2026-12-19 03:20:20Z ask 012-article_sweep written (52300 chars, 0 attachments); waiting
-2026-12-19 03:21:16Z ask 012-article_sweep answered after 56s
 2026-12-19 03:27:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
 2026-12-19 03:27:05Z ask 013-table_read written (9785 chars, 0 attachments); waiting
 2026-12-19 03:27:25Z ask 013-table_read answered after 20s
@@ -80,6 +68,18 @@
 2026-12-19 03:37:38Z ask 018-screenplay written (21997 chars, 0 attachments); waiting
 2026-12-19 03:38:18Z ask 018-screenplay answered after 40s; notes: ['Payoff is scene 7: the Royal Society and Trinity elections land against the callback to the two professors who returned his papers without comment; scene 8 is the coda of loss and legacy.', 'Physical description left empty: none of the facts describe how he looked.', "Montage: the slate (early concrete moment), Hardy's 'must be true' verdict on the nine pages (demonstrated capability), sailing for England on 17 March 1914 (consequential threshold).", "Scene 5 keeps the mother's dream as reported ('apparently', 'as the story goes'), so doubt stays visible; the visual world is the departure, which the facts state as fact."]
 2026-12-19 03:38:19Z ask 019-poster written (214115 chars, 0 attachments); waiting
+2026-12-19 03:38:59Z ask 019-poster answered after 40s; notes: ['Candidate 1 is 31 characters with the joining space.', "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."]
+2026-12-19 03:39:08Z ask 020-montage written (585458 chars, 0 attachments); waiting
+2026-12-19 03:39:40Z ask 020-montage answered after 32s; notes: ['Moment 1 stays in Madras and shows the looseleaf notebook of results with no derivations; no exact year is established, so the period is described visually.', 'Moment 2 shows slate and one clean paper sheet; the fact gives no date, so the figure is described only as a young man in the Madras Presidency.', "Moment 3 shows Berndt as a later scholar reviewing the notebooks; no date or age is given. It is kept separate from the Madras scenes and is not placed in Ramanujan's lifetime."]
+2026-12-19 03:40:17Z ask 021-narration written (466 chars, 0 attachments); waiting
+2026-12-19 03:40:27Z ask 021-narration answered after 10s; notes: ["Kept the 'His name was' reveal and the one detail that says who he was (accounting clerk in Madras); cut 'once' and 'at the port of' to fit 4.5s. 10 words, nothing added."]
+2026-12-19 03:40:30Z ask 022-character_registry written (12545 chars, 0 attachments); waiting
+2026-12-19 03:40:40Z ask 022-character_registry answered after 10s
+2026-12-19 03:40:41Z ask 023-character_registry written (20826 chars, 0 attachments); waiting
+2026-12-19 03:40:49Z ask 023-character_registry answered after 8s; notes: ["Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."]
+2026-12-19 03:40:49Z ask 024-character_registry written (21296 chars, 0 attachments); waiting
+2026-12-19 03:40:57Z ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
+2026-12-19 03:40:57Z ask 025-shot_cards written (67625 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -94,4 +94,23 @@
 2026-12-19 03:38:18,828 INFO Director: ask 018-screenplay answered after 40s; notes: ['Payoff is scene 7: the Royal Society and Trinity elections land against the callback to the two professors who returned his papers without comment; scene 8 is the coda of loss and legacy.', 'Physical description left empty: none of the facts describe how he looked.', "Montage: the slate (early concrete moment), Hardy's 'must be true' verdict on the nine pages (demonstrated capability), sailing for England on 17 March 1914 (consequential threshold).", "Scene 5 keeps the mother's dream as reported ('apparently', 'as the story goes'), so doubt stays visible; the visual world is the departure, which the facts state as fact."]
 2026-12-19 03:38:18,838 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
 2026-12-19 03:38:19,408 INFO Director: ask 019-poster written (214115 chars, 0 attachments); waiting
+2026-12-19 03:38:59,413 INFO Director: ask 019-poster answered after 40s; notes: ['Candidate 1 is 31 characters with the joining space.', "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."]
+2026-12-19 03:39:08,016 INFO Director: ask 020-montage written (585458 chars, 0 attachments); waiting
+2026-12-19 03:39:40,020 INFO Director: ask 020-montage answered after 32s; notes: ['Moment 1 stays in Madras and shows the looseleaf notebook of results with no derivations; no exact year is established, so the period is described visually.', 'Moment 2 shows slate and one clean paper sheet; the fact gives no date, so the figure is described only as a young man in the Madras Presidency.', "Moment 3 shows Berndt as a later scholar reviewing the notebooks; no date or age is given. It is kept separate from the Madras scenes and is not placed in Ramanujan's lifetime."]
+2026-12-19 03:39:40,028 INFO Length plan: 292 ledger facts -> 1254 words, 300-360s
+2026-12-19 03:39:55,663 INFO Estimated timings for 5 untimed word(s): Rao paid for his research
+2026-12-19 03:40:12,716 INFO Estimated timings for 14 untimed word(s): many years until mathematicians understood them as parts of a larger family of functions
+2026-12-19 03:40:12,857 INFO Estimated timings for 11 untimed word(s): of that work came a powerful new method the circle method
+2026-12-19 03:40:14,274 INFO Estimated timings for 12 untimed word(s): the Cambridge where two professors had once returned his papers without comment
+2026-12-19 03:40:17,658 INFO Director: ask 021-narration written (466 chars, 0 attachments); waiting
+2026-12-19 03:40:27,659 INFO Director: ask 021-narration answered after 10s; notes: ["Kept the 'His name was' reveal and the one detail that says who he was (accounting clerk in Madras); cut 'once' and 'at the port of' to fit 4.5s. 10 words, nothing added."]
+2026-12-19 03:40:27,661 INFO Name reveal ran 5.10s; using 'His name was Srinivasa Ramanujan, an accounting clerk in Madras.'
+2026-12-19 03:40:30,117 WARNING Submitted narration runs 497.7s, outside the 300-360s target; keeping it
+2026-12-19 03:40:30,135 INFO Director: ask 022-character_registry written (12545 chars, 0 attachments); waiting
+2026-12-19 03:40:40,137 INFO Director: ask 022-character_registry answered after 10s
+2026-12-19 03:40:41,685 INFO Director: ask 023-character_registry written (20826 chars, 0 attachments); waiting
+2026-12-19 03:40:49,687 INFO Director: ask 023-character_registry answered after 8s; notes: ["Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."]
+2026-12-19 03:40:49,695 INFO Director: ask 024-character_registry written (21296 chars, 0 attachments); waiting
+2026-12-19 03:40:57,696 INFO Director: ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
+2026-12-19 03:40:57,702 INFO Director: ask 025-shot_cards written (67625 chars, 0 attachments); waiting
 ```
