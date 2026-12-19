@@ -1,0 +1,352 @@
+{
+ "film": "1 Boy Denied Water vs. Caste: Who Drafts India's Law? - B. R. Ambedkar (run 46142674963)",
+ "span": "the end of scene 7 and the outro: seconds after scene-7-1 starts (outro at 47.8, film end 60.9)",
+ "ending": "callback: the closing returns to the boy who went thirsty",
+ "tempo_map": {
+  "bpm": 111,
+  "meter": "4/4",
+  "grid_origin": {
+   "word": "educate",
+   "at": 57.239
+  },
+  "beat_words": [
+   {
+    "word": "educate",
+    "at": 57.239
+   },
+   {
+    "word": "agitate",
+    "at": 57.799
+   },
+   {
+    "word": "organise",
+    "at": 58.32
+   }
+  ],
+  "note": "the three words set the beat; free time before them"
+ },
+ "theme": {
+  "idea": "the boy's motif from scene 1, which never finished its climb",
+  "shape": "D-F-G-A falling back to G (the boy, again); then D-F#-G-A-D, completed in major"
+ },
+ "arc": "Low, reflective strings for his last days, thinning to one note at 'died in his sleep'; a choir for the half a million who came, cut dead for 'No ministers came'; then the boy's tanpura and flute return for the callback; three soft strokes under 'educate, agitate, organise', and on 'organise' the motif finally completes in D major and rings to the last frame.",
+ "cues": [
+  {
+   "id": "O1",
+   "title": "His last days",
+   "in": {
+    "word": "Think",
+    "at": 35.267
+   },
+   "out": {
+    "word": "Half",
+    "at": 44.754,
+    "how": "thin out"
+   },
+   "job": "carry his death quietly, without sentiment",
+   "emotion": "reflection, loss",
+   "energy": [
+    3,
+    2
+   ],
+   "tempo": 111,
+   "key": "D",
+   "mode": "dorian",
+   "pedal": "D",
+   "chords": [
+    "Dm",
+    "Bb",
+    "Gm",
+    "Dm"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.8
+    },
+    {
+     "role": "bass",
+     "instrument": "celli",
+     "level": 0.7
+    }
+   ],
+   "under_voice": "low strings only",
+   "hits": [],
+   "silences": [],
+   "dynamics": "p to pp at 'died in his sleep'"
+  },
+  {
+   "id": "O2",
+   "title": "Half a million came",
+   "in": {
+    "word": "Half",
+    "at": 44.754
+   },
+   "out": {
+    "word": "No",
+    "at": 48.549,
+    "how": "cut"
+   },
+   "job": "the crowd at the cremation: a swell of voices",
+   "emotion": "awe",
+   "energy": [
+    3,
+    5
+   ],
+   "tempo": 111,
+   "key": "D",
+   "mode": "dorian",
+   "pedal": "D",
+   "chords": [
+    "Bb",
+    "F",
+    "Gm"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "choir",
+     "instrument": "choir",
+     "register": "full",
+     "level": 0.7
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.7
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.7
+    }
+   ],
+   "under_voice": "choir and strings, held",
+   "hits": [],
+   "silences": [
+    {
+     "from_word": "No",
+     "from_at": 48.549,
+     "to_word": "came",
+     "to_at": 49.403,
+     "back_after": 0.8
+    }
+   ],
+   "dynamics": "p -> mf, then cut dead for 'No ministers came'"
+  },
+  {
+   "id": "O3",
+   "title": "He began as a boy",
+   "in": {
+    "word": "He",
+    "at": 50.015
+   },
+   "out": {
+    "word": "educate",
+    "at": 57.239,
+    "how": "cut"
+   },
+   "job": "the callback: the boy's world returns, as in the opening",
+   "emotion": "memory",
+   "energy": [
+    2,
+    3
+   ],
+   "tempo": 111,
+   "key": "D",
+   "mode": "bhairavi",
+   "pedal": "D",
+   "chords": [
+    "Dm",
+    "Gm"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura"
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.7
+    },
+    {
+     "role": "bass",
+     "instrument": "basses",
+     "level": 0.6
+    }
+   ],
+   "under_voice": "tanpura and low strings; the flute as in scene 1",
+   "theme": {
+    "at": 51.33,
+    "after_word": "boy",
+    "instrument": "flute",
+    "notes": [
+     "D5",
+     "F5",
+     "G5",
+     "A5",
+     "G5"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     1.5,
+     2
+    ],
+    "use": "the boy's motif exactly as in scene 1: it climbs and falls back"
+   },
+   "hits": [],
+   "silences": [],
+   "dynamics": "pp"
+  },
+  {
+   "id": "O4",
+   "title": "Educate, agitate",
+   "in": {
+    "word": "educate",
+    "at": 57.239
+   },
+   "out": {
+    "word": "organise",
+    "at": 58.32,
+    "how": "cut"
+   },
+   "job": "weight under the first two words",
+   "emotion": "resolve",
+   "energy": [
+    3,
+    3
+   ],
+   "tempo": 111,
+   "key": "D",
+   "mode": "bhairavi",
+   "pedal": "D",
+   "chords": [
+    "Dm"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura"
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "low",
+     "level": 0.7
+    }
+   ],
+   "under_voice": "tanpura and low strings",
+   "hits": [
+    {
+     "near_word": "educate",
+     "at": 57.239,
+     "kind": "stroke",
+     "size": 1,
+     "what": "soft timpani and low strings"
+    },
+    {
+     "near_word": "agitate",
+     "at": 57.799,
+     "kind": "stroke",
+     "size": 1,
+     "what": "the same, a touch stronger"
+    }
+   ],
+   "silences": [],
+   "dynamics": "mp"
+  },
+  {
+   "id": "O5",
+   "title": "Organise",
+   "in": {
+    "word": "organise",
+    "at": 58.32
+   },
+   "out": {
+    "word": "end",
+    "at": 62.95,
+    "how": "end"
+   },
+   "job": "the resolution: the boy's climb finally completes, in major, on the last frame",
+   "emotion": "arrival, dignity",
+   "energy": [
+    5,
+    4
+   ],
+   "tempo": 111,
+   "key": "D",
+   "mode": "major",
+   "pedal": "D",
+   "chords": [
+    "D"
+   ],
+   "chord_rate": "even",
+   "parts": [
+    {
+     "role": "drone",
+     "instrument": "tanpura"
+    },
+    {
+     "role": "pad",
+     "instrument": "slow strings",
+     "register": "split",
+     "level": 0.85
+    },
+    {
+     "role": "choir",
+     "instrument": "choir",
+     "register": "high",
+     "level": 0.55
+    },
+    {
+     "role": "bass",
+     "instrument": "basses"
+    }
+   ],
+   "under_voice": "nothing is spoken after the last word: the music comes forward",
+   "theme": {
+    "at": 58.88,
+    "after_word": "organise",
+    "snap": true,
+    "instrument": "flute",
+    "level": 1.2,
+    "notes": [
+     "D5",
+     "F#5",
+     "G5",
+     "A5",
+     "D6"
+    ],
+    "beats": [
+     1,
+     1,
+     1,
+     1,
+     3
+    ],
+    "use": "the motif completed for the first time in the film: F becomes F#, and it reaches the octave"
+   },
+   "hits": [
+    {
+     "near_word": "organise",
+     "at": 58.32,
+     "kind": "stroke",
+     "size": 2,
+     "what": "the third stroke, with the D major chord"
+    }
+   ],
+   "silences": [],
+   "dynamics": "mf, settling; rings to the last frame"
+  }
+ ]
+}
