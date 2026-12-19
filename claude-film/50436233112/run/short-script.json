@@ -1,0 +1,151 @@
+{
+  "short_title": "Nine pages that stunned Cambridge",
+  "story_warnings": [
+    "Short picture short.6.1: removed unsupported age",
+    "Grip images failed: short.2.1, short.3.2, short.5.2",
+    "Grip images unchecked: short.1.1"
+  ],
+  "mode": "hybrid_loop",
+  "person_name": "Srinivasa Ramanujan",
+  "narration": "Two Cambridge professors returned his papers without comment. He was an accounting clerk in Madras, on thirty rupees a month. Srinivasa Ramanujan wrote to a third: G. H. Hardy. Nine pages of mathematics. Hardy's first thought was that it might be a fraud. Some formulas seemed scarcely possible to believe. The last page defeated him completely. Those theorems, Hardy said, \"must be true, because, if they were not true, no one would have the imagination to invent them\". Before his reply even reached Madras, Hardy was planning to bring him to Cambridge.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "Two Cambridge professors returned his papers without comment.",
+      "fact_ids": [
+        "f117"
+      ],
+      "source_beat_ids": [
+        "3.8"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "comment",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 61
+    },
+    {
+      "n": 2,
+      "narration": "He was an accounting clerk in Madras, on thirty rupees a month.",
+      "fact_ids": [
+        "f109",
+        "f110"
+      ],
+      "source_beat_ids": [
+        "3.4",
+        "3.10"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "thirty",
+      "caption_treatment": "standard",
+      "start_char": 62,
+      "end_char": 125
+    },
+    {
+      "n": 3,
+      "narration": "Srinivasa Ramanujan wrote to a third: G. H. Hardy. Nine pages of mathematics.",
+      "fact_ids": [
+        "f117",
+        "f118",
+        "f119"
+      ],
+      "source_beat_ids": [
+        "3.9",
+        "3.10"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "Nine",
+      "caption_treatment": "standard",
+      "start_char": 126,
+      "end_char": 203
+    },
+    {
+      "n": 4,
+      "narration": "Hardy's first thought was that it might be a fraud. Some formulas seemed scarcely possible to believe.",
+      "fact_ids": [
+        "f119",
+        "f120"
+      ],
+      "source_beat_ids": [
+        "4.1",
+        "4.2"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "fraud",
+      "caption_treatment": "standard",
+      "start_char": 204,
+      "end_char": 306
+    },
+    {
+      "n": 5,
+      "narration": "The last page defeated him completely. Those theorems, Hardy said, \"must be true, because, if they were not true, no one would have the imagination to invent them\".",
+      "fact_ids": [
+        "f126"
+      ],
+      "source_beat_ids": [
+        "4.3",
+        "4.5"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "imagination",
+      "caption_treatment": "standard",
+      "start_char": 307,
+      "end_char": 471
+    },
+    {
+      "n": 6,
+      "narration": "Before his reply even reached Madras, Hardy was planning to bring him to Cambridge.",
+      "fact_ids": [
+        "f133"
+      ],
+      "source_beat_ids": [
+        "4.10"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "Cambridge",
+      "caption_treatment": "impact",
+      "start_char": 472,
+      "end_char": 555
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Before his reply even reached Madras, Hardy was already planning to bring the unknown clerk to Cambridge.",
+  "larger_curiosity": "",
+  "word_count": 92,
+  "episode": {
+    "source_scene_index": 3,
+    "scene_title": "Nine pages",
+    "source_beat_ids": [
+      "3.4",
+      "3.8",
+      "3.9",
+      "3.10",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.10"
+    ],
+    "allowed_fact_ids": [
+      "f109",
+      "f117",
+      "f118",
+      "f110",
+      "f119",
+      "f120",
+      "f126",
+      "f133"
+    ],
+    "micro_payoff": "Nine pages of mathematics leave Madras for Hardy on 16 January 1913.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": true,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}

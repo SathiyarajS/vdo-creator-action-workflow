@@ -468,6 +468,53 @@
    "answered": true,
    "seconds": 48.005,
    "notes": []
+  },
+  {
+   "ask": "042-translations",
+   "stage": "translations",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 40.004,
+   "notes": []
+  },
+  {
+   "ask": "043-short",
+   "stage": "short",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 22.015,
+   "notes": [
+    "Payoff is beat 6, not the episode's suggested 'letter leaves Madras' line: the submitted beats move that send into beat 3, so the Short's real result is Hardy planning Cambridge before his reply arrived. The closure ends on it.",
+    "Beat 1 rests on f117 alone. 'Cambridge' is supported by the source context (s129, letters to Cambridge mathematicians), and the beat doesn't name Baker or Hobson.",
+    "Beat 5 is attributed Hardy speech (f126 requires_attribution); 'Hardy said' stays spoken, so no title card should hide it. Ordinary captions only."
+   ]
+  },
+  {
+   "ask": "044-short_visuals",
+   "stage": "short_visuals",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 28.014,
+   "notes": [
+    "short.5.2 deliberately holds the same moment and view as short.5.1: one continuous quotation, no manufactured angle change.",
+    "Hardy's shots keep faces partly turned and pages as unreadable scribble, so no formulae or text appear."
+   ]
+  },
+  {
+   "ask": "045-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.005,
+   "notes": [
+    "No transition or animation changes. All cuts stay plain, which suits the hook and the loop.",
+    "No animations are offered, and nothing in the words needs a custom shot.",
+    "Retakes are limited to the three pictures that failed review: 2.1, 3.2 and 5.2. Shot 3.2 also repeats the portrait from shot 2 across a change of subject."
+   ]
   }
  ],
  "vision_calls": [
@@ -553,6 +600,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 4.009,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.115,
+   "success": true
+  },
+  {
+   "stage": "dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.359,
    "success": true
   }
  ]
