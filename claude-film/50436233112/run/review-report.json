@@ -40,7 +40,9 @@
     "Human review required: source receipts do not establish factual entailment.",
     "Verify existing music license and attribution before publishing.",
     "Archive image at beat 3.10: File:Srinivasa Ramanujan- Add. MS a947.jpg (shows: A black-and-white portrait photograph of a young man wearing a dark jacket and light shirt.). Check it matches the narration before publishing.",
-    "Archive image at beat 6.6: File:RamanujanCambridge.jpg (shows: A black-and-white group photograph shows several men in formal clothing standing outside an ornate university building.). Check it matches the narration before publishing."
+    "Archive image at beat 6.6: File:RamanujanCambridge.jpg (shows: A black-and-white group photograph shows several men in formal clothing standing outside an ornate university building.). Check it matches the narration before publishing.",
+    "Grip images failed: short.2.1, short.3.2, short.5.2",
+    "Grip images unchecked: short.1.1"
   ],
   "style_notes": [
     "narration repeats 'later recalled' 1 times (preferred maximum 0)",
@@ -771,8 +773,74 @@
     "answered": 45,
     "unanswered": []
   },
-  "elapsed_seconds": 2991.4707549279997,
+  "elapsed_seconds": 3192.961,
   "peak_rss_mib": 7389.8984375,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 504.5,
+    "still_share": 0.198,
+    "blank": [],
+    "frozen": []
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 92,
+  "short_story_warnings": [
+    "Short picture short.6.1: removed unsupported age",
+    "Grip images failed: short.2.1, short.3.2, short.5.2",
+    "Grip images unchecked: short.1.1"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 40.264,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 110,
+        "cached": 0,
+        "billable": 110,
+        "usd": 0.5280000000000015,
+        "unpriced": 0
+      }
+    ],
+    "images": 110,
+    "billable_images": 110,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.528,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 20.122,
+    "scene_images": 313.491,
+    "picture_review": 87.143,
+    "final_cut": 132.7,
+    "main_render": 413.227,
+    "short_teaser_build": 452.184,
+    "kit_pack": 0.155
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2479,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2692,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }

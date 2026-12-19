@@ -356,3 +356,22 @@
 2026-12-19 04:27:34,990 INFO Derived mini-story Short written to /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4 (40.3s, 8 shots)
 2026-12-19 04:27:35,053 INFO Grip Short built: /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4
 2026-12-19 04:27:35,337 INFO No face detected; falling back to upper-third framing
+::notice title=Cut check::Still for 20%25 of the film
+2026-12-19 04:30:18,048 INFO Short kit packed: 117 files, 70.8 MiB in 0.15s
+2026-12-19 04:30:18,209 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-19 04:30:18,209 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-19 04:30:18,209 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-19 04:30:18,213 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-19 04:30:18,214 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-19 04:30:48,423 INFO Short kit uploaded in 11.36s
+2026-12-19 04:30:52,342 INFO Ready for YouTube: youtube/2026-12-19-srinivasa-ramanujan
+::warning title=Review note::Idea hook still has 14 words for a 9-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 3.10: cites separate dated events [1910, 1913] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 7.12: cites separate dated events [1841, 1918] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 8.11: reuse_beat_id '8.8' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'
+::warning title=Review note::visual direction repair requested: 8.10: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::1.5: written prompt still flagged (the compiled prompt has 111 words; it must have 55-110); the scene repair handles it
+::warning title=Review note::1.5: compiled prompt has 111 words, outside the safe range 55-110
+::warning title=Review note::3.2: compiled prompt has 64 words; preferred range is 65-105
+::warning title=Review note::4.3: compiled prompt has 64 words; preferred range is 65-105
+::warning title=Review note::4.4: compiled prompt has 64 words; preferred range is 65-105

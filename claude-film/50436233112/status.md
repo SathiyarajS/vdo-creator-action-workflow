@@ -1,9 +1,9 @@
-# Run status at 2026-12-19 04:29:26 UTC
+# Run status at 2026-12-19 04:31:03 UTC
 
-- Job running for 1h16m
-- Director deadline in 1h28m
-- Film run: running
-- Director: running, 45 asks answered
+- Job running for 1h17m
+- Director deadline in 1h27m
+- Film run: not running
+- Director: ended, 45 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -84,25 +84,6 @@
 
 ## End of the run log
 ```
-2026-12-19 04:23:00,814 INFO Director: ask 045-short_cut written (1803 chars, 2 attachments); waiting
-2026-12-19 04:23:14,820 INFO Director: ask 045-short_cut answered after 14s; notes: ['No transition or animation changes. All cuts stay plain, which suits the hook and the loop.', 'No animations are offered, and nothing in the words needs a custom shot.', 'Retakes are limited to the three pictures that failed review: 2.1, 3.2 and 5.2. Shot 3.2 also repeats the portrait from shot 2 across a change of subject.']
-2026-12-19 04:23:19,484 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:24,343 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:27,293 - INFO - face_placement.py:63 - Face detected at (1420,108) 233x233
-2026-12-19 04:23:27,894 - INFO - face_placement.py:63 - Face detected at (1031,129) 170x170
-2026-12-19 04:23:28,424 WARNING Short average shot 5.0s may feel static
-2026-12-19 04:23:31,049 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:34,689 - INFO - render_main.py:802 - Completed segment 6/10
-2026-12-19 04:23:34,692 - INFO - render_main.py:376 - Rendering segment 8/10: scene-7-1 (72.13s)
-2026-12-19 04:23:35,092 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:39,195 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
-2026-12-19 04:23:39,904 - INFO - face_placement.py:63 - Face detected at (1458,234) 123x123
-2026-12-19 04:23:43,419 - INFO - face_placement.py:63 - Face detected at (1268,189) 190x190
-2026-12-19 04:23:50,354 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:53,137 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:23:56,892 - INFO - face_placement.py:63 - Face detected at (1061,125) 140x140
-2026-12-19 04:23:58,932 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:24:03,905 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-19 04:24:04,173 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-19 04:24:04,605 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-19 04:24:08,569 - INFO - face_placement.py:63 - Face detected at (1394,224) 162x162
@@ -144,4 +125,23 @@
 2026-12-19 04:27:34,990 INFO Derived mini-story Short written to /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4 (40.3s, 8 shots)
 2026-12-19 04:27:35,053 INFO Grip Short built: /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4
 2026-12-19 04:27:35,337 INFO No face detected; falling back to upper-third framing
+::notice title=Cut check::Still for 20%25 of the film
+2026-12-19 04:30:18,048 INFO Short kit packed: 117 files, 70.8 MiB in 0.15s
+2026-12-19 04:30:18,209 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-19 04:30:18,209 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-19 04:30:18,209 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-19 04:30:18,213 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-19 04:30:18,214 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-19 04:30:48,423 INFO Short kit uploaded in 11.36s
+2026-12-19 04:30:52,342 INFO Ready for YouTube: youtube/2026-12-19-srinivasa-ramanujan
+::warning title=Review note::Idea hook still has 14 words for a 9-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 3.10: cites separate dated events [1910, 1913] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 7.12: cites separate dated events [1841, 1918] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 8.11: reuse_beat_id '8.8' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'
+::warning title=Review note::visual direction repair requested: 8.10: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
+::warning title=Review note::1.5: written prompt still flagged (the compiled prompt has 111 words; it must have 55-110); the scene repair handles it
+::warning title=Review note::1.5: compiled prompt has 111 words, outside the safe range 55-110
+::warning title=Review note::3.2: compiled prompt has 64 words; preferred range is 65-105
+::warning title=Review note::4.3: compiled prompt has 64 words; preferred range is 65-105
+::warning title=Review note::4.4: compiled prompt has 64 words; preferred range is 65-105
 ```
