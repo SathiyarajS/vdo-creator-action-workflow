@@ -1,0 +1,100 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-suitability",
+   "stage": "suitability",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": [
+    "No taste rule was broken. This answer is a suitability judgement only."
+   ]
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 44.007,
+   "notes": []
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 84.012,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 126.017,
+   "notes": [
+    "Extraction only; no taste rules were broken."
+   ]
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 104.01,
+   "notes": []
+  },
+  {
+   "ask": "006-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": [
+    "Kept honours and attributions minimal and labeled the Hardy rating as second-hand."
+   ]
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Returned an empty fact list on purpose: every sentence is either about Berndt or a reference-list entry, and inventing Ramanujan facts is forbidden."
+   ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Returned an empty fact list on purpose: every source sentence is about Berndt or is a reference entry, and inventing a Ramanujan event would break the no-invention rule."
+   ]
+  }
+ ],
+ "vision_calls": []
+}
