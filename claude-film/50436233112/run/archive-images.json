@@ -1,0 +1,132 @@
+{
+  "enabled": true,
+  "candidates": 6,
+  "proposed": [
+    {
+      "beat": "3.10",
+      "title": "File:Srinivasa Ramanujan- Add. MS a947.jpg",
+      "why": "1913 passport photograph of Ramanujan as a young clerk, the time of the nine-page letter to Hardy."
+    },
+    {
+      "beat": "6.6",
+      "title": "File:RamanujanCambridge.jpg",
+      "why": "Photograph of Ramanujan with Hardy and other colleagues outside the Senate House, Cambridge, 1914-1919, the Hardy mentoring years."
+    },
+    {
+      "beat": "7.12",
+      "title": "File:Srinivasa Ramanujan - OPC - 1.jpg",
+      "why": "Seated portrait of Ramanujan as a young man in a suit, 1910s, matching his election to the Royal Society in 1918 at age 31."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "3.10",
+      "title": "File:Srinivasa Ramanujan- Add. MS a947.jpg",
+      "path": "/tmp/video-output/runs/20261219T033703Z-a7244c90ac27/media/archive-1.jpg",
+      "shows": "A black-and-white portrait photograph of a young man wearing a dark jacket and light shirt.",
+      "narration": "Nine pages of mathematics, from an unknown clerk in Madras.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-_Add._MS_a947.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.6",
+      "title": "File:RamanujanCambridge.jpg",
+      "path": "/tmp/video-output/runs/20261219T033703Z-a7244c90ac27/media/archive-2.jpg",
+      "shows": "A black-and-white group photograph shows several men in formal clothing standing outside an ornate university building.",
+      "narration": "Hardy tried to teach him formal proof without hindering his inspiration. Neither found it easy.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:RamanujanCambridge.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "7.12",
+      "title": "File:Srinivasa Ramanujan - OPC - 1.jpg",
+      "verdict": {
+        "shows": "A black-and-white seated portrait of a young man wearing a suit and tie.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.83,
+        "reason": "The image appears to be a portrait of Srinivasa Ramanujan, but he looks younger than 31, the age described in the narration."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 0,
+  "described": 6,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:Srinivasa Ramanujan- Add. MS a947.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Srinivasa_Ramanujan-_Add._MS_a947.jpg/1920px-Srinivasa_Ramanujan-_Add._MS_a947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-_Add._MS_a947.jpg",
+      "artist": "Unknown author",
+      "description": "Copy passport photograph of Srinivasa Ramanujan",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 3288,
+      "height": 4517,
+      "date": "1913",
+      "object_name": "Srinivasa Ramanujan- Add. MS a947",
+      "relevance_evidence": "Commons says the file depicts Srinivasa Ramanujan (Q83163)",
+      "seen": {
+        "shows": "A black-and-white head-and-shoulders portrait of a young man with neatly combed dark hair, wearing a dark jacket over a light shirt, against a plain background.",
+        "kind": "photograph",
+        "period": "1910s",
+        "people": "One young adult man, clean-shaven, wearing a dark jacket and light shirt.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261219T033703Z-a7244c90ac27/media/archive-1.jpg",
+      "source_dimensions": [
+        1920,
+        2638
+      ],
+      "match": {
+        "beat_id": "3.10",
+        "why": "1913 passport photograph of Ramanujan as a young clerk, the time of the nine-page letter to Hardy.",
+        "shows": "A black-and-white portrait photograph of a young man wearing a dark jacket and light shirt.",
+        "reason": "The image is a portrait of Ramanujan as a young man, but it does not show the nine-page letter or any mathematics.",
+        "confidence": 0.91
+      }
+    },
+    {
+      "title": "File:RamanujanCambridge.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/RamanujanCambridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:RamanujanCambridge.jpg",
+      "artist": "Charles F. Wilson",
+      "description": "The Indian mathematician Srinivasa Ramanujan (centre) together with his colleague Godfrey Harold Hardy (extreme right) and other scientists outside the Senate House at the University of Cambridge.",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 1403,
+      "height": 904,
+      "date": "between 1914 and 1919",
+      "object_name": "RamanujanCambridge",
+      "relevance_evidence": "Commons says the file depicts Srinivasa Ramanujan (Q83163)",
+      "seen": {
+        "shows": "A group of eight men in formal suits and coats pose outside a building with a balustrade and ornate architectural details.",
+        "kind": "photograph",
+        "period": "1910s",
+        "people": "Eight adult men, mostly appearing young to middle-aged, wearing formal suits, ties, and coats; one man stands slightly behind the others.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261219T033703Z-a7244c90ac27/media/archive-2.jpg",
+      "source_dimensions": [
+        1403,
+        904
+      ],
+      "match": {
+        "beat_id": "6.6",
+        "why": "Photograph of Ramanujan with Hardy and other colleagues outside the Senate House, Cambridge, 1914-1919, the Hardy mentoring years.",
+        "shows": "A black-and-white group photograph shows several men in formal clothing standing outside an ornate university building.",
+        "reason": "The image appears to show Ramanujan and colleagues outside a university building, but it does not visibly depict Hardy teaching him or the difficulty of formal proof described in the narration.",
+        "confidence": 0.84
+      }
+    }
+  ]
+}
