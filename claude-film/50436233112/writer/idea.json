@@ -6,6 +6,156 @@
   "package_score": 0
  },
  "origin": "director",
+ "hook": "Paper cost too much, so he worked on a slate. Who would believe the answers alone?",
+ "hook_shape": "detail",
+ "hook_fact_ids": ["f239", "f236"],
+ "reveal": "His name was Srinivasa Ramanujan, once an accounting clerk at the port of Madras.",
+ "reveal_fact_ids": ["f1", "f109"],
+ "story_scope": {
+  "scope": "event_sequence",
+  "events": ["He leaves college without a degree and works alone on slate and notebooks", "Strangers in Madras test him and back him", "His nine pages reach Hardy at Cambridge", "He chooses to cross the sea", "Cambridge: intuition meets proof, and recognition while his health fails", "He goes home, works to the end, and his notebooks are proved"],
+  "fact_ids": ["f55", "f56", "f239", "f236", "f73", "f76", "f79", "f82", "f109", "f117", "f118", "f119", "f126", "f132", "f135", "f139", "f146", "f149", "f150", "f151", "f165", "f262", "f167", "f171", "f174", "f177", "f250", "f180", "f182", "f246", "f279"],
+  "reason": "The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out."
+ },
+ "scenes": [
+  {
+   "title": "Answers on a slate",
+   "narration": "In December 1906, he failed the college exam he needed. A year later, he failed it again. Not in mathematics: he passed that, answering only the questions that appealed to him. English, physiology and Sanskrit sank him. He had already lost a scholarship the same way, too intent on mathematics to focus on anything else.\nSo he left college without a degree, and kept going alone, in extreme poverty, often on the brink of starvation. On the slate, he worked. Into his notebooks went only the final results, page after page, with almost none of the working.\nOnce, sick and fearing for his health, he told a friend to hand those notebooks over to a mathematics professor. He recovered, and took them back. He still had no job.",
+   "fact_ids": ["f55", "f54", "f51", "f56", "f239", "f235", "f236", "f68", "f69", "f70"],
+   "source_paragraphs": [10, 15, 75],
+   "visuals": [
+    {"job": "when", "words": "In December 1906", "why": "The two failures a year apart set the clock for the whole film."},
+    {"job": "contrast", "words": "Not in mathematics", "why": "Passed in mathematics, sunk by English, physiology and Sanskrit: both sides of the same exam."},
+    {"job": "how_it_worked", "words": "On the slate, he worked", "why": "The slate and the notebook of bare results is the detail the hook planted."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "The man who would not hire him",
+   "narration": "He went door to door around Madras looking for a clerk's job. In 1910, hoping for a post in the revenue department, he showed his notebooks to a deputy collector there, V. Ramaswamy Aiyer, the founder of the Indian Mathematical Society.\nAiyer did not give him the job. In his own words: \"I had no mind to smother his genius by an appointment in the lowest rungs of the revenue department.\"\nInstead, Aiyer sent him on with letters of introduction, and in time he reached R. Ramachandra Rao, the society's secretary. Rao was impressed, and suspicious. He doubted the work was Ramanujan's own.\nA friend tried to quell those doubts. Rao agreed to listen once more, and Ramanujan talked him through his work on infinite series. That, Rao said, convinced him. Asked what he wanted, Ramanujan answered plainly: work, and financial support. Rao paid for his research.",
+   "fact_ids": ["f66", "f67", "f73", "f74", "f76", "f77", "f78", "f79", "f81", "f82", "f83", "f84", "f85"],
+   "source_paragraphs": [14, 16, 17, 18],
+   "visuals": [
+    {"job": "what_it_said", "words": "I had no mind to smother his genius", "why": "Aiyer's own sentence is the irony: the job-seeker is refused for his own good."},
+    {"job": "who", "words": "R. Ramachandra Rao, the society's secretary", "why": "A chain of strangers: the viewer needs to keep Aiyer and Rao apart."},
+    {"job": "contrast", "words": "Rao was impressed, and suspicious", "why": "Belief and doubt in the same man, before the second hearing turns him."}
+   ],
+   "explainer": {
+    "kind": "steps",
+    "heading": "letters of introduction",
+    "question": "",
+    "rows": [
+     {"text": "V. Ramaswamy Aiyer", "status": "plain", "note": "did not give", "change": null},
+     {"text": "R. Ramachandra Rao", "status": "plain", "note": "suspicious", "change": {"status": "done", "note": "convinced him"}},
+     {"text": "work, and financial support", "status": "done", "note": "paid", "change": null}
+    ],
+    "pill": "another chance",
+    "why": "The viewer follows two strangers in a row, each passing him on, before one pays."
+   }
+  },
+  {
+   "title": "Nine pages",
+   "narration": "Rao's money kept him working, but he still needed a salary. In February 1912, he applied for a clerkship at the Madras Port Trust: \"I have, however, been devoting all my time to Mathematics and developing the subject.\"\nHe got it. Accounting clerk, thirty rupees a month. He finished his office work quickly and spent the spare time on mathematics, encouraged by his boss, Sir Francis Spring, and a colleague, Narayana Iyer.\nWith the help of friends, he drafted letters to leading mathematicians at Cambridge. The first two professors, H. F. Baker and E. W. Hobson, returned his papers without comment.\nSo on 16 January 1913, he wrote to a third: G. H. Hardy, whose book he had studied. Nine pages of mathematics, from a man no one in England had heard of.",
+   "fact_ids": ["f85", "f101", "f102", "f105", "f109", "f110", "f111", "f116", "f117", "f118", "f119"],
+   "source_paragraphs": [30, 33, 34, 36],
+   "visuals": [
+    {"job": "what_it_said", "words": "devoting all my time to Mathematics", "why": "His own application letter, read on screen, shows the man begging for a clerk's post."},
+    {"job": "how_much", "words": "thirty rupees a month", "why": "The salary of the man about to write to Cambridge."},
+    {"job": "where", "words": "leading mathematicians at Cambridge", "why": "The letters travel from Madras to Cambridge."}
+   ],
+   "explainer": {
+    "kind": "checklist",
+    "heading": "leading mathematicians at Cambridge",
+    "question": "",
+    "rows": [
+     {"text": "H. F. Baker", "status": "failed", "note": "without comment", "change": null},
+     {"text": "E. W. Hobson", "status": "failed", "note": "without comment", "change": null},
+     {"text": "G. H. Hardy", "status": "pending", "note": "nine pages", "change": null}
+    ],
+    "pill": "a third",
+    "why": "Two refusals in a row make the third letter feel like the last chance."
+   }
+  },
+  {
+   "title": "Must be true",
+   "narration": "Hardy's first thought was fraud. Some formulas he recognised. Others \"seemed scarcely possible to believe\". The theorems on the last page \"defeated me completely,\" he said; \"I had never seen anything in the least like them before\".\nThey \"must be true,\" he said, \"because, if they were not true, no one would have the imagination to invent them\".\nHe asked his colleague J. E. Littlewood to look, and Littlewood was amazed. After they talked it through, Hardy called the letters \"certainly the most remarkable I have received\".\nBut Hardy wanted what the notebooks left out. On 8 February, he wrote that it was \"essential that I should see proofs of some of your assertions\". And before that letter even reached Madras, he was planning to bring Ramanujan to Cambridge.",
+   "fact_ids": ["f119", "f120", "f126", "f127", "f128", "f129", "f132", "f133", "f109"],
+   "source_paragraphs": [36, 41, 42],
+   "visuals": [
+    {"job": "what_it_said", "words": "must be true", "why": "Hardy's verdict is the answer to the hook's question; it should be read on screen."},
+    {"job": "who", "words": "J. E. Littlewood", "why": "A second Cambridge mind confirms it is not one man's whim."},
+    {"job": "what_it_said", "words": "essential that I should see proofs", "why": "The demand for proofs returns to the slate and the missing working."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "A foreign land",
+   "narration": "Cambridge was calling. His upbringing said no. True to his Brahmin upbringing, Ramanujan refused to \"go to a foreign land\", and his parents opposed it for the same reason.\nStaying would not mean giving up. Backed by Hardy and a former Cambridge lecturer, Gilbert Walker, he was granted seventy-five rupees a month for two years by the University of Madras, for research. More than twice his clerk's pay.\nBut refusing had a price. Hardy's letters soured.\nSo Hardy sent a colleague lecturing in Madras, E. H. Neville, who asked him why he would not go. Apparently, this time, he said yes. \"Ramanujan needed no converting,\" Neville said; \"his parents' opposition had been withdrawn\". As the story goes, his mother had a vivid dream. She saw her son surrounded by Europeans. And the family goddess commanded her \"to stand no longer between her son and the fulfilment of his life's purpose\".\nOn 17 March 1914, he sailed for England. His wife, Janaki, stayed behind with his parents.",
+   "fact_ids": ["f135", "f137", "f139", "f146", "f147", "f148", "f149", "f150", "f151", "f152", "f109", "f58"],
+   "source_paragraphs": [42, 43, 45],
+   "visuals": [
+    {"job": "contrast", "words": "seventy-five rupees a month", "why": "Two roads side by side: a paid life of research at home, or a crossing his upbringing forbade."},
+    {"job": "feeling", "words": "a vivid dream", "why": "The mother's dream is a reported moment for picture and music, kept as 'as the story goes'."},
+    {"job": "where", "words": "he sailed for England", "why": "The route from Madras to England by ship makes the distance real."}
+   ],
+   "explainer": {
+    "kind": "checklist",
+    "heading": "a foreign land",
+    "question": "",
+    "rows": [
+     {"text": "seventy-five rupees a month", "status": "plain", "note": "for research", "change": null},
+     {"text": "Hardy's letters soured", "status": "plain", "note": "a price", "change": null},
+     {"text": "he said yes", "status": "done", "note": "apparently", "change": null}
+    ],
+    "pill": "staying or going",
+    "why": "The viewer weighs what staying offered against what refusing cost before the choice lands."
+   }
+  },
+  {
+   "title": "Intuition meets proof",
+   "narration": "In London, Neville was waiting with a car. Within days he was in Cambridge, and the work with Hardy and Littlewood began at once.\nThe two men could hardly have been more different. Hardy was an atheist and an apostle of proof. Ramanujan was deeply religious and relied very strongly on intuition. He often said, \"An equation for me has no meaning unless it expresses a thought of God.\" Hardy tried to teach him formal proof without hindering his inspiration. Neither found it easy.\nYet the clash paid. Of fifteen theorems in that first letter, one was incorrect. Hardy called it \"one of the most fruitful he ever made\": it led them to all their joint work on partitions, the ways a whole number can be split into smaller ones. Out of it came a powerful new method, the circle method.\nIn March 1916, the man who had failed his college exams was given a degree, the forerunner of the PhD.",
+   "fact_ids": ["f153", "f154", "f155", "f164", "f165", "f199", "f166", "f260", "f261", "f262", "f221", "f224", "f167", "f55"],
+   "source_paragraphs": [46, 48, 49, 70, 88, 89],
+   "visuals": [
+    {"job": "contrast", "words": "an atheist and an apostle of proof", "why": "Two men set side by side: proof against intuition."},
+    {"job": "what_it_said", "words": "a thought of God", "why": "His own words, as he often said them, read on screen."},
+    {"job": "how_it_worked", "words": "the ways a whole number can be split", "why": "A plain picture of what a partition counts makes the method understandable."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Recognition, and the cost",
+   "narration": "But England was wearing him down. The strict diet of his religion was hard to keep there, and wartime rationing made it harder; possibly both left him less resilient. He was diagnosed with tuberculosis and a severe vitamin deficiency, and confined to a sanatorium.\nThe numbers never left him. Hardy remembered visiting him when he was ill at Putney. He had ridden in taxi cab number 1729, he said, and remarked that it seemed rather a dull number. \"No,\" Ramanujan replied, \"it is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways.\"\nThrough those years of illness, the recognition came. On 2 May 1918, he was elected a Fellow of the Royal Society, only the second Indian admitted, and at 31 one of the youngest in its history. That October, Trinity College made him its first Indian Fellow.\nThink of that. Five years earlier, two Cambridge professors had returned his papers without comment.",
+   "fact_ids": ["f176", "f177", "f171", "f172", "f174", "f117", "f247", "f248", "f249", "f250"],
+   "source_paragraphs": [50, 51, 79],
+   "visuals": [
+    {"job": "when", "words": "On 2 May 1918", "why": "The date of the election, set against the sanatorium."},
+    {"job": "contrast", "words": "returned his papers without comment", "why": "The returned papers of 1913 against the Royal Society of 1918."},
+    {"job": "how_much", "words": "taxi cab number 1729", "why": "The number on the cab, then the two sums of two cubes it hides."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Sheet after sheet",
+   "narration": "In 1919, still ill, he went home to Kumbakonam. A 1994 analysis of his symptoms points not to tuberculosis but to hepatic amoebiasis, a disease that, properly diagnosed, was then often curable.\nHe did not stop. His last letters to Hardy, in January 1920, still carried new ideas. In that last year, he discovered what are now called mock theta functions. In his last days, Janaki later recalled, though in severe pain, \"he continued doing his mathematics filling sheet after sheet with numbers\". He died in 1920, aged 32.\nFor many years, those functions were a mystery. Then, in 1976, the mathematician George Andrews rediscovered a fourth notebook, the so-called lost notebook, holding discoveries from that last year.",
+   "fact_ids": ["f180", "f177", "f189", "f190", "f192", "f16", "f225", "f182", "f226", "f246", "f17"],
+   "source_paragraphs": [51, 53, 71, 77],
+   "visuals": [
+    {"job": "where", "words": "he went home to Kumbakonam", "why": "The return from England to Kumbakonam closes the journey."},
+    {"job": "what_it_said", "words": "filling sheet after sheet with numbers", "why": "Janaki's words, read on screen over the pages."},
+    {"job": "when", "words": "in 1976", "why": "A jump of more than fifty years to the lost notebook."}
+   ],
+   "explainer": null
+  }
+ ],
+ "payoff_scene": 7,
+ "closing": "He kept only the answers, because paper cost too much. For a century, mathematicians have been working to prove them. Nearly all of them have held.",
+ "closing_fact_ids": ["f239", "f244", "f279", "f11"],
+ "question": "Two Cambridge professors sent his pages back without comment. What do you think the third one saw that they missed?",
+ "title": "Too Poor for Paper, He Stunned Cambridge With Answers Alone — Ramanujan",
+ "description": "He failed his college exams twice, lived on the brink of starvation, and worked on a slate because paper was too expensive, keeping only his answers. Then a clerk in Madras mailed nine pages to Cambridge. This is how Srinivasa Ramanujan was believed: the strangers in India who backed him, the letter G. H. Hardy said must be true, the crossing his upbringing forbade, and the notebooks mathematicians are still proving.",
+ "tags": ["Srinivasa Ramanujan", "Ramanujan", "G. H. Hardy", "mathematics history", "Indian mathematician", "Cambridge", "1729", "lost notebook", "biography documentary", "self-taught genius"],
+ "thumbnail_text": "FAILED TWICE, ROYAL SOCIETY",
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
   "facts": [

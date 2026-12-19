@@ -1,9 +1,9 @@
-# Run status at 2026-12-19 03:23:24 UTC
+# Run status at 2026-12-19 03:28:28 UTC
 
-- Job running for 10m19s
-- Director deadline in 2h34m
-- Director: running, 12 asks answered
-- Waiting asks: none
+- Job running for 15m23s
+- Director deadline in 2h29m
+- Director: running, 13 asks answered
+- Waiting asks: 014-repair (waiting 0m26s)
 
 ## Steps
 **film**: in_progress 
@@ -49,7 +49,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:14:58Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
 2026-12-19 03:14:58Z ask 001-suitability written (45118 chars, 0 attachments); waiting
 2026-12-19 03:15:10Z ask 001-suitability answered after 12s; notes: ['No taste rule was broken. This answer is a suitability judgement only.']
 2026-12-19 03:15:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
@@ -75,4 +74,9 @@
 2026-12-19 03:20:20Z ask 011-dossier answered after 102s; notes: ['Ordered by the life; undated overview and legacy facts sit near their moment (f6, f7, f8, f14) or at the end.', 'The article gives his age as 23 in 1910 for a man born December 1887; the writer should avoid stating that age.', "f291 and f292 are Wikiquote items: f292 is placed beside the 'thought of God' facts; show on screen only if verified.", 'Doubt is kept in the contested list so the writer can keep it visible.']
 2026-12-19 03:20:20Z ask 012-article_sweep written (52300 chars, 0 attachments); waiting
 2026-12-19 03:21:16Z ask 012-article_sweep answered after 56s
+2026-12-19 03:27:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
+2026-12-19 03:27:05Z ask 013-table_read written (9785 chars, 0 attachments); waiting
+2026-12-19 03:27:25Z ask 013-table_read answered after 20s
+2026-12-19 03:28:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
+2026-12-19 03:28:01Z ask 014-repair written (133459 chars, 0 attachments); waiting
 ```
