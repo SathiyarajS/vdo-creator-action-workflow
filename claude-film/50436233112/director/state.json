@@ -340,7 +340,153 @@
    "notes": [
     "Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."
    ]
+  },
+  {
+   "ask": "030-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 198.021,
+   "notes": []
+  },
+  {
+   "ask": "031-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.007,
+   "notes": [
+    "2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.",
+    "2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.",
+    "3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.",
+    "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.",
+    "6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice."
+   ]
+  },
+  {
+   "ask": "032-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
+  },
+  {
+   "ask": "033-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
+  },
+  {
+   "ask": "034-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
+  },
+  {
+   "ask": "035-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": [
+    "The entomology group photos (a3, a4) show other people, so I left them out.",
+    "Many beats get no archive image because the files do not match them."
+   ]
+  },
+  {
+   "ask": "036-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": [
+    "Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.",
+    "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.36,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.573,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.447,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.661,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.715,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.598,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.92,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.134,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.347,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.242,
+   "success": true
+  }
+ ]
 }

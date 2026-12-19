@@ -38,3 +38,31 @@
 2026-12-19 03:55:35,956 INFO Director: ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
 2026-12-19 03:55:45,958 INFO Director: ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
 2026-12-19 03:55:45,978 INFO Director: ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
+2026-12-19 03:59:03,998 INFO Director: ask 030-visual_reviewer answered after 198s
+2026-12-19 03:59:04,003 INFO Director: ask 031-visual_director written (64686 chars, 0 attachments); waiting
+2026-12-19 04:00:04,010 INFO Director: ask 031-visual_director answered after 60s; notes: ['2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.', '2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.', '3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.', "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.", '6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice.']
+2026-12-19 04:00:04,068 INFO Director: ask 032-prompt_writer written (27969 chars, 0 attachments); waiting
+2026-12-19 04:00:26,071 INFO Director: ask 032-prompt_writer answered after 22s
+2026-12-19 04:00:26,075 INFO Director: ask 033-prompt_writer written (21380 chars, 0 attachments); waiting
+2026-12-19 04:00:46,078 INFO Director: ask 033-prompt_writer answered after 20s
+2026-12-19 04:00:46,081 INFO Director: ask 034-prompt_writer written (26471 chars, 0 attachments); waiting
+2026-12-19 04:01:08,084 INFO Director: ask 034-prompt_writer answered after 22s
+2026-12-19 04:01:08,164 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
+::notice title=Film story::Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
+2026-12-19 04:01:08,213 INFO Director pauses placed: 6
+2026-12-19 04:01:08,214 WARNING Hook narration runs 5.65s, past the 5.3s planned name reveal
+2026-12-19 04:01:08,222 WARNING Beat 5.2 runs 8.8s and has no usable split point; holding the frame
+2026-12-19 04:01:11,187 INFO Archive search (name 'Srinivasa Iyengar Ramanuja Iyengar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:11,429 INFO Archive search (name 'Srinivasa Ramanujan Aiyangar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:12,304 INFO Archive search (story 'Ramaswamy Aiyer') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:12,549 INFO Archive search (story 'Indian Mathematical Society') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,611 INFO Archive search (story 'Madras Port Trust') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,831 INFO Archive search (story 'Sir Francis Spring') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,831 INFO Archive search: story terms ['Ramaswamy Aiyer', 'Indian Mathematical Society', 'Ramachandra Rao', 'Madras Port Trust', 'Sir Francis Spring']
+2026-12-19 04:01:14,360 INFO Archive film search (Srinivasa Ramanujan) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:15,331 INFO Archive film search (Indian Mathematical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:26,255 INFO Director: ask 035-archive_match written (22598 chars, 0 attachments); waiting
+2026-12-19 04:01:38,257 INFO Director: ask 035-archive_match answered after 12s; notes: ['The entomology group photos (a3, a4) show other people, so I left them out.', 'Many beats get no archive image because the files do not match them.']
+2026-12-19 04:01:44,591 INFO Image request ceiling raised from 150 to 191 to hold the plan (101 pictures)
+2026-12-19 04:01:44,606 INFO Director: ask 036-metadata written (170166 chars, 0 attachments); waiting
+2026-12-19 04:02:04,608 INFO Director: ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]

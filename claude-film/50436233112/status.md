@@ -1,10 +1,10 @@
-# Run status at 2026-12-19 03:58:54 UTC
+# Run status at 2026-12-19 04:03:59 UTC
 
-- Job running for 45m49s
-- Director deadline in 1h59m
+- Job running for 50m54s
+- Director deadline in 1h54m
 - Film run: running
-- Director: running, 29 asks answered
-- Waiting asks: 030-visual_reviewer (waiting 3m08s)
+- Director: running, 36 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,19 +50,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:35:24Z ask 016-fact_check written (85665 chars, 0 attachments); waiting
-2026-12-19 03:36:26Z ask 016-fact_check answered after 62s; notes: ['Every sentence checked against the facts and article; none overstated, unsupported or contradicted.', "Closest calls, kept as supported: 'kept only the answers' (notebooks were 'mostly' without derivations; the article says he could prove most results); 'infinite series' (the article names hypergeometric and divergent series); 'parts of a larger family' for mock theta functions (holomorphic parts of harmonic weak Maass forms)."]
-2026-12-19 03:37:03Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
-2026-12-19 03:37:06Z ask 017-idea_check written (118976 chars, 0 attachments); waiting
-2026-12-19 03:37:38Z ask 017-idea_check answered after 32s; notes: ['The narration matches the facts closely. The only edit is the hook, cut from 13 words to 9.', 'The reveal already names him and gives his role as an accounting clerk, so I kept it.', "The Neville dream and the 'apparently' acceptance already carry storyteller markers, so no certainty edits were needed."]
-2026-12-19 03:37:38Z ask 018-screenplay written (21997 chars, 0 attachments); waiting
-2026-12-19 03:38:18Z ask 018-screenplay answered after 40s; notes: ['Payoff is scene 7: the Royal Society and Trinity elections land against the callback to the two professors who returned his papers without comment; scene 8 is the coda of loss and legacy.', 'Physical description left empty: none of the facts describe how he looked.', "Montage: the slate (early concrete moment), Hardy's 'must be true' verdict on the nine pages (demonstrated capability), sailing for England on 17 March 1914 (consequential threshold).", "Scene 5 keeps the mother's dream as reported ('apparently', 'as the story goes'), so doubt stays visible; the visual world is the departure, which the facts state as fact."]
-2026-12-19 03:38:19Z ask 019-poster written (214115 chars, 0 attachments); waiting
-2026-12-19 03:38:59Z ask 019-poster answered after 40s; notes: ['Candidate 1 is 31 characters with the joining space.', "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."]
-2026-12-19 03:39:08Z ask 020-montage written (585458 chars, 0 attachments); waiting
-2026-12-19 03:39:40Z ask 020-montage answered after 32s; notes: ['Moment 1 stays in Madras and shows the looseleaf notebook of results with no derivations; no exact year is established, so the period is described visually.', 'Moment 2 shows slate and one clean paper sheet; the fact gives no date, so the figure is described only as a young man in the Madras Presidency.', "Moment 3 shows Berndt as a later scholar reviewing the notebooks; no date or age is given. It is kept separate from the Madras scenes and is not placed in Ramanujan's lifetime."]
-2026-12-19 03:40:17Z ask 021-narration written (466 chars, 0 attachments); waiting
-2026-12-19 03:40:27Z ask 021-narration answered after 10s; notes: ["Kept the 'His name was' reveal and the one detail that says who he was (accounting clerk in Madras); cut 'once' and 'at the port of' to fit 4.5s. 10 words, nothing added."]
 2026-12-19 03:40:30Z ask 022-character_registry written (12545 chars, 0 attachments); waiting
 2026-12-19 03:40:40Z ask 022-character_registry answered after 10s
 2026-12-19 03:40:41Z ask 023-character_registry written (20826 chars, 0 attachments); waiting
@@ -80,18 +67,23 @@
 2026-12-19 03:55:35Z ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
 2026-12-19 03:55:45Z ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
 2026-12-19 03:55:45Z ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
+2026-12-19 03:59:03Z ask 030-visual_reviewer answered after 198s
+2026-12-19 03:59:04Z ask 031-visual_director written (64686 chars, 0 attachments); waiting
+2026-12-19 04:00:04Z ask 031-visual_director answered after 60s; notes: ['2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.', '2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.', '3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.', "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.", '6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice.']
+2026-12-19 04:00:04Z ask 032-prompt_writer written (27969 chars, 0 attachments); waiting
+2026-12-19 04:00:26Z ask 032-prompt_writer answered after 22s
+2026-12-19 04:00:26Z ask 033-prompt_writer written (21380 chars, 0 attachments); waiting
+2026-12-19 04:00:46Z ask 033-prompt_writer answered after 20s
+2026-12-19 04:00:46Z ask 034-prompt_writer written (26471 chars, 0 attachments); waiting
+2026-12-19 04:01:08Z ask 034-prompt_writer answered after 22s
+2026-12-19 04:01:26Z ask 035-archive_match written (22598 chars, 0 attachments); waiting
+2026-12-19 04:01:38Z ask 035-archive_match answered after 12s; notes: ['The entomology group photos (a3, a4) show other people, so I left them out.', 'Many beats get no archive image because the files do not match them.']
+2026-12-19 04:01:44Z ask 036-metadata written (170166 chars, 0 attachments); waiting
+2026-12-19 04:02:04Z ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
 ```
 
 ## End of the run log
 ```
-2026-12-19 03:37:03,811 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
-2026-12-19 03:37:04,815 INFO Run 20261219T033703Z-a7244c90ac27: selected Srinivasa Ramanujan
-2026-12-19 03:37:05,415 INFO Verified Srinivasa Ramanujan -> Srinivasa Ramanujan via wikidata Q83163
-2026-12-19 03:37:06,769 INFO Verified source and portrait; generating grounded script
-2026-12-19 03:37:06,774 INFO Director: ask 017-idea_check written (118976 chars, 0 attachments); waiting
-2026-12-19 03:37:38,778 INFO Director: ask 017-idea_check answered after 32s; notes: ['The narration matches the facts closely. The only edit is the hook, cut from 13 words to 9.', 'The reveal already names him and gives his role as an accounting clerk, so I kept it.', "The Neville dream and the 'apparently' acceptance already carry storyteller markers, so no certainty edits were needed."]
-2026-12-19 03:37:38,824 INFO Director: ask 018-screenplay written (21997 chars, 0 attachments); waiting
-2026-12-19 03:38:18,828 INFO Director: ask 018-screenplay answered after 40s; notes: ['Payoff is scene 7: the Royal Society and Trinity elections land against the callback to the two professors who returned his papers without comment; scene 8 is the coda of loss and legacy.', 'Physical description left empty: none of the facts describe how he looked.', "Montage: the slate (early concrete moment), Hardy's 'must be true' verdict on the nine pages (demonstrated capability), sailing for England on 17 March 1914 (consequential threshold).", "Scene 5 keeps the mother's dream as reported ('apparently', 'as the story goes'), so doubt stays visible; the visual world is the departure, which the facts state as fact."]
 2026-12-19 03:38:18,838 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
 2026-12-19 03:38:19,408 INFO Director: ask 019-poster written (214115 chars, 0 attachments); waiting
 2026-12-19 03:38:59,413 INFO Director: ask 019-poster answered after 40s; notes: ['Candidate 1 is 31 characters with the joining space.', "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."]
@@ -124,4 +116,32 @@
 2026-12-19 03:55:35,956 INFO Director: ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
 2026-12-19 03:55:45,958 INFO Director: ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
 2026-12-19 03:55:45,978 INFO Director: ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
+2026-12-19 03:59:03,998 INFO Director: ask 030-visual_reviewer answered after 198s
+2026-12-19 03:59:04,003 INFO Director: ask 031-visual_director written (64686 chars, 0 attachments); waiting
+2026-12-19 04:00:04,010 INFO Director: ask 031-visual_director answered after 60s; notes: ['2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.', '2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.', '3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.', "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.", '6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice.']
+2026-12-19 04:00:04,068 INFO Director: ask 032-prompt_writer written (27969 chars, 0 attachments); waiting
+2026-12-19 04:00:26,071 INFO Director: ask 032-prompt_writer answered after 22s
+2026-12-19 04:00:26,075 INFO Director: ask 033-prompt_writer written (21380 chars, 0 attachments); waiting
+2026-12-19 04:00:46,078 INFO Director: ask 033-prompt_writer answered after 20s
+2026-12-19 04:00:46,081 INFO Director: ask 034-prompt_writer written (26471 chars, 0 attachments); waiting
+2026-12-19 04:01:08,084 INFO Director: ask 034-prompt_writer answered after 22s
+2026-12-19 04:01:08,164 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
+::notice title=Film story::Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
+2026-12-19 04:01:08,213 INFO Director pauses placed: 6
+2026-12-19 04:01:08,214 WARNING Hook narration runs 5.65s, past the 5.3s planned name reveal
+2026-12-19 04:01:08,222 WARNING Beat 5.2 runs 8.8s and has no usable split point; holding the frame
+2026-12-19 04:01:11,187 INFO Archive search (name 'Srinivasa Iyengar Ramanuja Iyengar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:11,429 INFO Archive search (name 'Srinivasa Ramanujan Aiyangar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:12,304 INFO Archive search (story 'Ramaswamy Aiyer') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:12,549 INFO Archive search (story 'Indian Mathematical Society') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,611 INFO Archive search (story 'Madras Port Trust') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,831 INFO Archive search (story 'Sir Francis Spring') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:13,831 INFO Archive search: story terms ['Ramaswamy Aiyer', 'Indian Mathematical Society', 'Ramachandra Rao', 'Madras Port Trust', 'Sir Francis Spring']
+2026-12-19 04:01:14,360 INFO Archive film search (Srinivasa Ramanujan) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:15,331 INFO Archive film search (Indian Mathematical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-19 04:01:26,255 INFO Director: ask 035-archive_match written (22598 chars, 0 attachments); waiting
+2026-12-19 04:01:38,257 INFO Director: ask 035-archive_match answered after 12s; notes: ['The entomology group photos (a3, a4) show other people, so I left them out.', 'Many beats get no archive image because the files do not match them.']
+2026-12-19 04:01:44,591 INFO Image request ceiling raised from 150 to 191 to hold the plan (101 pictures)
+2026-12-19 04:01:44,606 INFO Director: ask 036-metadata written (170166 chars, 0 attachments); waiting
+2026-12-19 04:02:04,608 INFO Director: ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
 ```
