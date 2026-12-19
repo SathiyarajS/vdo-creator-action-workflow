@@ -66,3 +66,24 @@
 2026-12-19 04:01:44,591 INFO Image request ceiling raised from 150 to 191 to hold the plan (101 pictures)
 2026-12-19 04:01:44,606 INFO Director: ask 036-metadata written (170166 chars, 0 attachments); waiting
 2026-12-19 04:02:04,608 INFO Director: ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
+2026-12-19 04:06:57,456 INFO Face detected at (812,332) 552x552
+2026-12-19 04:06:57,573 INFO Face detected at (607,179) 181x181
+2026-12-19 04:06:57,682 INFO Face detected at (590,183) 139x139
+2026-12-19 04:06:57,815 INFO Face detected at (851,151) 144x144
+2026-12-19 04:06:57,945 INFO Face detected at (641,197) 154x154
+2026-12-19 04:06:58,073 INFO Face detected at (669,244) 136x136
+2026-12-19 04:07:19,308 INFO Director: ask 037-picture_review written (25759 chars, 2 attachments); waiting
+2026-12-19 04:08:11,314 INFO Director: ask 037-picture_review answered after 52s
+2026-12-19 04:08:27,840 INFO Archive focus File:Srinivasa Ramanujan- Add. MS a947.jpg: plain (the detail found is not what the line names)
+2026-12-19 04:08:31,867 INFO Archive focus File:RamanujanCambridge.jpg: plain (the detail found is not what the line names)
+2026-12-19 04:08:32,174 INFO Face detected at (758,403) 289x289
+2026-12-19 04:08:35,645 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:38,810 INFO Face detected at (1068,116) 143x143
+2026-12-19 04:08:41,738 INFO Face detected at (812,332) 552x552
+2026-12-19 04:08:44,759 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:47,754 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:50,752 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:53,780 INFO Face detected at (594,98) 355x355
+2026-12-19 04:08:56,916 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:59,997 INFO Face detected at (607,179) 181x181
+2026-12-19 04:09:02,950 INFO Face detected at (590,183) 139x139

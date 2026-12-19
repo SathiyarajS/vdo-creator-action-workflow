@@ -415,6 +415,15 @@
     "Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.",
     "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."
    ]
+  },
+  {
+   "ask": "037-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.006,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -486,6 +495,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.242,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.502,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.009,
    "success": true
   }
  ]

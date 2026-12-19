@@ -1,9 +1,9 @@
-# Run status at 2026-12-19 04:03:59 UTC
+# Run status at 2026-12-19 04:09:03 UTC
 
-- Job running for 50m54s
-- Director deadline in 1h54m
+- Job running for 55m58s
+- Director deadline in 1h49m
 - Film run: running
-- Director: running, 36 asks answered
+- Director: running, 37 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -50,8 +50,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:40:30Z ask 022-character_registry written (12545 chars, 0 attachments); waiting
-2026-12-19 03:40:40Z ask 022-character_registry answered after 10s
 2026-12-19 03:40:41Z ask 023-character_registry written (20826 chars, 0 attachments); waiting
 2026-12-19 03:40:49Z ask 023-character_registry answered after 8s; notes: ["Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."]
 2026-12-19 03:40:49Z ask 024-character_registry written (21296 chars, 0 attachments); waiting
@@ -80,31 +78,12 @@
 2026-12-19 04:01:38Z ask 035-archive_match answered after 12s; notes: ['The entomology group photos (a3, a4) show other people, so I left them out.', 'Many beats get no archive image because the files do not match them.']
 2026-12-19 04:01:44Z ask 036-metadata written (170166 chars, 0 attachments); waiting
 2026-12-19 04:02:04Z ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
+2026-12-19 04:07:19Z ask 037-picture_review written (25759 chars, 2 attachments); waiting
+2026-12-19 04:08:11Z ask 037-picture_review answered after 52s
 ```
 
 ## End of the run log
 ```
-2026-12-19 03:38:18,838 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
-2026-12-19 03:38:19,408 INFO Director: ask 019-poster written (214115 chars, 0 attachments); waiting
-2026-12-19 03:38:59,413 INFO Director: ask 019-poster answered after 40s; notes: ['Candidate 1 is 31 characters with the joining space.', "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."]
-2026-12-19 03:39:08,016 INFO Director: ask 020-montage written (585458 chars, 0 attachments); waiting
-2026-12-19 03:39:40,020 INFO Director: ask 020-montage answered after 32s; notes: ['Moment 1 stays in Madras and shows the looseleaf notebook of results with no derivations; no exact year is established, so the period is described visually.', 'Moment 2 shows slate and one clean paper sheet; the fact gives no date, so the figure is described only as a young man in the Madras Presidency.', "Moment 3 shows Berndt as a later scholar reviewing the notebooks; no date or age is given. It is kept separate from the Madras scenes and is not placed in Ramanujan's lifetime."]
-2026-12-19 03:39:40,028 INFO Length plan: 292 ledger facts -> 1254 words, 300-360s
-2026-12-19 03:39:55,663 INFO Estimated timings for 5 untimed word(s): Rao paid for his research
-2026-12-19 03:40:12,716 INFO Estimated timings for 14 untimed word(s): many years until mathematicians understood them as parts of a larger family of functions
-2026-12-19 03:40:12,857 INFO Estimated timings for 11 untimed word(s): of that work came a powerful new method the circle method
-2026-12-19 03:40:14,274 INFO Estimated timings for 12 untimed word(s): the Cambridge where two professors had once returned his papers without comment
-2026-12-19 03:40:17,658 INFO Director: ask 021-narration written (466 chars, 0 attachments); waiting
-2026-12-19 03:40:27,659 INFO Director: ask 021-narration answered after 10s; notes: ["Kept the 'His name was' reveal and the one detail that says who he was (accounting clerk in Madras); cut 'once' and 'at the port of' to fit 4.5s. 10 words, nothing added."]
-2026-12-19 03:40:27,661 INFO Name reveal ran 5.10s; using 'His name was Srinivasa Ramanujan, an accounting clerk in Madras.'
-2026-12-19 03:40:30,117 WARNING Submitted narration runs 497.7s, outside the 300-360s target; keeping it
-2026-12-19 03:40:30,135 INFO Director: ask 022-character_registry written (12545 chars, 0 attachments); waiting
-2026-12-19 03:40:40,137 INFO Director: ask 022-character_registry answered after 10s
-2026-12-19 03:40:41,685 INFO Director: ask 023-character_registry written (20826 chars, 0 attachments); waiting
-2026-12-19 03:40:49,687 INFO Director: ask 023-character_registry answered after 8s; notes: ["Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."]
-2026-12-19 03:40:49,695 INFO Director: ask 024-character_registry written (21296 chars, 0 attachments); waiting
-2026-12-19 03:40:57,696 INFO Director: ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
-2026-12-19 03:40:57,702 INFO Director: ask 025-shot_cards written (67625 chars, 0 attachments); waiting
 2026-12-19 03:54:07,788 INFO Director: ask 025-shot_cards answered after 790s; notes: ['Quote shots 2.6 (23 words) and 4.5 (21 words) run past about 20 words because each quotation is kept whole in one beat.', '5.5 runs 21 words so the numbers graphic holds both figures it needs.', '3.1, 7.11, 7.14 and 8.11 return deliberately to earlier images (callbacks), never more than two reused in a row.', "The mother's dream (5.9-5.11) is staged as reported, 'as the story goes', not as fact.", 'Hardy, Littlewood and Neville are shown by role and clothing only; no invented faces or traits.']
 2026-12-19 03:54:07,837 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
 2026-12-19 03:54:07,839 INFO Director: ask 026-visual_director written (31805 chars, 0 attachments); waiting
@@ -144,4 +123,25 @@
 2026-12-19 04:01:44,591 INFO Image request ceiling raised from 150 to 191 to hold the plan (101 pictures)
 2026-12-19 04:01:44,606 INFO Director: ask 036-metadata written (170166 chars, 0 attachments); waiting
 2026-12-19 04:02:04,608 INFO Director: ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
+2026-12-19 04:06:57,456 INFO Face detected at (812,332) 552x552
+2026-12-19 04:06:57,573 INFO Face detected at (607,179) 181x181
+2026-12-19 04:06:57,682 INFO Face detected at (590,183) 139x139
+2026-12-19 04:06:57,815 INFO Face detected at (851,151) 144x144
+2026-12-19 04:06:57,945 INFO Face detected at (641,197) 154x154
+2026-12-19 04:06:58,073 INFO Face detected at (669,244) 136x136
+2026-12-19 04:07:19,308 INFO Director: ask 037-picture_review written (25759 chars, 2 attachments); waiting
+2026-12-19 04:08:11,314 INFO Director: ask 037-picture_review answered after 52s
+2026-12-19 04:08:27,840 INFO Archive focus File:Srinivasa Ramanujan- Add. MS a947.jpg: plain (the detail found is not what the line names)
+2026-12-19 04:08:31,867 INFO Archive focus File:RamanujanCambridge.jpg: plain (the detail found is not what the line names)
+2026-12-19 04:08:32,174 INFO Face detected at (758,403) 289x289
+2026-12-19 04:08:35,645 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:38,810 INFO Face detected at (1068,116) 143x143
+2026-12-19 04:08:41,738 INFO Face detected at (812,332) 552x552
+2026-12-19 04:08:44,759 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:47,754 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:50,752 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:53,780 INFO Face detected at (594,98) 355x355
+2026-12-19 04:08:56,916 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:08:59,997 INFO Face detected at (607,179) 181x181
+2026-12-19 04:09:02,950 INFO Face detected at (590,183) 139x139
 ```
