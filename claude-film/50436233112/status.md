@@ -1,10 +1,10 @@
-# Run status at 2026-12-19 03:53:49 UTC
+# Run status at 2026-12-19 03:58:54 UTC
 
-- Job running for 40m44s
-- Director deadline in 2h04m
+- Job running for 45m49s
+- Director deadline in 1h59m
 - Film run: running
-- Director: running, 24 asks answered
-- Waiting asks: 025-shot_cards (waiting 12m51s)
+- Director: running, 29 asks answered
+- Waiting asks: 030-visual_reviewer (waiting 3m08s)
 
 ## Steps
 **film**: in_progress 
@@ -50,16 +50,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:27:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
-2026-12-19 03:27:05Z ask 013-table_read written (9785 chars, 0 attachments); waiting
-2026-12-19 03:27:25Z ask 013-table_read answered after 20s
-2026-12-19 03:28:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
-2026-12-19 03:28:01Z ask 014-repair written (133459 chars, 0 attachments); waiting
-2026-12-19 03:32:55Z ask 014-repair answered after 294s; notes: ['The peak line about the Royal Society is untouched. The scene 7 timeline flag stays because of that, and the callback edit carries the turn instead.', 'Two adjacent scene 6 passages, not one, because the fix spans five sentences and a passage allows four. They do not overlap and read as one paragraph.', "No optional cuts. The only empty aside in the last two scenes ('Think of that.') is removed inside the scene 7 passage, to avoid overlapping targets.", "The pinned question is replaced because it borrowed Ramanujan's own circumstances. The new one keeps the theme (knowing before you can prove) and any viewer can answer it.", "The title and thumbnail are kept: both are borne out by the narration, and the hook raises the same question that Hardy's response and the closing answer."]
-2026-12-19 03:33:34Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
-2026-12-19 03:33:34Z ask 015-fact_check written (85657 chars, 0 attachments); waiting
-2026-12-19 03:34:58Z ask 015-fact_check answered after 84s; notes: ["Flagged the paper-cost-as-cause (hook and closing), 'a century' and 'nearly all have held' conservatively: the source hedges the cause with 'may' and 'perhaps', gives no century, and says 'most' of his results are proven."]
-2026-12-19 03:35:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
 2026-12-19 03:35:24Z ask 016-fact_check written (85665 chars, 0 attachments); waiting
 2026-12-19 03:36:26Z ask 016-fact_check answered after 62s; notes: ['Every sentence checked against the facts and article; none overstated, unsupported or contradicted.', "Closest calls, kept as supported: 'kept only the answers' (notebooks were 'mostly' without derivations; the article says he could prove most results); 'infinite series' (the article names hypergeometric and divergent series); 'parts of a larger family' for mock theta functions (holomorphic parts of harmonic weak Maass forms)."]
 2026-12-19 03:37:03Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
@@ -80,6 +70,16 @@
 2026-12-19 03:40:49Z ask 024-character_registry written (21296 chars, 0 attachments); waiting
 2026-12-19 03:40:57Z ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
 2026-12-19 03:40:57Z ask 025-shot_cards written (67625 chars, 0 attachments); waiting
+2026-12-19 03:54:07Z ask 025-shot_cards answered after 790s; notes: ['Quote shots 2.6 (23 words) and 4.5 (21 words) run past about 20 words because each quotation is kept whole in one beat.', '5.5 runs 21 words so the numbers graphic holds both figures it needs.', '3.1, 7.11, 7.14 and 8.11 return deliberately to earlier images (callbacks), never more than two reused in a row.', "The mother's dream (5.9-5.11) is staged as reported, 'as the story goes', not as fact.", 'Hardy, Littlewood and Neville are shown by role and clothing only; no invented faces or traits.']
+2026-12-19 03:54:07Z ask 026-visual_director written (31805 chars, 0 attachments); waiting
+2026-12-19 03:54:35Z ask 026-visual_director answered after 28s; notes: ['3.10: dropped the 1913 letter fact; the office is a representative period of clerk work (f109, f110) with f119 for meaning.', '7.12: f172 (age 31) is the shown fact; the 1841 reference in f171 is context only, so representative_period and no award staging.', '8.10: moved to a close on hands and pages to break the run of medium shots.', '8.11: 8.8 owns no image, so this beat gets its own new_image instead of a reuse.']
+2026-12-19 03:54:35Z ask 027-shot_prompts written (76611 chars, 0 attachments); waiting
+2026-12-19 03:55:25Z ask 027-shot_prompts answered after 50s
+2026-12-19 03:55:25Z ask 028-prompt_writer written (8803 chars, 0 attachments); waiting
+2026-12-19 03:55:35Z ask 028-prompt_writer answered after 10s; notes: ["Removed 'teenage'; age stated only as the supplied 'about 16-18' with the noun 'youth' from life_stage."]
+2026-12-19 03:55:35Z ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
+2026-12-19 03:55:45Z ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
+2026-12-19 03:55:45Z ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -113,4 +113,15 @@
 2026-12-19 03:40:49,695 INFO Director: ask 024-character_registry written (21296 chars, 0 attachments); waiting
 2026-12-19 03:40:57,696 INFO Director: ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
 2026-12-19 03:40:57,702 INFO Director: ask 025-shot_cards written (67625 chars, 0 attachments); waiting
+2026-12-19 03:54:07,788 INFO Director: ask 025-shot_cards answered after 790s; notes: ['Quote shots 2.6 (23 words) and 4.5 (21 words) run past about 20 words because each quotation is kept whole in one beat.', '5.5 runs 21 words so the numbers graphic holds both figures it needs.', '3.1, 7.11, 7.14 and 8.11 return deliberately to earlier images (callbacks), never more than two reused in a row.', "The mother's dream (5.9-5.11) is staged as reported, 'as the story goes', not as fact.", 'Hardy, Littlewood and Neville are shown by role and clothing only; no invented faces or traits.']
+2026-12-19 03:54:07,837 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-12-19 03:54:07,839 INFO Director: ask 026-visual_director written (31805 chars, 0 attachments); waiting
+2026-12-19 03:54:35,842 INFO Director: ask 026-visual_director answered after 28s; notes: ['3.10: dropped the 1913 letter fact; the office is a representative period of clerk work (f109, f110) with f119 for meaning.', '7.12: f172 (age 31) is the shown fact; the 1841 reference in f171 is context only, so representative_period and no award staging.', '8.10: moved to a close on hands and pages to break the run of medium shots.', '8.11: 8.8 owns no image, so this beat gets its own new_image instead of a reuse.']
+2026-12-19 03:54:35,919 INFO Director: ask 027-shot_prompts written (76611 chars, 0 attachments); waiting
+2026-12-19 03:55:25,924 INFO Director: ask 027-shot_prompts answered after 50s
+2026-12-19 03:55:25,935 INFO Director: ask 028-prompt_writer written (8803 chars, 0 attachments); waiting
+2026-12-19 03:55:35,936 INFO Director: ask 028-prompt_writer answered after 10s; notes: ["Removed 'teenage'; age stated only as the supplied 'about 16-18' with the noun 'youth' from life_stage."]
+2026-12-19 03:55:35,956 INFO Director: ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
+2026-12-19 03:55:45,958 INFO Director: ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
+2026-12-19 03:55:45,978 INFO Director: ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
 ```
