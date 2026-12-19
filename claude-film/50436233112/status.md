@@ -1,7 +1,7 @@
-# Run status at 2026-12-19 04:24:18 UTC
+# Run status at 2026-12-19 04:29:26 UTC
 
-- Job running for 1h11m
-- Director deadline in 1h33m
+- Job running for 1h16m
+- Director deadline in 1h28m
 - Film run: running
 - Director: running, 45 asks answered
 - Waiting asks: none
@@ -84,40 +84,6 @@
 
 ## End of the run log
 ```
-2026-12-19 04:21:34,520 - INFO - render_main.py:802 - Completed segment 3/10
-2026-12-19 04:21:34,523 - INFO - render_main.py:376 - Rendering segment 6/10: scene-5-1 (65.70s)
-2026-12-19 04:21:34,718 - INFO - face_placement.py:63 - Face detected at (562,149) 182x182
-2026-12-19 04:21:38,483 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:38,767 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:39,468 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:44,638 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:46,083 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:46,530 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:52,474 - INFO - face_placement.py:63 - Face detected at (705,146) 157x157
-2026-12-19 04:21:54,023 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:21:54,266 - INFO - face_placement.py:63 - Face detected at (649,161) 375x375
-2026-12-19 04:21:59,618 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:01,127 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:01,716 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:06,636 - INFO - face_placement.py:63 - Face detected at (1176,209) 173x173
-2026-12-19 04:22:07,978 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:12,027 - INFO - face_placement.py:63 - Face detected at (739,156) 202x202
-2026-12-19 04:22:13,276 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:19,215 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:19,427 - INFO - face_placement.py:63 - Face detected at (689,110) 177x177
-2026-12-19 04:22:23,353 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:24,559 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:29,627 - INFO - face_placement.py:63 - Face detected at (808,113) 173x173
-2026-12-19 04:22:30,385 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:34,119 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:36,472 - INFO - face_placement.py:63 - Face detected at (562,149) 182x182
-2026-12-19 04:22:39,522 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:39,921 - INFO - render_main.py:802 - Completed segment 5/10
-2026-12-19 04:22:39,944 - INFO - render_main.py:376 - Rendering segment 7/10: scene-6-1 (64.47s)
-2026-12-19 04:22:40,325 - INFO - face_placement.py:63 - Face detected at (1031,129) 170x170
-2026-12-19 04:22:45,763 - INFO - face_placement.py:63 - Face detected at (906,146) 134x134
-2026-12-19 04:22:52,339 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-19 04:22:56,118 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-19 04:23:00,814 INFO Director: ask 045-short_cut written (1803 chars, 2 attachments); waiting
 2026-12-19 04:23:14,820 INFO Director: ask 045-short_cut answered after 14s; notes: ['No transition or animation changes. All cuts stay plain, which suits the hook and the loop.', 'No animations are offered, and nothing in the words needs a custom shot.', 'Retakes are limited to the three pictures that failed review: 2.1, 3.2 and 5.2. Shot 3.2 also repeats the portrait from shot 2 across a change of subject.']
 2026-12-19 04:23:19,484 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
@@ -144,4 +110,38 @@
 2026-12-19 04:24:09,832 - INFO - render_main.py:376 - Rendering segment 9/10: scene-8-1 (57.30s)
 2026-12-19 04:24:10,328 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-19 04:24:14,266 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:18,719 - INFO - face_placement.py:63 - Face detected at (1118,165) 372x372
+2026-12-19 04:24:20,097 - INFO - face_placement.py:63 - Face detected at (858,199) 291x291
+2026-12-19 04:24:25,022 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:34,688 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:35,933 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:42,984 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:44,734 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:49,617 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:51,374 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:24:57,248 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:00,130 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:03,431 - INFO - face_placement.py:63 - Face detected at (490,254) 609x609
+2026-12-19 04:25:09,085 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:09,419 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:16,099 - INFO - face_placement.py:63 - Face detected at (243,22) 137x137
+2026-12-19 04:25:16,420 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:22,522 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:22,637 - INFO - render_main.py:802 - Completed segment 8/10
+2026-12-19 04:25:22,734 - INFO - render_main.py:376 - Rendering segment 10/10: outro (11.80s)
+2026-12-19 04:25:23,060 - INFO - face_placement.py:63 - Face detected at (1037,372) 131x131
+2026-12-19 04:25:27,295 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:32,793 - INFO - face_placement.py:63 - Face detected at (1037,372) 131x131
+2026-12-19 04:25:35,978 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-19 04:25:41,434 - INFO - render_main.py:802 - Completed segment 9/10
+2026-12-19 04:25:45,053 - INFO - render_main.py:802 - Completed segment 10/10
+2026-12-19 04:26:14,828 - INFO - render_main.py:802 - Completed segment 4/10
+2026-12-19 04:26:56,561 INFO Main final assembly and verification: 41.47s
+::notice title=Film edit::Edit (edit_decisions, from model): 22 shots given choices, 0 text recipes, 10 archive photos, 0 cut-ins, 2 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 3 made (place_locator, quote_typography, quote_typography), 3 rejected: 2x selected facts contain no quotation | 1x the narrator does not speak the quotation word for word%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-19 04:27:28,297 INFO Short video encode and mix: 229.10s
+2026-12-19 04:27:34,990 INFO Short mastered to -14.0 LUFS
+2026-12-19 04:27:34,990 INFO Short mastering timing: measure 1.94s, encode 4.16s, verify 0.59s, correction 0.00s
+2026-12-19 04:27:34,990 INFO Derived mini-story Short written to /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4 (40.3s, 8 shots)
+2026-12-19 04:27:35,053 INFO Grip Short built: /tmp/video-output/runs/20261219T033703Z-a7244c90ac27/teaser_short.mp4
+2026-12-19 04:27:35,337 INFO No face detected; falling back to upper-third framing
 ```

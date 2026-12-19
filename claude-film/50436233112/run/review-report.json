@@ -1,0 +1,778 @@
+{
+  "run_id": "20261219T033703Z-a7244c90ac27",
+  "warnings": [
+    "Idea hook still has 14 words for a 9-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 3.10: cites separate dated events [1910, 1913] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 7.12: cites separate dated events [1841, 1918] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 8.11: reuse_beat_id '8.8' does not own an image of its own; point at the beat whose visual_strategy is 'new_image'",
+    "visual direction repair requested: 8.10: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "1.5: written prompt still flagged (the compiled prompt has 111 words; it must have 55-110); the scene repair handles it",
+    "1.5: compiled prompt has 111 words, outside the safe range 55-110",
+    "3.2: compiled prompt has 64 words; preferred range is 65-105",
+    "4.3: compiled prompt has 64 words; preferred range is 65-105",
+    "4.4: compiled prompt has 64 words; preferred range is 65-105",
+    "6.7: compiled prompt has 60 words; preferred range is 65-105",
+    "6.8: compiled prompt has 64 words; preferred range is 65-105",
+    "6.10: compiled prompt has 60 words; preferred range is 65-105",
+    "7.2: compiled prompt has 62 words; preferred range is 65-105",
+    "8.8: compiled prompt has 63 words; preferred range is 65-105",
+    "scene 8: unsupported year/number 1994",
+    "montage.2: replaced after visual review: The prose calls Ramanujan 'a young man', but no age_display or life_stage is supplied for him on this montage beat, so no age may be stated or implied.",
+    "Beats 1.7 and 1.8 carry event_time 1954-1976. That is not their era (about 1904-1910, the notebook years); it looks like a date taken from the lost-notebook rediscovery. Beats 7.6 and 7.7 carry event_time 1729, which is the taxi number, not a year. Check the era data so no later-era dress or objects leak into those pictures. The prompts themselves show nothing out of period.",
+    "Beat montage.2 and beat 1.7 are almost the same picture: Ramanujan over the shoulder on a floor mat with a slate and pencil in a small room. Using montage.2 as a hook preview is fine, but 1.7 repeats it later with only small changes. Consider a visibly different view for 1.7.",
+    "Beats 1.9 and 1.10 share a room, the same cloth bundle and the same two people. The actions differ (giving, then taking back), so this is a warning, but keep 1.10 clearly a close on the hands.",
+    "Beat 2.7 is the same desk and the same two men as 2.4 and 2.5. Its action (letters passed) is distinct, so it is acceptable, but it adds to the repetition in that run.",
+    "Beat 8.11 is a new image of scattered sheets on a woven mat. It repeats 8.8 closely, minus the hand and the blanket, and is only three beats later. It is a flagged callback, so it is not a hard repetition, but reusing the 8.8 asset or showing a different object would be cleaner.",
+    "Beat 8.5 returns to a hand writing a letter at a low table, as in 3.3 and 3.9, as a possible callback. It should be visibly different or deliberately reused.",
+    "Long-form monotony: Ramanujan is seen from behind or small in the frame in a large share of beats (1.1, 1.2, 1.6, 1.11, 2.1, 2.5, 2.6, 3.8, 5.3, 5.12, 6.11, 7.1, 7.12, 8.1). Close object shots of pages on a table are also frequent (1.3, 1.8, 3.3, 3.9, 4.2, 4.3, 4.5, 4.8, 5.8, 6.7, 8.5, 8.8). The emotional intensity sits mostly at 2-3 for long stretches. Consider more variety in framing and a few more peaks of stillness or scale.",
+    "Cambridge court walkers recur (4.4, 4.7, 6.3, 6.8, 6.11, 7.13), and long wards with iron beds recur (7.4, 7.12, 8.3). The beats differ in subject and action, so these are warnings only.",
+    "Many main_person and other_person prompts show a visible named person with no full-name introduction (for example 1.6, 4.1, 4.4, 4.9, 5.6, 7.8, 8.1, 8.4, 8.6, 8.7). A few also state a gender (a man) where none is supplied (E. H. Neville in 5.7 and 6.1). Where character references are used, check that the person is tied to the right character.",
+    "Beat 6.2 places the first work with Hardy and Littlewood in a Trinity College study. The facts only say the work began and that Neville took him to Chesterton Road, so the room is plausible staging rather than a documented place.",
+    "Beat 8.12 stages mathematicians gathered around pages in an archive. The fact only says what the functions became known as, so treat this as a representative, not literal, image.",
+    "Beat 7.11 reuses the writing hand from 7.5 for an election. It is a loose fit but acceptable as a callback. Beat 7.14 reuses the 3.8 picture of the 1913 Madras room, so its content_prompt (ages 30-31) does not describe what will be shown. Make sure the age in that prompt is never applied to the reused picture.",
+    "Beat montage.3 shows Bruce C. Berndt in a tweed jacket in a modern reading room. The wardrobe and setting are staging that the fact does not supply. It is acceptable as a truthful montage image, but keep it free of a facial likeness.",
+    "Beat 1.5 final_prompt adds '(a man)' for a youth aged about 16-18, and 5.1 adds the same for Ramanujan. Check that the appended noun matches the supplied age and does not make the youth look older.",
+    "2.12: compiled prompt has 112 words, outside the safe range 55-110",
+    "6.2: compiled prompt has 106 words; preferred range is 65-105",
+    "6.6: compiled prompt has 107 words; preferred range is 65-105",
+    "6.13: compiled prompt has 106 words; preferred range is 65-105",
+    "Outro duration 11.8s outside preferred 14–26s",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 3.10: File:Srinivasa Ramanujan- Add. MS a947.jpg (shows: A black-and-white portrait photograph of a young man wearing a dark jacket and light shirt.). Check it matches the narration before publishing.",
+    "Archive image at beat 6.6: File:RamanujanCambridge.jpg (shows: A black-and-white group photograph shows several men in formal clothing standing outside an ornate university building.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'later recalled' 1 times (preferred maximum 0)",
+    "narration repeats 'returned his papers without comment' across scenes 4, 8",
+    "narration repeats 'kept only the answers' across scenes 1, 10",
+    "narration repeats 'on a slate' across scenes 1, 2",
+    "narration repeats 'his work on' across scenes 2, 3",
+    "narration repeats 'rupees a month' across scenes 4, 6",
+    "scene 1 frame 1: hedge 'perhaps'",
+    "narration repeats 'later recalled' 1 times (preferred maximum 0)",
+    "narration repeats 'returned his papers without comment' across scenes 4, 8",
+    "narration repeats 'kept only the answers' across scenes 1, 10",
+    "narration repeats 'on a slate' across scenes 1, 2",
+    "narration repeats 'his work on' across scenes 2, 3",
+    "narration repeats 'rupees a month' across scenes 4, 6"
+  ],
+  "first_scene_seconds": 10.066666666666666,
+  "average_shot_seconds": 4.848076923076923,
+  "generated_images": 99,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261219T033703Z-a7244c90ac27/images/8e8c28826cdc24f5ad4110b9d1bef11028e216a73be8bbf51906e96ea012823a.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of Srinivasa Ramanujan, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: . Srinivasa Ramanujan is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: Ramanujan failed his Fellow of Arts exam in December 1906 and again a year later. Without an FA degree, he left college and continued to pursue independent research in mathematics, living in extreme poverty and often on the brink of starvation. On 13 October 1918, he was the first Indian to be elected a Fellow of Trinity College, Cambridge.. Express resolve through purposeful posture, a steady natural expression and a clear directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across Srinivasa Ramanujan's life: chalk slate; Madras port office desk; Kumbakonam temple gateway; ocean liner at sea; Cambridge stone college arches. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only Srinivasa Ramanujan is in sharp focus. No empty, plain or black areas. Visual concept: A young, earnest Ramanujan in the foreground, with a blurred Madras-to-Cambridge life behind him.. Details: Chest-up portrait of Srinivasa Ramanujan in his mid-twenties, dark intense eyes, simple white South Indian shirt and thin shawl, calm resolute expression, sharp focus. Behind him, a soft out-of-focus layered montage: a clerk's desk in a Madras port office, a slate with chalk, a Kumbakonam temple gateway, a ship at sea, Cambridge college stone arches, all hazy and overlapping.. camera: chest-up, slightly low angle, face large on the right. lighting: warm window light with amber and deep teal haze. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Srinivasa_Ramanujan_-_OPC_-_2_%28cleaned%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle, face large on the right",
+      "lighting": "warm window light with amber and deep teal haze",
+      "reason": "Humble Indian settings melting into Cambridge stone make the distance travelled visible, and his steady face carries the hook.",
+      "life_elements": [
+        "chalk slate",
+        "Madras port office desk",
+        "Kumbakonam temple gateway",
+        "ocean liner at sea",
+        "Cambridge stone college arches"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [
+      {
+        "beat_id": "2.6.1",
+        "template": "quote_typography",
+        "why": "selected facts contain no quotation"
+      },
+      {
+        "beat_id": "2.6.2",
+        "template": "quote_typography",
+        "why": "selected facts contain no quotation"
+      },
+      {
+        "beat_id": "4.5.2",
+        "template": "quote_typography",
+        "why": "the narrator does not speak the quotation word for word"
+      }
+    ],
+    "resolved": [
+      {
+        "beat_id": "3.3.1",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "5.12",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "6.5",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 3
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 504.20000000000005,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "No taste rule was broken. This answer is a suitability judgement only."
+        ]
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.007,
+        "notes": []
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 84.012,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 126.017,
+        "notes": [
+          "Extraction only; no taste rules were broken."
+        ]
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 104.01,
+        "notes": []
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": [
+          "Kept honours and attributions minimal and labeled the Hardy rating as second-hand."
+        ]
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Returned an empty fact list on purpose: every sentence is either about Berndt or a reference-list entry, and inventing Ramanujan facts is forbidden."
+        ]
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Returned an empty fact list on purpose: every source sentence is about Berndt or is a reference entry, and inventing a Ramanujan event would break the no-invention rule."
+        ]
+      },
+      {
+        "ask": "009-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Extraction only; no taste rules applied."
+        ]
+      },
+      {
+        "ask": "010-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Returned no facts: s3 is a description of an institution, which the brief says to skip."
+        ]
+      },
+      {
+        "ask": "011-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 102.012,
+        "notes": [
+          "Ordered by the life; undated overview and legacy facts sit near their moment (f6, f7, f8, f14) or at the end.",
+          "The article gives his age as 23 in 1910 for a man born December 1887; the writer should avoid stating that age.",
+          "f291 and f292 are Wikiquote items: f292 is placed beside the 'thought of God' facts; show on screen only if verified.",
+          "Doubt is kept in the contested list so the writer can keep it visible."
+        ]
+      },
+      {
+        "ask": "012-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 56.006,
+        "notes": []
+      },
+      {
+        "ask": "013-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "014-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 294.031,
+        "notes": [
+          "The peak line about the Royal Society is untouched. The scene 7 timeline flag stays because of that, and the callback edit carries the turn instead.",
+          "Two adjacent scene 6 passages, not one, because the fix spans five sentences and a passage allows four. They do not overlap and read as one paragraph.",
+          "No optional cuts. The only empty aside in the last two scenes ('Think of that.') is removed inside the scene 7 passage, to avoid overlapping targets.",
+          "The pinned question is replaced because it borrowed Ramanujan's own circumstances. The new one keeps the theme (knowing before you can prove) and any viewer can answer it.",
+          "The title and thumbnail are kept: both are borne out by the narration, and the hook raises the same question that Hardy's response and the closing answer."
+        ]
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 84.01,
+        "notes": [
+          "Flagged the paper-cost-as-cause (hook and closing), 'a century' and 'nearly all have held' conservatively: the source hedges the cause with 'may' and 'perhaps', gives no century, and says 'most' of his results are proven."
+        ]
+      },
+      {
+        "ask": "016-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 62.007,
+        "notes": [
+          "Every sentence checked against the facts and article; none overstated, unsupported or contradicted.",
+          "Closest calls, kept as supported: 'kept only the answers' (notebooks were 'mostly' without derivations; the article says he could prove most results); 'infinite series' (the article names hypergeometric and divergent series); 'parts of a larger family' for mock theta functions (holomorphic parts of harmonic weak Maass forms)."
+        ]
+      },
+      {
+        "ask": "017-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.003,
+        "notes": [
+          "The narration matches the facts closely. The only edit is the hook, cut from 13 words to 9.",
+          "The reveal already names him and gives his role as an accounting clerk, so I kept it.",
+          "The Neville dream and the 'apparently' acceptance already carry storyteller markers, so no certainty edits were needed."
+        ]
+      },
+      {
+        "ask": "018-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": [
+          "Payoff is scene 7: the Royal Society and Trinity elections land against the callback to the two professors who returned his papers without comment; scene 8 is the coda of loss and legacy.",
+          "Physical description left empty: none of the facts describe how he looked.",
+          "Montage: the slate (early concrete moment), Hardy's 'must be true' verdict on the nine pages (demonstrated capability), sailing for England on 17 March 1914 (consequential threshold).",
+          "Scene 5 keeps the mother's dream as reported ('apparently', 'as the story goes'), so doubt stays visible; the visual world is the departure, which the facts state as fact."
+        ]
+      },
+      {
+        "ask": "019-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": [
+          "Candidate 1 is 31 characters with the joining space.",
+          "Hardy's reply is only named as a 'wrote' in candidate 2; the content stays withheld."
+        ]
+      },
+      {
+        "ask": "020-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "Moment 1 stays in Madras and shows the looseleaf notebook of results with no derivations; no exact year is established, so the period is described visually.",
+          "Moment 2 shows slate and one clean paper sheet; the fact gives no date, so the figure is described only as a young man in the Madras Presidency.",
+          "Moment 3 shows Berndt as a later scholar reviewing the notebooks; no date or age is given. It is kept separate from the Madras scenes and is not placed in Ramanujan's lifetime."
+        ]
+      },
+      {
+        "ask": "021-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Kept the 'His name was' reveal and the one detail that says who he was (accounting clerk in Madras); cut 'once' and 'at the port of' to fit 4.5s. 10 words, nothing added."
+        ]
+      },
+      {
+        "ask": "022-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "023-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."
+        ]
+      },
+      {
+        "ask": "024-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed."
+        ]
+      },
+      {
+        "ask": "025-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 790.086,
+        "notes": [
+          "Quote shots 2.6 (23 words) and 4.5 (21 words) run past about 20 words because each quotation is kept whole in one beat.",
+          "5.5 runs 21 words so the numbers graphic holds both figures it needs.",
+          "3.1, 7.11, 7.14 and 8.11 return deliberately to earlier images (callbacks), never more than two reused in a row.",
+          "The mother's dream (5.9-5.11) is staged as reported, 'as the story goes', not as fact.",
+          "Hardy, Littlewood and Neville are shown by role and clothing only; no invented faces or traits."
+        ]
+      },
+      {
+        "ask": "026-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 28.003,
+        "notes": [
+          "3.10: dropped the 1913 letter fact; the office is a representative period of clerk work (f109, f110) with f119 for meaning.",
+          "7.12: f172 (age 31) is the shown fact; the 1841 reference in f171 is context only, so representative_period and no award staging.",
+          "8.10: moved to a close on hands and pages to break the run of medium shots.",
+          "8.11: 8.8 owns no image, so this beat gets its own new_image instead of a reuse."
+        ]
+      },
+      {
+        "ask": "027-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 50.006,
+        "notes": []
+      },
+      {
+        "ask": "028-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Removed 'teenage'; age stated only as the supplied 'about 16-18' with the noun 'youth' from life_stage."
+        ]
+      },
+      {
+        "ask": "029-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."
+        ]
+      },
+      {
+        "ask": "030-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 198.021,
+        "notes": []
+      },
+      {
+        "ask": "031-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": [
+          "2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.",
+          "2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.",
+          "3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.",
+          "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.",
+          "6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice."
+        ]
+      },
+      {
+        "ask": "032-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.002,
+        "notes": []
+      },
+      {
+        "ask": "033-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "034-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.002,
+        "notes": []
+      },
+      {
+        "ask": "035-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": [
+          "The entomology group photos (a3, a4) show other people, so I left them out.",
+          "Many beats get no archive image because the files do not match them."
+        ]
+      },
+      {
+        "ask": "036-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": [
+          "Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.",
+          "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."
+        ]
+      },
+      {
+        "ask": "037-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.006,
+        "notes": []
+      },
+      {
+        "ask": "038-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.006,
+        "notes": []
+      },
+      {
+        "ask": "039-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 84.012,
+        "notes": [
+          "Cards: scene 2 dropped (rows spoken over 41 s, does not fit). Scene 3 kept (Baker, Hobson, Hardy fit). Scene 5 dropped because its 75 RUPEES graphic already sits on the shot and only one graphic shows at a time.",
+          "Retakes: 5-1#9 and 5-1#10 (hands and envelope contradict the words about the parents' consent and the mother's dream; also three near-identical pictures in a row).",
+          "Handover: one push_through in scene 2 (notebook in hand to the open notebook). Others are left out on purpose; the film is better with few.",
+          "Intro: mystery opening into a mosaic reveal for a biopic with a real portrait.",
+          "Quote shots on 'must be true' and the others keep their existing treatment; no versus graphic on 6-1#2/#3 because atheist and proof are not opposed to each other within one shot, so the picture stands alone."
+        ]
+      },
+      {
+        "ask": "040-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 6.001,
+        "notes": [
+          "The diagram on scene-6-1#8 failed because its flow lacked an icon for every step. The ask doesn't include that shot's words or steps, so I can't correct it without inventing content. I left it out and kept the shot as a plain picture."
+        ]
+      },
+      {
+        "ask": "041-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.005,
+        "notes": []
+      },
+      {
+        "ask": "042-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": []
+      },
+      {
+        "ask": "043-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 22.015,
+        "notes": [
+          "Payoff is beat 6, not the episode's suggested 'letter leaves Madras' line: the submitted beats move that send into beat 3, so the Short's real result is Hardy planning Cambridge before his reply arrived. The closure ends on it.",
+          "Beat 1 rests on f117 alone. 'Cambridge' is supported by the source context (s129, letters to Cambridge mathematicians), and the beat doesn't name Baker or Hobson.",
+          "Beat 5 is attributed Hardy speech (f126 requires_attribution); 'Hardy said' stays spoken, so no title card should hide it. Ordinary captions only."
+        ]
+      },
+      {
+        "ask": "044-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 28.014,
+        "notes": [
+          "short.5.2 deliberately holds the same moment and view as short.5.1: one continuous quotation, no manufactured angle change.",
+          "Hardy's shots keep faces partly turned and pages as unreadable scribble, so no formulae or text appear."
+        ]
+      },
+      {
+        "ask": "045-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.005,
+        "notes": [
+          "No transition or animation changes. All cuts stay plain, which suits the hook and the loop.",
+          "No animations are offered, and nothing in the words needs a custom shot.",
+          "Retakes are limited to the three pictures that failed review: 2.1, 3.2 and 5.2. Shot 3.2 also repeats the portrait from shot 2 across a change of subject."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.36,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.573,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.447,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.661,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.715,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.598,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.92,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.134,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.347,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.242,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.502,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.009,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.115,
+        "success": true
+      },
+      {
+        "stage": "dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.359,
+        "success": true
+      }
+    ],
+    "answered": 45,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2991.4707549279997,
+  "peak_rss_mib": 7389.8984375,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}
