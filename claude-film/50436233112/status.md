@@ -1,9 +1,9 @@
-# Run status at 2026-12-19 03:28:28 UTC
+# Run status at 2026-12-19 03:33:32 UTC
 
-- Job running for 15m23s
-- Director deadline in 2h29m
-- Director: running, 13 asks answered
-- Waiting asks: 014-repair (waiting 0m26s)
+- Job running for 20m27s
+- Director deadline in 2h24m
+- Director: running, 14 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -49,7 +49,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:14:58Z ask 001-suitability written (45118 chars, 0 attachments); waiting
 2026-12-19 03:15:10Z ask 001-suitability answered after 12s; notes: ['No taste rule was broken. This answer is a suitability judgement only.']
 2026-12-19 03:15:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
 2026-12-19 03:15:11Z ask 002-ledger written (30855 chars, 0 attachments); waiting
@@ -79,4 +78,5 @@
 2026-12-19 03:27:25Z ask 013-table_read answered after 20s
 2026-12-19 03:28:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-19 05:58:05Z
 2026-12-19 03:28:01Z ask 014-repair written (133459 chars, 0 attachments); waiting
+2026-12-19 03:32:55Z ask 014-repair answered after 294s; notes: ['The peak line about the Royal Society is untouched. The scene 7 timeline flag stays because of that, and the callback edit carries the turn instead.', 'Two adjacent scene 6 passages, not one, because the fix spans five sentences and a passage allows four. They do not overlap and read as one paragraph.', "No optional cuts. The only empty aside in the last two scenes ('Think of that.') is removed inside the scene 7 passage, to avoid overlapping targets.", "The pinned question is replaced because it borrowed Ramanujan's own circumstances. The new one keeps the theme (knowing before you can prove) and any viewer can answer it.", "The title and thumbnail are kept: both are borne out by the narration, and the hook raises the same question that Hardy's response and the closing answer."]
 ```
