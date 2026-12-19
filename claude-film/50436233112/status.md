@@ -1,9 +1,9 @@
-# Run status at 2026-12-19 03:18:20 UTC
+# Run status at 2026-12-19 03:23:24 UTC
 
-- Job running for 5m15s
-- Director deadline in 2h39m
-- Director: running, 8 asks answered
-- Waiting asks: 009-ledger (waiting 0m02s)
+- Job running for 10m19s
+- Director deadline in 2h34m
+- Director: running, 12 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -23,9 +23,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (8s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (384s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -40,6 +40,7 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 64. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **guard**: completed skipped
@@ -67,4 +68,11 @@
 2026-12-19 03:18:07Z ask 008-ledger written (7619 chars, 0 attachments); waiting
 2026-12-19 03:18:17Z ask 008-ledger answered after 10s; notes: ['Returned an empty fact list on purpose: every source sentence is about Berndt or is a reference entry, and inventing a Ramanujan event would break the no-invention rule.']
 2026-12-19 03:18:17Z ask 009-ledger written (3681 chars, 0 attachments); waiting
+2026-12-19 03:18:27Z ask 009-ledger answered after 10s; notes: ['Extraction only; no taste rules applied.']
+2026-12-19 03:18:27Z ask 010-ledger written (3464 chars, 0 attachments); waiting
+2026-12-19 03:18:37Z ask 010-ledger answered after 10s; notes: ['Returned no facts: s3 is a description of an institution, which the brief says to skip.']
+2026-12-19 03:18:38Z ask 011-dossier written (151562 chars, 0 attachments); waiting
+2026-12-19 03:20:20Z ask 011-dossier answered after 102s; notes: ['Ordered by the life; undated overview and legacy facts sit near their moment (f6, f7, f8, f14) or at the end.', 'The article gives his age as 23 in 1910 for a man born December 1887; the writer should avoid stating that age.', "f291 and f292 are Wikiquote items: f292 is placed beside the 'thought of God' facts; show on screen only if verified.", 'Doubt is kept in the contested list so the writer can keep it visible.']
+2026-12-19 03:20:20Z ask 012-article_sweep written (52300 chars, 0 attachments); waiting
+2026-12-19 03:21:16Z ask 012-article_sweep answered after 56s
 ```

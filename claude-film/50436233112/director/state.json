@@ -94,6 +94,51 @@
    "notes": [
     "Returned an empty fact list on purpose: every source sentence is about Berndt or is a reference entry, and inventing a Ramanujan event would break the no-invention rule."
    ]
+  },
+  {
+   "ask": "009-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Extraction only; no taste rules applied."
+   ]
+  },
+  {
+   "ask": "010-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Returned no facts: s3 is a description of an institution, which the brief says to skip."
+   ]
+  },
+  {
+   "ask": "011-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 102.012,
+   "notes": [
+    "Ordered by the life; undated overview and legacy facts sit near their moment (f6, f7, f8, f14) or at the end.",
+    "The article gives his age as 23 in 1910 for a man born December 1887; the writer should avoid stating that age.",
+    "f291 and f292 are Wikiquote items: f292 is placed beside the 'thought of God' facts; show on screen only if verified.",
+    "Doubt is kept in the contested list so the writer can keep it visible."
+   ]
+  },
+  {
+   "ask": "012-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 56.006,
+   "notes": []
   }
  ],
  "vision_calls": []
