@@ -23,6 +23,10 @@ on:
         description: 'Length of the audition'
         required: true
         default: '64'
+      start:
+        description: 'Seconds after the first scene starts where the audition begins (0: its start)'
+        required: true
+        default: '0'
       code_ref:
         description: 'video-creator branch'
         required: true
@@ -78,12 +82,13 @@ jobs:
           SHEET: ${{ inputs.sheet }}
           SCENES: ${{ inputs.scenes }}
           SECONDS: ${{ inputs.seconds }}
+          START: ${{ inputs.start }}
           TARGET_FOLDER: ${{ runner.temp }}/target
         run: |
           case "$SHEET" in */*|*..*) echo 'sheet must be a file name'; exit 1;; esac
           PYTHONPATH=. python prototypes/music/audition_narrated.py timeline.json \
             "prototypes/music/cue-sheets/$SHEET" /usr/share/sounds/sf2/FluidR3_GM.sf2 \
-            --scenes $SCENES --seconds "$SECONDS" --out previews
+            --scenes $SCENES --seconds "$SECONDS" --start "$START" --out previews
 
       - uses: actions/upload-artifact@v4
         with:
