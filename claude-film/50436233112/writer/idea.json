@@ -6,7 +6,7 @@
   "package_score": 0
  },
  "origin": "director",
- "hook": "Paper cost too much, so he worked on a slate. Who would believe the answers alone?",
+ "hook": "He worked on a slate and kept only the answers. Who would believe them?",
  "hook_shape": "detail",
  "hook_fact_ids": ["f239", "f236"],
  "reveal": "His name was Srinivasa Ramanujan, once an accounting clerk at the port of Madras.",
@@ -20,7 +20,7 @@
  "scenes": [
   {
    "title": "Answers on a slate",
-   "narration": "In December 1906, he failed the college exam he needed. A year later, he failed it again. Not in mathematics: he passed that, answering only the questions that appealed to him. English, physiology and Sanskrit sank him. He had already lost a scholarship the same way, too intent on mathematics to focus on anything else.\nSo he left college without a degree, and kept going alone, in extreme poverty, often on the brink of starvation. He did most of his work on a slate, perhaps even his proofs. Into his notebooks went only the final results, page after page, mostly without the working.\nOnce, sick and fearing for his health, he told a friend to hand those notebooks over to a mathematics professor. He recovered, and took them back. He still had no job.",
+   "narration": "In December 1906, he failed the college exam he needed. A year later, he failed it again. Not in mathematics: he passed that, answering only the questions that appealed to him. He did poorly in English, physiology and Sanskrit. He had already lost a scholarship the same way, too intent on mathematics to focus on anything else.\nSo he left college without a degree, and kept going alone, in extreme poverty, often on the brink of starvation. He did most of his work on a slate, perhaps even his proofs. Into his notebooks went only the final results, page after page, mostly without the working.\nOnce, sick and fearing for his health, he told a friend to hand those notebooks over to a mathematics professor. He recovered, and took them back. He still had no job.",
    "fact_ids": ["f55", "f54", "f51", "f56", "f239", "f235", "f236", "f68", "f69", "f70"],
    "source_paragraphs": [10, 15, 75],
    "visuals": [
@@ -90,7 +90,7 @@
   },
   {
    "title": "A foreign land",
-   "narration": "Cambridge was calling. His Brahmin upbringing said no: Ramanujan refused to \"go to a foreign land\", and his parents opposed it for the same reason.\nStaying would not mean giving up. Backed by Hardy and a former Cambridge lecturer, Gilbert Walker, he was granted seventy-five rupees a month for two years by the University of Madras, for research. More than twice his clerk's pay.\nBut refusing had a price. Hardy's letters soured.\nSo Hardy sent a colleague lecturing in Madras, E. H. Neville, who asked him why he would not go. Apparently, this time, he said yes. \"Ramanujan needed no converting,\" Neville said; \"his parents' opposition had been withdrawn\". As the story goes, his mother had a vivid dream. She saw her son surrounded by Europeans. And the family goddess commanded her \"to stand no longer between her son and the fulfilment of his life's purpose\".\nOn 17 March 1914, he sailed for England. His wife, Janaki, stayed behind with his parents.",
+   "narration": "Cambridge was calling. His Brahmin upbringing said no: Ramanujan refused to \"go to a foreign land\", and his parents opposed it for the same reason.\nHe could stay and still do mathematics. With Hardy's endorsement, and that of a former Cambridge lecturer, Gilbert Walker, the University of Madras granted him 75 rupees a month for two years, for research. More than twice his clerk's pay.\nBut refusing had a price. Hardy's letters soured.\nSo Hardy sent a colleague lecturing in Madras, E. H. Neville, who asked him why he would not go. Apparently, this time, he said yes. \"Ramanujan needed no converting,\" Neville said; \"his parents' opposition had been withdrawn\". As the story goes, his mother had a vivid dream. She saw her son surrounded by Europeans. And the family goddess commanded her \"to stand no longer between her son and the fulfilment of his life's purpose\".\nOn 17 March 1914, he sailed for England. His wife, Janaki, stayed behind with his parents.",
    "fact_ids": ["f135", "f137", "f139", "f146", "f147", "f148", "f149", "f150", "f151", "f152", "f109", "f58"],
    "source_paragraphs": [42, 43, 45],
    "visuals": [
@@ -125,7 +125,7 @@
   },
   {
    "title": "Recognition, and the cost",
-   "narration": "But England was wearing him down. The strict diet of his religion was hard to keep there, and wartime rationing made it harder; possibly both left him less resilient. He was diagnosed with tuberculosis and a severe vitamin deficiency, and confined to a sanatorium.\nThe numbers never left him. Hardy remembered visiting him when he was ill at Putney. He had ridden in taxi cab number 1729, he said, and remarked that it seemed rather a dull number. \"No,\" Ramanujan replied, \"it is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways.\"\nThrough those years of illness, the recognition came. On 2 May 1918, he was elected a Fellow of the Royal Society, only the second Indian admitted, and at 31 one of the youngest in its history. That October, Trinity College made him its first Indian Fellow.\nThink of that. This was the Cambridge where two professors had once returned his papers without comment.",
+   "narration": "But England was wearing him down. The strict diet of his religion was hard to keep there, and wartime rationing made it harder; possibly both left him less resilient. He was diagnosed with tuberculosis and a severe vitamin deficiency, and confined to a sanatorium.\nThe numbers never left him. Hardy remembered visiting him when he was ill at Putney. He had ridden in taxi cab number 1729, he said, and remarked that it seemed rather a dull number. \"No,\" Ramanujan replied, \"it is a very interesting number; it is the smallest number expressible as the sum of two cubes in two different ways.\"\nThrough those years of illness, the recognition came. On 2 May 1918, he was elected a Fellow of the Royal Society, only the second Indian admitted, and at 31 one of the youngest in its history. That October, he became the first Indian elected a Fellow of Trinity College, Cambridge.\nThink of that. This was the Cambridge where two professors had once returned his papers without comment.",
    "fact_ids": ["f176", "f177", "f171", "f172", "f174", "f117", "f247", "f248", "f249", "f250"],
    "source_paragraphs": [50, 51, 79],
    "visuals": [
@@ -149,13 +149,26 @@
   }
  ],
  "payoff_scene": 7,
- "closing": "Paper cost too much, so only the answers reached his notebooks. For a century since, mathematicians have been working to prove them. Nearly all of them have held.",
- "closing_fact_ids": ["f239", "f236", "f244", "f279", "f11"],
+ "closing": "He had kept only the answers. Mathematicians have spent the decades since trying to prove them, and most have turned out to be right.",
+ "closing_fact_ids": ["f236", "f244", "f12", "f11"],
  "question": "Have you ever known an answer was right long before you could show anyone why?",
- "title": "Too Poor for Paper, He Stunned Cambridge With Answers Alone — Ramanujan",
- "description": "He failed his college exams twice, lived on the brink of starvation, and worked on a slate because paper was too expensive, keeping only his answers. Then a clerk in Madras mailed nine pages to Cambridge. This is how Srinivasa Ramanujan was believed: the strangers in India who backed him, the letter G. H. Hardy said must be true, the crossing his upbringing forbade, and the notebooks mathematicians are still proving.",
+ "title": "A Failed Student's Nine Pages Stunned Cambridge — Ramanujan",
+ "description": "He failed his college exam twice, lived on the brink of starvation, and did most of his work on a slate, keeping only the answers. Then a clerk in Madras mailed nine pages to Cambridge. This is how Srinivasa Ramanujan was believed: the strangers in India who backed him, the letter G. H. Hardy said must be true, the crossing his upbringing forbade, and the notebooks mathematicians are still proving.",
  "tags": ["Srinivasa Ramanujan", "Ramanujan", "G. H. Hardy", "mathematics history", "Indian mathematician", "Cambridge", "1729", "lost notebook", "biography documentary", "self-taught genius"],
  "thumbnail_text": "FAILED TWICE, ROYAL SOCIETY",
+ "short": {
+  "title": "Nine pages that stunned Cambridge",
+  "description": "Two Cambridge professors returned his papers without comment. Then a clerk in Madras, Srinivasa Ramanujan, wrote to G. H. Hardy.",
+  "pinned_comment": "Hardy first thought the letter might be a fraud. Would you have read past the first page?",
+  "beats": [
+   {"label": "hook", "narration": "Two Cambridge professors returned his papers without comment.", "fact_ids": ["f117"]},
+   {"label": "context", "narration": "He was an accounting clerk in Madras, on thirty rupees a month.", "fact_ids": ["f109"]},
+   {"label": "action", "narration": "Srinivasa Ramanujan wrote to a third: G. H. Hardy. Nine pages of mathematics.", "fact_ids": ["f118", "f119"]},
+   {"label": "pressure", "narration": "Hardy's first thought was that it might be a fraud. Some formulas seemed scarcely possible to believe.", "fact_ids": ["f119", "f120"]},
+   {"label": "payoff", "narration": "The last page defeated him completely. Those theorems, Hardy said, \"must be true, because, if they were not true, no one would have the imagination to invent them\".", "fact_ids": ["f126"]},
+   {"label": "closure", "narration": "Before his reply even reached Madras, Hardy was planning to bring him to Cambridge.", "fact_ids": ["f133"]}
+  ]
+ },
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
   "facts": [

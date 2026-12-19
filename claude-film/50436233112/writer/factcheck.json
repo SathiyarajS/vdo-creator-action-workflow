@@ -1,0 +1,80 @@
+{
+ "round": 2,
+ "max_rounds": 3,
+ "flagged": [],
+ "sentence_check": "done",
+ "clean": true,
+ "length": {
+  "words": 1254,
+  "seconds": 514,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 6,
+  "words": 92,
+  "seconds": 37,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "He leaves college without a degree and works alone on slate and notebooks",
+   "Strangers in Madras test him and back him",
+   "His nine pages reach Hardy at Cambridge",
+   "He chooses to cross the sea",
+   "Cambridge: intuition meets proof, and recognition while his health fails",
+   "He goes home, works to the end, and his notebooks are proved"
+  ],
+  "fact_ids": [
+   "f55",
+   "f56",
+   "f239",
+   "f236",
+   "f73",
+   "f76",
+   "f79",
+   "f82",
+   "f109",
+   "f117",
+   "f118",
+   "f119",
+   "f126",
+   "f132",
+   "f135",
+   "f139",
+   "f146",
+   "f149",
+   "f150",
+   "f151",
+   "f165",
+   "f262",
+   "f167",
+   "f171",
+   "f174",
+   "f177",
+   "f250",
+   "f180",
+   "f182",
+   "f246",
+   "f279"
+  ],
+  "role": "",
+  "reason": "The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}
