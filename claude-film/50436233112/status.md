@@ -1,10 +1,10 @@
-# Run status at 2026-12-19 04:09:03 UTC
+# Run status at 2026-12-19 04:14:08 UTC
 
-- Job running for 55m58s
-- Director deadline in 1h49m
+- Job running for 1h01m
+- Director deadline in 1h43m
 - Film run: running
 - Director: running, 37 asks answered
-- Waiting asks: none
+- Waiting asks: 038-edit_decisions (waiting 0m36s)
 
 ## Steps
 **film**: in_progress 
@@ -50,7 +50,6 @@
 
 ## Last director events
 ```
-2026-12-19 03:40:41Z ask 023-character_registry written (20826 chars, 0 attachments); waiting
 2026-12-19 03:40:49Z ask 023-character_registry answered after 8s; notes: ["Only Ramanujan has heritage stated for himself: 'into a Tamil Brahmin Iyengar family'. 'Indian' and 'English' are nationalities, so they are omitted. No one else has heritage stated."]
 2026-12-19 03:40:49Z ask 024-character_registry written (21296 chars, 0 attachments); waiting
 2026-12-19 03:40:57Z ask 024-character_registry answered after 8s; notes: ['Smallpox (1889) is stated as recovered from, with no scarring mentioned. Hydrocele testis was surgically treated and would not show in a picture. The source states no lasting visible disability for anyone listed.']
@@ -80,68 +79,69 @@
 2026-12-19 04:02:04Z ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
 2026-12-19 04:07:19Z ask 037-picture_review written (25759 chars, 2 attachments); waiting
 2026-12-19 04:08:11Z ask 037-picture_review answered after 52s
+2026-12-19 04:13:32Z ask 038-edit_decisions written (216181 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-12-19 03:54:07,788 INFO Director: ask 025-shot_cards answered after 790s; notes: ['Quote shots 2.6 (23 words) and 4.5 (21 words) run past about 20 words because each quotation is kept whole in one beat.', '5.5 runs 21 words so the numbers graphic holds both figures it needs.', '3.1, 7.11, 7.14 and 8.11 return deliberately to earlier images (callbacks), never more than two reused in a row.', "The mother's dream (5.9-5.11) is staged as reported, 'as the story goes', not as fact.", 'Hardy, Littlewood and Neville are shown by role and clothing only; no invented faces or traits.']
-2026-12-19 03:54:07,837 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
-2026-12-19 03:54:07,839 INFO Director: ask 026-visual_director written (31805 chars, 0 attachments); waiting
-2026-12-19 03:54:35,842 INFO Director: ask 026-visual_director answered after 28s; notes: ['3.10: dropped the 1913 letter fact; the office is a representative period of clerk work (f109, f110) with f119 for meaning.', '7.12: f172 (age 31) is the shown fact; the 1841 reference in f171 is context only, so representative_period and no award staging.', '8.10: moved to a close on hands and pages to break the run of medium shots.', '8.11: 8.8 owns no image, so this beat gets its own new_image instead of a reuse.']
-2026-12-19 03:54:35,919 INFO Director: ask 027-shot_prompts written (76611 chars, 0 attachments); waiting
-2026-12-19 03:55:25,924 INFO Director: ask 027-shot_prompts answered after 50s
-2026-12-19 03:55:25,935 INFO Director: ask 028-prompt_writer written (8803 chars, 0 attachments); waiting
-2026-12-19 03:55:35,936 INFO Director: ask 028-prompt_writer answered after 10s; notes: ["Removed 'teenage'; age stated only as the supplied 'about 16-18' with the noun 'youth' from life_stage."]
-2026-12-19 03:55:35,956 INFO Director: ask 029-prompt_writer written (8880 chars, 0 attachments); waiting
-2026-12-19 03:55:45,958 INFO Director: ask 029-prompt_writer answered after 10s; notes: ["Shortened to about 50 words; same image. Used 'youth' with the supplied age_display because the supplied age and the role note's age differ."]
-2026-12-19 03:55:45,978 INFO Director: ask 030-visual_reviewer written (223545 chars, 0 attachments); waiting
-2026-12-19 03:59:03,998 INFO Director: ask 030-visual_reviewer answered after 198s
-2026-12-19 03:59:04,003 INFO Director: ask 031-visual_director written (64686 chars, 0 attachments); waiting
-2026-12-19 04:00:04,010 INFO Director: ask 031-visual_director answered after 60s; notes: ['2.5 leaves the desk for the empty corridor: the refusal is shown as aftermath, not a second desk picture.', '2.9 is a hands-and-notebook insert; 2.12 moves to the verandah, so the study desk is not repeated.', '3.9 shows the man with returned bundles and a sealed envelope (a third attempt), not a second overhead writing shot.', "3.10 shows the nine pages as an object beside the ledger instead of a wider view of the clerks' room.", '6.9 moves to the blackboard and 6.12 to the college court, so the pair is no longer bent over a table twice.']
-2026-12-19 04:00:04,068 INFO Director: ask 032-prompt_writer written (27969 chars, 0 attachments); waiting
-2026-12-19 04:00:26,071 INFO Director: ask 032-prompt_writer answered after 22s
-2026-12-19 04:00:26,075 INFO Director: ask 033-prompt_writer written (21380 chars, 0 attachments); waiting
-2026-12-19 04:00:46,078 INFO Director: ask 033-prompt_writer answered after 20s
-2026-12-19 04:00:46,081 INFO Director: ask 034-prompt_writer written (26471 chars, 0 attachments); waiting
-2026-12-19 04:01:08,084 INFO Director: ask 034-prompt_writer answered after 22s
-2026-12-19 04:01:08,164 INFO Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
-::notice title=Film story::Story scope: event_sequence (writer) -- He leaves college without a degree and works alone on slate and notebooks; Strangers in Madras test him and back him; His nine pages reach Hardy at Cambridge; He chooses to cross the sea; Cambridge: intuition meets proof, and recognition while his health fails; He goes home, works to the end, and his notebooks are proved -- The film is the run from a degree-less man keeping only answers to the world believing them; childhood and the honours that followed his death are left out.
-2026-12-19 04:01:08,213 INFO Director pauses placed: 6
-2026-12-19 04:01:08,214 WARNING Hook narration runs 5.65s, past the 5.3s planned name reveal
-2026-12-19 04:01:08,222 WARNING Beat 5.2 runs 8.8s and has no usable split point; holding the frame
-2026-12-19 04:01:11,187 INFO Archive search (name 'Srinivasa Iyengar Ramanuja Iyengar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:11,429 INFO Archive search (name 'Srinivasa Ramanujan Aiyangar') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:12,304 INFO Archive search (story 'Ramaswamy Aiyer') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:12,549 INFO Archive search (story 'Indian Mathematical Society') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:13,611 INFO Archive search (story 'Madras Port Trust') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:13,831 INFO Archive search (story 'Sir Francis Spring') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:13,831 INFO Archive search: story terms ['Ramaswamy Aiyer', 'Indian Mathematical Society', 'Ramachandra Rao', 'Madras Port Trust', 'Sir Francis Spring']
-2026-12-19 04:01:14,360 INFO Archive film search (Srinivasa Ramanujan) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:15,331 INFO Archive film search (Indian Mathematical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-19 04:01:26,255 INFO Director: ask 035-archive_match written (22598 chars, 0 attachments); waiting
-2026-12-19 04:01:38,257 INFO Director: ask 035-archive_match answered after 12s; notes: ['The entomology group photos (a3, a4) show other people, so I left them out.', 'Many beats get no archive image because the files do not match them.']
-2026-12-19 04:01:44,591 INFO Image request ceiling raised from 150 to 191 to hold the plan (101 pictures)
-2026-12-19 04:01:44,606 INFO Director: ask 036-metadata written (170166 chars, 0 attachments); waiting
-2026-12-19 04:02:04,608 INFO Director: ask 036-metadata answered after 20s; notes: ["Followed the suggested 'The <role> who ...' shape, with the name last. The title is 79 characters, so the hook falls inside the first 55: 'The clerk who failed college twice and wrote to Cambridge'.", "Chapter 1 is named from the hook ('He worked on a slate') and chapter 2 from the exam failures, so no chapter gives away the outcome."]
-2026-12-19 04:06:57,456 INFO Face detected at (812,332) 552x552
-2026-12-19 04:06:57,573 INFO Face detected at (607,179) 181x181
-2026-12-19 04:06:57,682 INFO Face detected at (590,183) 139x139
-2026-12-19 04:06:57,815 INFO Face detected at (851,151) 144x144
-2026-12-19 04:06:57,945 INFO Face detected at (641,197) 154x154
-2026-12-19 04:06:58,073 INFO Face detected at (669,244) 136x136
-2026-12-19 04:07:19,308 INFO Director: ask 037-picture_review written (25759 chars, 2 attachments); waiting
-2026-12-19 04:08:11,314 INFO Director: ask 037-picture_review answered after 52s
-2026-12-19 04:08:27,840 INFO Archive focus File:Srinivasa Ramanujan- Add. MS a947.jpg: plain (the detail found is not what the line names)
-2026-12-19 04:08:31,867 INFO Archive focus File:RamanujanCambridge.jpg: plain (the detail found is not what the line names)
-2026-12-19 04:08:32,174 INFO Face detected at (758,403) 289x289
-2026-12-19 04:08:35,645 INFO No face detected; falling back to upper-third framing
-2026-12-19 04:08:38,810 INFO Face detected at (1068,116) 143x143
-2026-12-19 04:08:41,738 INFO Face detected at (812,332) 552x552
-2026-12-19 04:08:44,759 INFO No face detected; falling back to upper-third framing
-2026-12-19 04:08:47,754 INFO No face detected; falling back to upper-third framing
-2026-12-19 04:08:50,752 INFO No face detected; falling back to upper-third framing
-2026-12-19 04:08:53,780 INFO Face detected at (594,98) 355x355
-2026-12-19 04:08:56,916 INFO No face detected; falling back to upper-third framing
-2026-12-19 04:08:59,997 INFO Face detected at (607,179) 181x181
-2026-12-19 04:09:02,950 INFO Face detected at (590,183) 139x139
+2026-12-19 04:10:12,717 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:15,766 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:18,873 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:22,013 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:25,047 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:28,225 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:37,386 INFO Face detected at (1176,209) 173x173
+2026-12-19 04:10:40,434 INFO Face detected at (739,156) 202x202
+2026-12-19 04:10:43,541 INFO Face detected at (689,110) 177x177
+2026-12-19 04:10:46,768 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:49,872 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:52,844 INFO Face detected at (562,149) 182x182
+2026-12-19 04:10:55,794 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:10:58,956 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:02,048 INFO Face detected at (705,146) 157x157
+2026-12-19 04:11:05,069 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:08,112 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:11,139 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:14,057 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:17,061 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:20,077 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:23,036 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:26,026 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:31,867 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:35,101 INFO Face detected at (1031,129) 170x170
+2026-12-19 04:11:38,223 INFO Face detected at (906,146) 134x134
+2026-12-19 04:11:41,275 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:44,345 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:50,303 INFO Face detected at (1309,263) 209x209
+2026-12-19 04:11:53,439 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:11:56,651 INFO Face detected at (1420,108) 233x233
+2026-12-19 04:11:59,765 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:02,756 INFO Face detected at (1458,234) 123x123
+2026-12-19 04:12:05,980 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:09,161 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:12,213 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:15,323 INFO Face detected at (1268,189) 190x190
+2026-12-19 04:12:18,385 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:21,511 INFO Face detected at (1061,125) 140x140
+2026-12-19 04:12:24,534 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:27,746 INFO Face detected at (1394,224) 162x162
+2026-12-19 04:12:30,988 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:33,937 INFO Face detected at (1118,165) 372x372
+2026-12-19 04:12:36,887 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:40,112 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:43,170 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:46,360 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:49,391 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:52,307 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:55,402 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:12:58,354 INFO Face detected at (858,199) 291x291
+2026-12-19 04:13:01,577 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:04,682 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:07,852 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:10,972 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:19,896 INFO Face detected at (243,22) 137x137
+2026-12-19 04:13:22,884 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:25,983 INFO No face detected; falling back to upper-third framing
+2026-12-19 04:13:28,969 INFO Face detected at (1037,372) 131x131
+2026-12-19 04:13:32,158 INFO Director: ask 038-edit_decisions written (216181 chars, 0 attachments); waiting
 ```
