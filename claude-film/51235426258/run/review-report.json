@@ -706,8 +706,70 @@
     "answered": 41,
     "unanswered": []
   },
-  "elapsed_seconds": 2209.297073503,
+  "elapsed_seconds": 2441.79,
   "peak_rss_mib": 9235.05078125,
   "video_retention_days": 14,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 465.5,
+    "still_share": 0.171,
+    "blank": [],
+    "frozen": []
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 107,
+  "short_story_warnings": [],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 43.556,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 106,
+        "cached": 0,
+        "billable": 106,
+        "usd": 0.5088000000000014,
+        "unpriced": 0
+      }
+    ],
+    "images": 106,
+    "billable_images": 106,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.5088,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 24.089,
+    "scene_images": 352.488,
+    "picture_review": 36.994,
+    "final_cut": 79.641,
+    "main_render": 325.14,
+    "short_teaser_build": 496.366,
+    "kit_pack": 0.114
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2066,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2326,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }

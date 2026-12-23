@@ -1,9 +1,9 @@
-# Run status at 2026-12-23 04:13:46 UTC
+# Run status at 2026-12-23 04:15:27 UTC
 
-- Job running for 1h00m
-- Director deadline in 1h44m
-- Film run: running
-- Director: running, 41 asks answered
+- Job running for 1h02m
+- Director deadline in 1h42m
+- Film run: not running
+- Director: ended, 41 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -32,8 +32,8 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
+- 25. Wait for the film run: completed success (2480s)
+- 26. Stop tier sessions and archive result records: in_progress 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
@@ -84,30 +84,6 @@
 
 ## End of the run log
 ```
-2026-12-23 04:07:46,747 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:48,573 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:53,724 - INFO - face_placement.py:63 - Face detected at (857,167) 243x243
-2026-12-23 04:07:59,738 - INFO - face_placement.py:63 - Face detected at (597,308) 142x142
-2026-12-23 04:08:03,524 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:05,624 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:11,506 - INFO - face_placement.py:63 - Face detected at (807,192) 373x373
-2026-12-23 04:08:13,662 - INFO - face_placement.py:63 - Face detected at (1301,326) 159x159
-2026-12-23 04:08:19,252 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:19,306 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:23,251 - INFO - render_main.py:812 - Completed segment 5/10
-2026-12-23 04:08:23,260 - INFO - render_main.py:496 - Rendering segment 8/10: scene-7-1 (56.17s)
-2026-12-23 04:08:23,450 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:23,857 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:24,228 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:29,620 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:29,901 - INFO - face_placement.py:63 - Face detected at (1049,321) 404x404
-2026-12-23 04:08:34,518 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:34,562 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:43,253 - INFO - face_placement.py:63 - Face detected at (1593,121) 187x187
-2026-12-23 04:08:43,349 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:50,601 - INFO - face_placement.py:63 - Face detected at (1258,173) 154x154
-2026-12-23 04:08:51,640 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:08:56,053 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:08:56,257 - INFO - face_placement.py:63 - Face detected at (1113,339) 160x160
 2026-12-23 04:08:56,884 - INFO - render_main.py:812 - Completed segment 6/10
 2026-12-23 04:08:56,892 - INFO - render_main.py:496 - Rendering segment 9/10: scene-8-1 (62.80s)
@@ -144,4 +120,28 @@
 2026-12-23 04:10:57,050 INFO Main final assembly and verification: 38.57s
 ::notice title=Film edit::Edit (edit_decisions, from model): 16 shots given choices, 0 text recipes, 6 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 0 made (none), 1 rejected: 1x place 'Atlantic' could not be resolved unambiguously%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
 2026-12-23 04:13:41,691 INFO Short video encode and mix: 202.27s
+2026-12-23 04:13:47,992 INFO Short mastered to -14.0 LUFS
+2026-12-23 04:13:47,992 INFO Short mastering timing: measure 1.77s, encode 4.13s, verify 0.40s, correction 0.00s
+2026-12-23 04:13:47,992 INFO Derived mini-story Short written to /tmp/video-output/runs/20261223T033406Z-0f1004fa0b01/teaser_short.mp4 (43.6s, 12 shots)
+2026-12-23 04:13:48,016 INFO Grip Short built: /tmp/video-output/runs/20261223T033406Z-0f1004fa0b01/teaser_short.mp4
+2026-12-23 04:13:48,171 INFO Face detected at (490,749) 160x160
+::notice title=Cut check::Still for 17%25 of the film
+2026-12-23 04:14:49,540 INFO Short kit packed: 100 files, 60.5 MiB in 0.11s
+2026-12-23 04:14:49,616 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-23 04:14:49,616 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-23 04:14:49,616 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-23 04:14:49,624 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-23 04:14:49,624 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-23 04:15:07,657 INFO Short kit uploaded in 3.97s
+2026-12-23 04:15:09,179 INFO Ready for YouTube: youtube/2026-12-23-penicillin-s-journey
+::warning title=Review note::Idea note (scene 2): tells a claim the source records as doubted (f60, f62, f63, f64, f65) with no attribution
+::warning title=Review note::Idea note (scene 4): tells a claim the source records as doubted (f154, f156, f157, f158, f162) with no attribution
+::warning title=Review note::Idea hook still has 13 words for a 9-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 1.8: cites ['f3', 'f38'] which are not this scene's facts (['f183', 'f188', 'f189', 'f190', 'f191', 'f192']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 2.10: cites separate dated events [1929, 1939] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.
+::warning title=Review note::visual direction repair requested: 2.12: cites ['f6'] which are not this scene's facts (['f3', 'f32', 'f35', 'f36', 'f37', 'f38', 'f43', 'f47', 'f5', 'f60', 'f62', 'f63', 'f64', 'f65', 'f70', 'f76']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 3.2: spans separate events [1939, 2025] as a 'representative_period' while claiming evidence_mode 'literal_event'. A period shot is representative, not a literal depiction of one documented action.
+::warning title=Review note::visual direction repair requested: 1.4: fourth image in a row in the same kind of place (a hospital ward in oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 2.3: fourth image in a row in the same kind of place (fleming's laboratory, st mary's hospital, london); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 2.7: fourth image in a row in the same kind of place (fleming's laboratory, st mary's hospital, london); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
 ```
