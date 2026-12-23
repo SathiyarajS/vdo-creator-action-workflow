@@ -288,3 +288,44 @@
 2026-12-23 04:08:29,901 - INFO - face_placement.py:63 - Face detected at (1049,321) 404x404
 2026-12-23 04:08:34,518 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:08:34,562 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:43,253 - INFO - face_placement.py:63 - Face detected at (1593,121) 187x187
+2026-12-23 04:08:43,349 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:50,601 - INFO - face_placement.py:63 - Face detected at (1258,173) 154x154
+2026-12-23 04:08:51,640 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:56,053 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:56,257 - INFO - face_placement.py:63 - Face detected at (1113,339) 160x160
+2026-12-23 04:08:56,884 - INFO - render_main.py:812 - Completed segment 6/10
+2026-12-23 04:08:56,892 - INFO - render_main.py:496 - Rendering segment 9/10: scene-8-1 (62.80s)
+2026-12-23 04:08:57,159 - INFO - face_placement.py:63 - Face detected at (550,189) 259x259
+2026-12-23 04:09:04,992 - INFO - face_placement.py:63 - Face detected at (762,211) 255x255
+2026-12-23 04:09:07,293 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:09,072 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:14,250 - INFO - face_placement.py:63 - Face detected at (864,170) 219x219
+2026-12-23 04:09:18,421 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:21,396 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:22,180 - INFO - render_main.py:812 - Completed segment 7/10
+2026-12-23 04:09:22,187 - INFO - render_main.py:496 - Rendering segment 10/10: outro (17.17s)
+2026-12-23 04:09:22,835 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:25,606 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:26,165 - INFO - face_placement.py:63 - Face detected at (470,183) 258x258
+2026-12-23 04:09:32,569 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:33,108 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:42,285 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:43,595 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:49,194 - INFO - face_placement.py:63 - Face detected at (1573,161) 156x156
+2026-12-23 04:09:52,920 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:56,291 INFO Director: ask 041-short_cut written (3285 chars, 2 attachments); waiting
+2026-12-23 04:09:58,437 - INFO - render_main.py:812 - Completed segment 8/10
+2026-12-23 04:10:00,778 - INFO - render_main.py:812 - Completed segment 10/10
+2026-12-23 04:10:01,202 - INFO - face_placement.py:63 - Face detected at (1011,392) 200x200
+2026-12-23 04:10:03,757 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:06,923 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:09,981 - INFO - face_placement.py:63 - Face detected at (1314,213) 281x281
+2026-12-23 04:10:10,295 INFO Director: ask 041-short_cut answered after 14s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; none added. Last shot kept plain for the loop.']
+2026-12-23 04:10:10,336 WARNING Short average shot 3.6s may feel static
+2026-12-23 04:10:13,158 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:18,147 - INFO - render_main.py:812 - Completed segment 9/10
+2026-12-23 04:10:19,418 INFO Short music bed at -21.2 dB (24.0 LU under the narration)
+2026-12-23 04:10:57,050 INFO Main final assembly and verification: 38.57s
+::notice title=Film edit::Edit (edit_decisions, from model): 16 shots given choices, 0 text recipes, 6 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 0 made (none), 1 rejected: 1x place 'Atlantic' could not be resolved unambiguously%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-23 04:13:41,691 INFO Short video encode and mix: 202.27s

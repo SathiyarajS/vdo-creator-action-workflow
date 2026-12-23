@@ -1,9 +1,9 @@
-# Run status at 2026-12-23 04:08:39 UTC
+# Run status at 2026-12-23 04:13:46 UTC
 
-- Job running for 55m48s
-- Director deadline in 1h49m
+- Job running for 1h00m
+- Director deadline in 1h44m
 - Film run: running
-- Director: running, 40 asks answered
+- Director: running, 41 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -50,8 +50,6 @@
 
 ## Last director events
 ```
-2026-12-23 03:46:03Z ask 026-visual_director written (115212 chars, 0 attachments); waiting
-2026-12-23 03:47:35Z ask 026-visual_director answered after 92s; notes: ['1.8 is a deliberate callback to 1928, so it keeps f3 and f38 from another scene.', '2.10 is cross_time_context: the 1929 paper carried into the 1939 corridor spans a decade, so it is not literal.', '2.12 now cites only f76; f6 is from another scene.', '3.2 is representative_process because the budget facts span 1939 and a 2025 conversion.', 'Place runs are broken with changes of distance, angle and part of the room. 3.7 and 4.2 now show a person. 4.8, 5.8, 6.3 and 7.6 change shot size.']
 2026-12-23 03:47:35Z ask 027-shot_prompts written (17980 chars, 0 attachments); waiting
 2026-12-23 03:47:51Z ask 027-shot_prompts answered after 16s
 2026-12-23 03:47:51Z ask 028-visual_reviewer written (178990 chars, 0 attachments); waiting
@@ -80,51 +78,12 @@
 2026-12-23 04:05:55Z ask 039-short answered after 24s; notes: ["Beat 3 cites f6 and f72 through source beat 3.3 for 'the Oxford scientist who led the team behind penicillin'; Florey led the Oxford team per those facts.", "Beat 4 is tagged action rather than micro_payoff: the Short's single result is the full recovery in beat 5, so closure ends on it.", "The episode's listed micro_payoff (Oxford's dry brown powder) is not spoken in the submitted beats, so the payoff here is the spoken recovery instead."]
 2026-12-23 04:06:11Z ask 040-short_visuals written (100207 chars, 0 attachments); waiting
 2026-12-23 04:06:59Z ask 040-short_visuals answered after 48s; notes: ["short.3.1 and 3.2: the inherited cards showed the Oxford team for 'her doctor went to Fulton'. I redrew 3.1 as the doctor going to Fulton's office, and 3.2 as an anonymous Oxford lab, so it differs from short.1.1 (the same office scene).", "short.4.1 and 4.2 were swapped in role: 4.1 shows her eating, to match 'fever broken and eating again', and 4.2 shows a culture flask for the bacteria in her blood.", 'No named person is drawn as Florey, Fulton or Richards by likeness. They are illustrative figures only.']
+2026-12-23 04:09:56Z ask 041-short_cut written (3285 chars, 2 attachments); waiting
+2026-12-23 04:10:10Z ask 041-short_cut answered after 14s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; none added. Last shot kept plain for the loop.']
 ```
 
 ## End of the run log
 ```
-2026-12-23 04:06:12,073 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:13,797 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:18,442 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:22,149 - INFO - face_placement.py:63 - Face detected at (184,20) 594x594
-2026-12-23 04:06:23,604 - INFO - face_placement.py:63 - Face detected at (854,176) 287x287
-2026-12-23 04:06:25,819 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:33,138 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:33,974 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:38,263 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:42,497 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:42,558 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:44,255 - INFO - face_placement.py:63 - Face detected at (947,65) 433x433
-2026-12-23 04:06:51,730 - INFO - face_placement.py:63 - Face detected at (232,575) 125x125
-2026-12-23 04:06:52,169 - INFO - face_placement.py:63 - Face detected at (813,225) 171x171
-2026-12-23 04:06:55,018 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:57,229 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:58,102 - INFO - render_main.py:812 - Completed segment 2/10
-2026-12-23 04:06:58,110 - INFO - render_main.py:496 - Rendering segment 5/10: scene-4-1 (45.07s)
-2026-12-23 04:06:58,883 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:06:59,772 INFO Director: ask 040-short_visuals answered after 48s; notes: ["short.3.1 and 3.2: the inherited cards showed the Oxford team for 'her doctor went to Fulton'. I redrew 3.1 as the doctor going to Fulton's office, and 3.2 as an anonymous Oxford lab, so it differs from short.1.1 (the same office scene).", "short.4.1 and 4.2 were swapped in role: 4.1 shows her eating, to match 'fever broken and eating again', and 4.2 shows a culture flask for the bacteria in her blood.", 'No named person is drawn as Florey, Fulton or Richards by likeness. They are illustrative figures only.']
-2026-12-23 04:07:00,132 - INFO - face_placement.py:63 - Face detected at (559,123) 157x157
-2026-12-23 04:07:00,938 - INFO - face_placement.py:63 - Face detected at (822,242) 320x320
-2026-12-23 04:07:08,069 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:08,173 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:10,183 - INFO - face_placement.py:63 - Face detected at (866,146) 308x308
-2026-12-23 04:07:16,103 - INFO - face_placement.py:63 - Face detected at (793,393) 150x150
-2026-12-23 04:07:16,985 - INFO - face_placement.py:63 - Face detected at (113,347) 220x220
-2026-12-23 04:07:20,325 - INFO - face_placement.py:63 - Face detected at (159,439) 221x221
-2026-12-23 04:07:22,563 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:25,199 - INFO - render_main.py:812 - Completed segment 3/10
-2026-12-23 04:07:25,207 - INFO - render_main.py:496 - Rendering segment 6/10: scene-5-1 (61.67s)
-2026-12-23 04:07:25,533 - INFO - render_main.py:812 - Completed segment 4/10
-2026-12-23 04:07:25,540 - INFO - render_main.py:496 - Rendering segment 7/10: scene-6-1 (49.67s)
-2026-12-23 04:07:25,626 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:25,722 - INFO - face_placement.py:63 - Face detected at (564,230) 187x187
-2026-12-23 04:07:29,614 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:32,016 - INFO - face_placement.py:63 - Face detected at (813,252) 204x204
-2026-12-23 04:07:36,608 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:38,322 - INFO - face_placement.py:63 - Face detected at (1125,207) 327x327
-2026-12-23 04:07:41,118 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-23 04:07:43,567 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:07:46,747 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:07:48,573 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:07:53,724 - INFO - face_placement.py:63 - Face detected at (857,167) 243x243
@@ -144,4 +103,45 @@
 2026-12-23 04:08:29,901 - INFO - face_placement.py:63 - Face detected at (1049,321) 404x404
 2026-12-23 04:08:34,518 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-23 04:08:34,562 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:43,253 - INFO - face_placement.py:63 - Face detected at (1593,121) 187x187
+2026-12-23 04:08:43,349 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:50,601 - INFO - face_placement.py:63 - Face detected at (1258,173) 154x154
+2026-12-23 04:08:51,640 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:56,053 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:08:56,257 - INFO - face_placement.py:63 - Face detected at (1113,339) 160x160
+2026-12-23 04:08:56,884 - INFO - render_main.py:812 - Completed segment 6/10
+2026-12-23 04:08:56,892 - INFO - render_main.py:496 - Rendering segment 9/10: scene-8-1 (62.80s)
+2026-12-23 04:08:57,159 - INFO - face_placement.py:63 - Face detected at (550,189) 259x259
+2026-12-23 04:09:04,992 - INFO - face_placement.py:63 - Face detected at (762,211) 255x255
+2026-12-23 04:09:07,293 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:09,072 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:14,250 - INFO - face_placement.py:63 - Face detected at (864,170) 219x219
+2026-12-23 04:09:18,421 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:21,396 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:22,180 - INFO - render_main.py:812 - Completed segment 7/10
+2026-12-23 04:09:22,187 - INFO - render_main.py:496 - Rendering segment 10/10: outro (17.17s)
+2026-12-23 04:09:22,835 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:25,606 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:26,165 - INFO - face_placement.py:63 - Face detected at (470,183) 258x258
+2026-12-23 04:09:32,569 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:33,108 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:42,285 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:43,595 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:49,194 - INFO - face_placement.py:63 - Face detected at (1573,161) 156x156
+2026-12-23 04:09:52,920 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:09:56,291 INFO Director: ask 041-short_cut written (3285 chars, 2 attachments); waiting
+2026-12-23 04:09:58,437 - INFO - render_main.py:812 - Completed segment 8/10
+2026-12-23 04:10:00,778 - INFO - render_main.py:812 - Completed segment 10/10
+2026-12-23 04:10:01,202 - INFO - face_placement.py:63 - Face detected at (1011,392) 200x200
+2026-12-23 04:10:03,757 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:06,923 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:09,981 - INFO - face_placement.py:63 - Face detected at (1314,213) 281x281
+2026-12-23 04:10:10,295 INFO Director: ask 041-short_cut answered after 14s; notes: ['Pictures match their words and read well on a phone, so no retakes.', 'No animations offered; none added. Last shot kept plain for the loop.']
+2026-12-23 04:10:10,336 WARNING Short average shot 3.6s may feel static
+2026-12-23 04:10:13,158 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-23 04:10:18,147 - INFO - render_main.py:812 - Completed segment 9/10
+2026-12-23 04:10:19,418 INFO Short music bed at -21.2 dB (24.0 LU under the narration)
+2026-12-23 04:10:57,050 INFO Main final assembly and verification: 38.57s
+::notice title=Film edit::Edit (edit_decisions, from model): 16 shots given choices, 0 text recipes, 6 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 0 made (none), 1 rejected: 1x place 'Atlantic' could not be resolved unambiguously%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-23 04:13:41,691 INFO Short video encode and mix: 202.27s
 ```

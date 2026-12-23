@@ -1,0 +1,713 @@
+{
+  "run_id": "20261223T033406Z-0f1004fa0b01",
+  "warnings": [
+    "Idea note (scene 2): tells a claim the source records as doubted (f60, f62, f63, f64, f65) with no attribution",
+    "Idea note (scene 4): tells a claim the source records as doubted (f154, f156, f157, f158, f162) with no attribution",
+    "Idea hook still has 13 words for a 9-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 1.8: cites ['f3', 'f38'] which are not this scene's facts (['f183', 'f188', 'f189', 'f190', 'f191', 'f192']); only a visual_job of 'callback' may reach into another scene",
+    "visual direction repair requested: 2.10: cites separate dated events [1929, 1939] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 2.12: cites ['f6'] which are not this scene's facts (['f3', 'f32', 'f35', 'f36', 'f37', 'f38', 'f43', 'f47', 'f5', 'f60', 'f62', 'f63', 'f64', 'f65', 'f70', 'f76']); only a visual_job of 'callback' may reach into another scene",
+    "visual direction repair requested: 3.2: spans separate events [1939, 2025] as a 'representative_period' while claiming evidence_mode 'literal_event'. A period shot is representative, not a literal depiction of one documented action.",
+    "visual direction repair requested: 1.4: fourth image in a row in the same kind of place (a hospital ward in oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 2.3: fourth image in a row in the same kind of place (fleming's laboratory, st mary's hospital, london); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 2.7: fourth image in a row in the same kind of place (fleming's laboratory, st mary's hospital, london); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 3.4: fourth image in a row in the same kind of place (sir william dunn school of pathology, oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 3.7: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)",
+    "visual direction repair requested: 3.10: fourth image in a row in the same kind of place (sir william dunn school of pathology, oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 4.2: fourth image in a row with no person; bring a person into view (hands at work, a figure in a wide frame)",
+    "visual direction repair requested: 4.3: fourth image in a row in the same kind of place (sir william dunn school of pathology, oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 4.7: fourth image in a row in the same kind of place (sir william dunn school of pathology, oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 6.3: fourth image in a row in the same kind of place (sir william dunn school of pathology, oxford); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 6.9: fourth image in a row in the same kind of place (a government laboratory in peoria, illinois); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 4.8: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "visual direction repair requested: 5.8: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "visual direction repair requested: 6.3: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "visual direction repair requested: 7.6: fourth medium picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "7.2: compiled prompt has 63 words; preferred range is 65-105",
+    "scene 1: unsupported year/number 1941",
+    "montage.2: replaced after visual review: Its fact (f191) is the recovery within a day, but the picture shows the drug being given by a drip, which is f190 and adds a drip stand and tube the facts do not name. Show the improving patient and the falling temperature instead.",
+    "Montage images 1 and 2 closely echo beats 1.1 and 1.4 (same ward, far bed, bedside with Fletcher). It is acceptable as the hook and the later telling, but the film shows the ward view and the bedside twice.",
+    "Close, face-turned or hands-only framing dominates the object beats, while a few named-person prompts (2.10, 2.12, 3.2, 5.9 after repair) introduce people by full name and most others leave them unnamed. Identity then rests on the image model and the references.",
+    "Emotional intensity rises steadily to the Alexander death (5.3) and then mostly stays at 3-4. The film has few genuinely quiet or light beats between the mouse results and the Miller recovery, and the contour is flat in the middle sections.",
+    "Beats 6.7, 6.8 and 6.9 stay in the same Peoria laboratory with white-coated men at a bench. The actions differ (pointing at the vessel, working shoulder to shoulder, the decisive pour), so this is warning-level only.",
+    "Beats 7.4 and 7.9 both show Heatley alone at a bench seen from behind, and 4.2 and 6.3 both show Florey small at a window seen from behind. The compositions are repeated far apart in the film.",
+    "Beats 5.2, 5.3 and 5.4 all rest on vials or an empty bed in a ward with no person in frame. They are different objects and moments, but the stretch is very still.",
+    "Beats 8.9, 8.10 and 8.11 all stay in a field hospital tent. The actions are distinct (the camp, the injection, the calm ward), so it is acceptable.",
+    "Beat 1.8 (a callback preview of the dish) and 2.4 (the overhead plate) show nearly the same picture of the clear ring. It is a deliberate flash-forward, but the later one should be clearly different in framing.",
+    "Beat 6.4 uses visual_strategy map but its prompt describes a cabin interior, which is the correct picture. Check that no map is expected from it.",
+    "Beats 2.7 and 2.9 are both empty laboratory benches with no people, close together. They show different objects (failed flask, covered microscope), but the stretch is quiet and visually similar.",
+    "whole-film visual-world review: setting_mode 'interior_work' runs for 18 consecutive beats; compare the sequence with the narration",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'later recalled' 1 times (preferred maximum 0)",
+    "narration repeats 'the medical research council' across scenes 4, 6",
+    "narration repeats 'within a day' across scenes 1, 2",
+    "narration repeats 'the rockefeller foundation' across scenes 4, 7",
+    "narration repeats 'not been enough' across scenes 6, 8",
+    "narration repeats 'later recalled' 1 times (preferred maximum 0)",
+    "narration repeats 'the medical research council' across scenes 4, 6",
+    "narration repeats 'within a day' across scenes 1, 2",
+    "narration repeats 'the rockefeller foundation' across scenes 4, 7",
+    "narration repeats 'not been enough' across scenes 6, 8"
+  ],
+  "first_scene_seconds": 10.066666666666666,
+  "average_shot_seconds": 5.110256410256411,
+  "generated_images": 89,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261223T033406Z-0f1004fa0b01/images/2e19338e374ba371e9026f676e56ad6cb62028edfeb002ac0ea30a9fb9ec2b63.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical thumbnail of Penicillin's Journey, an illustrative reconstruction of its defining moment: On 12 February, Fletcher administered 200 mg of penicillin, following by 100 mg doses every three hours. Within a day of being given penicillin, Alexander started to recover; his temperature dropped and discharge from his suppurating wounds declined. However, the researchers did not have enough penicillin to help him to a full recovery. In early March he relapsed, and he died on 15 March.. Howard Florey, a real person at the heart of it, is the dominant subject in the foreground, framed chest-up or closer, face large and sharp enough to read on a phone; age, clothing and setting fit that moment. Express pressure through compressed shadow, a concentrated natural expression and a tense surrounding situation. Behind them, the event itself fills the frame edge to edge, OUT OF FOCUS with strong shallow depth of field, so it reads as the moment behind the person. No empty, plain or black areas. Visual concept: Howard Florey, tense and resolved, with the Oxford lab, hospital ward and later factory tanks blurred behind him.. Details: Howard Florey aged about 42, chest-up, lean Australian professor in a white lab coat over a dark suit, tense steady gaze just past the camera, face large and sharp on the right. Behind him a soft blurred montage fills the frame: shallow trays with green mould skin, a dim wartime hospital ward, rows of steel tanks, haze overlapping, darker and calmer on the left.. camera: chest-up, slightly low angle, close. lighting: cold lab-window light with warm amber edge, green and steel palette. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle, close",
+      "lighting": "cold lab-window light with warm amber edge, green and steel palette",
+      "reason": "A tense face carries the cost of a cure that worked but could not be made fast enough.",
+      "life_elements": [
+        "shallow trays with green mould skin",
+        "dim wartime hospital ward",
+        "rows of large steel tanks",
+        "glass flasks on a lab bench"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [
+      {
+        "beat_id": "6.4",
+        "template": "place_locator",
+        "why": "place 'Atlantic' could not be resolved unambiguously"
+      }
+    ],
+    "resolved": [],
+    "resolved_count": 0
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 465.0333333333334,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 36.008,
+        "notes": [
+          "Extraction ask only; no taste rules were broken."
+        ]
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 74.014,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 114.022,
+        "notes": []
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 114.017,
+        "notes": []
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 106.017,
+        "notes": []
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 96.014,
+        "notes": [
+          "Extraction only; no story selection made."
+        ]
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "009-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 64.012,
+        "notes": []
+      },
+      {
+        "ask": "010-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 52.009,
+        "notes": []
+      },
+      {
+        "ask": "011-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.003,
+        "notes": []
+      },
+      {
+        "ask": "012-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 212.033,
+        "notes": [
+          "The pinned question named the film's own details (bedpans, coat pockets, cantaloupe), so it is replaced with a question on the film's theme (a set-aside idea made to work by persistence) that any viewer can answer.",
+          "Title, thumbnail, hook and reveal already raise the same tension: the drug worked, then ran out. The body answers it (Oxford's scale-up, America, deep tanks), so none of them change.",
+          "No optional cuts: scenes 7 and 8 carry the peak case (Anne Miller) and the result (mass production and gas gangrene), and neither has a detour worth removing."
+        ]
+      },
+      {
+        "ask": "013-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.01,
+        "notes": [
+          "Only one sentence flagged: scene 5 says several children recovered, but the source says several patients (including adults) were treated successfully."
+        ]
+      },
+      {
+        "ask": "014-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 64.01,
+        "notes": [
+          "Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.",
+          "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."
+        ]
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 66.011,
+        "notes": [
+          "Only two flags: the closing price line drops that the figure is the CMR's offered price, and short 3 credits Florey alone as the scientist behind penicillin.",
+          "Scene 5 'Then came a choice about money' is loosely ordered: the Dale consultation (26-27 March 1941) is dated before most of the successful treatments. I left it supported because the source gives no order for Arthur Jones.",
+          "Scene 7 sets Miller's recovery against Alexander's recovered penicillin. The source does not say the recovered penicillin caused her recovery; the narration should not imply it."
+        ]
+      },
+      {
+        "ask": "016-settle",
+        "stage": "settle",
+        "tier": "haiku",
+        "session": "haiku",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": []
+      },
+      {
+        "ask": "017-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 34.005,
+        "notes": [
+          "Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.",
+          "Reveal replaced: the old line only named the event; the new one fits 11 words."
+        ]
+      },
+      {
+        "ask": "018-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 36.005,
+        "notes": [
+          "Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.",
+          "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.",
+          "Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale."
+        ]
+      },
+      {
+        "ask": "019-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 46.007,
+        "notes": [
+          "Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."
+        ]
+      },
+      {
+        "ask": "020-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.008,
+        "notes": []
+      },
+      {
+        "ask": "021-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 10.002,
+        "notes": [
+          "Cut 'on a dish' only: 11 words, down from 14, so it should fit inside 4.4s. It keeps the event's name and the arc from mould to wartime medicine, and adds nothing the line did not already say."
+        ]
+      },
+      {
+        "ask": "022-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "023-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source gives only nationality or profession for these people (Scottish, Australian), not heritage, ethnicity or ancestry, so none are listed."
+        ]
+      },
+      {
+        "ask": "024-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out."
+        ]
+      },
+      {
+        "ask": "025-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 474.075,
+        "notes": [
+          "Fleming has no registry id, so he is drawn with character_id null.",
+          "A few shots run 21-24 words (3.2, 5.7, 6.9, 6.10, 8.8, 8.11) because one picture or graphic holds the whole line.",
+          "Albert Alexander and Anne Miller are shown bandaged, from a distance or from behind, with no graphic detail.",
+          "Scenes 5 and 7 callbacks reuse earlier pictures (1.1, 5.3) so the loss and the rescue answer each other."
+        ]
+      },
+      {
+        "ask": "026-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 92.014,
+        "notes": [
+          "1.8 is a deliberate callback to 1928, so it keeps f3 and f38 from another scene.",
+          "2.10 is cross_time_context: the 1929 paper carried into the 1939 corridor spans a decade, so it is not literal.",
+          "2.12 now cites only f76; f6 is from another scene.",
+          "3.2 is representative_process because the budget facts span 1939 and a 2025 conversion.",
+          "Place runs are broken with changes of distance, angle and part of the room. 3.7 and 4.2 now show a person. 4.8, 5.8, 6.3 and 7.6 change shot size."
+        ]
+      },
+      {
+        "ask": "027-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.003,
+        "notes": []
+      },
+      {
+        "ask": "028-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 94.015,
+        "notes": []
+      },
+      {
+        "ask": "029-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.005,
+        "notes": [
+          "1.5 is unchanged: the tray close-up stays as the dose beat.",
+          "1.7 now shows a nurse keeping watch with a pocket watch, a different subject from the tray, and no invented vial count.",
+          "8.3 is now Smith deciding in an office (continuity_18), with no tank hall. The tanks stay in 8.7, which is the plant conversion."
+        ]
+      },
+      {
+        "ask": "030-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.003,
+        "notes": []
+      },
+      {
+        "ask": "031-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.004,
+        "notes": [
+          "Smith has no supplied age, so none is stated. In 8.2 the portrait is turned away so no face appears."
+        ]
+      },
+      {
+        "ask": "032-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": []
+      },
+      {
+        "ask": "033-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.004,
+        "notes": [
+          "Title uses the question shape; it complements the thumbnail hook by asking about the decade the mould sat unused rather than repeating the supply shortage.",
+          "Title is 73 characters, over the 70 target but under the 80 limit; the whole question sits inside the first 55 characters before the name."
+        ]
+      },
+      {
+        "ask": "034-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.004,
+        "notes": []
+      },
+      {
+        "ask": "035-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.005,
+        "notes": []
+      },
+      {
+        "ask": "036-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.008,
+        "notes": [
+          "Read the screening sheets and shots file first. The film already carries its dates, numbers and callouts. I added none, so the quiet stretches keep the pictures.",
+          "The scene 3 card (grow, filter, pull out, dry) is dropped. Its rows are spoken over 28 s and cannot be shown whole, and the pictures already show each step.",
+          "Scene 6 shots #2 and #3 repeat one picture. I kept it: the moves differ and no better substitute exists without writing a new prompt.",
+          "Intro left as today's: no opening or reveal is clearly better than the current one.",
+          "One handover only (push_through at the Peoria laboratory door); the other changes are dissolves on loss and scene joins."
+        ]
+      },
+      {
+        "ask": "037-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.008,
+        "notes": []
+      },
+      {
+        "ask": "038-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.004,
+        "notes": []
+      },
+      {
+        "ask": "039-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 24.019,
+        "notes": [
+          "Beat 3 cites f6 and f72 through source beat 3.3 for 'the Oxford scientist who led the team behind penicillin'; Florey led the Oxford team per those facts.",
+          "Beat 4 is tagged action rather than micro_payoff: the Short's single result is the full recovery in beat 5, so closure ends on it.",
+          "The episode's listed micro_payoff (Oxford's dry brown powder) is not spoken in the submitted beats, so the payoff here is the spoken recovery instead."
+        ]
+      },
+      {
+        "ask": "040-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 48.025,
+        "notes": [
+          "short.3.1 and 3.2: the inherited cards showed the Oxford team for 'her doctor went to Fulton'. I redrew 3.1 as the doctor going to Fulton's office, and 3.2 as an anonymous Oxford lab, so it differs from short.1.1 (the same office scene).",
+          "short.4.1 and 4.2 were swapped in role: 4.1 shows her eating, to match 'fever broken and eating again', and 4.2 shows a culture flask for the bacteria in her blood.",
+          "No named person is drawn as Florey, Fulton or Richards by likeness. They are illustrative figures only."
+        ]
+      },
+      {
+        "ask": "041-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.004,
+        "notes": [
+          "Pictures match their words and read well on a phone, so no retakes.",
+          "No animations offered; none added. Last shot kept plain for the loop."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.116,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.229,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.382,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.491,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.616,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.107,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.307,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 0.956,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.255,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.305,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.231,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.484,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.485,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.344,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.29,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.619,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.475,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.583,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.879,
+        "success": true
+      }
+    ],
+    "answered": 41,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2209.297073503,
+  "peak_rss_mib": 9235.05078125,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review"
+}

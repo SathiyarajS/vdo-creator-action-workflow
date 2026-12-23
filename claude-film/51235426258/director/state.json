@@ -438,6 +438,18 @@
     "short.4.1 and 4.2 were swapped in role: 4.1 shows her eating, to match 'fever broken and eating again', and 4.2 shows a culture flask for the bacteria in her blood.",
     "No named person is drawn as Florey, Fulton or Richards by likeness. They are illustrative figures only."
    ]
+  },
+  {
+   "ask": "041-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.004,
+   "notes": [
+    "Pictures match their words and read well on a phone, so no retakes.",
+    "No animations offered; none added. Last shot kept plain for the loop."
+   ]
   }
  ],
  "vision_calls": [
@@ -565,6 +577,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 1.583,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.879,
    "success": true
   }
  ]
