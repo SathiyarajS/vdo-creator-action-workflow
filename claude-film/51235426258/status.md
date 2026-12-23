@@ -1,10 +1,10 @@
-# Run status at 2026-12-23 03:48:24 UTC
+# Run status at 2026-12-23 03:53:27 UTC
 
-- Job running for 35m33s
-- Director deadline in 2h09m
+- Job running for 40m36s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 27 asks answered
-- Waiting asks: 028-visual_reviewer (waiting 0m33s)
+- Director: running, 33 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,17 +50,6 @@
 
 ## Last director events
 ```
-2026-12-23 03:32:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:32:16Z ask 015-fact_check written (117603 chars, 0 attachments); waiting
-2026-12-23 03:33:22Z ask 015-fact_check answered after 66s; notes: ["Only two flags: the closing price line drops that the figure is the CMR's offered price, and short 3 credits Florey alone as the scientist behind penicillin.", "Scene 5 'Then came a choice about money' is loosely ordered: the Dale consultation (26-27 March 1941) is dated before most of the successful treatments. I left it supported because the source gives no order for Arthur Jones.", "Scene 7 sets Miller's recovery against Alexander's recovered penicillin. The source does not say the recovered penicillin caused her recovery; the narration should not imply it."]
-2026-12-23 03:33:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:33:24Z ask 016-settle written (71299 chars, 0 attachments); waiting
-2026-12-23 03:33:32Z ask 016-settle answered after 8s
-2026-12-23 03:34:06Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:34:08Z ask 017-idea_check written (198454 chars, 0 attachments); waiting
-2026-12-23 03:34:42Z ask 017-idea_check answered after 34s; notes: ["Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.", 'Reveal replaced: the old line only named the event; the new one fits 11 words.']
-2026-12-23 03:34:42Z ask 018-screenplay written (25239 chars, 0 attachments); waiting
-2026-12-23 03:35:18Z ask 018-screenplay answered after 36s; notes: ["Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.", "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.", 'Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale.']
 2026-12-23 03:35:18Z ask 019-poster written (282042 chars, 0 attachments); waiting
 2026-12-23 03:36:04Z ask 019-poster answered after 46s; notes: ["Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."]
 2026-12-23 03:36:05Z ask 020-montage written (1074481 chars, 0 attachments); waiting
@@ -80,11 +69,21 @@
 2026-12-23 03:47:35Z ask 027-shot_prompts written (17980 chars, 0 attachments); waiting
 2026-12-23 03:47:51Z ask 027-shot_prompts answered after 16s
 2026-12-23 03:47:51Z ask 028-visual_reviewer written (178990 chars, 0 attachments); waiting
+2026-12-23 03:49:25Z ask 028-visual_reviewer answered after 94s
+2026-12-23 03:49:25Z ask 029-visual_director written (27697 chars, 0 attachments); waiting
+2026-12-23 03:49:55Z ask 029-visual_director answered after 30s; notes: ['1.5 is unchanged: the tray close-up stays as the dose beat.', '1.7 now shows a nurse keeping watch with a pocket watch, a different subject from the tray, and no invented vial count.', '8.3 is now Smith deciding in an office (continuity_18), with no tank hall. The tanks stay in 8.7, which is the plant conversion.']
+2026-12-23 03:49:55Z ask 030-prompt_writer written (18400 chars, 0 attachments); waiting
+2026-12-23 03:50:11Z ask 030-prompt_writer answered after 16s
+2026-12-23 03:50:11Z ask 031-prompt_writer written (20350 chars, 0 attachments); waiting
+2026-12-23 03:50:37Z ask 031-prompt_writer answered after 26s; notes: ['Smith has no supplied age, so none is stated. In 8.2 the portrait is turned away so no face appears.']
+2026-12-23 03:51:06Z ask 032-archive_match written (25887 chars, 0 attachments); waiting
+2026-12-23 03:51:18Z ask 032-archive_match answered after 12s
+2026-12-23 03:51:29Z ask 033-metadata written (203773 chars, 0 attachments); waiting
+2026-12-23 03:51:53Z ask 033-metadata answered after 24s; notes: ['Title uses the question shape; it complements the thumbnail hook by asking about the decade the mould sat unused rather than repeating the supply shortage.', 'Title is 73 characters, over the 70 target but under the 80 limit; the whole question sits inside the first 55 characters before the name.']
 ```
 
 ## End of the run log
 ```
-2026-12-23 03:34:06,756 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
 2026-12-23 03:34:07,471 INFO Run 20261223T033406Z-0f1004fa0b01: selected Penicillin's Journey
 2026-12-23 03:34:07,913 INFO Verified Penicillin's Journey -> History of penicillin via wikidata Q3042914
 2026-12-23 03:34:08,344 WARNING No free Commons portrait for Penicillin's Journey (tier generated_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
@@ -119,4 +118,30 @@
 2026-12-23 03:47:35,222 INFO Director: ask 027-shot_prompts written (17980 chars, 0 attachments); waiting
 2026-12-23 03:47:51,225 INFO Director: ask 027-shot_prompts answered after 16s
 2026-12-23 03:47:51,256 INFO Director: ask 028-visual_reviewer written (178990 chars, 0 attachments); waiting
+2026-12-23 03:49:25,272 INFO Director: ask 028-visual_reviewer answered after 94s
+2026-12-23 03:49:25,276 INFO Director: ask 029-visual_director written (27697 chars, 0 attachments); waiting
+2026-12-23 03:49:55,281 INFO Director: ask 029-visual_director answered after 30s; notes: ['1.5 is unchanged: the tray close-up stays as the dose beat.', '1.7 now shows a nurse keeping watch with a pocket watch, a different subject from the tray, and no invented vial count.', '8.3 is now Smith deciding in an office (continuity_18), with no tank hall. The tanks stay in 8.7, which is the plant conversion.']
+2026-12-23 03:49:55,336 INFO Director: ask 030-prompt_writer written (18400 chars, 0 attachments); waiting
+2026-12-23 03:50:11,338 INFO Director: ask 030-prompt_writer answered after 16s
+2026-12-23 03:50:11,342 INFO Director: ask 031-prompt_writer written (20350 chars, 0 attachments); waiting
+2026-12-23 03:50:37,346 INFO Director: ask 031-prompt_writer answered after 26s; notes: ['Smith has no supplied age, so none is stated. In 8.2 the portrait is turned away so no face appears.']
+2026-12-23 03:50:53,994 INFO Generated portrait for Penicillin's Journey from the story's identity
+2026-12-23 03:50:54,186 INFO Director pauses placed: 8
+2026-12-23 03:50:54,187 WARNING Hook narration runs 5.75s, past the 5.3s planned name reveal
+2026-12-23 03:50:54,905 INFO Archive search (name 'History of penicillin') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:55,153 INFO Archive search (name 'penicillin history') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:56,394 INFO Archive search (story 'Albert Alexander') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:57,706 INFO Archive search (story 'Rockefeller Foundation') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:57,767 INFO Archive search (story 'United States') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:58,069 INFO Archive search: story terms ['Albert Alexander', 'Medical Research Council', 'Rockefeller Foundation', 'United States', 'New Haven']
+2026-12-23 03:50:58,309 INFO Archive film search (History of penicillin) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:58,874 INFO Archive film search (Albert Alexander) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:59,159 INFO Archive film search (Rockefeller Foundation) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:59,218 INFO Archive film search (United States) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:50:59,305 INFO Archive film search (New Haven) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-23 03:51:06,791 INFO Director: ask 032-archive_match written (25887 chars, 0 attachments); waiting
+2026-12-23 03:51:18,793 INFO Director: ask 032-archive_match answered after 12s
+2026-12-23 03:51:29,723 INFO Image request ceiling raised from 150 to 173 to hold the plan (88 pictures)
+2026-12-23 03:51:29,744 INFO Director: ask 033-metadata written (203773 chars, 0 attachments); waiting
+2026-12-23 03:51:53,748 INFO Director: ask 033-metadata answered after 24s; notes: ['Title uses the question shape; it complements the thumbnail hook by asking about the decade the mould sat unused rather than repeating the supply shortage.', 'Title is 73 characters, over the 70 target but under the 80 limit; the whole question sits inside the first 55 characters before the name.']
 ```
