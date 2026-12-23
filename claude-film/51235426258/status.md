@@ -1,28 +1,29 @@
-# Run status at 2026-12-23 03:12:59 UTC
+# Run status at 2026-12-23 03:18:02 UTC
 
-- Job running for 0m08s
-- Director deadline in 2h44m
-- Waiting asks: none
+- Job running for 5m11s
+- Director deadline in 2h39m
+- Director: running, 6 asks answered
+- Waiting asks: 007-ledger (waiting 1m13s)
 
 ## Steps
 **film**: in_progress 
 - 1. Set up job: completed success (1s)
 - 2. Set the time limits: completed success (0s)
 - 3. Check out the pipeline code: completed success (4s)
-- 4. Set up Python 3.11: in_progress 
-- 5. Ship the logs every 5 minutes (to the run-logs branch): pending 
-- 6. Install system dependencies and fonts: pending 
-- 7. Install Python dependencies: pending 
-- 8. Restore the scene vision models: pending 
-- 9. Download the scene vision models: pending 
-- 10. Check the scene vision models: pending 
-- 11. Save the scene vision models: pending 
-- 12. Offline regression gate before paid work: pending 
-- 13. Read the submitted idea: pending 
-- 14. Install Claude Code for OAuth-only tier sessions: pending 
-- 15. Fetch an earlier run's work to reuse: pending 
-- 16. Start the Opus, Sonnet and Haiku workers: pending 
-- 17. Research the subject: pending 
+- 4. Set up Python 3.11: completed success (4s)
+- 5. Ship the logs every 5 minutes (to the run-logs branch): completed success (0s)
+- 6. Install system dependencies and fonts: completed success (27s)
+- 7. Install Python dependencies: completed success (41s)
+- 8. Restore the scene vision models: completed success (3s)
+- 9. Download the scene vision models: completed skipped (0s)
+- 10. Check the scene vision models: completed success (1s)
+- 11. Save the scene vision models: completed skipped (0s)
+- 12. Offline regression gate before paid work: completed success (19s)
+- 13. Read the submitted idea: completed skipped (0s)
+- 14. Install Claude Code for OAuth-only tier sessions: completed success (7s)
+- 15. Fetch an earlier run's work to reuse: completed skipped (0s)
+- 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
+- 17. Research the subject: in_progress 
 - 18. Reuse the earlier narration and its facts (same subject): pending 
 - 19. Writer (Claude Opus) writes and checks the narration: pending 
 - 20. Report the writer session: pending 
@@ -44,3 +45,22 @@
 **guard**: completed skipped
 **route**: completed skipped
 **keepalive**: completed skipped
+
+## Last director events
+```
+2026-12-23 03:14:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:14:42Z ask 001-suitability written (70926 chars, 0 attachments); waiting
+2026-12-23 03:14:54Z ask 001-suitability answered after 12s
+2026-12-23 03:14:55Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:14:55Z ask 002-ledger written (30098 chars, 0 attachments); waiting
+2026-12-23 03:14:55Z ask 004-ledger written (31866 chars, 0 attachments); waiting
+2026-12-23 03:14:55Z ask 003-ledger written (32534 chars, 0 attachments); waiting
+2026-12-23 03:15:31Z ask 002-ledger answered after 36s; notes: ['Extraction ask only; no taste rules were broken.']
+2026-12-23 03:15:31Z ask 005-ledger written (31818 chars, 0 attachments); waiting
+2026-12-23 03:16:09Z ask 003-ledger answered after 74s
+2026-12-23 03:16:09Z ask 006-ledger written (31568 chars, 0 attachments); waiting
+2026-12-23 03:16:49Z ask 004-ledger answered after 114s
+2026-12-23 03:16:49Z ask 007-ledger written (23852 chars, 0 attachments); waiting
+2026-12-23 03:17:25Z ask 005-ledger answered after 114s
+2026-12-23 03:17:55Z ask 006-ledger answered after 106s
+```
