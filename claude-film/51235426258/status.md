@@ -1,10 +1,10 @@
-# Run status at 2026-12-23 03:43:19 UTC
+# Run status at 2026-12-23 03:48:24 UTC
 
-- Job running for 30m28s
-- Director deadline in 2h14m
+- Job running for 35m33s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 24 asks answered
-- Waiting asks: 025-shot_cards (waiting 5m10s)
+- Director: running, 27 asks answered
+- Waiting asks: 028-visual_reviewer (waiting 0m33s)
 
 ## Steps
 **film**: in_progress 
@@ -50,12 +50,6 @@
 
 ## Last director events
 ```
-2026-12-23 03:29:36Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:29:36Z ask 013-fact_check written (117158 chars, 0 attachments); waiting
-2026-12-23 03:30:36Z ask 013-fact_check answered after 60s; notes: ['Only one sentence flagged: scene 5 says several children recovered, but the source says several patients (including adults) were treated successfully.']
-2026-12-23 03:31:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:31:05Z ask 014-fact_check written (117592 chars, 0 attachments); waiting
-2026-12-23 03:32:09Z ask 014-fact_check answered after 64s; notes: ['Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.', "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."]
 2026-12-23 03:32:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
 2026-12-23 03:32:16Z ask 015-fact_check written (117603 chars, 0 attachments); waiting
 2026-12-23 03:33:22Z ask 015-fact_check answered after 66s; notes: ["Only two flags: the closing price line drops that the figure is the CMR's offered price, and short 3 credits Florey alone as the scientist behind penicillin.", "Scene 5 'Then came a choice about money' is loosely ordered: the Dale consultation (26-27 March 1941) is dated before most of the successful treatments. I left it supported because the source gives no order for Arthur Jones.", "Scene 7 sets Miller's recovery against Alexander's recovered penicillin. The source does not say the recovered penicillin caused her recovery; the narration should not imply it."]
@@ -80,6 +74,12 @@
 2026-12-23 03:38:01Z ask 024-character_registry written (22767 chars, 0 attachments); waiting
 2026-12-23 03:38:09Z ask 024-character_registry answered after 8s; notes: ['The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out.']
 2026-12-23 03:38:09Z ask 025-shot_cards written (74627 chars, 0 attachments); waiting
+2026-12-23 03:46:03Z ask 025-shot_cards answered after 474s; notes: ['Fleming has no registry id, so he is drawn with character_id null.', 'A few shots run 21-24 words (3.2, 5.7, 6.9, 6.10, 8.8, 8.11) because one picture or graphic holds the whole line.', 'Albert Alexander and Anne Miller are shown bandaged, from a distance or from behind, with no graphic detail.', 'Scenes 5 and 7 callbacks reuse earlier pictures (1.1, 5.3) so the loss and the rescue answer each other.']
+2026-12-23 03:46:03Z ask 026-visual_director written (115212 chars, 0 attachments); waiting
+2026-12-23 03:47:35Z ask 026-visual_director answered after 92s; notes: ['1.8 is a deliberate callback to 1928, so it keeps f3 and f38 from another scene.', '2.10 is cross_time_context: the 1929 paper carried into the 1939 corridor spans a decade, so it is not literal.', '2.12 now cites only f76; f6 is from another scene.', '3.2 is representative_process because the budget facts span 1939 and a 2025 conversion.', 'Place runs are broken with changes of distance, angle and part of the room. 3.7 and 4.2 now show a person. 4.8, 5.8, 6.3 and 7.6 change shot size.']
+2026-12-23 03:47:35Z ask 027-shot_prompts written (17980 chars, 0 attachments); waiting
+2026-12-23 03:47:51Z ask 027-shot_prompts answered after 16s
+2026-12-23 03:47:51Z ask 028-visual_reviewer written (178990 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -112,4 +112,11 @@
 2026-12-23 03:38:01,006 INFO Director: ask 024-character_registry written (22767 chars, 0 attachments); waiting
 2026-12-23 03:38:09,007 INFO Director: ask 024-character_registry answered after 8s; notes: ['The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out.']
 2026-12-23 03:38:09,015 INFO Director: ask 025-shot_cards written (74627 chars, 0 attachments); waiting
+2026-12-23 03:46:03,090 INFO Director: ask 025-shot_cards answered after 474s; notes: ['Fleming has no registry id, so he is drawn with character_id null.', 'A few shots run 21-24 words (3.2, 5.7, 6.9, 6.10, 8.8, 8.11) because one picture or graphic holds the whole line.', 'Albert Alexander and Anne Miller are shown bandaged, from a distance or from behind, with no graphic detail.', 'Scenes 5 and 7 callbacks reuse earlier pictures (1.1, 5.3) so the loss and the rescue answer each other.']
+2026-12-23 03:46:03,135 WARNING Visual direction validation found 19 issue(s); running one bounded Director repair
+2026-12-23 03:46:03,139 INFO Director: ask 026-visual_director written (115212 chars, 0 attachments); waiting
+2026-12-23 03:47:35,153 INFO Director: ask 026-visual_director answered after 92s; notes: ['1.8 is a deliberate callback to 1928, so it keeps f3 and f38 from another scene.', '2.10 is cross_time_context: the 1929 paper carried into the 1939 corridor spans a decade, so it is not literal.', '2.12 now cites only f76; f6 is from another scene.', '3.2 is representative_process because the budget facts span 1939 and a 2025 conversion.', 'Place runs are broken with changes of distance, angle and part of the room. 3.7 and 4.2 now show a person. 4.8, 5.8, 6.3 and 7.6 change shot size.']
+2026-12-23 03:47:35,222 INFO Director: ask 027-shot_prompts written (17980 chars, 0 attachments); waiting
+2026-12-23 03:47:51,225 INFO Director: ask 027-shot_prompts answered after 16s
+2026-12-23 03:47:51,256 INFO Director: ask 028-visual_reviewer written (178990 chars, 0 attachments); waiting
 ```
