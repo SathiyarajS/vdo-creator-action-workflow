@@ -1,19 +1,26 @@
 {
- "round": 2,
+ "round": 3,
  "max_rounds": 3,
  "flagged": [
   {
-   "part": "scene 3",
-   "sentence": "To pull it out, Chain kept the mixture at freezing point, because penicillin broke down so easily, and Heatley found a way to move it into a solvent and back into water.",
+   "part": "closing",
+   "sentence": "By 1945, the price of a million units had fallen from two hundred dollars to six.",
    "kind": "overstated",
-   "issue": "Heatley's own step was the 'reverse extraction' back into water; drawing penicillin into a solvent was already part of the process (ether, then amyl acetate at Chain's suggestion), so crediting Heatley with both directions is too much.",
-   "evidence": "Heatley reasoned that if the penicillin could pass from water to solvent when the solution was acidic, maybe it would pass back again if the solution was alkaline."
+   "issue": "This is the price offered by the Committee for Medical Research (the US government buyer), starting in 1943, not a general market price.",
+   "evidence": "The price offered by the CMR for a million units fell from $200 in 1943 (equivalent to $4,000 in 2025), which was below its manufacturing cost, to $6 in 1945 (equivalent to $107 in 2025)."
+  },
+  {
+   "part": "short 3",
+   "sentence": "Her doctor went to John Fulton, who knew Howard Florey, the Oxford scientist behind penicillin.",
+   "kind": "overstated",
+   "issue": "Florey led a team; calling him 'the scientist behind penicillin' credits one person for group work (Fleming, Chain and others are also credited). 'An Oxford scientist' or 'who led the Oxford team' would fit.",
+   "evidence": "Florey led an interdisciplinary research team that included Edward Abraham, Mary Ethel Florey, Arthur Duncan Gardner, Norman Heatley, Margaret Jennings, Jean Orr-Ewing and Gordon Sanders."
   }
  ],
  "sentence_check": "done",
  "clean": false,
  "length": {
-  "words": 1214,
+  "words": 1216,
   "seconds": 498,
   "target_words": [
    720,
@@ -37,5 +44,5 @@
   "verdict": "fits"
  },
  "scope": null,
- "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ "next": "run settle: the last round is used; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
 }

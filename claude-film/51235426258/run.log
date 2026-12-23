@@ -1,0 +1,28 @@
+2026-12-23 03:34:06,756 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:34:07,471 INFO Run 20261223T033406Z-0f1004fa0b01: selected Penicillin's Journey
+2026-12-23 03:34:07,913 INFO Verified Penicillin's Journey -> History of penicillin via wikidata Q3042914
+2026-12-23 03:34:08,344 WARNING No free Commons portrait for Penicillin's Journey (tier generated_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-12-23 03:34:08,345 INFO Verified source and portrait; generating grounded script
+2026-12-23 03:34:08,354 INFO Director: ask 017-idea_check written (198454 chars, 0 attachments); waiting
+2026-12-23 03:34:42,359 INFO Director: ask 017-idea_check answered after 34s; notes: ["Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.", 'Reveal replaced: the old line only named the event; the new one fits 11 words.']
+2026-12-23 03:34:42,432 INFO Director: ask 018-screenplay written (25239 chars, 0 attachments); waiting
+2026-12-23 03:35:18,437 INFO Director: ask 018-screenplay answered after 36s; notes: ["Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.", "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.", 'Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale.']
+2026-12-23 03:35:18,572 INFO Director: ask 019-poster written (282042 chars, 0 attachments); waiting
+2026-12-23 03:36:04,580 INFO Director: ask 019-poster answered after 46s; notes: ["Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."]
+2026-12-23 03:36:05,558 INFO Director: ask 020-montage written (1074481 chars, 0 attachments); waiting
+2026-12-23 03:36:53,566 INFO Director: ask 020-montage answered after 48s
+2026-12-23 03:36:53,579 INFO Length plan: 494 ledger facts -> 1222 words, 300-360s
+2026-12-23 03:37:11,188 INFO Estimated timings for 7 untimed word(s): was left was a dry brown powder
+2026-12-23 03:37:27,023 INFO Estimated timings for 6 untimed word(s): from two hundred dollars to six
+2026-12-23 03:37:27,561 INFO Director: ask 021-narration written (1944 chars, 0 attachments); waiting
+2026-12-23 03:37:37,563 INFO Director: ask 021-narration answered after 10s; notes: ["Cut 'on a dish' only: 11 words, down from 14, so it should fit inside 4.4s. It keeps the event's name and the arc from mould to wartime medicine, and adds nothing the line did not already say."]
+2026-12-23 03:37:37,565 INFO Name reveal ran 4.70s; using "This was penicillin's journey, from a mould to a wartime medicine."
+2026-12-23 03:37:39,900 INFO Estimated timings for 1 untimed word(s): medicine
+2026-12-23 03:37:39,972 WARNING Submitted narration runs 457.5s, outside the 300-360s target; keeping it
+2026-12-23 03:37:39,990 INFO Director: ask 022-character_registry written (13676 chars, 0 attachments); waiting
+2026-12-23 03:37:51,993 INFO Director: ask 022-character_registry answered after 12s
+2026-12-23 03:37:53,001 INFO Director: ask 023-character_registry written (22297 chars, 0 attachments); waiting
+2026-12-23 03:38:01,003 INFO Director: ask 023-character_registry answered after 8s; notes: ['The source gives only nationality or profession for these people (Scottish, Australian), not heritage, ethnicity or ancestry, so none are listed.']
+2026-12-23 03:38:01,006 INFO Director: ask 024-character_registry written (22767 chars, 0 attachments); waiting
+2026-12-23 03:38:09,007 INFO Director: ask 024-character_registry answered after 8s; notes: ['The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out.']
+2026-12-23 03:38:09,015 INFO Director: ask 025-shot_cards written (74627 chars, 0 attachments); waiting

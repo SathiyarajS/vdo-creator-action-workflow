@@ -151,6 +151,115 @@
     "Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.",
     "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."
    ]
+  },
+  {
+   "ask": "015-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 66.011,
+   "notes": [
+    "Only two flags: the closing price line drops that the figure is the CMR's offered price, and short 3 credits Florey alone as the scientist behind penicillin.",
+    "Scene 5 'Then came a choice about money' is loosely ordered: the Dale consultation (26-27 March 1941) is dated before most of the successful treatments. I left it supported because the source gives no order for Arthur Jones.",
+    "Scene 7 sets Miller's recovery against Alexander's recovered penicillin. The source does not say the recovered penicillin caused her recovery; the narration should not imply it."
+   ]
+  },
+  {
+   "ask": "016-settle",
+   "stage": "settle",
+   "tier": "haiku",
+   "session": "haiku",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": []
+  },
+  {
+   "ask": "017-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 34.005,
+   "notes": [
+    "Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.",
+    "Reveal replaced: the old line only named the event; the new one fits 11 words."
+   ]
+  },
+  {
+   "ask": "018-screenplay",
+   "stage": "screenplay",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 36.005,
+   "notes": [
+    "Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.",
+    "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.",
+    "Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale."
+   ]
+  },
+  {
+   "ask": "019-poster",
+   "stage": "poster",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 46.007,
+   "notes": [
+    "Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."
+   ]
+  },
+  {
+   "ask": "020-montage",
+   "stage": "montage",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 48.008,
+   "notes": []
+  },
+  {
+   "ask": "021-narration",
+   "stage": "narration",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 10.002,
+   "notes": [
+    "Cut 'on a dish' only: 11 words, down from 14, so it should fit inside 4.4s. It keeps the event's name and the arc from mould to wartime medicine, and adds nothing the line did not already say."
+   ]
+  },
+  {
+   "ask": "022-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
+  },
+  {
+   "ask": "023-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The source gives only nationality or profession for these people (Scottish, Australian), not heritage, ethnicity or ancestry, so none are listed."
+   ]
+  },
+  {
+   "ask": "024-character_registry",
+   "stage": "character_registry",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out."
+   ]
   }
  ],
  "vision_calls": []

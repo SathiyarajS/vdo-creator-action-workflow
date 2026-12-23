@@ -1,9 +1,10 @@
-# Run status at 2026-12-23 03:33:12 UTC
+# Run status at 2026-12-23 03:38:15 UTC
 
-- Job running for 20m21s
-- Director deadline in 2h24m
-- Director: running, 14 asks answered
-- Waiting asks: 015-fact_check (waiting 0m55s)
+- Job running for 25m24s
+- Director deadline in 2h19m
+- Film run: running
+- Director: running, 24 asks answered
+- Waiting asks: 025-shot_cards (waiting 0m06s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (355s)
 - 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (810s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (1s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -49,28 +50,6 @@
 
 ## Last director events
 ```
-2026-12-23 03:14:55Z ask 003-ledger written (32534 chars, 0 attachments); waiting
-2026-12-23 03:15:31Z ask 002-ledger answered after 36s; notes: ['Extraction ask only; no taste rules were broken.']
-2026-12-23 03:15:31Z ask 005-ledger written (31818 chars, 0 attachments); waiting
-2026-12-23 03:16:09Z ask 003-ledger answered after 74s
-2026-12-23 03:16:09Z ask 006-ledger written (31568 chars, 0 attachments); waiting
-2026-12-23 03:16:49Z ask 004-ledger answered after 114s
-2026-12-23 03:16:49Z ask 007-ledger written (23852 chars, 0 attachments); waiting
-2026-12-23 03:17:25Z ask 005-ledger answered after 114s
-2026-12-23 03:17:55Z ask 006-ledger answered after 106s
-2026-12-23 03:18:25Z ask 007-ledger answered after 96s; notes: ['Extraction only; no story selection made.']
-2026-12-23 03:18:25Z ask 008-ledger written (15093 chars, 0 attachments); waiting
-2026-12-23 03:18:37Z ask 008-ledger answered after 12s
-2026-12-23 03:18:38Z ask 009-dossier written (254268 chars, 0 attachments); waiting
-2026-12-23 03:19:42Z ask 009-dossier answered after 64s
-2026-12-23 03:19:42Z ask 010-article_sweep written (75247 chars, 0 attachments); waiting
-2026-12-23 03:20:34Z ask 010-article_sweep answered after 52s
-2026-12-23 03:24:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:24:11Z ask 011-table_read written (10975 chars, 0 attachments); waiting
-2026-12-23 03:24:27Z ask 011-table_read answered after 16s
-2026-12-23 03:25:27Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:25:27Z ask 012-repair written (211323 chars, 0 attachments); waiting
-2026-12-23 03:28:59Z ask 012-repair answered after 212s; notes: ["The pinned question named the film's own details (bedpans, coat pockets, cantaloupe), so it is replaced with a question on the film's theme (a set-aside idea made to work by persistence) that any viewer can answer.", "Title, thumbnail, hook and reveal already raise the same tension: the drug worked, then ran out. The body answers it (Oxford's scale-up, America, deep tanks), so none of them change.", 'No optional cuts: scenes 7 and 8 carry the peak case (Anne Miller) and the result (mass production and gas gangrene), and neither has a detour worth removing.']
 2026-12-23 03:29:36Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
 2026-12-23 03:29:36Z ask 013-fact_check written (117158 chars, 0 attachments); waiting
 2026-12-23 03:30:36Z ask 013-fact_check answered after 60s; notes: ['Only one sentence flagged: scene 5 says several children recovered, but the source says several patients (including adults) were treated successfully.']
@@ -79,4 +58,58 @@
 2026-12-23 03:32:09Z ask 014-fact_check answered after 64s; notes: ['Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.', "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."]
 2026-12-23 03:32:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
 2026-12-23 03:32:16Z ask 015-fact_check written (117603 chars, 0 attachments); waiting
+2026-12-23 03:33:22Z ask 015-fact_check answered after 66s; notes: ["Only two flags: the closing price line drops that the figure is the CMR's offered price, and short 3 credits Florey alone as the scientist behind penicillin.", "Scene 5 'Then came a choice about money' is loosely ordered: the Dale consultation (26-27 March 1941) is dated before most of the successful treatments. I left it supported because the source gives no order for Arthur Jones.", "Scene 7 sets Miller's recovery against Alexander's recovered penicillin. The source does not say the recovered penicillin caused her recovery; the narration should not imply it."]
+2026-12-23 03:33:24Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:33:24Z ask 016-settle written (71299 chars, 0 attachments); waiting
+2026-12-23 03:33:32Z ask 016-settle answered after 8s
+2026-12-23 03:34:06Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:34:08Z ask 017-idea_check written (198454 chars, 0 attachments); waiting
+2026-12-23 03:34:42Z ask 017-idea_check answered after 34s; notes: ["Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.", 'Reveal replaced: the old line only named the event; the new one fits 11 words.']
+2026-12-23 03:34:42Z ask 018-screenplay written (25239 chars, 0 attachments); waiting
+2026-12-23 03:35:18Z ask 018-screenplay answered after 36s; notes: ["Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.", "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.", 'Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale.']
+2026-12-23 03:35:18Z ask 019-poster written (282042 chars, 0 attachments); waiting
+2026-12-23 03:36:04Z ask 019-poster answered after 46s; notes: ["Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."]
+2026-12-23 03:36:05Z ask 020-montage written (1074481 chars, 0 attachments); waiting
+2026-12-23 03:36:53Z ask 020-montage answered after 48s
+2026-12-23 03:37:27Z ask 021-narration written (1944 chars, 0 attachments); waiting
+2026-12-23 03:37:37Z ask 021-narration answered after 10s; notes: ["Cut 'on a dish' only: 11 words, down from 14, so it should fit inside 4.4s. It keeps the event's name and the arc from mould to wartime medicine, and adds nothing the line did not already say."]
+2026-12-23 03:37:39Z ask 022-character_registry written (13676 chars, 0 attachments); waiting
+2026-12-23 03:37:51Z ask 022-character_registry answered after 12s
+2026-12-23 03:37:53Z ask 023-character_registry written (22297 chars, 0 attachments); waiting
+2026-12-23 03:38:01Z ask 023-character_registry answered after 8s; notes: ['The source gives only nationality or profession for these people (Scottish, Australian), not heritage, ethnicity or ancestry, so none are listed.']
+2026-12-23 03:38:01Z ask 024-character_registry written (22767 chars, 0 attachments); waiting
+2026-12-23 03:38:09Z ask 024-character_registry answered after 8s; notes: ['The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out.']
+2026-12-23 03:38:09Z ask 025-shot_cards written (74627 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-23 03:34:06,756 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:34:07,471 INFO Run 20261223T033406Z-0f1004fa0b01: selected Penicillin's Journey
+2026-12-23 03:34:07,913 INFO Verified Penicillin's Journey -> History of penicillin via wikidata Q3042914
+2026-12-23 03:34:08,344 WARNING No free Commons portrait for Penicillin's Journey (tier generated_portrait): No public-domain/CC0 portrait linked to the verified subject; a likeness will be painted from the story
+2026-12-23 03:34:08,345 INFO Verified source and portrait; generating grounded script
+2026-12-23 03:34:08,354 INFO Director: ask 017-idea_check written (198454 chars, 0 attachments); waiting
+2026-12-23 03:34:42,359 INFO Director: ask 017-idea_check answered after 34s; notes: ["Kept the narration's existing Chain and Florey quotations; added one Florey quote in scene 3.", 'Reveal replaced: the old line only named the event; the new one fits 11 words.']
+2026-12-23 03:34:42,432 INFO Director: ask 018-screenplay written (25239 chars, 0 attachments); waiting
+2026-12-23 03:35:18,437 INFO Director: ask 018-screenplay answered after 36s; notes: ["Payoff is scene 7, not the last scene: Miller's recovery closes the scene-1 loop (recovered penicillin was not enough for Albert Alexander; this time it was), which is the film's emotional peak; scene 8 scales it up as consequence.", "Scene 5 is marked loss in emotion but resolve in arc: Alexander's death hits hardest, while Florey's refusal to stop and the patent choice carry the turn.", 'Montage runs open plate (f37), surviving treated mice (f157), first deep-tank plant (f271): chance, proof, scale.']
+2026-12-23 03:35:18,572 INFO Director: ask 019-poster written (282042 chars, 0 attachments); waiting
+2026-12-23 03:36:04,580 INFO Director: ask 019-poster answered after 46s; notes: ["Hook says 'worked', not 'cured': Alexander improved but relapsed and died, so the facts support only that it worked, then ran out."]
+2026-12-23 03:36:05,558 INFO Director: ask 020-montage written (1074481 chars, 0 attachments); waiting
+2026-12-23 03:36:53,566 INFO Director: ask 020-montage answered after 48s
+2026-12-23 03:36:53,579 INFO Length plan: 494 ledger facts -> 1222 words, 300-360s
+2026-12-23 03:37:11,188 INFO Estimated timings for 7 untimed word(s): was left was a dry brown powder
+2026-12-23 03:37:27,023 INFO Estimated timings for 6 untimed word(s): from two hundred dollars to six
+2026-12-23 03:37:27,561 INFO Director: ask 021-narration written (1944 chars, 0 attachments); waiting
+2026-12-23 03:37:37,563 INFO Director: ask 021-narration answered after 10s; notes: ["Cut 'on a dish' only: 11 words, down from 14, so it should fit inside 4.4s. It keeps the event's name and the arc from mould to wartime medicine, and adds nothing the line did not already say."]
+2026-12-23 03:37:37,565 INFO Name reveal ran 4.70s; using "This was penicillin's journey, from a mould to a wartime medicine."
+2026-12-23 03:37:39,900 INFO Estimated timings for 1 untimed word(s): medicine
+2026-12-23 03:37:39,972 WARNING Submitted narration runs 457.5s, outside the 300-360s target; keeping it
+2026-12-23 03:37:39,990 INFO Director: ask 022-character_registry written (13676 chars, 0 attachments); waiting
+2026-12-23 03:37:51,993 INFO Director: ask 022-character_registry answered after 12s
+2026-12-23 03:37:53,001 INFO Director: ask 023-character_registry written (22297 chars, 0 attachments); waiting
+2026-12-23 03:38:01,003 INFO Director: ask 023-character_registry answered after 8s; notes: ['The source gives only nationality or profession for these people (Scottish, Australian), not heritage, ethnicity or ancestry, so none are listed.']
+2026-12-23 03:38:01,006 INFO Director: ask 024-character_registry written (22767 chars, 0 attachments); waiting
+2026-12-23 03:38:09,007 INFO Director: ask 024-character_registry answered after 8s; notes: ['The source states no lasting physical disability or condition for any listed person. The line about Fleming being unable to reach the window is not a stated condition, so I left it out.']
+2026-12-23 03:38:09,015 INFO Director: ask 025-shot_cards written (74627 chars, 0 attachments); waiting
 ```

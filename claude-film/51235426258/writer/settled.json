@@ -1,0 +1,16 @@
+[
+ {
+  "part": "closing",
+  "before": "By 1945, the price of a million units had fallen from two hundred dollars to six.",
+  "after": "By 1945, the price the Committee for Medical Research offered for a million units had fallen from two hundred dollars to six.",
+  "action": "attribute",
+  "issue": "This is the price offered by the Committee for Medical Research (the US government buyer), starting in 1943, not a general market price."
+ },
+ {
+  "part": "short 3",
+  "before": "Her doctor went to John Fulton, who knew Howard Florey, the Oxford scientist behind penicillin.",
+  "after": "Her doctor went to John Fulton, who knew Howard Florey, the Oxford scientist who led the team behind penicillin.",
+  "action": "attribute",
+  "issue": "Florey led a team; calling him 'the scientist behind penicillin' credits one person for group work (Fleming, Chain and others are also credited). 'An Oxford scientist' or 'who led the Oxford team' would fit."
+ }
+]
