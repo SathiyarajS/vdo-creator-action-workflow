@@ -1,0 +1,41 @@
+{
+ "round": 2,
+ "max_rounds": 3,
+ "flagged": [
+  {
+   "part": "scene 3",
+   "sentence": "To pull it out, Chain kept the mixture at freezing point, because penicillin broke down so easily, and Heatley found a way to move it into a solvent and back into water.",
+   "kind": "overstated",
+   "issue": "Heatley's own step was the 'reverse extraction' back into water; drawing penicillin into a solvent was already part of the process (ether, then amyl acetate at Chain's suggestion), so crediting Heatley with both directions is too much.",
+   "evidence": "Heatley reasoned that if the penicillin could pass from water to solvent when the solution was acidic, maybe it would pass back again if the solution was alkaline."
+  }
+ ],
+ "sentence_check": "done",
+ "clean": false,
+ "length": {
+  "words": 1214,
+  "seconds": 498,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 100,
+  "seconds": 40,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": null,
+ "next": "repair only the flagged lines, then run factcheck again; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

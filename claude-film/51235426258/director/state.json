@@ -115,6 +115,42 @@
    "answered": true,
    "seconds": 16.003,
    "notes": []
+  },
+  {
+   "ask": "012-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 212.033,
+   "notes": [
+    "The pinned question named the film's own details (bedpans, coat pockets, cantaloupe), so it is replaced with a question on the film's theme (a set-aside idea made to work by persistence) that any viewer can answer.",
+    "Title, thumbnail, hook and reveal already raise the same tension: the drug worked, then ran out. The body answers it (Oxford's scale-up, America, deep tanks), so none of them change.",
+    "No optional cuts: scenes 7 and 8 carry the peak case (Anne Miller) and the result (mass production and gas gangrene), and neither has a detour worth removing."
+   ]
+  },
+  {
+   "ask": "013-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.01,
+   "notes": [
+    "Only one sentence flagged: scene 5 says several children recovered, but the source says several patients (including adults) were treated successfully."
+   ]
+  },
+  {
+   "ask": "014-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 64.01,
+   "notes": [
+    "Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.",
+    "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."
+   ]
   }
  ],
  "vision_calls": []

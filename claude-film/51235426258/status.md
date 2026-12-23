@@ -1,9 +1,9 @@
-# Run status at 2026-12-23 03:28:08 UTC
+# Run status at 2026-12-23 03:33:12 UTC
 
-- Job running for 15m17s
-- Director deadline in 2h29m
-- Director: running, 11 asks answered
-- Waiting asks: 012-repair (waiting 2m41s)
+- Job running for 20m21s
+- Director deadline in 2h24m
+- Director: running, 14 asks answered
+- Waiting asks: 015-fact_check (waiting 0m55s)
 
 ## Steps
 **film**: in_progress 
@@ -49,12 +49,6 @@
 
 ## Last director events
 ```
-2026-12-23 03:14:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:14:42Z ask 001-suitability written (70926 chars, 0 attachments); waiting
-2026-12-23 03:14:54Z ask 001-suitability answered after 12s
-2026-12-23 03:14:55Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
-2026-12-23 03:14:55Z ask 002-ledger written (30098 chars, 0 attachments); waiting
-2026-12-23 03:14:55Z ask 004-ledger written (31866 chars, 0 attachments); waiting
 2026-12-23 03:14:55Z ask 003-ledger written (32534 chars, 0 attachments); waiting
 2026-12-23 03:15:31Z ask 002-ledger answered after 36s; notes: ['Extraction ask only; no taste rules were broken.']
 2026-12-23 03:15:31Z ask 005-ledger written (31818 chars, 0 attachments); waiting
@@ -76,4 +70,13 @@
 2026-12-23 03:24:27Z ask 011-table_read answered after 16s
 2026-12-23 03:25:27Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
 2026-12-23 03:25:27Z ask 012-repair written (211323 chars, 0 attachments); waiting
+2026-12-23 03:28:59Z ask 012-repair answered after 212s; notes: ["The pinned question named the film's own details (bedpans, coat pockets, cantaloupe), so it is replaced with a question on the film's theme (a set-aside idea made to work by persistence) that any viewer can answer.", "Title, thumbnail, hook and reveal already raise the same tension: the drug worked, then ran out. The body answers it (Oxford's scale-up, America, deep tanks), so none of them change.", 'No optional cuts: scenes 7 and 8 carry the peak case (Anne Miller) and the result (mass production and gas gangrene), and neither has a detour worth removing.']
+2026-12-23 03:29:36Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:29:36Z ask 013-fact_check written (117158 chars, 0 attachments); waiting
+2026-12-23 03:30:36Z ask 013-fact_check answered after 60s; notes: ['Only one sentence flagged: scene 5 says several children recovered, but the source says several patients (including adults) were treated successfully.']
+2026-12-23 03:31:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:31:05Z ask 014-fact_check written (117592 chars, 0 attachments); waiting
+2026-12-23 03:32:09Z ask 014-fact_check answered after 64s; notes: ['Only one flag: scene 3 gives Heatley credit for the move into the solvent as well as the move back into water; the source credits him only with the reverse extraction.', "Minor looseness left as supported: 'wounded' for the source's 'casualties' (gas gangrene); 'the price' for the CMR's offered price; 'assistants' for Craddock and Ridley."]
+2026-12-23 03:32:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:32:16Z ask 015-fact_check written (117603 chars, 0 attachments); waiting
 ```
