@@ -1,0 +1,160 @@
+{
+ "on_screen": {
+  "callout: number": 8,
+  "callout: stamp": 5,
+  "atmosphere": 1,
+  "focus pull": 1
+ },
+ "shots": {
+  "total": 85,
+  "with_something_beyond_a_picture": 15,
+  "share": 0.18,
+  "moving_cuts": {
+   "dissolve": 4
+  },
+  "handovers": {
+   "push_through": 1
+  }
+ },
+ "planned": [
+  {
+   "shot": "scene-2-1#8",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#1",
+   "planned": "graphic: numbers",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-4-1#6",
+   "planned": "graphic: compare",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-4-1#8",
+   "planned": "graphic: numbers",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-5-1#6",
+   "planned": "graphic: compare",
+   "shown": false
+  },
+  {
+   "shot": "scene-6-1#2",
+   "planned": "focus pull",
+   "shown": true
+  },
+  {
+   "shot": "scene-6-1#8",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "scene-7-1#6",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "scene-8-1#7",
+   "planned": "graphic: numbers",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-8-1#8",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "scene-8-1#11",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "scene-8-1#12",
+   "planned": "graphic: numbers",
+   "shown": false
+  },
+  {
+   "shot": "beat 6.4",
+   "planned": "map, archive or quote",
+   "shown": false,
+   "note": "no carrier was placed; its own picture was made instead"
+  }
+ ],
+ "refused": [
+  {
+   "stage": "cards",
+   "what": "explainer card",
+   "where": "scene 3",
+   "why": "the editor dropped it: it added nothing"
+  },
+  {
+   "stage": "readability",
+   "what": "callout",
+   "where": "scene-5-1: stamp FEBRUARY 1941",
+   "why": "said the same thing twice"
+  }
+ ],
+ "plain": {
+  "opening": {
+   "story_starts_at": 10.1,
+   "seconds": 30.0,
+   "first_thing_beyond_pictures_after": 0.5
+  },
+  "stretches_with_only_pictures": 7,
+  "longest": [
+   {
+    "scene": "scene-7-1",
+    "from": 0.5,
+    "to": 56.2,
+    "seconds": 55.7
+   },
+   {
+    "scene": "scene-5-1",
+    "from": 14.2,
+    "to": 61.7,
+    "seconds": 47.5
+   },
+   {
+    "scene": "scene-3-1",
+    "from": 9.9,
+    "to": 53.6,
+    "seconds": 43.7
+   }
+  ]
+ },
+ "notes": [],
+ "pauses": 8,
+ "chosen": {
+  "edit_shots_given_choices": 16,
+  "edit_repair_rounds": 0,
+  "final_cut_changes": 4,
+  "final_cut_effects": 0,
+  "final_cut_retakes": 1,
+  "cards_placed": 0,
+  "screening": {
+   "sheets": 3,
+   "shots": 91,
+   "not_drawn": []
+  }
+ },
+ "refused_by_reason": {
+  "the editor dropped it: it added nothing": 1,
+  "said the same thing twice": 1
+ }
+}

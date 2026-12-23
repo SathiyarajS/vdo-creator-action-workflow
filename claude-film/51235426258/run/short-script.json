@@ -1,0 +1,137 @@
+{
+  "short_title": "Five and a Half Grams",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "Penicillin's Journey",
+  "narration": "A dying woman's doctor begged for a brand-new drug. March 1942, New Haven. Anne Sheafe Miller had a blood infection after a miscarriage, and a fever of forty-one degrees. Her doctor went to John Fulton, who knew Howard Florey, the Oxford scientist who led the team behind penicillin. One phone call released five and a half grams set aside for a trial, flown in from Washington. Within forty-eight hours, her fever had broken and she was eating again. The bacteria in her blood fell from a hundred or more colonies per millilitre to just one. Miller made a full recovery. She lived until 1999.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "A dying woman's doctor begged for a brand-new drug.",
+      "fact_ids": [
+        "f236",
+        "f239"
+      ],
+      "source_beat_ids": [
+        "7.1",
+        "7.3"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "begged",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 51
+    },
+    {
+      "n": 2,
+      "narration": "March 1942, New Haven. Anne Sheafe Miller had a blood infection after a miscarriage, and a fever of forty-one degrees.",
+      "fact_ids": [
+        "f236",
+        "f242"
+      ],
+      "source_beat_ids": [
+        "7.1",
+        "7.2"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "1942",
+      "caption_treatment": "standard",
+      "start_char": 52,
+      "end_char": 170
+    },
+    {
+      "n": 3,
+      "narration": "Her doctor went to John Fulton, who knew Howard Florey, the Oxford scientist who led the team behind penicillin. One phone call released five and a half grams set aside for a trial, flown in from Washington.",
+      "fact_ids": [
+        "f239",
+        "f238",
+        "f6",
+        "f72",
+        "f241"
+      ],
+      "source_beat_ids": [
+        "7.3",
+        "3.3",
+        "7.5"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "phone",
+      "caption_treatment": "standard",
+      "start_char": 171,
+      "end_char": 378
+    },
+    {
+      "n": 4,
+      "narration": "Within forty-eight hours, her fever had broken and she was eating again. The bacteria in her blood fell from a hundred or more colonies per millilitre to just one.",
+      "fact_ids": [
+        "f242",
+        "f243"
+      ],
+      "source_beat_ids": [
+        "7.6",
+        "7.7"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "one",
+      "caption_treatment": "standard",
+      "start_char": 379,
+      "end_char": 542
+    },
+    {
+      "n": 5,
+      "narration": "Miller made a full recovery. She lived until 1999.",
+      "fact_ids": [
+        "f246"
+      ],
+      "source_beat_ids": [
+        "7.11"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "recovery",
+      "caption_treatment": "impact",
+      "start_char": 543,
+      "end_char": 593
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Within forty-eight hours of the flown-in penicillin, Anne Sheafe Miller's fever broke; she made a full recovery and lived until 1999.",
+  "larger_curiosity": "",
+  "word_count": 107,
+  "episode": {
+    "source_scene_index": 3,
+    "scene_title": "Bedpans and Parachute Silk",
+    "source_beat_ids": [
+      "3.3",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.11"
+    ],
+    "allowed_fact_ids": [
+      "f6",
+      "f72",
+      "f73",
+      "f236",
+      "f242",
+      "f238",
+      "f239",
+      "f241",
+      "f243",
+      "f246",
+      "f237"
+    ],
+    "micro_payoff": "Oxford holds what Fleming's assistants never could: a dry, brown powder.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": false,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}

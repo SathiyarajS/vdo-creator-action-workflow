@@ -1,0 +1,79 @@
+{
+  "enabled": true,
+  "candidates": 12,
+  "proposed": [
+    {
+      "beat": "8.4",
+      "title": "File:A notebook page signed by Dorothy Fennell Alexander.jpg",
+      "why": "NRRL penicillin survey notebook page: a team member identifying Penicillium strains with high yield, matching the Peoria laboratory's search for stronger moulds."
+    },
+    {
+      "beat": "8.6",
+      "title": "File:\"Every Minute Lost on this Job may Mean..\" - NARA - 514228 (edited).jpg",
+      "why": "Wartime poster urging speedy completion of a building to get penicillin made, matching the conversion of the ice plant into a penicillin factory."
+    },
+    {
+      "beat": "8.8",
+      "title": "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg",
+      "why": "1945 contemporary artwork of a penicillin factory with women filling bottles on a conveyor belt, matching the surge in American output."
+    },
+    {
+      "beat": "8.10",
+      "title": "File:\"Every Minute Lost on this Job may Mean..\" - NARA - 514228.jpg",
+      "why": "1941-45 poster showing a helmeted soldier on a battlefield and penicillin for wounded men, matching its use on wounds in the Western Europe campaign."
+    }
+  ],
+  "placed": [],
+  "rejected": [
+    {
+      "beat": "8.6",
+      "title": "File:\"Every Minute Lost on this Job may Mean..\" - NARA - 514228 (edited).jpg",
+      "verdict": {
+        "shows": "A wartime poster shows a military helmet above a damaged building scene and urges workers to finish the building quickly so wounded men can get penicillin.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "document",
+        "confidence": 0.98,
+        "reason": "The poster promotes speedy completion of a building for penicillin production, but it does not depict or identify Pfizer’s purchase and conversion of an ice plant."
+      }
+    },
+    {
+      "beat": "8.8",
+      "title": "File:A Penicillin Factory, Girls filling bottles (1945) (Art.IWM ART LD 5020).jpg",
+      "verdict": {
+        "shows": "A painted factory scene shows several workers filling bottles along a conveyor or workbench.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "painting",
+        "confidence": 0.89,
+        "reason": "The scene depicts bottle-filling work, but it does not show or identify the specific American output figures stated in the narration."
+      }
+    },
+    {
+      "beat": "8.10",
+      "title": "File:\"Every Minute Lost on this Job may Mean..\" - NARA - 514228.jpg",
+      "verdict": {
+        "shows": "A wartime poster depicts a helmeted soldier amid a battlefield scene and urges that faster construction will get wounded men penicillin sooner.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "document",
+        "confidence": 0.98,
+        "reason": "The poster mentions penicillin and wounded men, but it is about speeding up construction to get the drug to them, not about penicillin being used to treat wounds or prevent infection."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 0,
+  "described": 12,
+  "paired_by": "model",
+  "final_credits": []
+}
