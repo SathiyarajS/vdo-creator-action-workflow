@@ -68,6 +68,44 @@
    "answered": true,
    "seconds": 106.017,
    "notes": []
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 96.014,
+   "notes": [
+    "Extraction only; no story selection made."
+   ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.002,
+   "notes": []
+  },
+  {
+   "ask": "009-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 64.012,
+   "notes": []
+  },
+  {
+   "ask": "010-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.009,
+   "notes": []
   }
  ],
  "vision_calls": []

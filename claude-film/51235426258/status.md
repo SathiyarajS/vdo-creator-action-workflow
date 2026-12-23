@@ -1,9 +1,9 @@
-# Run status at 2026-12-23 03:18:02 UTC
+# Run status at 2026-12-23 03:23:04 UTC
 
-- Job running for 5m11s
-- Director deadline in 2h39m
-- Director: running, 6 asks answered
-- Waiting asks: 007-ledger (waiting 1m13s)
+- Job running for 10m13s
+- Director deadline in 2h34m
+- Director: running, 10 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -23,9 +23,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (7s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (355s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -40,6 +40,7 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 64. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **guard**: completed skipped
@@ -63,4 +64,11 @@
 2026-12-23 03:16:49Z ask 007-ledger written (23852 chars, 0 attachments); waiting
 2026-12-23 03:17:25Z ask 005-ledger answered after 114s
 2026-12-23 03:17:55Z ask 006-ledger answered after 106s
+2026-12-23 03:18:25Z ask 007-ledger answered after 96s; notes: ['Extraction only; no story selection made.']
+2026-12-23 03:18:25Z ask 008-ledger written (15093 chars, 0 attachments); waiting
+2026-12-23 03:18:37Z ask 008-ledger answered after 12s
+2026-12-23 03:18:38Z ask 009-dossier written (254268 chars, 0 attachments); waiting
+2026-12-23 03:19:42Z ask 009-dossier answered after 64s
+2026-12-23 03:19:42Z ask 010-article_sweep written (75247 chars, 0 attachments); waiting
+2026-12-23 03:20:34Z ask 010-article_sweep answered after 52s
 ```
