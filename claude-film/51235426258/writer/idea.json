@@ -7,6 +7,116 @@
   "package_score": 0
  },
  "origin": "director",
+ "hook": "A policeman started to recover within a day. Then the medicine ran out.",
+ "hook_shape": "feat",
+ "hook_fact_ids": ["f188", "f191", "f193"],
+ "story_scope": {"scope": "event_sequence",
+  "events": ["Albert Alexander's treatment, February 1941", "Fleming's mould and the forgotten paper, 1928-1939", "The Oxford team purifies penicillin, 1939-1940", "The mouse test, 25 May 1940", "Alexander's death and the turn to industry, 1941", "Florey and Heatley take the mould to America, 1941", "Anne Miller saved, March 1942", "Mass production, 1943-1945"],
+  "fact_ids": ["f188", "f191", "f193", "f195", "f37", "f63", "f70", "f99", "f124", "f127", "f154", "f158", "f220", "f235", "f241", "f246", "f251", "f271", "f350"],
+  "reason": "The film is the race against scarcity: from a drug that worked but ran out to a drug cheap enough to make by the billion units."},
+ "reveal": "This was penicillin's journey, from a mould on a dish to a wartime medicine.",
+ "reveal_fact_ids": ["f1", "f3", "f12"],
+ "scenes": [
+  {"title": "The Policeman in Oxford",
+   "narration": "Oxford, February 1941. A small sore at the corner of a policeman's mouth had become an infection that swelled his whole face, his eyes and his scalp. Doctors had already removed one eye to ease the pain. His name was Albert Alexander. On the twelfth of February, a doctor named Charles Fletcher injected him with a new drug: two hundred milligrams, then a hundred more every three hours. Within a day, his temperature dropped. By the seventeenth, his right eye was normal again. Every three hours, another dose. Keep count of them. To see why they mattered, go back thirteen years, to a dish in London.",
+   "fact_ids": ["f188", "f189", "f190", "f191", "f192", "f193"],
+   "source_paragraphs": [34, 35],
+   "visuals": [
+    {"job": "when", "words": "Oxford, February 1941", "why": "The film opens in the middle; the viewer needs the place and time to hold on to before it jumps back."},
+    {"job": "how_much", "words": "two hundred milligrams, then a hundred more", "why": "The dose schedule shows how fast the drug was being used up."},
+    {"job": "feeling", "words": "did not have enough of it", "why": "A held frame on the ward lets the threat of running out land before the jump back."}
+   ],
+   "explainer": null},
+  {"title": "The Mould Nobody Chased",
+   "narration": "London, 1928. Alexander Fleming, a Scottish physician at St Mary's Hospital, came back from his summer break to the culture plates he had left on a corner of his bench. One had its lid open. A blue-green mould had grown on it, and around the mould the bacteria had not grown. Fleming grew the mould, repeated the result, and named its juice penicillin. But he was a bacteriologist, not a chemist. His two assistants could not isolate the substance, and both left for other jobs. His 1929 paper drew little attention, and it held serious errors. Even Fleming was unsure it had a use in medicine. That same year, the work at St Mary's stopped. Ten years later, at Oxford, a biochemist named Ernst Chain showed the largely forgotten paper to his professor, Howard Florey. As Chain later recalled, the idea that it might become a medicine \"did not enter our minds\" when they began.",
+   "fact_ids": ["f32", "f34", "f35", "f36", "f37", "f38", "f41", "f43", "f47", "f60", "f62", "f63", "f65", "f64", "f5", "f70", "f76"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "when", "words": "London, 1928", "why": "Marks the jump back thirteen years from the Oxford ward."},
+    {"job": "contrast", "words": "around the mould the bacteria had not grown", "why": "The clear ring beside normal growth is the whole discovery in one picture."},
+    {"job": "what_it_said", "words": "His 1929 paper drew little attention", "why": "The real paper on screen shows the thing that sat forgotten for ten years."},
+    {"job": "who", "words": "Ernst Chain showed the largely forgotten paper to his professor, Howard Florey", "why": "Names the two men who pick the story up again."}
+   ],
+   "explainer": null},
+  {"title": "Bedpans and Parachute Silk",
+   "narration": "Before anyone could test penicillin, Oxford had to make what Fleming's assistants never could. Florey's team ran on a few hundred pounds from Britain's Medical Research Council, then five thousand dollars a year from the Rockefeller Foundation. Chain, Norman Heatley, Margaret Jennings, Edward Abraham, Ethel Florey and others each took one part of the problem. The mould grew as a skin on a liquid and needed air. To grow it, they needed wide, flat containers, and a hospital bedpan turned out to work, so the team had stackable ceramic copies made in Burslem. To filter it, they ran the juice through parachute silk. To pull it out, Chain kept the mixture at freezing point, because penicillin broke down so easily, and Heatley found a way to move it into a solvent and back into water. To dry it without boiling it, Chain freeze-dried it. What was left was a dry, brown powder.",
+   "fact_ids": ["f6", "f72", "f73", "f79", "f85", "f92", "f93", "f96", "f99", "f100", "f113", "f115", "f116", "f122", "f124", "f126", "f127", "f128"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "who", "words": "Chain, Norman Heatley, Margaret Jennings, Edward Abraham, Ethel Florey", "why": "Puts faces to the team so the credit stays collective."},
+    {"job": "how_much", "words": "a few hundred pounds", "why": "Shows how small the budget was for a job this size."},
+    {"job": "how_it_worked", "words": "grow it, filter it, pull it out, dry it", "why": "Four steps that are hard to follow by ear alone."}
+   ],
+   "explainer": {"kind": "steps", "heading": "Making penicillin", "question": "",
+    "rows": [
+     {"text": "grow it", "status": "plain", "note": "bedpans", "change": null},
+     {"text": "filter it", "status": "plain", "note": "parachute silk", "change": null},
+     {"text": "pull it out", "status": "plain", "note": "solvent and back", "change": null},
+     {"text": "dry it", "status": "plain", "note": "brown powder", "change": null}
+    ],
+    "pill": "a dry, brown powder",
+    "why": "The viewer would lose track of which hurdle each improvisation solved."}},
+  {"title": "Eight Mice",
+   "narration": "By March 1940 they had enough to test. At eleven o'clock on Saturday morning, the twenty-fifth of May, Florey injected eight mice with a virulent strain of streptococcus. Four of them then got penicillin. By half past three on Sunday morning, all four untreated mice were dead. All four treated mice were still alive. Florey called it \"a miracle.\" In July they tried fifty mice. All twenty-five untreated mice died within sixteen hours. Ten days later, all but one of the treated mice were alive. But Florey reminded his staff that a human being weighs three thousand times as much as a mouse.",
+   "fact_ids": ["f148", "f154", "f155", "f156", "f157", "f158", "f162", "f163", "f166"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "when", "words": "the twenty-fifth of May", "why": "The night of the test is the date the story turns on."},
+    {"job": "contrast", "words": "all four untreated mice were dead. All four treated mice were still alive", "why": "Two groups side by side make the result unmistakable."},
+    {"job": "how_much", "words": "three thousand times as much as a mouse", "why": "The scale gap is the new problem the film now has to solve."}
+   ],
+   "explainer": null},
+  {"title": "Not Enough",
+   "narration": "Which brings us back to Albert Alexander, in February 1941. The team even recovered penicillin from his urine. It was not enough. In early March he relapsed, and on the fifteenth of March he died. The drug had worked. There had simply not been enough of it. Florey did not stop. Children need smaller doses, so the team turned to children, and several recovered, among them Arthur Jones, a fifteen-year-old with an infection from a hip operation. That same month, the team split over a patent. Chain wanted one. Florey objected: penicillin should benefit all. The advisers they asked called a patent unethical, and Chain later admitted to \"many bitter fights\" before the decision went against him. But making penicillin on a large scale in a laboratory was hopeless, and Britain was at war. Florey had asked two British drug companies for help. Both turned him down.",
+   "fact_ids": ["f193", "f194", "f195", "f196", "f197", "f198", "f199", "f395", "f396", "f397", "f398", "f399", "f400", "f214", "f216"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "feeling", "words": "on the fifteenth of March he died", "why": "The loss needs silence and a held frame, not a graphic."},
+    {"job": "contrast", "words": "Chain wanted to patent penicillin. Florey objected", "why": "Two positions side by side make the choice clear."},
+    {"job": "who", "words": "two British drug companies", "why": "Shows who turned the team down at the moment they needed help."}
+   ],
+   "explainer": null},
+  {"title": "Mould in Their Pockets",
+   "narration": "In April 1941, the Rockefeller Foundation offered a way out: three months in the United States, to find out whether penicillin could be produced there. Everything now rode on one question. Could America make what Oxford could not? On the twenty-seventh of June, Florey and Heatley flew across the Atlantic. A vial of mould could easily be lost, so they smeared the mould into their coat pockets. A chain of introductions led them to a government laboratory in Peoria, Illinois, where Robert Coghill suggested growing the mould in large vessels. Heatley stayed there to work with a scientist named Andrew Moyer. Moyer added corn steep liquor, a leftover from the corn industry, and Heatley and Moyer found it raised the yield tenfold. By October, four American drug companies had been told the antitrust laws would be suspended, so they could share what they learned.",
+   "fact_ids": ["f217", "f218", "f219", "f220", "f221", "f222", "f223", "f224", "f225", "f227", "f229", "f232", "f234", "f235"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "where", "words": "flew across the Atlantic", "why": "A route from Britain to Peoria shows how far the mould travelled, by air."},
+    {"job": "how_it_worked", "words": "smeared the mould into their coat pockets", "why": "The strangest detail of the trip needs to be seen to be believed."},
+    {"job": "how_much", "words": "raised the yield tenfold", "why": "A tenfold jump is the first real answer to the scarcity problem."}
+   ],
+   "explainer": null},
+  {"title": "Five and a Half Grams",
+   "narration": "March 1942. At a hospital in New Haven, Anne Miller was dying of a blood infection after a miscarriage. Her fever had reached forty-one degrees. Her doctor went to John Fulton, who knew Florey, to plead for penicillin. Florey had gone home, but Heatley was still in America. One phone call released five and a half grams set aside for a clinical trial, flown in from Washington. Within forty-eight hours, her fever had broken and she was eating again. The bacteria in her blood fell from more than a hundred colonies per millilitre to one. When her doctor suggested lowering the dose, Heatley warned him not to. Then Heatley came to New Haven and collected her urine. About three grams of penicillin were recovered from it. A year earlier, recovered penicillin had not been enough for Albert Alexander. Anne Miller made a full recovery. She lived until 1999.",
+   "fact_ids": ["f236", "f237", "f238", "f239", "f240", "f241", "f242", "f243", "f244", "f245", "f246", "f194"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "when", "words": "March 1942", "why": "A year after Alexander's death, the viewer needs the jump in time."},
+    {"job": "how_much", "words": "five and a half grams", "why": "The tiny amount is the whole stake of the scene."},
+    {"job": "how_much", "words": "more than a hundred colonies per millilitre to one", "why": "The falling count shows the cure working."},
+    {"job": "contrast", "words": "recovered penicillin had not been enough for Albert Alexander", "why": "Calls back to the policeman so the rescue lands against the earlier loss."}
+   ],
+   "explainer": null},
+  {"title": "From a Melon to the Front",
+   "narration": "Now the problem was size. At Pfizer, a small New York company, vice president John Smith had lost a daughter to an infection. He put all of Pfizer's resources into growing penicillin deep inside big tanks. The Peoria laboratory searched the world for stronger moulds, and the best came from a cantaloupe sold in a Peoria fruit market. Pfizer bought a nearby ice plant and, in five months, turned it into the first deep-tank penicillin factory, with fourteen tanks of a hundred and thirty thousand litres each. American output rose from twenty-one billion units in 1943 to one thousand six hundred and sixty-three billion in 1944. In the First World War, gas gangrene had killed a hundred and fifty of every thousand wounded. Now, it almost disappeared.",
+   "fact_ids": ["f249", "f250", "f251", "f259", "f261", "f270", "f271", "f272", "f347", "f375", "f376"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_it_worked", "words": "a cantaloupe sold in a Peoria fruit market", "why": "The everyday fruit behind the mass-produced drug is the scene's irony."},
+    {"job": "how_much", "words": "fourteen tanks of a hundred and thirty thousand litres each", "why": "The tanks against the bedpans show how far production had come."},
+    {"job": "how_much", "words": "twenty-one billion units in 1943 to one thousand six hundred and sixty-three billion", "why": "The leap in output is the answer to the film's scarcity question."},
+    {"job": "how_much", "words": "a hundred and fifty of every thousand wounded", "why": "The number shows what the drug changed for soldiers."}
+   ],
+   "explainer": null}
+ ],
+ "payoff_scene": 7,
+ "closing": "In 1941, the team pulled penicillin back out of a patient's urine, and still ran out. By 1945, a million units cost six dollars.",
+ "closing_fact_ids": ["f193", "f194", "f350"],
+ "question": "Which turn in penicillin's journey surprised you most: the bedpans, the coat pockets, or the cantaloupe?",
+ "title": "The Drug Worked. Then It Ran Out — Penicillin's Journey",
+ "description": "In 1941 an Oxford policeman began to recover on a brand-new drug, and then the supply ran out. This is how a mould noticed in 1928 and forgotten for a decade became a wartime medicine: an Oxford team working with bedpans and parachute silk, eight mice on a Saturday night, mould smeared into coat pockets, a tenfold jump in Peoria, and a woman in New Haven saved by five and a half grams.",
+ "tags": ["penicillin", "history of penicillin", "Howard Florey", "Alexander Fleming", "Ernst Chain", "Norman Heatley", "antibiotics", "medical history", "World War II", "Oxford", "documentary"],
+ "thumbnail_text": "TOO LITTLE TO SAVE HIM",
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/History_of_penicillin",
   "facts": [

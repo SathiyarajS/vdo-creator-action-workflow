@@ -1,9 +1,9 @@
-# Run status at 2026-12-23 03:23:04 UTC
+# Run status at 2026-12-23 03:28:08 UTC
 
-- Job running for 10m13s
-- Director deadline in 2h34m
-- Director: running, 10 asks answered
-- Waiting asks: none
+- Job running for 15m17s
+- Director deadline in 2h29m
+- Director: running, 11 asks answered
+- Waiting asks: 012-repair (waiting 2m41s)
 
 ## Steps
 **film**: in_progress 
@@ -71,4 +71,9 @@
 2026-12-23 03:19:42Z ask 009-dossier answered after 64s
 2026-12-23 03:19:42Z ask 010-article_sweep written (75247 chars, 0 attachments); waiting
 2026-12-23 03:20:34Z ask 010-article_sweep answered after 52s
+2026-12-23 03:24:11Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:24:11Z ask 011-table_read written (10975 chars, 0 attachments); waiting
+2026-12-23 03:24:27Z ask 011-table_read answered after 16s
+2026-12-23 03:25:27Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-23 05:57:51Z
+2026-12-23 03:25:27Z ask 012-repair written (211323 chars, 0 attachments); waiting
 ```
