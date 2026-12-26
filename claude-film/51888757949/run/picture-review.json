@@ -1,0 +1,56 @@
+{
+  "checked": 59,
+  "flagged": [
+    {
+      "beat_id": "2.4.1",
+      "problems": [
+        "exposure (mean 27, clipped 28%)"
+      ]
+    },
+    {
+      "beat_id": "2.4.2",
+      "problems": [
+        "exposure (mean 34, clipped 26%)"
+      ]
+    },
+    {
+      "beat_id": "3.3",
+      "problems": [
+        "exposure (mean 56, clipped 20%)"
+      ]
+    },
+    {
+      "beat_id": "5.1",
+      "problems": [
+        "exposure (mean 41, clipped 19%)"
+      ]
+    },
+    {
+      "beat_id": "5.6",
+      "problems": [
+        "exposure (mean 10, clipped 70%)"
+      ]
+    }
+  ],
+  "retakes": [
+    {
+      "beat_id": "5.6",
+      "note": "Too dark to read: show the same desk scene with a lamp and visible light so the writer and papers can be seen.",
+      "image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/11525d9a0eabdcf5db700b8ca566b4d589bf0cde1edc96662eb66c75b2c9572c.jpg"
+    },
+    {
+      "beat_id": "8.5.3",
+      "note": "Near copy of 8.5.1 and 8.5.2: change the framing, for example a close view of a book on the shelf, with no readable text.",
+      "image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/e18020c2e069d39873a7bef7f59f2635174b16577ecf92435621fcd76c46a870.jpg"
+    }
+  ],
+  "refused": [],
+  "subjects": 57,
+  "staging": {
+    "pictures": 0,
+    "dropped": [],
+    "attempts": 0,
+    "plates": [],
+    "refused": []
+  }
+}

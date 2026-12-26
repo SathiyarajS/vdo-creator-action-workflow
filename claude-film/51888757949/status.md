@@ -1,10 +1,10 @@
-# Run status at 2026-12-26 03:48:25 UTC
+# Run status at 2026-12-26 03:53:30 UTC
 
-- Job running for 35m35s
-- Director deadline in 2h09m
+- Job running for 40m40s
+- Director deadline in 2h04m
 - Film run: running
-- Director: running, 34 asks answered
-- Waiting asks: 035-picture_review (waiting 0m30s)
+- Director: running, 39 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,15 +50,6 @@
 
 ## Last director events
 ```
-2026-12-26 03:31:18Z ask 020-character_registry answered after 10s; notes: ["Alice Ball: the source's first statement is 'a Black American chemist'. James Ball Sr.: 'one of the first Black Americans to make use of daguerreotype'. The source states no heritage for Dean, Hollmann, Takara, Ali or Dehn, so they are omitted."]
-2026-12-26 03:31:18Z ask 021-character_registry written (15466 chars, 0 attachments); waiting
-2026-12-26 03:31:28Z ask 021-character_registry answered after 10s; notes: ["The source states only one lasting condition for any listed person: arthritis for James Ball Sr. It does not say how arthritis would show in a picture, and I did not add that from outside knowledge. So I left him out. Ball's fatal illness is a cause of death and does not count."]
-2026-12-26 03:31:28Z ask 022-shot_cards written (57979 chars, 0 attachments); waiting
-2026-12-26 03:38:40Z ask 022-shot_cards answered after 432s; notes: ['3.4 runs 22 words and 7.6 is a whole quotation: both kept whole so the chemistry step and the quote are not cut mid-thought.', 'Scene 3 reuses 1.5 and 1.1 as callbacks: the oil and the failed injection the film already showed.', 'Opening leads with the failed injection as a telling detail, no patient wound shown.', 'Hypotheses (gas mask, chlorine) are shown as pressure and setting, never as the event itself.']
-2026-12-26 03:38:40Z ask 023-visual_director written (29150 chars, 0 attachments); waiting
-2026-12-26 03:38:58Z ask 023-visual_director answered after 18s; notes: ['2.9: dropped f43 (not in scene pool); kava garden built from f38 alone.', '5.8: cited only f74 (the report naming Hollmann, not Ball); dropped f73 since 1921 and 2004 cannot share one moment.', "6.8: f50 is outside this scene's pool; the empty bench is staged as aftermath of the 1920 discharges (f55), with the death carried by narration."]
-2026-12-26 03:38:58Z ask 024-shot_prompts written (11726 chars, 0 attachments); waiting
-2026-12-26 03:39:06Z ask 024-shot_prompts answered after 8s
 2026-12-26 03:39:06Z ask 025-visual_reviewer written (152620 chars, 0 attachments); waiting
 2026-12-26 03:40:06Z ask 025-visual_reviewer answered after 60s
 2026-12-26 03:40:06Z ask 026-visual_director written (58771 chars, 0 attachments); waiting
@@ -80,68 +71,77 @@
 2026-12-26 03:43:59Z ask 034-metadata written (126959 chars, 0 attachments); waiting
 2026-12-26 03:44:19Z ask 034-metadata answered after 20s; notes: ["Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.", "Pinned question is repeated as the description's closing line only, not as a separate comment."]
 2026-12-26 03:47:55Z ask 035-picture_review written (22054 chars, 6 attachments); waiting
+2026-12-26 03:48:37Z ask 035-picture_review answered after 42s
+2026-12-26 03:51:27Z ask 036-edit_decisions written (138437 chars, 0 attachments); waiting
+2026-12-26 03:51:47Z ask 036-edit_decisions answered after 20s; notes: ['Weighing shots otherwise left plain; most others left to house treatment.']
+2026-12-26 03:51:47Z ask 037-edit_decisions written (18364 chars, 0 attachments); waiting
+2026-12-26 03:51:59Z ask 037-edit_decisions answered after 12s; notes: ['Both repairs keep one native animation and drop the overlapping callouts.']
+2026-12-26 03:52:13Z ask 038-final_cut written (48791 chars, 4 attachments); waiting
+2026-12-26 03:53:19Z ask 038-final_cut answered after 66s; notes: ['Scene 1 card: shown as its fitting rows only (Swallowed, On the skin). Scene 3 card: dropped, no rows fit within 16 s; the diagram on scene-3-1#3 carries the contrast.', 'No retakes: pictures fit their words and era. No handovers: no pair continues the same detail, so cuts stay.', "Scene 4 death and age, and scene 6 'dead for more than three years', get dissolves and no graphics (feeling beats). The scene-4-1#2 '24' graphic stays as already planned.", 'Intro left as planned.']
+2026-12-26 03:53:19Z ask 039-final_cut written (9321 chars, 0 attachments); waiting
+2026-12-26 03:53:27Z ask 039-final_cut answered after 8s; notes: ["The only rejected effect was a story year on scene-7-1#0, because the year is spoken too late in the shot to read. The ask doesn't include the narration or word timings, so I can't correct it without guessing at a word or a timing. I left the shot plain."]
 ```
 
 ## End of the run log
 ```
-2026-12-26 03:30:26,366 INFO Director: ask 016-narration answered after 8s; notes: ['The line has no role, nickname or feat in it, so the only cut is the middle name; that keeps the name and the reveal and fits in 5 words.']
-2026-12-26 03:30:26,368 INFO Name reveal ran 2.20s; using 'Her name was Alice Ball.'
-2026-12-26 03:30:28,439 INFO Director: ask 017-narration written (528 chars, 0 attachments); waiting
-2026-12-26 03:30:40,440 INFO Director: ask 017-narration answered after 12s
-2026-12-26 03:30:43,152 WARNING Shorter hook "A young chemist made centuries-old leprosy oil injectable. Then her method got someone else's name." ran 7.10s, not shorter than 6.60s; trying another
-2026-12-26 03:30:43,153 INFO Director: ask 018-narration written (528 chars, 0 attachments); waiting
-2026-12-26 03:30:55,154 INFO Director: ask 018-narration answered after 12s
-2026-12-26 03:30:58,008 INFO Hook ran 6.60s; shortened to "A young chemist made a centuries-old leprosy oil injectable. Her method got someone else's name." (6.30s)
-2026-12-26 03:30:58,030 INFO Director: ask 019-character_registry written (14814 chars, 0 attachments); waiting
-2026-12-26 03:31:08,031 INFO Director: ask 019-character_registry answered after 10s
-2026-12-26 03:31:08,229 INFO Director: ask 020-character_registry written (14996 chars, 0 attachments); waiting
-2026-12-26 03:31:18,231 INFO Director: ask 020-character_registry answered after 10s; notes: ["Alice Ball: the source's first statement is 'a Black American chemist'. James Ball Sr.: 'one of the first Black Americans to make use of daguerreotype'. The source states no heritage for Dean, Hollmann, Takara, Ali or Dehn, so they are omitted."]
-2026-12-26 03:31:18,237 INFO Director: ask 021-character_registry written (15466 chars, 0 attachments); waiting
-2026-12-26 03:31:28,238 INFO Director: ask 021-character_registry answered after 10s; notes: ["The source states only one lasting condition for any listed person: arthritis for James Ball Sr. It does not say how arthritis would show in a picture, and I did not add that from outside knowledge. So I left him out. Ball's fatal illness is a cause of death and does not count."]
-2026-12-26 03:31:28,243 INFO Director: ask 022-shot_cards written (57979 chars, 0 attachments); waiting
-2026-12-26 03:38:40,291 INFO Director: ask 022-shot_cards answered after 432s; notes: ['3.4 runs 22 words and 7.6 is a whole quotation: both kept whole so the chemistry step and the quote are not cut mid-thought.', 'Scene 3 reuses 1.5 and 1.1 as callbacks: the oil and the failed injection the film already showed.', 'Opening leads with the failed injection as a telling detail, no patient wound shown.', 'Hypotheses (gas mask, chlorine) are shown as pressure and setting, never as the event itself.']
-2026-12-26 03:38:40,317 WARNING Visual direction validation found 3 issue(s); running one bounded Director repair
-2026-12-26 03:38:40,319 INFO Director: ask 023-visual_director written (29150 chars, 0 attachments); waiting
-2026-12-26 03:38:58,321 INFO Director: ask 023-visual_director answered after 18s; notes: ['2.9: dropped f43 (not in scene pool); kava garden built from f38 alone.', '5.8: cited only f74 (the report naming Hollmann, not Ball); dropped f73 since 1921 and 2004 cannot share one moment.', "6.8: f50 is outside this scene's pool; the empty bench is staged as aftermath of the 1920 discharges (f55), with the death carried by narration."]
-2026-12-26 03:38:58,361 INFO Director: ask 024-shot_prompts written (11726 chars, 0 attachments); waiting
-2026-12-26 03:39:06,362 INFO Director: ask 024-shot_prompts answered after 8s
-2026-12-26 03:39:06,386 INFO Director: ask 025-visual_reviewer written (152620 chars, 0 attachments); waiting
-2026-12-26 03:40:06,393 INFO Director: ask 025-visual_reviewer answered after 60s
-2026-12-26 03:40:06,397 INFO Director: ask 026-visual_director written (58771 chars, 0 attachments); waiting
-2026-12-26 03:41:26,407 INFO Director: ask 026-visual_director answered after 80s; notes: ['2.10 stays at her bench but now grinds kava root; 7.10 and 8.6 become document and book objects so the woman at the bench is not repeated.', '4.1 moves to the Honolulu wharf (f67, left for Seattle for treatment); 4.4 uses an empty Seattle street because no fact places her death in a home; 4.6 is the certificate as object, doubt kept.', "6.8 shows Kalihi's gate and iron beds; 7.5 and 7.6 become apparatus contrasts (complicated vacuum glassware vs simple clinic table) so the desk-and-pen picture appears only in 7.1."]
-2026-12-26 03:41:26,435 INFO Director: ask 027-prompt_writer written (22556 chars, 0 attachments); waiting
-2026-12-26 03:41:50,438 INFO Director: ask 027-prompt_writer answered after 24s
-2026-12-26 03:41:50,442 INFO Director: ask 028-prompt_writer written (15516 chars, 0 attachments); waiting
-2026-12-26 03:42:06,444 INFO Director: ask 028-prompt_writer answered after 16s
-2026-12-26 03:42:06,447 INFO Director: ask 029-prompt_writer written (18455 chars, 0 attachments); waiting
-2026-12-26 03:42:22,449 INFO Director: ask 029-prompt_writer answered after 16s
-2026-12-26 03:42:22,453 INFO Director: ask 030-prompt_writer written (15040 chars, 0 attachments); waiting
-2026-12-26 03:42:38,455 INFO Director: ask 030-prompt_writer answered after 16s
-2026-12-26 03:42:38,458 INFO Director: ask 031-prompt_writer written (17674 chars, 0 attachments); waiting
-2026-12-26 03:42:56,461 INFO Director: ask 031-prompt_writer answered after 18s
-2026-12-26 03:42:56,464 INFO Director: ask 032-prompt_writer written (13623 chars, 0 attachments); waiting
-2026-12-26 03:43:10,466 INFO Director: ask 032-prompt_writer answered after 14s
-2026-12-26 03:43:10,510 INFO Story scope: event_sequence (writer) -- Hollmann brings her the chaulmoogra oil problem; she makes the oil injectable; she dies at 24, unpublished; Dean publishes the work without her as the Dean method; 78 patients discharged from Kalihi Hospital; Hollmann's 1922 paper restores the Ball method; historians recover her and a plaque goes on the chaulmoogra tree -- The film is one linked run: the oil she fixed, the name it lost when she died, and how her name came back; childhood is kept only to show why Hollmann came to her.
-::notice title=Film story::Story scope: event_sequence (writer) -- Hollmann brings her the chaulmoogra oil problem; she makes the oil injectable; she dies at 24, unpublished; Dean publishes the work without her as the Dean method; 78 patients discharged from Kalihi Hospital; Hollmann's 1922 paper restores the Ball method; historians recover her and a plaque goes on the chaulmoogra tree -- The film is one linked run: the oil she fixed, the name it lost when she died, and how her name came back; childhood is kept only to show why Hollmann came to her.
-2026-12-26 03:43:10,617 INFO Director pauses placed: 11
-2026-12-26 03:43:10,618 WARNING Hook narration runs 7.20s, past the 5.3s planned name reveal
-2026-12-26 03:43:10,621 WARNING Beat 3.4 runs 7.5s and has no usable split point; holding the frame
-2026-12-26 03:43:11,523 INFO Archive search (name 'Alice Ball') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:12,718 INFO Archive search (story 'Black Americans') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:12,787 INFO Archive search (story 'University of Washington') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:13,002 INFO Archive search (story 'American Chemical Society') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:13,002 INFO Archive search: story terms ['Kalihi Hospital', 'Native Hawaiians', 'Black Americans', 'University of Washington', 'American Chemical Society']
-2026-12-26 03:43:13,512 INFO Archive film search (Native Hawaiians) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:14,158 INFO Archive film search (American Chemical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
-2026-12-26 03:43:24,219 INFO Director: ask 033-archive_match written (19386 chars, 0 attachments); waiting
-2026-12-26 03:43:36,221 INFO Director: ask 033-archive_match answered after 12s; notes: ["No file clearly shows what a beat names. The Kalihi portrait (a6) is Dr. Edward Hoffman in 1866, not Hollmann or the 1920 hospital. The leprosy images are from other places and eras (Almora, Suriname, a 16th-century print), not Kalaupapa or Ball's work. The two film clips are modern political footage. All were left out."]
-2026-12-26 03:43:59,295 INFO Director: ask 034-metadata written (126959 chars, 0 attachments); waiting
-2026-12-26 03:44:19,297 INFO Director: ask 034-metadata answered after 20s; notes: ["Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.", "Pinned question is repeated as the description's closing line only, not as a separate comment."]
-2026-12-26 03:47:17,922 INFO Face detected at (651,79) 205x205
-2026-12-26 03:47:18,151 INFO No face detected; falling back to upper-third framing
-2026-12-26 03:47:31,753 INFO Face detected at (955,143) 222x222
-2026-12-26 03:47:31,968 INFO No face detected; falling back to upper-third framing
-2026-12-26 03:47:45,559 INFO Face detected at (866,129) 215x215
-2026-12-26 03:47:45,670 INFO Face detected at (537,150) 279x279
-2026-12-26 03:47:55,846 INFO Director: ask 035-picture_review written (22054 chars, 6 attachments); waiting
+2026-12-26 03:49:29,643 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:32,023 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:34,440 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:36,901 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:39,335 INFO Face detected at (651,79) 205x205
+2026-12-26 03:49:41,771 INFO Face detected at (1158,115) 126x126
+2026-12-26 03:49:44,272 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:46,633 INFO Face detected at (955,143) 222x222
+2026-12-26 03:49:49,058 INFO Face detected at (866,129) 215x215
+2026-12-26 03:49:51,564 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:49:54,317 INFO Face detected at (231,382) 144x144
+2026-12-26 03:49:56,743 INFO Face detected at (703,243) 570x570
+2026-12-26 03:49:59,304 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:01,699 INFO Face detected at (537,150) 279x279
+2026-12-26 03:50:04,198 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:06,721 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:09,372 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:11,961 INFO Face detected at (494,321) 393x393
+2026-12-26 03:50:14,499 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:16,934 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:19,430 INFO Face detected at (902,113) 161x161
+2026-12-26 03:50:21,676 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:24,229 INFO Face detected at (676,316) 165x165
+2026-12-26 03:50:26,685 INFO Face detected at (662,332) 186x186
+2026-12-26 03:50:29,196 INFO Face detected at (1209,458) 154x154
+2026-12-26 03:50:31,649 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:33,885 INFO Face detected at (369,231) 149x149
+2026-12-26 03:50:36,130 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:38,485 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:40,918 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:43,292 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:45,667 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:47,960 INFO Face detected at (1272,304) 122x122
+2026-12-26 03:50:50,525 INFO Face detected at (58,126) 398x398
+2026-12-26 03:50:53,047 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:55,680 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:50:58,160 INFO Face detected at (888,437) 124x124
+2026-12-26 03:51:00,481 INFO Face detected at (932,62) 165x165
+2026-12-26 03:51:02,948 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:07,714 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:10,147 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:12,561 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:15,110 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:17,431 INFO Face detected at (1105,157) 203x203
+2026-12-26 03:51:19,935 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:22,408 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:24,954 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:27,207 INFO Director: ask 036-edit_decisions written (138437 chars, 0 attachments); waiting
+2026-12-26 03:51:47,209 INFO Director: ask 036-edit_decisions answered after 20s; notes: ['Weighing shots otherwise left plain; most others left to house treatment.']
+2026-12-26 03:51:47,213 INFO Director: ask 037-edit_decisions written (18364 chars, 0 attachments); waiting
+2026-12-26 03:51:59,215 INFO Director: ask 037-edit_decisions answered after 12s; notes: ['Both repairs keep one native animation and drop the overlapping callouts.']
+2026-12-26 03:51:59,737 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:51:59,943 INFO Face detected at (1121,301) 350x350
+2026-12-26 03:52:00,276 INFO Face detected at (514,43) 592x592
+2026-12-26 03:52:01,363 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:52:12,690 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:52:13,023 INFO Director: ask 038-final_cut written (48791 chars, 4 attachments); waiting
+2026-12-26 03:53:19,032 INFO Director: ask 038-final_cut answered after 66s; notes: ['Scene 1 card: shown as its fitting rows only (Swallowed, On the skin). Scene 3 card: dropped, no rows fit within 16 s; the diagram on scene-3-1#3 carries the contrast.', 'No retakes: pictures fit their words and era. No handovers: no pair continues the same detail, so cuts stay.', "Scene 4 death and age, and scene 6 'dead for more than three years', get dissolves and no graphics (feeling beats). The scene-4-1#2 '24' graphic stays as already planned.", 'Intro left as planned.']
+2026-12-26 03:53:19,040 INFO Director: ask 039-final_cut written (9321 chars, 0 attachments); waiting
+2026-12-26 03:53:27,041 INFO Director: ask 039-final_cut answered after 8s; notes: ["The only rejected effect was a story year on scene-7-1#0, because the year is spoken too late in the shot to read. The ask doesn't include the narration or word timings, so I can't correct it without guessing at a word or a timing. I left the shot plain."]
 ```
