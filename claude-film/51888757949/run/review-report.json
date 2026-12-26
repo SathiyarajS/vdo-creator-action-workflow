@@ -1,0 +1,811 @@
+{
+  "run_id": "20261226T032749Z-5be07ec801d7",
+  "warnings": [
+    "Idea hook still has 16 words for a 15-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 2.9: cites ['f43'] which are not this scene's facts (['f23', 'f24', 'f32', 'f33', 'f34', 'f37', 'f38', 'f39', 'f41', 'f42', 'f7']); only a visual_job of 'callback' may reach into another scene",
+    "visual direction repair requested: 5.8: cites separate dated events [1921, 2004] but declares time_scope 'single_moment'. Two events years apart cannot share one instant. Split them into separate beats, cite one event, or declare 'representative_period' only if those facts are genuinely one continuous or repeated process, or 'cross_time_context' for an explicitly non-literal comparison.",
+    "visual direction repair requested: 6.8: cites ['f50'] which are not this scene's facts (['f12', 'f13', 'f55', 'f57']); only a visual_job of 'callback' may reach into another scene",
+    "scene 1: unsupported year/number 000",
+    "scene 1: unsupported year/number 103",
+    "montage.1: replaced after visual review: Prose says 'young' but no age_display or life_stage is supplied for Alice Ball; it also lacks a plain full-name introduction merged with the supplied appearance.",
+    "Beats 1.6-1.9 (exile, Kalaupapa, 8,000 patients, Native Hawaiians) rest on narration only; the fact table for them (f40) says just that chaulmoogra oil was the best treatment. The pictures stay representative and show no named person, so they are left as they are.",
+    "Beats 1.1, 1.2 and 1.4 stay in the same dispensary with amber oil on enamel trays. Each shows a different thing (syringe, rows of beads, sticky strand), so this is a warning only.",
+    "Dean's office is used for 5.1, 5.6 and 5.7 (person at a wooden desk with a palm window). The actions differ (standing, writing, interview), so this is a warning only.",
+    "Beat 4.9 (Western Front trench) goes beyond the fact, which only says the war was continuing in Europe. Soldiers in masks are generic and acceptable as context, but keep it free of combat.",
+    "The emotional contour is flat in the middle: most beats sit at intensity 2-3, with peaks only at 4.4, 6.8 and 8.6.",
+    "Many beats rely on back-view or over-the-shoulder framing and the same wooden-bench, window-light palette. That is consistent but monotonous across the 60-odd images.",
+    "Beats 2.5-2.8, 2.10 and 2.11 describe Ball as 'young' alongside a supplied age_display with life_stage 'adult'. This is tolerated, but plain 'a woman' would match the supplied field more exactly.",
+    "6.3: compiled prompt has 111 words, outside the safe range 55-110",
+    "whole-film visual-world review: setting_mode 'interior_work' runs for 10 consecutive beats; compare the sequence with the narration",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'in the journal of the' across scenes 3, 7",
+    "narration repeats 'the journal of the american' across scenes 3, 7",
+    "narration repeats 'published a paper in' across scenes 3, 8",
+    "narration repeats 'a young chemist' across scenes 1, 9",
+    "narration repeats 'a centuries old' across scenes 1, 10",
+    "narration repeats 'under the skin' across scenes 2, 4",
+    "narration repeats 'harry t hollmann' across scenes 2, 8",
+    "narration repeats 'she had been' across scenes 5, 7",
+    "narration repeats 'after her death' across scenes 6, 8",
+    "narration repeats 'in the journal of the' across scenes 3, 7",
+    "narration repeats 'the journal of the american' across scenes 3, 7",
+    "narration repeats 'published a paper in' across scenes 3, 8",
+    "narration repeats 'a young chemist' across scenes 1, 9",
+    "narration repeats 'a centuries old' across scenes 1, 10",
+    "narration repeats 'under the skin' across scenes 2, 4",
+    "narration repeats 'harry t hollmann' across scenes 2, 8",
+    "narration repeats 'she had been' across scenes 5, 7",
+    "narration repeats 'after her death' across scenes 6, 8"
+  ],
+  "first_scene_seconds": 10.0,
+  "average_shot_seconds": 5.386666666666666,
+  "generated_images": 62,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/9402c5feec054467e39b8b00c88290775df49a50089f19e117cb79147e34e1bd.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical biography thumbnail of Alice Ball, an illustrative reconstruction. If a reference portrait is supplied, preserve its recognizable facial structure, skin tone and hair; do not restyle or beautify the identity. Do not copy its pose, expression, clothing or studio background. Appearance: . Alice Ball is the dominant subject, framed chest-up or closer, face large and sharp enough to recognise on a phone; age and clothing fit the period of: Ball's critical innovation was developing a method to chemically modify chaulmoogra oil's fatty acids into ethyl esters, making the compound water-soluble and suitable for injection. Dean published details of the work and the findings without acknowledging Ball as the originator or crediting her work. Her name is not mentioned in any of Dean's published works on the chaulmoogra extract, while the name \"the Dean method\" is appended to the technique.. Express defiance through upright posture, a steady natural expression and firm directional light. Steady, natural gaze suited to the emotion. Fill the ENTIRE background, edge to edge, with a layered montage of elements from across Alice Ball's life: chaulmoogra tree; laboratory glass flasks; Honolulu college building; Kalihi Hospital veranda; daguerreotype studio. Every montage element is OUT OF FOCUS -- strong shallow depth of field, soft bokeh and haze, elements overlapping and dissolving into one another; nothing in the background is rendered sharp -- so it reads as the life behind the person, not one scene that happened. Only Alice Ball is in sharp focus. No empty, plain or black areas. Visual concept: Young Black woman chemist in 1915 Hawaii, steady and unsmiling, with the blurred world of her work behind her.. Details: Chest-up portrait of Alice Ball aged about 23, a young Black woman in a high-collared white blouse with hair pinned up, face large and sharp, direct steady gaze with quiet resolve. Behind her, a soft out-of-focus montage: a chaulmoogra tree, glass laboratory flasks, Honolulu college buildings, Kalihi Hospital veranda, a Seattle photographer's studio. Warm tropical light, hazy overlapping layers.. camera: chest-up, eye level, slightly right of centre. lighting: warm window light, teal and amber palette. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alice_Augusta_Ball.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, eye level, slightly right of centre",
+      "lighting": "warm window light, teal and amber palette",
+      "reason": "A steady face in front of her own work makes the viewer ask whose name replaced hers.",
+      "life_elements": [
+        "chaulmoogra tree",
+        "laboratory glass flasks",
+        "Honolulu college building",
+        "Kalihi Hospital veranda",
+        "daguerreotype studio"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [],
+    "resolved": [
+      {
+        "beat_id": "1.7.1",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 1
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 1,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 350.13333333333327,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "No rule of taste broken; this is a suitability answer only."
+        ]
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 62.008,
+        "notes": []
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 76.009,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": [
+          "Split compound sentences s3, s22 and s24 into separate atomic facts. Family background is extracted because the brief says to extract every sentence about the person's life."
+        ]
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Only two source sentences; both are milestone claims, tagged turning_point where the source says 'first'."
+        ]
+      },
+      {
+        "ask": "006-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": [
+          "Facts f61 and f62 are Hollmann's words from the article and are marked for attribution.",
+          "Angle 4 rests only on facts, not on the article's Kalaupapa figures."
+        ]
+      },
+      {
+        "ask": "007-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "Paragraph 22 is only a navigation link ('Related article'); it holds no story, so finds come from the paragraphs around it.",
+          "Paragraphs 6 and 9-10 repeat paragraphs 1-3; finds cite the fuller version."
+        ]
+      },
+      {
+        "ask": "008-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "009-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 144.017,
+        "notes": [
+          "The scene 1 numbers and the bubble-wrap quotation are left untouched: they match the source passages, only the fact IDs are missing, so they go back upstream instead of being cut.",
+          "The scene 8 cuts finish on the name thread (forgotten, recovered, the plaque on her tree) instead of an honours list, and the film now ends in date order: 1970s, 1990s, then 2000.",
+          "Pinned question: the old one borrowed Dean's role ('scaled it up') and framed the credit dispute as two equal sides, which Hollmann's documented rebuttal doesn't support. The replacement is one any viewer can answer from their own life."
+        ]
+      },
+      {
+        "ask": "010-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 46.006,
+        "notes": []
+      },
+      {
+        "ask": "011-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.005,
+        "notes": [
+          "Every sentence checked against the facts and article; none found overstated, unsupported or contradicted.",
+          "Loosest wording, kept as supported: 'went looking for a chemist' (source says Hollmann approached her) and 'with the people who knew it' (Dean is the documented one)."
+        ]
+      },
+      {
+        "ask": "012-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 22.003,
+        "notes": [
+          "Narration's figures (103 years, 8,000 patients, Native Hawaiian majority) are not in the FACTS but are the channel's own numbers and are kept as written; not contradicted.",
+          "No quote added: Hollmann's words are already in scene 7."
+        ]
+      },
+      {
+        "ask": "013-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 38.005,
+        "notes": [
+          "Payoff is scene 7: the film's double thread (the method works / her name is erased) resolves when Hollmann puts 'Miss Ball' back on the method; scene 6 is the medical peak but lands without her name, so it sets up 7.",
+          "physical_description left empty: the facts never describe how she looked; race is stated as identity, not appearance.",
+          "Montage: f46 oil clumping under the skin (concrete opening image), f11 her ethyl ester conversion (capability), f55 the 78 patients discharged (threshold).",
+          "Scene 4 cause of death kept as speculation in the descriptions; doubt stays visible.",
+          "Scene 8 open question is reflective, not a factual claim that other work exists."
+        ]
+      },
+      {
+        "ask": "014-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "Chose paradox: the facts show her name missing from Dean's works and the technique called the Dean method.",
+          "HIS NAME avoids naming Dean, so the film answers who.",
+          "Lopsided uses 4 words, with the number 78 from the 1920 report."
+        ]
+      },
+      {
+        "ask": "015-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.003,
+        "notes": [
+          "Moment 3 is set after Ball's death (1916), in the early 1920s, so she is shown only as an absent presence (empty stool, hanging lab coat) to avoid implying a continuous incident with moments 1 and 2.",
+          "No faces in close-up: back three-quarter, profile in shadow and over-shoulder framings, per montage rules. Ball's age is not stated, since the line gives only 'young'."
+        ]
+      },
+      {
+        "ask": "016-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The line has no role, nickname or feat in it, so the only cut is the middle name; that keeps the name and the reveal and fits in 5 words."
+        ]
+      },
+      {
+        "ask": "017-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "018-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "019-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.002,
+        "notes": []
+      },
+      {
+        "ask": "020-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Alice Ball: the source's first statement is 'a Black American chemist'. James Ball Sr.: 'one of the first Black Americans to make use of daguerreotype'. The source states no heritage for Dean, Hollmann, Takara, Ali or Dehn, so they are omitted."
+        ]
+      },
+      {
+        "ask": "021-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "The source states only one lasting condition for any listed person: arthritis for James Ball Sr. It does not say how arthritis would show in a picture, and I did not add that from outside knowledge. So I left him out. Ball's fatal illness is a cause of death and does not count."
+        ]
+      },
+      {
+        "ask": "022-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 432.047,
+        "notes": [
+          "3.4 runs 22 words and 7.6 is a whole quotation: both kept whole so the chemistry step and the quote are not cut mid-thought.",
+          "Scene 3 reuses 1.5 and 1.1 as callbacks: the oil and the failed injection the film already showed.",
+          "Opening leads with the failed injection as a telling detail, no patient wound shown.",
+          "Hypotheses (gas mask, chlorine) are shown as pressure and setting, never as the event itself."
+        ]
+      },
+      {
+        "ask": "023-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "2.9: dropped f43 (not in scene pool); kava garden built from f38 alone.",
+          "5.8: cited only f74 (the report naming Hollmann, not Ball); dropped f73 since 1921 and 2004 cannot share one moment.",
+          "6.8: f50 is outside this scene's pool; the empty bench is staged as aftermath of the 1920 discharges (f55), with the death carried by narration."
+        ]
+      },
+      {
+        "ask": "024-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": []
+      },
+      {
+        "ask": "025-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": []
+      },
+      {
+        "ask": "026-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 80.009,
+        "notes": [
+          "2.10 stays at her bench but now grinds kava root; 7.10 and 8.6 become document and book objects so the woman at the bench is not repeated.",
+          "4.1 moves to the Honolulu wharf (f67, left for Seattle for treatment); 4.4 uses an empty Seattle street because no fact places her death in a home; 4.6 is the certificate as object, doubt kept.",
+          "6.8 shows Kalihi's gate and iron beds; 7.5 and 7.6 become apparatus contrasts (complicated vacuum glassware vs simple clinic table) so the desk-and-pen picture appears only in 7.1."
+        ]
+      },
+      {
+        "ask": "027-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": []
+      },
+      {
+        "ask": "028-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "029-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "030-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "031-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "032-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "033-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": [
+          "No file clearly shows what a beat names. The Kalihi portrait (a6) is Dr. Edward Hoffman in 1866, not Hollmann or the 1920 hospital. The leprosy images are from other places and eras (Almora, Suriname, a 16th-century print), not Kalaupapa or Ball's work. The two film clips are modern political footage. All were left out."
+        ]
+      },
+      {
+        "ask": "034-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": [
+          "Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.",
+          "Pinned question is repeated as the description's closing line only, not as a separate comment."
+        ]
+      },
+      {
+        "ask": "035-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.006,
+        "notes": []
+      },
+      {
+        "ask": "036-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": [
+          "Weighing shots otherwise left plain; most others left to house treatment."
+        ]
+      },
+      {
+        "ask": "037-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": [
+          "Both repairs keep one native animation and drop the overlapping callouts."
+        ]
+      },
+      {
+        "ask": "038-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 66.009,
+        "notes": [
+          "Scene 1 card: shown as its fitting rows only (Swallowed, On the skin). Scene 3 card: dropped, no rows fit within 16 s; the diagram on scene-3-1#3 carries the contrast.",
+          "No retakes: pictures fit their words and era. No handovers: no pair continues the same detail, so cuts stay.",
+          "Scene 4 death and age, and scene 6 'dead for more than three years', get dissolves and no graphics (feeling beats). The scene-4-1#2 '24' graphic stays as already planned.",
+          "Intro left as planned."
+        ]
+      },
+      {
+        "ask": "039-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The only rejected effect was a story year on scene-7-1#0, because the year is spoken too late in the shot to read. The ask doesn't include the narration or word timings, so I can't correct it without guessing at a word or a timing. I left the shot plain."
+        ]
+      },
+      {
+        "ask": "040-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.005,
+        "notes": []
+      },
+      {
+        "ask": "041-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 24.003,
+        "notes": []
+      },
+      {
+        "ask": "042-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 26.015,
+        "notes": [
+          "Closure: Hollmann's quote is the Short's verdict on the hook's injustice, so the result lands on the last beat. No honest loop bridge leads back into the opening line.",
+          "Opening emotion is serious, not angry: the hook states an omission the sources document, and the facts don't give Dean's motive.",
+          "Beat 5's quote stays in ordinary captions with impact treatment and no payoff card, so every spoken word, including the negation, stays visible."
+        ]
+      },
+      {
+        "ask": "043-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 44.015,
+        "notes": [
+          "short.2.1: the inherited card showed an unnamed worker with a syringe; the line names Alice Ball, so I show her (aged 23) carrying vials, with no syringe or patients.",
+          "Dean's and Hollmann's ages are not in the facts, so they are shown only as adults; Hollmann is seen from behind.",
+          "Pictures of Dean's office and the loading platform are illustrative, not archival."
+        ]
+      },
+      {
+        "ask": "044-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.003,
+        "notes": [
+          "No retakes: all pictures passed review and fit their words; shot 3.1 shows only hands for the advisor's name, but the name is spoken and a retake would risk a repeat of the neighbouring portraits.",
+          "No animations were offered, and no custom shot was used because no text beyond the narration is needed."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.007,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.616,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.702,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.883,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.241,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.553,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.498,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.035,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.12,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.1,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.766,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.161,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.531,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.793,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.967,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.767,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.168,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.783,
+        "success": true
+      }
+    ],
+    "answered": 44,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2106.949,
+  "peak_rss_mib": 3066.39453125,
+  "video_retention_days": 14,
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 350.5,
+    "still_share": 0.28,
+    "blank": [
+      {
+        "from": 41.0,
+        "to": 42.0,
+        "scene": "scene-1-1"
+      }
+    ],
+    "frozen": [
+      {
+        "from": 334.0,
+        "to": 344.5,
+        "scene": "outro"
+      }
+    ]
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 97,
+  "short_story_warnings": [
+    "Short picture short.2.2: removed unsupported age"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 36.8,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 78,
+        "cached": 0,
+        "billable": 78,
+        "usd": 0.3744000000000006,
+        "unpriced": 0
+      }
+    ],
+    "images": 78,
+    "billable_images": 78,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.3744,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 20.124,
+    "scene_images": 226.394,
+    "picture_review": 77.012,
+    "final_cut": 87.548,
+    "main_render": 257.757,
+    "short_teaser_build": 437.182,
+    "kit_pack": 0.082
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2099,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2349,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
+}

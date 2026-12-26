@@ -1,0 +1,2438 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Alice Ball",
+  "narration": "Her advisor published her leprosy treatment without her name. Alice Ball, a young chemist in Hawaiʻi, made an old leprosy oil injectable. She died at 24, unpublished. Her advisor, Arthur L. Dean, ran more trials and published the work. Her name wasn't in it. The technique became the Dean method. But in 1922, the surgeon who'd brought her the problem, Harry T. Hollmann, called it the Ball method, all through his paper. On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.1",
+        "5.6"
+      ],
+      "narration": "Her advisor published her leprosy treatment without her name.",
+      "source_narration": "Her advisor published her leprosy treatment without her name.",
+      "audio_start": 0.109625,
+      "audio_end": 3.089625,
+      "actual_seconds": 2.98,
+      "estimated_seconds": 2.98,
+      "short_role": "hook",
+      "emphasis_word": "without",
+      "beat": {
+        "n": 1,
+        "narration": "Her advisor published her leprosy treatment without her name.",
+        "fact_ids": [
+          "f51",
+          "f53",
+          "f54"
+        ],
+        "source_beat_ids": [
+          "5.1",
+          "5.6"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "without",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 61
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "2.10",
+        "2.11",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "4.11",
+        "4.4",
+        "4.5",
+        "8.5",
+        "8.6"
+      ],
+      "narration": "Alice Ball, a young chemist in Hawaiʻi, made an old leprosy oil injectable. She died at 24, unpublished.",
+      "source_narration": "Alice Ball, a young chemist in Hawaiʻi, made an old leprosy oil injectable. She died at 24, unpublished.",
+      "audio_start": 3.929625,
+      "audio_end": 11.919625,
+      "actual_seconds": 7.99,
+      "estimated_seconds": 7.99,
+      "short_role": "context",
+      "emphasis_word": "24",
+      "beat": {
+        "n": 2,
+        "narration": "Alice Ball, a young chemist in Hawaiʻi, made an old leprosy oil injectable. She died at 24, unpublished.",
+        "fact_ids": [
+          "f65",
+          "f7",
+          "f9",
+          "f11",
+          "f56",
+          "f89",
+          "f14",
+          "f50",
+          "f66"
+        ],
+        "source_beat_ids": [
+          "2.10",
+          "2.11",
+          "3.1",
+          "3.2",
+          "3.3",
+          "3.4",
+          "3.5",
+          "3.6",
+          "3.7",
+          "4.11",
+          "4.4",
+          "4.5",
+          "8.5",
+          "8.6"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "24",
+        "caption_treatment": "standard",
+        "start_char": 62,
+        "end_char": 166
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "5.1",
+        "5.4",
+        "5.6",
+        "5.9"
+      ],
+      "narration": "Her advisor, Arthur L. Dean, ran more trials and published the work. Her name wasn't in it. The technique became the Dean method.",
+      "source_narration": "Her advisor, Arthur L. Dean, ran more trials and published the work. Her name wasn't in it. The technique became the Dean method.",
+      "audio_start": 12.087875,
+      "audio_end": 20.937875,
+      "actual_seconds": 8.849999999999998,
+      "estimated_seconds": 8.849999999999998,
+      "short_role": "pressure",
+      "emphasis_word": "Dean",
+      "beat": {
+        "n": 3,
+        "narration": "Her advisor, Arthur L. Dean, ran more trials and published the work. Her name wasn't in it. The technique became the Dean method.",
+        "fact_ids": [
+          "f51",
+          "f52",
+          "f53",
+          "f54"
+        ],
+        "source_beat_ids": [
+          "5.1",
+          "5.4",
+          "5.6",
+          "5.9"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "Dean",
+        "caption_treatment": "standard",
+        "start_char": 167,
+        "end_char": 296
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "1.10",
+        "2.12",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "narration": "But in 1922, the surgeon who'd brought her the problem, Harry T. Hollmann, called it the Ball method, all through his paper.",
+      "source_narration": "But in 1922, the surgeon who'd brought her the problem, Harry T. Hollmann, called it the Ball method, all through his paper.",
+      "audio_start": 21.387875,
+      "audio_end": 30.077875,
+      "actual_seconds": 8.689999999999998,
+      "estimated_seconds": 8.689999999999998,
+      "short_role": "action",
+      "emphasis_word": "Ball",
+      "beat": {
+        "n": 4,
+        "narration": "But in 1922, the surgeon who'd brought her the problem, Harry T. Hollmann, called it the Ball method, all through his paper.",
+        "fact_ids": [
+          "f39",
+          "f44",
+          "f58",
+          "f59",
+          "f71"
+        ],
+        "source_beat_ids": [
+          "1.10",
+          "2.12",
+          "7.1",
+          "7.2",
+          "7.3"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "Ball",
+        "caption_treatment": "standard",
+        "start_char": 297,
+        "end_char": 421
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "7.4",
+        "7.5",
+        "7.6"
+      ],
+      "narration": "On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"",
+      "source_narration": "On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"",
+      "audio_start": 30.197875,
+      "audio_end": 38.487875,
+      "actual_seconds": 8.290000000000003,
+      "estimated_seconds": 8.290000000000003,
+      "short_role": "micro_payoff",
+      "emphasis_word": "whatsoever",
+      "beat": {
+        "n": 5,
+        "narration": "On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"",
+        "fact_ids": [
+          "f60",
+          "f61"
+        ],
+        "source_beat_ids": [
+          "7.4",
+          "7.5",
+          "7.6"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "whatsoever",
+        "caption_treatment": "impact",
+        "start_char": 422,
+        "end_char": 559
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1",
+        "5.6"
+      ],
+      "longform_beat_id": "5.6",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/11525d9a0eabdcf5db700b8ca566b4d589bf0cde1edc96662eb66c75b2c9572c.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "an advisor writes up the work at his desk, pen moving across a page beside a stack of pages",
+        "supported_setting": "college dean's office, 1910s-1920s",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Arthur L. Dean, the advisor, an adult man in a period suit, writing at the desk (illustrative scene)"
+          }
+        ],
+        "must_show": [
+          "man writing",
+          "stack of blank pages",
+          "face and writing hand inside centre frame"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a second name",
+          "any woman",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1916,
+          "end_year": 1920,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f51",
+          "f53",
+          "f54"
+        ],
+        "event_fact_ids": [
+          "f51",
+          "f53",
+          "f54"
+        ]
+      },
+      "continuity_id": "continuity_25",
+      "fact_ids": [
+        "f51",
+        "f53",
+        "f54"
+      ],
+      "narration_excerpt": "Her advisor published her leprosy treatment without her name.",
+      "start_char": 0,
+      "end_char": 61,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a name being left out",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a wood-panelled college dean's office in 1910s Hawaii, a man in a dark period suit and waistcoat sits writing with a fountain pen at a large desk, his face and writing hand centred in warm window light. A tall stack of blank pages rests beside him. Shallow depth of field, quiet and serious mood, room around the subject for a slow opening zoom. Dean is Arthur L. Dean. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.98,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.109625,
+      "source_audio_end": 3.089625,
+      "emphasis_word": "without",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.6",
+        "place": "the dean's office, 1921",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A person in formal dark clothing sits writing at a wooden desk under a lamp, a neat stack of finished pages at one side and a pen in hand, the shelves behind them and the rest of the office in shadow.",
+        "fact_ids": [
+          "f53",
+          "f54"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_25",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Dean writing at the desk"
+          }
+        ],
+        "supported_action": "writing up the work",
+        "supported_setting": "dean's office",
+        "must_show": [
+          "person writing",
+          "stack of pages"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a second name"
+        ],
+        "visual_tension": "a name being left out",
+        "visual_change": "from production to authorship",
+        "composition_hook": "figure bent over the desk, shadow behind",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f53",
+          "f54"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_003",
+          "name": "Arthur L. Dean",
+          "role_summary": "graduate study advisor who continued her work and published it without crediting her (context only; wardrobe comes from the scene, not this role)",
+          "role_in_beat": "Arthur L. Dean, the advisor, an adult man in a period suit, writing at the desk (illustrative scene)"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A person in formal dark clothing sits writing at a wooden desk under a lamp, a neat stack of finished pages at one side and a pen in hand, the shelves behind them and the rest of the office in shadow. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/11525d9a0eabdcf5db700b8ca566b4d589bf0cde1edc96662eb66c75b2c9572c.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/f8291f30a7cd915988054832775abdbd8bd374ae720cc36bb2f53cb1ebc8dc17.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a wood-panelled college dean's office in 1910s Hawaii, a man in a dark period suit and waistcoat sits writing with a fountain pen at a large desk, his face and writing hand centred in warm window light. A tall stack of blank pages rests beside him. Shallow depth of field, quiet and serious mood, room around the subject for a slow opening zoom. Dean is Arthur L. Dean. Must show: man writing; stack of blank pages; face and writing hand inside centre frame. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed",
+      "flash_reveal": {
+        "seconds": 0.9,
+        "zoom": 1.6,
+        "zoom_seconds": 0.34,
+        "anchor_y": 0.4,
+        "smear_seconds": 0.16,
+        "smear": 0.3,
+        "focus_seconds": 0.6,
+        "defocus_px": 36.0,
+        "exposure": 0.55,
+        "lift": 40.0,
+        "flash_peak": 0.12,
+        "flash_hold": 0.28,
+        "sweep_seconds": 0.34,
+        "sweep": 0.08,
+        "black_frames": 1,
+        "fps": 30
+      }
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "2.10",
+        "2.11",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "4.11",
+        "4.4",
+        "4.5",
+        "8.5",
+        "8.6"
+      ],
+      "longform_beat_id": "3.5",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/65bac1c8a157f99a6d26856e8b1f7f4f1ee9873c744f58b8cc147ca8d6624c93.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a young woman chemist walks along a college walkway carrying a tray of glass vials",
+        "supported_setting": "College of Hawai'i walkway, c. 1915-1916",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Alice Ball, aged 23, young chemist at the College of Hawai'i, carrying a tray of vials (illustrative)"
+          }
+        ],
+        "must_show": [
+          "young Black woman chemist",
+          "tray of vials",
+          "college building walkway with tropical light"
+        ],
+        "must_not_show": [
+          "patients",
+          "readable labels",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 1915,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f7"
+        ],
+        "event_fact_ids": [
+          "f7"
+        ]
+      },
+      "continuity_id": "continuity_14",
+      "fact_ids": [
+        "f7"
+      ],
+      "narration_excerpt": "Alice Ball, a young chemist in Hawaiʻi,",
+      "start_char": 62,
+      "end_char": 101,
+      "subject_class": "object",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "the new liquid leaving the bench",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A young Black American woman aged 23, hair pinned up, in a long-sleeved white blouse and long dark skirt of 1915, walks along a covered walkway of a Hawaiian college building, carrying a wooden tray of small glass vials in both hands. Soft tropical morning light, palms blurred behind, her face and the tray clearly visible in the centre frame. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.9599999999999995,
+      "timeline_start": 2.98,
+      "source_audio_start": 3.929625,
+      "source_audio_end": 6.889625,
+      "emphasis_word": "24",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.5",
+        "place": "covered walkway of the College chemistry building",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": "compare",
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Along a sunlit covered wooden walkway, a person in a white coat carries a tray of small glass vials and one glass syringe filled with clear pale liquid, palms visible beyond the posts, with calm empty space on the left of the frame.",
+        "fact_ids": [
+          "f56",
+          "f11"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_14",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an unnamed worker carrying the tray of vials"
+          }
+        ],
+        "supported_action": "carrying a tray with a syringe of clear liquid",
+        "supported_setting": "college building walkway",
+        "must_show": [
+          "syringe of clear liquid",
+          "tray of vials"
+        ],
+        "may_stage": [
+          "palms"
+        ],
+        "must_not_show": [
+          "patients",
+          "readable labels"
+        ],
+        "visual_tension": "the new liquid leaving the bench",
+        "visual_change": "out of the lab to the walkway",
+        "composition_hook": "tray right, open space left",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f56",
+          "f11"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Alice Ball",
+          "role_summary": "documentary subject: Black American chemist who developed the Ball Method, making chaulmoogra oil water-soluble and injectable as an effective treatment for Hansen's disease (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "age_display": "about 22-23",
+          "life_stage": "adult",
+          "appearance_reference": "a Black American woman",
+          "role_in_beat": "Alice Ball, aged 23, young chemist at the College of Hawai'i, carrying a tray of vials (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. On a covered veranda walkway with painted wooden posts and a tiled floor, a worker in a long dark skirt and white blouse, shown from the shoulders down, carries a tray on the right of the frame. On the tray sit a row of small closed vials and a glass syringe of clear liquid. Palms stand beyond the posts in even daylight. The left half is open empty tiled walkway. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/65bac1c8a157f99a6d26856e8b1f7f4f1ee9873c744f58b8cc147ca8d6624c93.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/ebf5de2baefc392046d02948d79acc84ae843284ea52390de0383252f210dc6b.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A young Black American woman aged 23, hair pinned up, in a long-sleeved white blouse and long dark skirt of 1915, walks along a covered walkway of a Hawaiian college building, carrying a wooden tray of small glass vials in both hands. Soft tropical morning light, palms blurred behind, her face and the tray clearly visible in the centre frame. Must show: young Black woman chemist; tray of vials; college building walkway with tropical light. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "2.10",
+        "2.11",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "4.11",
+        "4.4",
+        "4.5",
+        "8.5",
+        "8.6"
+      ],
+      "longform_beat_id": "3.6",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/aa74dae73f33d128f2c512aa00b454d60e3b758902bd45e35634128b4dbc14d1.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "holding up a beaker of the new clear liquid",
+        "supported_setting": "college building walkway, Hawai'i",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Alice Ball, aged 23, holding the beaker"
+          }
+        ],
+        "must_show": [
+          "woman with beaker of clear liquid",
+          "open space behind her"
+        ],
+        "must_not_show": [
+          "readable text",
+          "crowd",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f9",
+          "f11",
+          "f89"
+        ],
+        "event_fact_ids": [
+          "f9",
+          "f11",
+          "f89"
+        ]
+      },
+      "continuity_id": "continuity_14",
+      "fact_ids": [
+        "f9",
+        "f11",
+        "f89"
+      ],
+      "narration_excerpt": "made an old leprosy oil injectable.",
+      "start_char": 102,
+      "end_char": 137,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "exterior_place",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "quiet achievement against open space",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Alice Ball, a Black American woman in a plain white blouse and long dark skirt of 1915, stands on an open college walkway in Hawai'i and holds a glass beaker of clear liquid at chest height, studying it with quiet focus. Open airy space and soft green hills behind her, warm daylight, face and beaker centred with room around. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.5599999999999996,
+      "timeline_start": 5.9399999999999995,
+      "source_audio_start": 6.889625,
+      "source_audio_end": 9.449625,
+      "emphasis_word": "24",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.6",
+        "place": "covered walkway of the College chemistry building",
+        "camera_angle": "low",
+        "movement": "slow push in",
+        "pause_before": "beat",
+        "atmosphere": null,
+        "focus": "to_person",
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A young Black woman in a long dark skirt, white blouse and apron stands on a covered wooden walkway with a small glass beaker of clear liquid in her hands, palms and open sunlit garden beyond the posts behind her.",
+        "fact_ids": [
+          "f89",
+          "f11"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_14",
+        "visual_job": "show_capability",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Alice Ball, aged 23, holding the beaker"
+          }
+        ],
+        "supported_action": "holding a beaker of the new liquid",
+        "supported_setting": "college building walkway",
+        "must_show": [
+          "woman with beaker",
+          "open space behind her"
+        ],
+        "may_stage": [
+          "palms"
+        ],
+        "must_not_show": [
+          "readable text",
+          "crowd"
+        ],
+        "visual_tension": "quiet achievement against open space",
+        "visual_change": "the person, face to us",
+        "composition_hook": "figure centre-left, space behind",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f89",
+          "f11"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Alice Ball",
+          "role_summary": "documentary subject: Black American chemist who developed the Ball Method, making chaulmoogra oil water-soluble and injectable as an effective treatment for Hansen's disease (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "female",
+          "appearance_reference": "a Black American woman",
+          "role_in_beat": "Alice Ball, aged 23, holding the beaker"
+        }
+      ],
+      "film_visual_prompt": "Seen from a low angle, looking up. Alice Ball, a Black American woman, stands left of centre on a covered veranda walkway, facing us, in a long dark skirt and white blouse. She holds a glass beaker of clear liquid at chest height. Behind her, a wide stretch of empty tiled floor, painted wooden posts and distant palms sit soft and out of focus in even daylight. Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/aa74dae73f33d128f2c512aa00b454d60e3b758902bd45e35634128b4dbc14d1.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/4c78d4211fb72b14facdf9e4a8044cae792e90dbf54d22731188fdf1c71fc3ff.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Alice Ball, a Black American woman in a plain white blouse and long dark skirt of 1915, stands on an open college walkway in Hawai'i and holds a glass beaker of clear liquid at chest height, studying it with quiet focus. Open airy space and soft green hills behind her, warm daylight, face and beaker centred with room around. Must show: woman with beaker of clear liquid; open space behind her. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.3",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "2.10",
+        "2.11",
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.6",
+        "3.7",
+        "4.11",
+        "4.4",
+        "4.5",
+        "8.5",
+        "8.6"
+      ],
+      "longform_beat_id": "4.5",
+      "source_asset_id": "short.2.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a closed notebook and tied papers lie unpublished on a lab bench",
+        "supported_setting": "college chemistry laboratory, 1916-1917",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "closed notebook",
+          "bundle of papers tied with string",
+          "still laboratory glassware"
+        ],
+        "must_not_show": [
+          "readable text",
+          "people",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1916,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f14",
+          "f50",
+          "f66"
+        ],
+        "event_fact_ids": [
+          "f14",
+          "f50",
+          "f66"
+        ]
+      },
+      "continuity_id": "continuity_13",
+      "fact_ids": [
+        "f14",
+        "f50",
+        "f66"
+      ],
+      "narration_excerpt": "She died at 24, unpublished.",
+      "start_char": 138,
+      "end_char": 166,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "loss",
+      "emotional_evidence": "finished work still unseen",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. On a worn wooden bench in an empty 1910s college chemistry laboratory, a closed cloth-bound notebook rests beside a bundle of loose papers tied with string. A few glass flasks stand still behind them. Quiet, melancholy afternoon light through a tall window, dust in the air, objects centred in frame, no people. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 2.4700000000000006,
+      "timeline_start": 8.5,
+      "source_audio_start": 9.449625,
+      "source_audio_end": 11.919625,
+      "emphasis_word": "24",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.5",
+        "place": "College of Hawaii chemistry laboratory",
+        "camera_angle": "overhead",
+        "movement": "static",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Seen from above, a closed cloth-bound laboratory notebook and a loose stack of papers tied with string lie on a wooden bench beside an empty flask, a single beam of window light across the bench.",
+        "fact_ids": [
+          "f14",
+          "f50"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_13",
+        "visual_job": "callback",
+        "supported_subjects": [],
+        "supported_action": "unpublished work lies closed",
+        "supported_setting": "college chemistry laboratory",
+        "must_show": [
+          "closed notebook",
+          "tied papers"
+        ],
+        "may_stage": [
+          "empty flask"
+        ],
+        "must_not_show": [
+          "readable text"
+        ],
+        "visual_tension": "finished work still unseen",
+        "visual_change": "callback to the unpublished record",
+        "composition_hook": "notebook centre",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "loss",
+        "emotional_intensity": 4,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "3.7",
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f14",
+          "f50"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "Seen from directly above. A closed cloth-bound notebook at the centre of a wooden laboratory bench, a bundle of papers tied with string lying beside it. An empty glass flask stands softly out of focus behind. Soft window light falls across the plain cover. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/e6e1354f9dc7eefa737486f20cf0aa1f932f85c25da21f666ead6903badf1166.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. On a worn wooden bench in an empty 1910s college chemistry laboratory, a closed cloth-bound notebook rests beside a bundle of loose papers tied with string. A few glass flasks stand still behind them. Quiet, melancholy afternoon light through a tall window, dust in the air, objects centred in frame, no people. Must show: closed notebook; bundle of papers tied with string; still laboratory glassware. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 692894371,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1",
+        "5.4",
+        "5.6",
+        "5.9"
+      ],
+      "longform_beat_id": "5.4",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/9e341ac2f26883c16c56f71145017176b0339484186f53c6ddc571d039a530b0.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "hands fill small vials from a flask for further trials",
+        "supported_setting": "college chemistry laboratory, c. 1917-1919",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Arthur L. Dean's hands, an adult man in a suit cuff, filling vials (illustrative)"
+          }
+        ],
+        "must_show": [
+          "hands filling vials",
+          "vial rack"
+        ],
+        "must_not_show": [
+          "readable text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 1919,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f51",
+          "f52"
+        ],
+        "event_fact_ids": [
+          "f51",
+          "f52"
+        ]
+      },
+      "continuity_id": "continuity_23",
+      "fact_ids": [
+        "f51",
+        "f52"
+      ],
+      "narration_excerpt": "Her advisor, Arthur L. Dean,",
+      "start_char": 167,
+      "end_char": 195,
+      "subject_class": "process",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "careful work continued by another",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of an adult man's hands in a dark suit sleeve and white cuff, carefully pouring pale oil from a glass flask into small vials held in a wooden rack on a laboratory bench of the 1910s. Warm window light, glass glinting, a few more flasks softly blurred behind, hands and rack centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.5700000000000003,
+      "timeline_start": 10.970000000000002,
+      "source_audio_start": 12.087875,
+      "source_audio_end": 14.657875,
+      "emphasis_word": "Dean",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.4",
+        "place": "College of Hawaii chemistry laboratory",
+        "camera_angle": "straight_on",
+        "movement": "drift left",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "content_prompt": "Hands in formal sleeves fill small glass vials from a flask of pale liquid and set them in a wooden rack of test tubes, a pencil and an open notebook on the bench beside the rack.",
+        "fact_ids": [
+          "f52"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_23",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Dean's hands filling vials"
+          }
+        ],
+        "supported_action": "filling vials for trials",
+        "supported_setting": "college chemistry laboratory",
+        "must_show": [
+          "hands filling vials",
+          "rack"
+        ],
+        "may_stage": [
+          "notebook"
+        ],
+        "must_not_show": [
+          "readable text"
+        ],
+        "visual_tension": "careful work continued by another",
+        "visual_change": "close on the trials",
+        "composition_hook": "rack at centre",
+        "subject_mode": "object",
+        "subject_class": "process",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f52"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_003",
+          "name": "Arthur L. Dean",
+          "role_summary": "graduate study advisor who continued her work and published it without crediting her (context only; wardrobe comes from the scene, not this role)",
+          "role_in_beat": "Arthur L. Dean's hands, an adult man in a suit cuff, filling vials (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. Hands in formal sleeves fill small glass vials from a flask of pale liquid and set them in a wooden rack of test tubes, a pencil and an open notebook on the bench beside the rack. Close view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/9e341ac2f26883c16c56f71145017176b0339484186f53c6ddc571d039a530b0.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/a5856a83155b9aa03b31402369bb97589197131dbc06a3148ef522a67fa1708e.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of an adult man's hands in a dark suit sleeve and white cuff, carefully pouring pale oil from a glass flask into small vials held in a wooden rack on a laboratory bench of the 1910s. Warm window light, glass glinting, a few more flasks softly blurred behind, hands and rack centred. Must show: hands filling vials; vial rack. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1",
+        "5.4",
+        "5.6",
+        "5.9"
+      ],
+      "longform_beat_id": "5.6",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/11525d9a0eabdcf5db700b8ca566b4d589bf0cde1edc96662eb66c75b2c9572c.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "writing up the trial results to publish",
+        "supported_setting": "dean's office",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Arthur L. Dean, an adult man in a period suit, writing at the desk (illustrative)"
+          }
+        ],
+        "must_show": [
+          "man writing",
+          "stack of pages"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a second name",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 1919,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f52",
+          "f53"
+        ],
+        "event_fact_ids": [
+          "f52",
+          "f53"
+        ]
+      },
+      "continuity_id": "continuity_25",
+      "fact_ids": [
+        "f52",
+        "f53"
+      ],
+      "narration_excerpt": "ran more trials and published the work.",
+      "start_char": 196,
+      "end_char": 235,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "a name being left out",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from a slight angle, an adult man in a dark period suit writes steadily with a pen at a dean's desk, a neat stack of blank pages at his elbow and a vial of pale oil beside the inkwell. Warm lamplight, wood panelling, calm concentrated mood, his face and hand clear within the centre of the frame. Dean is Arthur L. Dean. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.599999999999998,
+      "timeline_start": 13.540000000000003,
+      "source_audio_start": 14.657875,
+      "source_audio_end": 17.257875,
+      "emphasis_word": "Dean",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.6",
+        "place": "the dean's office, 1921",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "low_key",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A person in formal dark clothing sits writing at a wooden desk under a lamp, a neat stack of finished pages at one side and a pen in hand, the shelves behind them and the rest of the office in shadow.",
+        "fact_ids": [
+          "f53",
+          "f54"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_25",
+        "visual_job": "show_resistance",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Dean writing at the desk"
+          }
+        ],
+        "supported_action": "writing up the work",
+        "supported_setting": "dean's office",
+        "must_show": [
+          "person writing",
+          "stack of pages"
+        ],
+        "may_stage": [
+          "lamp"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a second name"
+        ],
+        "visual_tension": "a name being left out",
+        "visual_change": "from production to authorship",
+        "composition_hook": "figure bent over the desk, shadow behind",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f53",
+          "f54"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_003",
+          "name": "Arthur L. Dean",
+          "role_summary": "graduate study advisor who continued her work and published it without crediting her (context only; wardrobe comes from the scene, not this role)",
+          "role_in_beat": "Arthur L. Dean, an adult man in a period suit, writing at the desk (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A person in formal dark clothing sits writing at a wooden desk under a lamp, a neat stack of finished pages at one side and a pen in hand, the shelves behind them and the rest of the office in shadow. Medium view. Low-key light, deep shadows. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/11525d9a0eabdcf5db700b8ca566b4d589bf0cde1edc96662eb66c75b2c9572c.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/d8fa42d1fc91462ba05b59a139f7e88e1df01f604291c2af6e522f4a993a7d5f.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from a slight angle, an adult man in a dark period suit writes steadily with a pen at a dean's desk, a neat stack of blank pages at his elbow and a vial of pale oil beside the inkwell. Warm lamplight, wood panelling, calm concentrated mood, his face and hand clear within the centre of the frame. Dean is Arthur L. Dean. Must show: man writing; stack of pages. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1",
+        "5.4",
+        "5.6",
+        "5.9"
+      ],
+      "longform_beat_id": "5.1",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/80f2727a41c80bfda502e0d6fbe81c0d4e413d08156061f37fcf7eb81b024b70.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "standing behind a desk, a finished stack of pages before him",
+        "supported_setting": "dean's office with bookshelves",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Arthur L. Dean, an adult man in a period suit, standing at the desk (illustrative)"
+          }
+        ],
+        "must_show": [
+          "man standing at desk",
+          "bookshelves",
+          "finished stack of pages"
+        ],
+        "must_not_show": [
+          "readable text",
+          "a second person",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1919,
+          "end_year": 1920,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f53",
+          "f54"
+        ],
+        "event_fact_ids": [
+          "f53",
+          "f54"
+        ]
+      },
+      "continuity_id": "continuity_21",
+      "fact_ids": [
+        "f53",
+        "f54"
+      ],
+      "narration_excerpt": "Her name wasn't in it.",
+      "start_char": 236,
+      "end_char": 258,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "authority and desk between",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a dean's office of the early 1920s, an adult man in a dark suit stands behind a broad desk with both hands resting on a finished stack of pages, looking down at them with an unreadable expression. Tall bookshelves rise behind him, cool side light, the figure and desk centred in frame. Dean is Arthur L. Dean. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.8000000000000007,
+      "timeline_start": 16.139999999999997,
+      "source_audio_start": 17.257875,
+      "source_audio_end": 19.057875,
+      "emphasis_word": "Dean",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "push",
+      "transition_seconds": 0.3,
+      "film_visual_card": {
+        "beat_id": "5.1",
+        "place": "College of Hawaii dean's office",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A person in formal dark period clothing stands behind a wooden desk in a book-lined office, one hand resting on a stack of papers, a window with palm leaves behind them and a chemistry flask on the shelf.",
+        "fact_ids": [
+          "f51"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_21",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_003",
+            "role_in_beat": "Arthur L. Dean, the advisor, standing at the desk"
+          }
+        ],
+        "supported_action": "standing behind a desk",
+        "supported_setting": "dean's office",
+        "must_show": [
+          "person at desk",
+          "bookshelves"
+        ],
+        "may_stage": [
+          "palm window"
+        ],
+        "must_not_show": [
+          "readable text",
+          "stated gender"
+        ],
+        "visual_tension": "authority and desk between",
+        "visual_change": "a new character appears",
+        "composition_hook": "figure centred, shelves behind",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f51"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_003",
+          "name": "Arthur L. Dean",
+          "role_summary": "graduate study advisor who continued her work and published it without crediting her (context only; wardrobe comes from the scene, not this role)",
+          "role_in_beat": "Arthur L. Dean, an adult man in a period suit, standing at the desk (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "A person in formal dark period clothing stands behind a wooden desk in a book-lined office, one hand resting on a stack of papers, a window with palm leaves behind them and a chemistry flask on the shelf. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/80f2727a41c80bfda502e0d6fbe81c0d4e413d08156061f37fcf7eb81b024b70.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/f8e9ede85aff1fc2808550afcbd6be122c14eae3e74fe57e392efce5455f219a.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a dean's office of the early 1920s, an adult man in a dark suit stands behind a broad desk with both hands resting on a finished stack of pages, looking down at them with an unreadable expression. Tall bookshelves rise behind him, cool side light, the figure and desk centred in frame. Dean is Arthur L. Dean. Must show: man standing at desk; bookshelves; finished stack of pages. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.4",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "5.1",
+        "5.4",
+        "5.6",
+        "5.9"
+      ],
+      "longform_beat_id": "5.9",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/e2d4c8babb64254d2cfb0c9a1b30012bb5fcd5ff7894c2b86455702436bb15cc.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "workers stack crates of bottled extract",
+        "supported_setting": "loading platform, c. 1919",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed adult workers stacking crates (illustrative)"
+          }
+        ],
+        "must_show": [
+          "crates of glass bottles",
+          "workers stacking"
+        ],
+        "must_not_show": [
+          "readable stencils or labels",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "year",
+          "year": 1919,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f52",
+          "f54"
+        ],
+        "event_fact_ids": [
+          "f52",
+          "f54"
+        ]
+      },
+      "continuity_id": "continuity_27",
+      "fact_ids": [
+        "f52",
+        "f54"
+      ],
+      "narration_excerpt": "The technique became the Dean method.",
+      "start_char": 259,
+      "end_char": 296,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "loss",
+      "emotional_evidence": "her work leaving under another name",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Two unnamed workers in plain 1910s work clothes and caps lift wooden crates packed with small amber glass bottles, stacking them on a sunlit loading platform. Straw packing shows between the bottles. Blank crate sides, tropical light, workers and crates centred, plenty of room around for a slow zoom. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.879999999999999,
+      "timeline_start": 17.94,
+      "source_audio_start": 19.057875,
+      "source_audio_end": 20.937875,
+      "emphasis_word": "Dean",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "5.9",
+        "place": "a college loading platform",
+        "camera_angle": "eye_level",
+        "movement": "pull back",
+        "pause_before": "breath",
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "On a wooden loading platform, workers in plain work clothes lift a straw-packed crate of small glass bottles filled with pale liquid onto a stack of identical crates, a long line of crates stretching into the distance.",
+        "fact_ids": [
+          "f54"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_27",
+        "visual_job": "show_consequence",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "unnamed workers stacking crates"
+          }
+        ],
+        "supported_action": "stacking crates of the extract",
+        "supported_setting": "loading platform",
+        "must_show": [
+          "crates of bottles",
+          "workers"
+        ],
+        "may_stage": [
+          "straw"
+        ],
+        "must_not_show": [
+          "readable stencils or labels"
+        ],
+        "visual_tension": "her work leaving under another name",
+        "visual_change": "out to the world",
+        "composition_hook": "crates lead off to distance",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center",
+        "visual_emotion": "loss",
+        "emotional_intensity": 4,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f54"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "unnamed adult workers stacking crates (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "On a wooden loading platform, workers in plain work clothes lift a straw-packed crate of small glass bottles filled with pale liquid onto a stack of identical crates, a long line of crates stretching into the distance. Wide view. Even light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/e2d4c8babb64254d2cfb0c9a1b30012bb5fcd5ff7894c2b86455702436bb15cc.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/18e36c4c2f02a80b6b32ef81cc8724798000fc090119bc6f4ae2e903f8cd5353.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Two unnamed workers in plain 1910s work clothes and caps lift wooden crates packed with small amber glass bottles, stacking them on a sunlit loading platform. Straw packing shows between the bottles. Blank crate sides, tropical light, workers and crates centred, plenty of room around for a slow zoom. Must show: crates of glass bottles; workers stacking. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 963920530,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.10",
+        "2.12",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "longform_beat_id": "7.2",
+      "source_asset_id": "short.4.1",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a surgeon studies a vial at his desk",
+        "supported_setting": "hospital office, Hawai'i, 1922",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Harry T. Hollmann, an adult surgeon in 1922, seated at the desk, seen from behind (illustrative)"
+          }
+        ],
+        "must_show": [
+          "surgeon at desk seen from behind",
+          "vial held up"
+        ],
+        "must_not_show": [
+          "readable text",
+          "face detail",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1922,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f39",
+          "f44",
+          "f59"
+        ],
+        "event_fact_ids": [
+          "f39",
+          "f44",
+          "f59"
+        ]
+      },
+      "continuity_id": "continuity_01",
+      "fact_ids": [
+        "f39",
+        "f44",
+        "f59"
+      ],
+      "narration_excerpt": "But in 1922, the surgeon who'd brought her the problem,",
+      "start_char": 297,
+      "end_char": 352,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the man who brought the problem",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind, an adult surgeon in a white coat of 1922 sits at a wooden desk in a hospital office in Hawai'i, holding a small glass vial of pale oil up to the window light. Papers and a glass flask rest on the desk. Warm, thoughtful mood, figure and vial centred in frame. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.59,
+      "timeline_start": 19.82,
+      "source_audio_start": 21.387875,
+      "source_audio_end": 24.977875,
+      "emphasis_word": "Ball",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.2",
+        "place": "Kalihi Hospital office, Honolulu",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Over the shoulder of a surgeon in a long white coat seated at a plain wooden desk in a hospital office, a stoppered glass vial of thick amber oil stands among open notebooks, with a screened window onto a veranda beyond.",
+        "fact_ids": [
+          "f59",
+          "f71"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_01",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Hollmann the surgeon seated at the desk, seen from behind"
+          }
+        ],
+        "supported_action": "studying a vial at a desk",
+        "supported_setting": "hospital office",
+        "must_show": [
+          "surgeon at desk",
+          "vial"
+        ],
+        "may_stage": [
+          "notebooks"
+        ],
+        "must_not_show": [
+          "readable text"
+        ],
+        "visual_tension": "the man who brought the problem",
+        "visual_change": "callback to Hollmann at the start",
+        "composition_hook": "figure foreground, vial centre",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "1.10",
+        "editorial_overlay": {
+          "text": "1922",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f59",
+          "f71"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_002",
+          "name": "Harry T. Hollmann",
+          "role_summary": "colleague who approached her to study chaulmoogra oil and later credited her method",
+          "role_in_beat": "Harry T. Hollmann, an adult surgeon in 1922, seated at the desk, seen from behind (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Harry T. Hollmann, a surgeon in a white coat, seated at a desk in a whitewashed wooden hospital office, seen from behind in the foreground. He holds a small brown glass vial up at the centre of the frame, studying it. Notebooks lie closed on the desk. Soft daylight from a side window. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/d5d37772ed346e8d591719255827198ce7d2362a45d55b36c878ee4c81bc8b70.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind, an adult surgeon in a white coat of 1922 sits at a wooden desk in a hospital office in Hawai'i, holding a small glass vial of pale oil up to the window light. Papers and a glass flask rest on the desk. Warm, thoughtful mood, figure and vial centred in frame. Must show: surgeon at desk seen from behind; vial held up. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.10",
+        "2.12",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "longform_beat_id": "7.1",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/55850bd59c5bdc2a34881250ca2692dd954225681a12392de89b18462323b1ed.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "writing at a desk, pen over paper",
+        "supported_setting": "study, 1922",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Harry T. Hollmann, an adult in 1922, writing, seen from behind (illustrative)"
+          }
+        ],
+        "must_show": [
+          "pen over paper",
+          "desk",
+          "figure from behind"
+        ],
+        "must_not_show": [
+          "legible words",
+          "face detail",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1922,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f59",
+          "f71"
+        ],
+        "event_fact_ids": [
+          "f59",
+          "f71"
+        ]
+      },
+      "continuity_id": "continuity_32",
+      "fact_ids": [
+        "f59",
+        "f71"
+      ],
+      "narration_excerpt": "Harry T. Hollmann,",
+      "start_char": 353,
+      "end_char": 371,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "resolve before writing",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind and slightly above, an adult in a plain dark jacket of 1922 sits at a wooden desk in a quiet study, a pen resting over a sheet of blank paper, a lamp glowing beside them. Shelves of books fade into shadow. Hand, pen and paper centred in frame, calm, deliberate mood. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.1799999999999997,
+      "timeline_start": 23.410000000000004,
+      "source_audio_start": 24.977875,
+      "source_audio_end": 27.157875,
+      "emphasis_word": "Ball",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.1",
+        "place": "Hollmann's study, Honolulu",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Over the shoulder of a person in a white coat over shirt and tie at a wooden study desk, a pen is lifted above a sheet of paper, a stack of printed journals at one side and a window with palm leaves ahead.",
+        "fact_ids": [
+          "f58"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_32",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Hollmann writing, seen from behind"
+          }
+        ],
+        "supported_action": "writing at a desk",
+        "supported_setting": "study",
+        "must_show": [
+          "pen over paper",
+          "desk"
+        ],
+        "may_stage": [
+          "journals"
+        ],
+        "must_not_show": [
+          "legible words",
+          "stated gender"
+        ],
+        "visual_tension": "resolve before writing",
+        "visual_change": "into the correcting act",
+        "composition_hook": "shoulder foreground, paper centre",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f58"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_002",
+          "name": "Harry T. Hollmann",
+          "role_summary": "colleague who approached her to study chaulmoogra oil and later credited her method",
+          "role_in_beat": "Harry T. Hollmann, an adult in 1922, writing, seen from behind (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Harry T. Hollmann, seen from behind in a white coat over a shirt and tie, sits at a wooden desk in a study, shoulder large in the foreground. A pen rests just above a sheet of paper at the centre of the desk. Printed journals are stacked at the edge; a window with palms glows softly beyond. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/55850bd59c5bdc2a34881250ca2692dd954225681a12392de89b18462323b1ed.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/5cec0d2e9c2a10eab53a9f0535e19d26a706ffedffd315a8870e134be844055a.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind and slightly above, an adult in a plain dark jacket of 1922 sits at a wooden desk in a quiet study, a pen resting over a sheet of blank paper, a lamp glowing beside them. Shelves of books fade into shadow. Hand, pen and paper centred in frame, calm, deliberate mood. Must show: pen over paper; desk; figure from behind. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.3",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "1.10",
+        "2.12",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "longform_beat_id": "1.10",
+      "source_asset_id": "short.4.3",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a surgeon studies a vial of oil at his desk",
+        "supported_setting": "hospital office, 1922",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Harry T. Hollmann, an adult surgeon in 1922, seated at the desk, seen from behind (illustrative)"
+          }
+        ],
+        "must_show": [
+          "surgeon at desk seen from behind",
+          "vial of oil"
+        ],
+        "must_not_show": [
+          "readable text",
+          "face detail",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1922,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f58",
+          "f59",
+          "f71"
+        ],
+        "event_fact_ids": [
+          "f58",
+          "f59",
+          "f71"
+        ]
+      },
+      "continuity_id": "continuity_01",
+      "fact_ids": [
+        "f58",
+        "f59",
+        "f71"
+      ],
+      "narration_excerpt": "called it the Ball method, all through his paper.",
+      "start_char": 372,
+      "end_char": 421,
+      "subject_class": "person",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "problem set on the desk",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind, an adult surgeon in a white coat of 1922 sits at a desk in a Hawaiian hospital office, a small corked vial of golden oil standing before them next to a stack of blank pages. Late afternoon light through shutters, still and reflective mood, figure and vial centred in frame. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.919999999999998,
+      "timeline_start": 25.589999999999996,
+      "source_audio_start": 27.157875,
+      "source_audio_end": 30.077875,
+      "emphasis_word": "Ball",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "1.10",
+        "place": "Kalihi Hospital office, Honolulu",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Over the shoulder of a surgeon in a long white coat seated at a plain wooden desk in a hospital office, a stoppered glass vial of thick amber oil stands among open notebooks, with a screened window onto a veranda beyond.",
+        "fact_ids": [
+          "f44"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_01",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_002",
+            "role_in_beat": "Hollmann, the surgeon, seated at the desk seen from behind"
+          }
+        ],
+        "supported_action": "studying a vial of oil at a desk",
+        "supported_setting": "hospital office",
+        "must_show": [
+          "surgeon at desk",
+          "vial of oil"
+        ],
+        "may_stage": [
+          "notebooks"
+        ],
+        "must_not_show": [
+          "readable text",
+          "stated gender"
+        ],
+        "visual_tension": "problem set on the desk",
+        "visual_change": "from outdoors back to the hospital",
+        "composition_hook": "figure foreground, vial centre",
+        "subject_mode": "other_person",
+        "subject_class": "person",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f44"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_002",
+          "name": "Harry T. Hollmann",
+          "role_summary": "colleague who approached her to study chaulmoogra oil and later credited her method",
+          "role_in_beat": "Harry T. Hollmann, an adult surgeon in 1922, seated at the desk, seen from behind (illustrative)"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Over the shoulder of a surgeon in a long white coat seated at a plain wooden desk in a hospital office, a stoppered glass vial of thick amber oil stands among open notebooks, with a screened window onto a veranda beyond. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/1a27c11d0f097e54f099882ef448e21bbbbbbbd60747c97f32db5265726afa41.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Seen from behind, an adult surgeon in a white coat of 1922 sits at a desk in a Hawaiian hospital office, a small corked vial of golden oil standing before them next to a stack of blank pages. Late afternoon light through shutters, still and reflective mood, figure and vial centred in frame. Must show: surgeon at desk seen from behind; vial of oil. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 641015282,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "7.4",
+        "7.5",
+        "7.6"
+      ],
+      "longform_beat_id": "7.6",
+      "source_asset_id": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/ad40fc9e731f282cacba094abf855fc43bcc2d365974506d7839e4fe4563df07.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "simple apparatus stands on a clinic table, evoking the original technique in Hollmann's written judgment",
+        "supported_setting": "clinic room, c. 1922",
+        "subject_mode": "object",
+        "supported_subjects": [],
+        "must_show": [
+          "spirit burner",
+          "few flasks"
+        ],
+        "must_not_show": [
+          "readable text",
+          "people",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1922,
+          "end_year": 1932,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f60",
+          "f61"
+        ],
+        "event_fact_ids": [
+          "f60",
+          "f61"
+        ]
+      },
+      "continuity_id": "continuity_34",
+      "fact_ids": [
+        "f60",
+        "f61"
+      ],
+      "narration_excerpt": "On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"",
+      "start_char": 422,
+      "end_char": 559,
+      "subject_class": "object",
+      "subject_mode": "object",
+      "shot_scale": "medium",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "the plain original method",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. On a plain wooden clinic table in an early 1920s Hawaiian clinic room, a small spirit burner with a quiet blue flame heats a round glass flask, with two more simple flasks beside it. Pale light from a shuttered window, bare whitewashed wall behind, no people, apparatus centred with room around for a slow zoom. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.0,
+      "duration": 8.290000000000003,
+      "timeline_start": 28.51,
+      "source_audio_start": 30.197875,
+      "source_audio_end": 38.487875,
+      "emphasis_word": "whatsoever",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.6",
+        "place": "a plain whitewashed clinic room",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "In a plain whitewashed clinic room in 1922, a scrubbed table holds a small spirit burner and a few simple glass flasks, soft light from a window, nothing else, no people.",
+        "fact_ids": [
+          "f61",
+          "f62"
+        ],
+        "event_fact_ids": [
+          "f62"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_34",
+        "visual_job": "show_method",
+        "supported_subjects": [],
+        "supported_action": "simple apparatus on a clinic table",
+        "supported_setting": "clinic room",
+        "must_show": [
+          "spirit burner",
+          "few flasks"
+        ],
+        "may_stage": [
+          "window light"
+        ],
+        "must_not_show": [
+          "readable text",
+          "people"
+        ],
+        "visual_tension": "the plain original method",
+        "visual_change": "from complicated glassware to the simple original",
+        "composition_hook": "burner centre, table below",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 4,
+        "visual_strategy": "quote",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "view_direction": "front"
+      },
+      "resolved_characters": [],
+      "film_visual_prompt": "On a scrubbed wooden table in a plain whitewashed clinic room, a single spirit burner stands at the centre with a few simple glass flasks beside it. The table fills the lower frame, bare and uncluttered. Soft window light falls across the white wall behind. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/ad40fc9e731f282cacba094abf855fc43bcc2d365974506d7839e4fe4563df07.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20261226T032749Z-5be07ec801d7/images/a18d15939627c9afa8036aa27839e36d389c87006338c06e3c0d8bb2fe7192ce.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. On a plain wooden clinic table in an early 1920s Hawaiian clinic room, a small spirit burner with a quiet blue flame heats a round glass flask, with two more simple flasks beside it. Pale light from a shuttered window, bare whitewashed wall behind, no people, apparatus centred with room around for a slow zoom. Must show: spirit burner; few flasks. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 36.8,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Hollmann puts Ball's name back on her method and, in his own words, rejects Dean's claim to have improved it.",
+  "larger_curiosity": "",
+  "word_count": 97,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "Bubble wrap",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "1.6",
+      "1.7",
+      "1.8",
+      "1.9",
+      "1.10",
+      "1.11",
+      "1.12",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8",
+      "2.9",
+      "2.10",
+      "2.11",
+      "2.12",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10",
+      "4.11",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8",
+      "7.9",
+      "7.10",
+      "8.1",
+      "8.2",
+      "8.3",
+      "8.4",
+      "8.5",
+      "8.6"
+    ],
+    "allowed_fact_ids": [
+      "f46",
+      "f10",
+      "f47",
+      "f40",
+      "f44",
+      "f43",
+      "f38",
+      "f23",
+      "f24",
+      "f32",
+      "f33",
+      "f34",
+      "f37",
+      "f7",
+      "f41",
+      "f42",
+      "f39",
+      "f9",
+      "f49",
+      "f11",
+      "f56",
+      "f89",
+      "f50",
+      "f67",
+      "f66",
+      "f14",
+      "f70",
+      "f68",
+      "f69",
+      "f51",
+      "f52",
+      "f53",
+      "f54",
+      "f73",
+      "f74",
+      "f55",
+      "f12",
+      "f13",
+      "f57",
+      "f58",
+      "f59",
+      "f71",
+      "f60",
+      "f62",
+      "f61",
+      "f63",
+      "f64",
+      "f65"
+    ],
+    "micro_payoff": "The problem is clear and physical: the oil cannot get into the body, and patients pay for it with exile.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 12
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 12,
+    "unchecked": [],
+    "failed": [],
+    "remade": []
+  },
+  "director": {
+    "moving_cuts": 1,
+    "retakes": [],
+    "applied": [
+      {
+        "shot_id": "short.2.3",
+        "camera": "hold",
+        "reason": "Quiet line about her death: the empty desk with the unpublished papers is held still."
+      },
+      {
+        "shot_id": "short.3.3",
+        "transition": "push",
+        "reason": "Short beat on the missing name; a push into the next shot gives the turn some weight."
+      },
+      {
+        "shot_id": "short.5.1",
+        "camera": "hold",
+        "reason": "Last shot carries the loop and the long quote; hold the picture still and clean so the words land."
+      },
+      {
+        "shot_id": "short.1.1",
+        "opening": "flash_reveal",
+        "reason": "Clean hook: the advisor writing at his desk matches the words; a brief flash reveal sharpens the first second without touching narration."
+      }
+    ],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "1915",
+    "24",
+    "6",
+    "78"
+  ],
+  "story": {
+    "micro_payoff": "Hollmann puts Ball's name back on her method and, in his own words, rejects Dean's claim to have improved it.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20261226T032749Z-5be07ec801d7_short_01",
+  "source_video_id": "20261226T032749Z-5be07ec801d7",
+  "related_video_target": "pending",
+  "static_end_card": false
+}

@@ -1,5 +1,5 @@
 {
- "status": "running",
+ "status": "ended",
  "stages": [
   "animation_plan",
   "edit_plan",
@@ -477,6 +477,18 @@
     "Dean's and Hollmann's ages are not in the facts, so they are shown only as adults; Hollmann is seen from behind.",
     "Pictures of Dean's office and the loading platform are illustrative, not archival."
    ]
+  },
+  {
+   "ask": "044-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.003,
+   "notes": [
+    "No retakes: all pictures passed review and fit their words; shot 3.1 shows only hands for the advisor's name, but the name is spoken and a retake would risk a repeat of the neighbouring portraits.",
+    "No animations were offered, and no custom shot was used because no text beyond the narration is needed."
+   ]
   }
  ],
  "vision_calls": [
@@ -597,6 +609,13 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.168,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.783,
    "success": true
   }
  ]
