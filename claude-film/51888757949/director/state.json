@@ -242,7 +242,183 @@
    "notes": [
     "The source states only one lasting condition for any listed person: arthritis for James Ball Sr. It does not say how arthritis would show in a picture, and I did not add that from outside knowledge. So I left him out. Ball's fatal illness is a cause of death and does not count."
    ]
+  },
+  {
+   "ask": "022-shot_cards",
+   "stage": "shot_cards",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 432.047,
+   "notes": [
+    "3.4 runs 22 words and 7.6 is a whole quotation: both kept whole so the chemistry step and the quote are not cut mid-thought.",
+    "Scene 3 reuses 1.5 and 1.1 as callbacks: the oil and the failed injection the film already showed.",
+    "Opening leads with the failed injection as a telling detail, no patient wound shown.",
+    "Hypotheses (gas mask, chlorine) are shown as pressure and setting, never as the event itself."
+   ]
+  },
+  {
+   "ask": "023-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "2.9: dropped f43 (not in scene pool); kava garden built from f38 alone.",
+    "5.8: cited only f74 (the report naming Hollmann, not Ball); dropped f73 since 1921 and 2004 cannot share one moment.",
+    "6.8: f50 is outside this scene's pool; the empty bench is staged as aftermath of the 1920 discharges (f55), with the death carried by narration."
+   ]
+  },
+  {
+   "ask": "024-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": []
+  },
+  {
+   "ask": "025-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.007,
+   "notes": []
+  },
+  {
+   "ask": "026-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 80.009,
+   "notes": [
+    "2.10 stays at her bench but now grinds kava root; 7.10 and 8.6 become document and book objects so the woman at the bench is not repeated.",
+    "4.1 moves to the Honolulu wharf (f67, left for Seattle for treatment); 4.4 uses an empty Seattle street because no fact places her death in a home; 4.6 is the certificate as object, doubt kept.",
+    "6.8 shows Kalihi's gate and iron beds; 7.5 and 7.6 become apparatus contrasts (complicated vacuum glassware vs simple clinic table) so the desk-and-pen picture appears only in 7.1."
+   ]
+  },
+  {
+   "ask": "027-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 24.003,
+   "notes": []
+  },
+  {
+   "ask": "028-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "029-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "030-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "031-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
+  },
+  {
+   "ask": "032-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.007,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.616,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.702,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.883,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.241,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.553,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.498,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.035,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.12,
+   "success": true
+  }
+ ]
 }
