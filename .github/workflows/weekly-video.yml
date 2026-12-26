@@ -379,7 +379,7 @@ jobs:
           IDEA_FILE: ${{ steps.idea.outputs.issue && steps.refine.outputs.ready != 'true' && '/tmp/video-output/idea.md' || '' }}
           PACKAGE_ONLY: ${{ inputs.package_only }}
           SHORTS_ONLY: ${{ inputs.shorts_only == true && 'true' || 'false' }}
-          YOUTUBE_RETENTION_DAYS: '14'
+          YOUTUBE_RETENTION_DAYS: '28'
           # Secrets: credentials and personal details.
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}

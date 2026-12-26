@@ -559,7 +559,7 @@ jobs:
         env:
           IDEA_JSON: ${{ github.workspace }}/work/idea.json
           BUILD_TEASER_SHORT: ${{ format('{0}', inputs.build_teaser_short) != 'false' && 'true' || 'false' }}
-          YOUTUBE_RETENTION_DAYS: '14'
+          YOUTUBE_RETENTION_DAYS: '28'
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
           AZURE_TTS_KEY: ${{ secrets.AZURE_TTS_KEY }}
