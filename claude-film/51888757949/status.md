@@ -1,9 +1,9 @@
-# Run status at 2026-12-26 03:18:04 UTC
+# Run status at 2026-12-26 03:23:08 UTC
 
-- Job running for 5m14s
-- Director deadline in 2h39m
-- Director: running, 7 asks answered
-- Waiting asks: none
+- Job running for 10m18s
+- Director deadline in 2h34m
+- Director: running, 8 asks answered
+- Waiting asks: 009-repair (waiting 0m48s)
 
 ## Steps
 **film**: in_progress 
@@ -65,4 +65,9 @@
 2026-12-26 03:17:29Z ask 006-dossier answered after 60s; notes: ["Facts f61 and f62 are Hollmann's words from the article and are marked for attribution.", "Angle 4 rests only on facts, not on the article's Kalaupapa figures."]
 2026-12-26 03:17:29Z ask 007-article_sweep written (16820 chars, 0 attachments); waiting
 2026-12-26 03:18:01Z ask 007-article_sweep answered after 32s; notes: ["Paragraph 22 is only a navigation link ('Related article'); it holds no story, so finds come from the paragraphs around it.", 'Paragraphs 6 and 9-10 repeat paragraphs 1-3; finds cite the fuller version.']
+2026-12-26 03:21:27Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-26 05:57:50Z
+2026-12-26 03:21:27Z ask 008-table_read written (8138 chars, 0 attachments); waiting
+2026-12-26 03:21:43Z ask 008-table_read answered after 16s
+2026-12-26 03:22:20Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-26 05:57:50Z
+2026-12-26 03:22:20Z ask 009-repair written (77015 chars, 0 attachments); waiting
 ```

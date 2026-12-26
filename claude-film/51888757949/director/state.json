@@ -87,6 +87,15 @@
     "Paragraph 22 is only a navigation link ('Related article'); it holds no story, so finds come from the paragraphs around it.",
     "Paragraphs 6 and 9-10 repeat paragraphs 1-3; finds cite the fuller version."
    ]
+  },
+  {
+   "ask": "008-table_read",
+   "stage": "table_read",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
   }
  ],
  "vision_calls": []

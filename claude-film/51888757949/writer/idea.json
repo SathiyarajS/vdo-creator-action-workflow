@@ -6,6 +6,141 @@
   "package_score": 0
  },
  "origin": "director",
+ "hook": "A young chemist made a centuries-old leprosy oil injectable. Then the method got another man's name.",
+ "hook_shape": "feat",
+ "hook_fact_ids": ["f40", "f48", "f65", "f54"],
+ "reveal": "Her name was Alice Augusta Ball.",
+ "reveal_fact_ids": ["f1"],
+ "story_scope": {
+  "scope": "event_sequence",
+  "events": ["Hollmann brings her the chaulmoogra oil problem", "she makes the oil injectable", "she dies at 24, unpublished", "Dean publishes the work without her as the Dean method", "78 patients discharged from Kalihi Hospital", "Hollmann's 1922 paper restores the Ball method", "historians recover her and a plaque goes on the chaulmoogra tree"],
+  "fact_ids": ["f8", "f9", "f10", "f39", "f46", "f47", "f11", "f49", "f12", "f67", "f66", "f50", "f68", "f69", "f70", "f51", "f52", "f53", "f54", "f55", "f13", "f57", "f58", "f59", "f60", "f61", "f62", "f63", "f64", "f65", "f72"],
+  "reason": "The film is one linked run: the oil she fixed, the name it lost when she died, and how her name came back; childhood is kept only to show why Hollmann came to her."
+ },
+ "scenes": [
+  {
+   "title": "Bubble wrap",
+   "narration": "Injected, the oil clumped under the skin. It formed blisters in perfect rows, \"as if the patient's skin had been replaced by bubble wrap.\" Swallowed, its acrid taste often brought on vomiting. On the skin, it was too sticky. Yet this oil, from the seeds of the chaulmoogra tree, was the best treatment available. And in Hawaiʻi, leprosy could mean exile. Over 103 years, more than 8,000 patients were sent to the Kalaupapa peninsula on Molokai, with the expectation that they would die there. Most of them were Native Hawaiians. At Kalihi Hospital, a surgeon named Harry Hollmann wanted help making that oil work. So he went looking for a chemist. The one he found had been taking apart a Pacific root.",
+   "fact_ids": ["f8", "f9", "f10", "f40", "f44", "f45", "f46", "f47"],
+   "source_paragraphs": [11],
+   "visuals": [
+    {"job": "where", "words": "the Kalaupapa peninsula on Molokai", "why": "Exile is a place: a remote peninsula on another island."},
+    {"job": "how_much", "words": "more than 8,000 patients", "why": "The scale of the exile the oil was meant to answer."},
+    {"job": "what_it_said", "words": "replaced by bubble wrap", "why": "The quoted description makes the failed injections visible without showing patients' wounds."}
+   ],
+   "explainer": {"kind": "checklist", "heading": "the best treatment available", "question": "", "rows": [
+     {"text": "Injected", "status": "failed", "note": "blisters", "change": null},
+     {"text": "Swallowed", "status": "failed", "note": "vomiting", "change": null},
+     {"text": "On the skin", "status": "failed", "note": "too sticky", "change": null}
+    ], "pill": "", "why": "Three failed routes, side by side, show why the oil needed a chemist."}
+  },
+  {
+   "title": "The photographer's granddaughter",
+   "narration": "To see why he came to her, go back to Seattle. Alice Ball grew up among photographers. Her grandfather was one of the first Black Americans to use the daguerreotype, printing photographs onto metal plates, and some researchers suggest the family's mercury vapor and silver plates may have drawn her toward chemistry. At the University of Washington she earned two degrees. With her instructor, she published a paper in the Journal of the American Chemical Society. That was rare then for a woman, rarer still for a Black woman. With an offer from Berkeley in hand, she chose the College of Hawaiʻi. There she studied the chemistry of kava, a Polynesian plant. In 1915 she became its first woman and first Black American to earn a master's degree, and its first female chemistry instructor. That plant work brought Hollmann to her.",
+   "fact_ids": ["f21", "f22", "f23", "f24", "f32", "f33", "f34", "f36", "f37", "f38", "f39", "f7", "f41"],
+   "source_paragraphs": [9],
+   "visuals": [
+    {"job": "when", "words": "go back to Seattle", "why": "The film steps back in time and place; the viewer must know where they are."},
+    {"job": "contrast", "words": "Berkeley among them. She chose the College of Hawaiʻi", "why": "The two offers side by side make her choice visible."},
+    {"job": "when", "words": "In 1915", "why": "Her firsts land in one year, just before the oil work."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Into the blood",
+   "narration": "The oil had shown promise for centuries. The trouble was getting it in. Ball's answer came in steps. First, she broke the oil down to free its fatty acids. Then she turned those acids into ethyl esters, a form that kept the oil's healing properties but stayed stable in water. What came out could be injected and absorbed into the bloodstream, instead of clumping under the skin. People had used this oil as medicine since the 1300s, and no one had made a water-soluble form of it. She did. But she had not yet published it.",
+   "fact_ids": ["f9", "f11", "f12", "f48", "f49", "f56", "f89"],
+   "source_paragraphs": [11],
+   "visuals": [
+    {"job": "how_it_worked", "words": "Ball's answer came in steps", "why": "The chemistry is only clear when the viewer sees oil become acids become esters."},
+    {"job": "contrast", "words": "instead of clumping under the skin", "why": "Old injection against new: blisters versus absorption."}
+   ],
+   "explainer": {"kind": "steps", "heading": "Ball's answer", "question": "", "rows": [
+     {"text": "free its fatty acids", "status": "done", "note": "", "change": null},
+     {"text": "ethyl esters", "status": "done", "note": "stable in water", "change": null},
+     {"text": "injected and absorbed", "status": "done", "note": "into the bloodstream", "change": null}
+    ], "pill": "a water-soluble form", "why": "Two chemical steps are hard to follow by ear alone."}
+  },
+  {
+   "title": "Twenty-four",
+   "narration": "Then time ran out. Ball fell ill during her research. A few months before her death, she went home to Seattle for treatment. She died on the last day of 1916. She was twenty-four, and her method was still unpublished. No one knows for certain what killed her. A newspaper the next year suggested chlorine poisoning from teaching in the laboratory. One hypothesis is that she had been showing how to use a gas mask, as the First World War went on in Europe. Her death certificate gives chlorine poisoning only as speculation. Her work stayed behind in Hawaiʻi, with the people who knew it.",
+   "fact_ids": ["f67", "f66", "f14", "f50", "f68", "f69", "f70", "f51"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "when", "words": "the last day of 1916", "why": "The date and her age carry the loss."},
+    {"job": "feeling", "words": "She was twenty-four", "why": "A held picture and silence, no graphic, for her death."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "The Dean method",
+   "narration": "One of those people was her graduate advisor, Arthur Dean, dean of the college and later president of the university. He knew the details of her process. After her death, Dean ran further trials, and by 1919 a college chemistry laboratory was producing the injectable extract in large quantities. But when Dean published the work, he did not credit Ball as its originator. In a 1921 interview, he praised the work of those before him. According to a later researcher, the report names Hollmann and other colleagues, but not Ball. Her name appears in none of Dean's published works on the extract. The technique carried another name: the Dean method.",
+   "fact_ids": ["f51", "f52", "f53", "f54", "f73", "f74"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "who", "words": "her graduate advisor, Arthur Dean", "why": "The viewer must know who Dean was to her."},
+    {"job": "what_it_said", "words": "the Dean method", "why": "The new name on her technique is the film's central injury."},
+    {"job": "contrast", "words": "mentions Hollmann and other colleagues", "why": "Names present against the one name missing."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Seventy-eight",
+   "narration": "Meanwhile, her chemistry was doing its work. In 1920, a Hawaiʻi physician reported in the Journal of the American Medical Association that 78 patients had been discharged from Kalihi Hospital after injections of her modified oil. Health authorities reported that many patients treated this way could return home, instead of staying in lifelong quarantine. It was not a cure. It could not halt the disease for good. But until new drugs arrived in the 1940s, it was the only effective treatment for leprosy there was. People were going home on a method published without her name. She had been dead for more than three years.",
+   "fact_ids": ["f55", "f13", "f57", "f53", "f66"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_much", "words": "78 patients had been discharged", "why": "The number of people released is the payoff of her chemistry."},
+    {"job": "contrast", "words": "return home, instead of staying in lifelong quarantine", "why": "Home against quarantine is what the method changed."},
+    {"job": "feeling", "words": "she had been dead for more than three years", "why": "A held frame lets the irony land."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Miss Ball",
+   "narration": "One man tried to set the record straight. Harry Hollmann, the surgeon who had brought her the problem, published a paper in 1922. All through it, he called the treatment the Ball method. Dean had said his later work refined hers. Hollmann rejected that in plain words: \"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\" Her method, he wrote, would let any physician in any leprosy asylum in the world, with a little study, prepare the treatment, without delicate apparatus. Six years after her death, her name was back on her work.",
+   "fact_ids": ["f58", "f59", "f60", "f61", "f62", "f71"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "what_it_said", "words": "any improvement whatsoever", "why": "Hollmann's own printed words, read on screen, are the turn."},
+    {"job": "contrast", "words": "any physician in any leprosy asylum", "why": "A simple method anywhere against delicate apparatus."},
+    {"job": "when", "words": "in 1922", "why": "Six years after her death; the gap is the point."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "The young chemist",
+   "narration": "Even that paper could not hold her place. She faded from the scientific record, until two University of Hawaiʻi professors, Kathryn Takara and Stanley Ali, found records of her research in the 1970s and worked to have it recognized. In the 1990s, Ali found another trace: a 1932 book, The Samaritans of Molokai, crediting the contributions of a young chemist. That chemist was later identified as Alice Ball. Her name kept travelling. In 2019, a London school of tropical medicine added her name to the top of its building, beside Florence Nightingale and Marie Curie.",
+   "fact_ids": ["f63", "f64", "f65", "f79"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "who", "words": "Kathryn Takara and Stanley Ali", "why": "The people who brought her back stay visible."},
+    {"job": "what_it_said", "words": "a young chemist", "why": "An unnamed chemist in an old book is the clue."},
+    {"job": "who", "words": "beside Florence Nightingale and Marie Curie", "why": "Her name among names the world knows shows how far it came back."}
+   ],
+   "explainer": null
+  }
+ ],
+ "payoff_scene": 7,
+ "closing": "She was twenty-four, and she found how to carry a centuries-old remedy into the blood. In 2000, her university put a plaque on its only chaulmoogra tree, the kind of tree that oil comes from. The name on it is hers.",
+ "closing_fact_ids": ["f66", "f12", "f40", "f72"],
+ "question": "Whose name belongs on a discovery: the person who made it, or the person who scaled it up?",
+ "title": "She Made a Leprosy Medicine Work, Then Died at 24 — Alice Ball",
+ "description": "In Hawaiʻi, a centuries-old leprosy oil blistered under the skin. A young chemist, Alice Ball, found a way to inject it, then died at 24 before she could publish. Her advisor's version became 'the Dean method,' until the surgeon who brought her the problem set the record straight.",
+ "tags": ["Alice Ball", "Ball Method", "chaulmoogra oil", "leprosy", "Hansen's disease", "women in science", "Black history", "chemistry history", "Hawaii history", "Kalaupapa", "forgotten scientists", "documentary"],
+ "thumbnail_text": "HER METHOD. HIS NAME.",
+ "short": {
+  "title": "Her Leprosy Treatment, His Name",
+  "description": "Alice Ball made chaulmoogra oil injectable, then died at 24 before she could publish. Her advisor's version became 'the Dean method', until one surgeon answered in print.",
+  "pinned_comment": "Whose name belongs on a discovery: the person who made it, or the person who scaled it up?",
+  "beats": [
+   {"label": "hook", "narration": "Her advisor published her leprosy treatment without her name.", "fact_ids": ["f53", "f51"]},
+   {"label": "context", "narration": "Alice Ball, a young chemist in Hawaiʻi, made an old leprosy oil injectable. She died at twenty-four, unpublished.", "fact_ids": ["f48", "f40", "f66", "f50"]},
+   {"label": "action", "narration": "Her advisor, Arthur Dean, ran more trials and published the work. Her name wasn't in it. The technique became the Dean method.", "fact_ids": ["f52", "f53", "f54"]},
+   {"label": "pivot", "narration": "But in 1922, the surgeon who'd brought her the problem, Harry Hollmann, called it the Ball method, all through his paper.", "fact_ids": ["f58", "f59"]},
+   {"label": "payoff", "narration": "On Dean's changes, he wrote:\"I cannot see that there is any improvement whatsoever over the original technic as worked out by Miss Ball.\"", "fact_ids": ["f60", "f61"]}
+  ]
+ },
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Alice_Ball",
   "facts": [
