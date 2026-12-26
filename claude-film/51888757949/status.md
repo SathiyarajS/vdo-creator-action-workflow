@@ -1,10 +1,10 @@
-# Run status at 2026-12-26 03:43:22 UTC
+# Run status at 2026-12-26 03:48:25 UTC
 
-- Job running for 30m32s
-- Director deadline in 2h14m
+- Job running for 35m35s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 32 asks answered
-- Waiting asks: none
+- Director: running, 34 asks answered
+- Waiting asks: 035-picture_review (waiting 0m30s)
 
 ## Steps
 **film**: in_progress 
@@ -50,11 +50,6 @@
 
 ## Last director events
 ```
-2026-12-26 03:30:43Z ask 018-narration written (528 chars, 0 attachments); waiting
-2026-12-26 03:30:55Z ask 018-narration answered after 12s
-2026-12-26 03:30:58Z ask 019-character_registry written (14814 chars, 0 attachments); waiting
-2026-12-26 03:31:08Z ask 019-character_registry answered after 10s
-2026-12-26 03:31:08Z ask 020-character_registry written (14996 chars, 0 attachments); waiting
 2026-12-26 03:31:18Z ask 020-character_registry answered after 10s; notes: ["Alice Ball: the source's first statement is 'a Black American chemist'. James Ball Sr.: 'one of the first Black Americans to make use of daguerreotype'. The source states no heritage for Dean, Hollmann, Takara, Ali or Dehn, so they are omitted."]
 2026-12-26 03:31:18Z ask 021-character_registry written (15466 chars, 0 attachments); waiting
 2026-12-26 03:31:28Z ask 021-character_registry answered after 10s; notes: ["The source states only one lasting condition for any listed person: arthritis for James Ball Sr. It does not say how arthritis would show in a picture, and I did not add that from outside knowledge. So I left him out. Ball's fatal illness is a cause of death and does not count."]
@@ -80,21 +75,15 @@
 2026-12-26 03:42:56Z ask 031-prompt_writer answered after 18s
 2026-12-26 03:42:56Z ask 032-prompt_writer written (13623 chars, 0 attachments); waiting
 2026-12-26 03:43:10Z ask 032-prompt_writer answered after 14s
+2026-12-26 03:43:24Z ask 033-archive_match written (19386 chars, 0 attachments); waiting
+2026-12-26 03:43:36Z ask 033-archive_match answered after 12s; notes: ["No file clearly shows what a beat names. The Kalihi portrait (a6) is Dr. Edward Hoffman in 1866, not Hollmann or the 1920 hospital. The leprosy images are from other places and eras (Almora, Suriname, a 16th-century print), not Kalaupapa or Ball's work. The two film clips are modern political footage. All were left out."]
+2026-12-26 03:43:59Z ask 034-metadata written (126959 chars, 0 attachments); waiting
+2026-12-26 03:44:19Z ask 034-metadata answered after 20s; notes: ["Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.", "Pinned question is repeated as the description's closing line only, not as a separate comment."]
+2026-12-26 03:47:55Z ask 035-picture_review written (22054 chars, 6 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2026-12-26 03:28:13,890 INFO Director: ask 012-idea_check answered after 22s; notes: ["Narration's figures (103 years, 8,000 patients, Native Hawaiian majority) are not in the FACTS but are the channel's own numbers and are kept as written; not contradicted.", "No quote added: Hollmann's words are already in scene 7."]
-2026-12-26 03:28:13,908 INFO Director: ask 013-screenplay written (16496 chars, 0 attachments); waiting
-2026-12-26 03:28:51,913 INFO Director: ask 013-screenplay answered after 38s; notes: ["Payoff is scene 7: the film's double thread (the method works / her name is erased) resolves when Hollmann puts 'Miss Ball' back on the method; scene 6 is the medical peak but lands without her name, so it sets up 7.", 'physical_description left empty: the facts never describe how she looked; race is stated as identity, not appearance.', 'Montage: f46 oil clumping under the skin (concrete opening image), f11 her ethyl ester conversion (capability), f55 the 78 patients discharged (threshold).', 'Scene 4 cause of death kept as speculation in the descriptions; doubt stays visible.', 'Scene 8 open question is reflective, not a factual claim that other work exists.']
-2026-12-26 03:28:51,918 INFO Story scope: event_sequence (writer) -- Hollmann brings her the chaulmoogra oil problem; she makes the oil injectable; she dies at 24, unpublished; Dean publishes the work without her as the Dean method; 78 patients discharged from Kalihi Hospital; Hollmann's 1922 paper restores the Ball method; historians recover her and a plaque goes on the chaulmoogra tree -- The film is one linked run: the oil she fixed, the name it lost when she died, and how her name came back; childhood is kept only to show why Hollmann came to her.
-2026-12-26 03:28:52,216 INFO Director: ask 014-poster written (140453 chars, 0 attachments); waiting
-2026-12-26 03:29:24,220 INFO Director: ask 014-poster answered after 32s; notes: ["Chose paradox: the facts show her name missing from Dean's works and the technique called the Dean method.", 'HIS NAME avoids naming Dean, so the film answers who.', 'Lopsided uses 4 words, with the number 78 from the 1920 report.']
-2026-12-26 03:29:25,735 INFO Director: ask 015-montage written (204550 chars, 0 attachments); waiting
-2026-12-26 03:29:51,739 INFO Director: ask 015-montage answered after 26s; notes: ["Moment 3 is set after Ball's death (1916), in the early 1920s, so she is shown only as an absent presence (empty stool, hanging lab coat) to avoid implying a continuous incident with moments 1 and 2.", "No faces in close-up: back three-quarter, profile in shadow and over-shoulder framings, per montage rules. Ball's age is not stated, since the line gives only 'young'."]
-2026-12-26 03:29:51,749 INFO Length plan: 89 ledger facts -> 920 words, 300-360s
-2026-12-26 03:30:04,042 INFO Estimated timings for 2 untimed word(s): knew it
-2026-12-26 03:30:18,365 INFO Director: ask 016-narration written (407 chars, 0 attachments); waiting
 2026-12-26 03:30:26,366 INFO Director: ask 016-narration answered after 8s; notes: ['The line has no role, nickname or feat in it, so the only cut is the middle name; that keeps the name and the reveal and fits in 5 words.']
 2026-12-26 03:30:26,368 INFO Name reveal ran 2.20s; using 'Her name was Alice Ball.'
 2026-12-26 03:30:28,439 INFO Director: ask 017-narration written (528 chars, 0 attachments); waiting
@@ -144,4 +133,15 @@
 2026-12-26 03:43:13,002 INFO Archive search: story terms ['Kalihi Hospital', 'Native Hawaiians', 'Black Americans', 'University of Washington', 'American Chemical Society']
 2026-12-26 03:43:13,512 INFO Archive film search (Native Hawaiians) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
 2026-12-26 03:43:14,158 INFO Archive film search (American Chemical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-26 03:43:24,219 INFO Director: ask 033-archive_match written (19386 chars, 0 attachments); waiting
+2026-12-26 03:43:36,221 INFO Director: ask 033-archive_match answered after 12s; notes: ["No file clearly shows what a beat names. The Kalihi portrait (a6) is Dr. Edward Hoffman in 1866, not Hollmann or the 1920 hospital. The leprosy images are from other places and eras (Almora, Suriname, a 16th-century print), not Kalaupapa or Ball's work. The two film clips are modern political footage. All were left out."]
+2026-12-26 03:43:59,295 INFO Director: ask 034-metadata written (126959 chars, 0 attachments); waiting
+2026-12-26 03:44:19,297 INFO Director: ask 034-metadata answered after 20s; notes: ["Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.", "Pinned question is repeated as the description's closing line only, not as a separate comment."]
+2026-12-26 03:47:17,922 INFO Face detected at (651,79) 205x205
+2026-12-26 03:47:18,151 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:47:31,753 INFO Face detected at (955,143) 222x222
+2026-12-26 03:47:31,968 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:47:45,559 INFO Face detected at (866,129) 215x215
+2026-12-26 03:47:45,670 INFO Face detected at (537,150) 279x279
+2026-12-26 03:47:55,846 INFO Director: ask 035-picture_review written (22054 chars, 6 attachments); waiting
 ```

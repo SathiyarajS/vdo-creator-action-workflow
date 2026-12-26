@@ -64,3 +64,14 @@
 2026-12-26 03:43:13,002 INFO Archive search: story terms ['Kalihi Hospital', 'Native Hawaiians', 'Black Americans', 'University of Washington', 'American Chemical Society']
 2026-12-26 03:43:13,512 INFO Archive film search (Native Hawaiians) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
 2026-12-26 03:43:14,158 INFO Archive film search (American Chemical Society) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-26 03:43:24,219 INFO Director: ask 033-archive_match written (19386 chars, 0 attachments); waiting
+2026-12-26 03:43:36,221 INFO Director: ask 033-archive_match answered after 12s; notes: ["No file clearly shows what a beat names. The Kalihi portrait (a6) is Dr. Edward Hoffman in 1866, not Hollmann or the 1920 hospital. The leprosy images are from other places and eras (Almora, Suriname, a 16th-century print), not Kalaupapa or Ball's work. The two film clips are modern political footage. All were left out."]
+2026-12-26 03:43:59,295 INFO Director: ask 034-metadata written (126959 chars, 0 attachments); waiting
+2026-12-26 03:44:19,297 INFO Director: ask 034-metadata answered after 20s; notes: ["Title uses the question shape about the work, name last; 'method' not 'cure' because the film says it was not curative.", "Pinned question is repeated as the description's closing line only, not as a separate comment."]
+2026-12-26 03:47:17,922 INFO Face detected at (651,79) 205x205
+2026-12-26 03:47:18,151 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:47:31,753 INFO Face detected at (955,143) 222x222
+2026-12-26 03:47:31,968 INFO No face detected; falling back to upper-third framing
+2026-12-26 03:47:45,559 INFO Face detected at (866,129) 215x215
+2026-12-26 03:47:45,670 INFO Face detected at (537,150) 279x279
+2026-12-26 03:47:55,846 INFO Director: ask 035-picture_review written (22054 chars, 6 attachments); waiting
