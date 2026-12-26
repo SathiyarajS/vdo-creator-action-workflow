@@ -1,0 +1,136 @@
+{
+  "enabled": true,
+  "candidates": 12,
+  "proposed": [
+    {
+      "beat": "2.3",
+      "title": "File:President Trump on Stephen A. Smith - Accomplishments for Black Americans.webm",
+      "why": "Words in the narration or cited facts also occur in the file metadata: americans, black"
+    },
+    {
+      "beat": "6.5",
+      "title": "File:Leprosy diagnosis, 16th century.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: disease, leprosy, treatment"
+    },
+    {
+      "beat": "6.3",
+      "title": "File:Edward Hoffman, 1866.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: hospital, kalihi, medical"
+    },
+    {
+      "beat": "2.8",
+      "title": "File:Laying on of hand.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: hand"
+    },
+    {
+      "beat": "5.4",
+      "title": "File:Tissot Drawing 162 Miriam shut out from the camp (Numbers 12 15) for Brunoff 151 La vieille femme au dehors du camp.jpg",
+      "why": "Words in the narration or cited facts also occur in the file metadata: after, death"
+    },
+    {
+      "beat": "2.1",
+      "title": "File:'Blacks for Trump' Rallying Against Indictment.webm",
+      "why": "Words in the narration or cited facts also occur in the file metadata: americans, black"
+    }
+  ],
+  "placed": [],
+  "rejected": [
+    {
+      "beat": "2.3",
+      "title": "File:President Trump on Stephen A. Smith - Accomplishments for Black Americans.webm",
+      "verdict": {
+        "shows": "Four frames show Donald Trump seated in an interview setting, with a U.S. flag, furniture, papers, and a blurred person in one frame.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": true,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The frames depict a modern interview with Donald Trump, not Alice Ball, her grandfather, or a daguerreotype.",
+        "title_card": false
+      }
+    },
+    {
+      "beat": "6.5",
+      "title": "File:Leprosy diagnosis, 16th century.jpg",
+      "verdict": {
+        "shows": "A historical woodcut shows several physicians examining a seated man with visible skin lesions, with a bowl and vessel nearby.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "engraving",
+        "confidence": 0.98,
+        "reason": "The image depicts a historical medical examination, not the claim that treatment could not halt the disease for good, and it is not specifically about Alice Ball."
+      }
+    },
+    {
+      "beat": "6.3",
+      "title": "File:Edward Hoffman, 1866.jpg",
+      "verdict": {
+        "shows": "A black-and-white full-length photograph of a mustached man in a dark suit standing beside an upholstered chair.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.97,
+        "reason": "The image shows a man in a formal portrait, not Alice Ball or the patients and injections described in the narration."
+      }
+    },
+    {
+      "beat": "2.8",
+      "title": "File:Laying on of hand.jpg",
+      "verdict": {
+        "shows": "A photograph of a sculpture depicting a robed priest holding a cross and placing a hand on the head of a kneeling figure.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.93,
+        "reason": "The image shows a priest and kneeling figure, not Alice Ball or a college choice."
+      }
+    },
+    {
+      "beat": "5.4",
+      "title": "File:Tissot Drawing 162 Miriam shut out from the camp (Numbers 12 15) for Brunoff 151 La vieille femme au dehors du camp.jpg",
+      "verdict": {
+        "shows": "A framed pen-and-ink drawing shows a seated, draped figure outside in a sparsely sketched landscape, crossed by a blue diagonal line.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": true,
+        "kind": "drawing",
+        "confidence": 0.94,
+        "reason": "The image depicts a biblical scene, not Alice Ball or further trials; the blue diagonal line appears to be an overlay."
+      }
+    },
+    {
+      "beat": "2.1",
+      "title": "File:'Blacks for Trump' Rallying Against Indictment.webm",
+      "verdict": {
+        "shows": "Four frames show people in “Blacks for Trump” shirts protesting outside a courthouse, with signs, microphones and cameras.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": false,
+        "watermark_or_modern_overlay": true,
+        "kind": "photograph",
+        "confidence": 0.99,
+        "reason": "The frames show a contemporary political protest, not Alice Ball or Seattle; a small VOA logo is visible.",
+        "title_card": false
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 2,
+  "described": 10,
+  "paired_by": "metadata",
+  "final_credits": []
+}
