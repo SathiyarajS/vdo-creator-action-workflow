@@ -1,10 +1,10 @@
-# Run status at 2026-12-26 03:33:14 UTC
+# Run status at 2026-12-26 03:38:18 UTC
 
-- Job running for 20m24s
-- Director deadline in 2h24m
+- Job running for 25m28s
+- Director deadline in 2h19m
 - Film run: running
 - Director: running, 21 asks answered
-- Waiting asks: 022-shot_cards (waiting 1m46s)
+- Waiting asks: 022-shot_cards (waiting 6m50s)
 
 ## Steps
 **film**: in_progress 
