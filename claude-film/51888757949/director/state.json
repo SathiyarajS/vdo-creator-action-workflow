@@ -1,0 +1,93 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-suitability",
+   "stage": "suitability",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "No rule of taste broken; this is a suitability answer only."
+   ]
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 62.008,
+   "notes": []
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 76.009,
+   "notes": []
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": [
+    "Split compound sentences s3, s22 and s24 into separate atomic facts. Family background is extracted because the brief says to extract every sentence about the person's life."
+   ]
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Only two source sentences; both are milestone claims, tagged turning_point where the source says 'first'."
+   ]
+  },
+  {
+   "ask": "006-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 60.007,
+   "notes": [
+    "Facts f61 and f62 are Hollmann's words from the article and are marked for attribution.",
+    "Angle 4 rests only on facts, not on the article's Kalaupapa figures."
+   ]
+  },
+  {
+   "ask": "007-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": [
+    "Paragraph 22 is only a navigation link ('Related article'); it holds no story, so finds come from the paragraphs around it.",
+    "Paragraphs 6 and 9-10 repeat paragraphs 1-3; finds cite the fuller version."
+   ]
+  }
+ ],
+ "vision_calls": []
+}
