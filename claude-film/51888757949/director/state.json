@@ -96,6 +96,40 @@
    "answered": true,
    "seconds": 16.002,
    "notes": []
+  },
+  {
+   "ask": "009-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 144.017,
+   "notes": [
+    "The scene 1 numbers and the bubble-wrap quotation are left untouched: they match the source passages, only the fact IDs are missing, so they go back upstream instead of being cut.",
+    "The scene 8 cuts finish on the name thread (forgotten, recovered, the plaque on her tree) instead of an honours list, and the film now ends in date order: 1970s, 1990s, then 2000.",
+    "Pinned question: the old one borrowed Dean's role ('scaled it up') and framed the credit dispute as two equal sides, which Hollmann's documented rebuttal doesn't support. The replacement is one any viewer can answer from their own life."
+   ]
+  },
+  {
+   "ask": "010-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 46.006,
+   "notes": []
+  },
+  {
+   "ask": "011-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 44.005,
+   "notes": [
+    "Every sentence checked against the facts and article; none found overstated, unsupported or contradicted.",
+    "Loosest wording, kept as supported: 'went looking for a chemist' (source says Hollmann approached her) and 'with the people who knew it' (Dean is the documented one)."
+   ]
   }
  ],
  "vision_calls": []

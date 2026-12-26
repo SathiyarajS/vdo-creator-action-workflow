@@ -1,0 +1,81 @@
+{
+ "round": 2,
+ "max_rounds": 3,
+ "flagged": [],
+ "sentence_check": "done",
+ "clean": true,
+ "length": {
+  "words": 920,
+  "seconds": 380,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 95,
+  "seconds": 38,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": {
+  "scope": "event_sequence",
+  "events": [
+   "Hollmann brings her the chaulmoogra oil problem",
+   "she makes the oil injectable",
+   "she dies at 24, unpublished",
+   "Dean publishes the work without her as the Dean method",
+   "78 patients discharged from Kalihi Hospital",
+   "Hollmann's 1922 paper restores the Ball method",
+   "historians recover her and a plaque goes on the chaulmoogra tree"
+  ],
+  "fact_ids": [
+   "f8",
+   "f9",
+   "f10",
+   "f39",
+   "f46",
+   "f47",
+   "f11",
+   "f49",
+   "f12",
+   "f67",
+   "f66",
+   "f50",
+   "f68",
+   "f69",
+   "f70",
+   "f51",
+   "f52",
+   "f53",
+   "f54",
+   "f55",
+   "f13",
+   "f57",
+   "f58",
+   "f59",
+   "f60",
+   "f61",
+   "f62",
+   "f63",
+   "f64",
+   "f65",
+   "f72"
+  ],
+  "role": "",
+  "reason": "The film is one linked run: the oil she fixed, the name it lost when she died, and how her name came back; childhood is kept only to show why Hollmann came to her.",
+  "source": "writer",
+  "widened": []
+ },
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}
