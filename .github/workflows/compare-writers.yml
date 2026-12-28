@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   request:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       candidate: ${{ steps.request.outputs.candidate }}
       cases: ${{ steps.request.outputs.cases }}
@@ -50,7 +50,7 @@ jobs:
       max-parallel: 2
       matrix:
         case: ${{ fromJSON(needs.request.outputs.cases) }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 45
     steps:
       - name: Check out comparison request and saved proposals
