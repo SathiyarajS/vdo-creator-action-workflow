@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   request:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     outputs:
       baseline: ${{ steps.request.outputs.baseline }}
       candidate: ${{ steps.request.outputs.candidate }}
@@ -79,7 +79,7 @@ jobs:
       max-parallel: 2
       matrix:
         case: ${{ fromJSON(needs.request.outputs.cases) }}
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 40
     steps:
       - name: Check out baseline code
