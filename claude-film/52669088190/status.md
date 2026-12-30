@@ -1,10 +1,10 @@
-# Run status at 2026-12-30 03:43:33 UTC
+# Run status at 2026-12-30 03:48:37 UTC
 
-- Job running for 30m30s
-- Director deadline in 2h14m
+- Job running for 35m34s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 26 asks answered
-- Waiting asks: 027-visual_reviewer (waiting 0m38s)
+- Director: running, 33 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,19 +50,6 @@
 
 ## Last director events
 ```
-2026-12-30 03:29:20Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:29:20Z ask 014-fact_check written (78855 chars, 0 attachments); waiting
-2026-12-30 03:30:34Z ask 014-fact_check answered after 74s; notes: ["Two flags: scene 3 'nobody had broken the law' is absolute; scene 8 King timing ('in the years that followed') is looser than the source's 'more than thirty years later'."]
-2026-12-30 03:30:45Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:30:45Z ask 015-fact_check written (79231 chars, 0 attachments); waiting
-2026-12-30 03:31:45Z ask 015-fact_check answered after 60s; notes: ["Every sentence checked against the facts and article; all are supported. Quotations are accurate, if sometimes trimmed. Minor interpretive phrasing ('wanted' for Patel's suggestion; 'lost its leader' for Dharasana) stays within what the source says."]
-2026-12-30 03:32:14Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:32:16Z ask 016-idea_check written (109407 chars, 0 attachments); waiting
-2026-12-30 03:32:42Z ask 016-idea_check answered after 26s; notes: ['Narration checked against the facts: no contradictions found, so no corrections. Other parts already land, so no further grip edits.', 'Reveal kept: it names the Salt March and already gives the documented 24-day walk to Dandi.', "No quotation added: Gandhi's and Naidu's documented words are already in their scenes."]
-2026-12-30 03:32:42Z ask 017-screenplay written (24517 chars, 0 attachments); waiting
-2026-12-30 03:33:22Z ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
-2026-12-30 03:33:22Z ask 018-poster written (221414 chars, 0 attachments); waiting
-2026-12-30 03:34:02Z ask 018-poster answered after 40s
 2026-12-30 03:34:02Z ask 019-montage written (516679 chars, 0 attachments); waiting
 2026-12-30 03:34:32Z ask 019-montage answered after 30s; notes: ['Image 1 shows the Dandi shoreline as a wide obstacle shot, with the marchers seen only from behind. It carries no face and no invented action.', 'Image 2 follows f112 exactly: Gandhi raises a lump of salty mud after prayer. It is shot from behind, with no facial close-up and no stated age.', 'Image 3 follows f125: millions made salt, so the picture is a wide coast scene of ordinary villagers boiling seawater. It does not relocate to Dandi and adds no later events.']
 2026-12-30 03:35:11Z ask 020-narration written (1952 chars, 0 attachments); waiting
@@ -80,19 +67,23 @@
 2026-12-30 03:42:39Z ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
 2026-12-30 03:42:55Z ask 026-shot_prompts answered after 16s
 2026-12-30 03:42:55Z ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
+2026-12-30 03:44:37Z ask 027-visual_reviewer answered after 102s
+2026-12-30 03:44:37Z ask 028-visual_director written (49324 chars, 0 attachments); waiting
+2026-12-30 03:45:09Z ask 028-visual_director answered after 32s; notes: ['4.3 leaves the interview for the 50,000 gathered at Dandi (f102), so the world-opinion line plays over the multitude, not a second reporter shot.', '4.6 is a deliberate hold of 4.5: the quote is spoken over the raised mud.', '6.9 now shows Sarojini Naidu warning the column (f180), not more hands and feet. 6.11 keeps the hands, so the hands picture appears only there and in 7.3.', '7.9 reuses 7.8: the quote is a hold on the same witness.']
+2026-12-30 03:45:09Z ask 029-prompt_writer written (17946 chars, 0 attachments); waiting
+2026-12-30 03:45:27Z ask 029-prompt_writer answered after 18s
+2026-12-30 03:45:27Z ask 030-prompt_writer written (20923 chars, 0 attachments); waiting
+2026-12-30 03:45:47Z ask 030-prompt_writer answered after 20s
+2026-12-30 03:45:47Z ask 031-prompt_writer written (22484 chars, 0 attachments); waiting
+2026-12-30 03:46:07Z ask 031-prompt_writer answered after 20s
+2026-12-30 03:46:24Z ask 032-archive_match written (28769 chars, 0 attachments); waiting
+2026-12-30 03:46:42Z ask 032-archive_match answered after 18s; notes: ['Left out the collage, undated portrait, and Mithuben Petit crop because no beat is about them. a3 on 3.6 is a looser match: it is a 1930 crowd but its exact place is not stated.']
+2026-12-30 03:47:16Z ask 033-metadata written (183363 chars, 0 attachments); waiting
+2026-12-30 03:47:36Z ask 033-metadata answered after 20s; notes: ['Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit.']
 ```
 
 ## End of the run log
 ```
-2026-12-30 03:32:14,422 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:32:15,147 INFO Run 20261230T033214Z-e4e71a60183e: selected The Salt March
-2026-12-30 03:32:15,617 INFO Verified The Salt March -> Salt March via wikidata Q239344
-2026-12-30 03:32:16,058 INFO Verified source and portrait; generating grounded script
-2026-12-30 03:32:16,064 INFO Director: ask 016-idea_check written (109407 chars, 0 attachments); waiting
-2026-12-30 03:32:42,067 INFO Director: ask 016-idea_check answered after 26s; notes: ['Narration checked against the facts: no contradictions found, so no corrections. Other parts already land, so no further grip edits.', 'Reveal kept: it names the Salt March and already gives the documented 24-day walk to Dandi.', "No quotation added: Gandhi's and Naidu's documented words are already in their scenes."]
-2026-12-30 03:32:42,108 INFO Director: ask 017-screenplay written (24517 chars, 0 attachments); waiting
-2026-12-30 03:33:22,113 INFO Director: ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
-2026-12-30 03:33:22,260 INFO Director: ask 018-poster written (221414 chars, 0 attachments); waiting
 2026-12-30 03:34:02,265 INFO Director: ask 018-poster answered after 40s
 2026-12-30 03:34:02,865 INFO Director: ask 019-montage written (516679 chars, 0 attachments); waiting
 2026-12-30 03:34:32,868 INFO Director: ask 019-montage answered after 30s; notes: ['Image 1 shows the Dandi shoreline as a wide obstacle shot, with the marchers seen only from behind. It carries no face and no invented action.', 'Image 2 follows f112 exactly: Gandhi raises a lump of salty mud after prayer. It is shot from behind, with no facial close-up and no stated age.', 'Image 3 follows f125: millions made salt, so the picture is a wide coast scene of ordinary villagers boiling seawater. It does not relocate to Dandi and adds no later events.']
@@ -115,4 +106,42 @@
 2026-12-30 03:42:39,546 INFO Director: ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
 2026-12-30 03:42:55,549 INFO Director: ask 026-shot_prompts answered after 16s
 2026-12-30 03:42:55,579 INFO Director: ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
+2026-12-30 03:44:37,591 INFO Director: ask 027-visual_reviewer answered after 102s
+2026-12-30 03:44:37,595 INFO Director: ask 028-visual_director written (49324 chars, 0 attachments); waiting
+2026-12-30 03:45:09,598 INFO Director: ask 028-visual_director answered after 32s; notes: ['4.3 leaves the interview for the 50,000 gathered at Dandi (f102), so the world-opinion line plays over the multitude, not a second reporter shot.', '4.6 is a deliberate hold of 4.5: the quote is spoken over the raised mud.', '6.9 now shows Sarojini Naidu warning the column (f180), not more hands and feet. 6.11 keeps the hands, so the hands picture appears only there and in 7.3.', '7.9 reuses 7.8: the quote is a hold on the same witness.']
+2026-12-30 03:45:09,671 INFO Director: ask 029-prompt_writer written (17946 chars, 0 attachments); waiting
+2026-12-30 03:45:27,673 INFO Director: ask 029-prompt_writer answered after 18s
+2026-12-30 03:45:27,676 INFO Director: ask 030-prompt_writer written (20923 chars, 0 attachments); waiting
+2026-12-30 03:45:47,678 INFO Director: ask 030-prompt_writer answered after 20s
+2026-12-30 03:45:47,682 INFO Director: ask 031-prompt_writer written (22484 chars, 0 attachments); waiting
+2026-12-30 03:46:07,684 INFO Director: ask 031-prompt_writer answered after 20s
+2026-12-30 03:46:07,820 INFO Director pauses placed: 12
+2026-12-30 03:46:07,821 WARNING Hook narration runs 7.00s, past the 5.3s planned name reveal
+2026-12-30 03:46:07,830 WARNING Beat 6.7 runs 8.2s and has no usable split point; holding the frame
+2026-12-30 03:46:08,378 INFO Archive search (name 'Salt March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:08,742 INFO Archive search (name 'Dandi March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,083 INFO Archive search (name 'Great Salt March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,373 INFO Archive search (name 'Salt Satyagraha') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,674 INFO Archive search (story 'British Empire') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,160 INFO Archive search (story 'Lord Irwin') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,484 INFO Archive search (story 'Sarojini Naidu') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,551 INFO Archive search (story 'Indian National Congress') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,614 INFO Archive search (story 'Jawaharlal Nehru') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,614 INFO Archive search: story terms ['British Empire', 'Lord Irwin', 'Sarojini Naidu', 'Indian National Congress', 'Jawaharlal Nehru']
+2026-12-30 03:46:10,925 INFO Archive film search (Dandi March) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,028 INFO Archive film search (Great Salt March) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,087 INFO Archive film search (Salt Satyagraha) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,400 INFO Archive film search (British Empire) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,498 INFO Archive film search (Lord Irwin) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,592 INFO Archive film search (Sarojini Naidu) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,679 INFO Archive film search (Indian National Congress) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,796 INFO Archive film search (Jawaharlal Nehru) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:24,205 INFO Director: ask 032-archive_match written (28769 chars, 0 attachments); waiting
+2026-12-30 03:46:42,207 INFO Director: ask 032-archive_match answered after 18s; notes: ['Left out the collage, undated portrait, and Mithuben Petit crop because no beat is about them. a3 on 3.6 is a looser match: it is a 1930 crowd but its exact place is not stated.']
+2026-12-30 03:47:16,237 INFO Image request ceiling raised from 150 to 179 to hold the plan (93 pictures)
+2026-12-30 03:47:16,253 INFO Director: ask 033-metadata written (183363 chars, 0 attachments); waiting
+2026-12-30 03:47:18,411 WARNING Image provider 1 refused beat ?; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_39de98baa95d48899b68489db06d3f3a.
+2026-12-30 03:47:18,651 WARNING Image provider 1 refused beat 1.1.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_e24e69ba76924d36958b644409df8779.
+2026-12-30 03:47:36,258 INFO Director: ask 033-metadata answered after 20s; notes: ['Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit.']
+2026-12-30 03:48:03,802 WARNING Image provider 1 refused beat 1.10; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b90586e2d9b544ec920588edfaa0a4ba.
 ```

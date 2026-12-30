@@ -291,7 +291,262 @@
    "answered": true,
    "seconds": 16.002,
    "notes": []
+  },
+  {
+   "ask": "027-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 102.012,
+   "notes": []
+  },
+  {
+   "ask": "028-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 32.004,
+   "notes": [
+    "4.3 leaves the interview for the 50,000 gathered at Dandi (f102), so the world-opinion line plays over the multitude, not a second reporter shot.",
+    "4.6 is a deliberate hold of 4.5: the quote is spoken over the raised mud.",
+    "6.9 now shows Sarojini Naidu warning the column (f180), not more hands and feet. 6.11 keeps the hands, so the hands picture appears only there and in 7.3.",
+    "7.9 reuses 7.8: the quote is a hold on the same witness."
+   ]
+  },
+  {
+   "ask": "029-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": []
+  },
+  {
+   "ask": "030-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
+  },
+  {
+   "ask": "031-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
+  },
+  {
+   "ask": "032-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 18.002,
+   "notes": [
+    "Left out the collage, undated portrait, and Mithuben Petit crop because no beat is about them. a3 on 3.6 is a looser match: it is a 1930 crowd but its exact place is not stated."
+   ]
+  },
+  {
+   "ask": "033-metadata",
+   "stage": "metadata",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.005,
+   "notes": [
+    "Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.944,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.407,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.447,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.506,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.826,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.398,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.294,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.546,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.403,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.32,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.737,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.076,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.496,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.635,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.763,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.405,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.4,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.867,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.641,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.903,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.041,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.173,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.356,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.008,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.716,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.344,
+   "success": true
+  }
+ ]
 }

@@ -29,3 +29,41 @@
 2026-12-30 03:42:39,546 INFO Director: ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
 2026-12-30 03:42:55,549 INFO Director: ask 026-shot_prompts answered after 16s
 2026-12-30 03:42:55,579 INFO Director: ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
+2026-12-30 03:44:37,591 INFO Director: ask 027-visual_reviewer answered after 102s
+2026-12-30 03:44:37,595 INFO Director: ask 028-visual_director written (49324 chars, 0 attachments); waiting
+2026-12-30 03:45:09,598 INFO Director: ask 028-visual_director answered after 32s; notes: ['4.3 leaves the interview for the 50,000 gathered at Dandi (f102), so the world-opinion line plays over the multitude, not a second reporter shot.', '4.6 is a deliberate hold of 4.5: the quote is spoken over the raised mud.', '6.9 now shows Sarojini Naidu warning the column (f180), not more hands and feet. 6.11 keeps the hands, so the hands picture appears only there and in 7.3.', '7.9 reuses 7.8: the quote is a hold on the same witness.']
+2026-12-30 03:45:09,671 INFO Director: ask 029-prompt_writer written (17946 chars, 0 attachments); waiting
+2026-12-30 03:45:27,673 INFO Director: ask 029-prompt_writer answered after 18s
+2026-12-30 03:45:27,676 INFO Director: ask 030-prompt_writer written (20923 chars, 0 attachments); waiting
+2026-12-30 03:45:47,678 INFO Director: ask 030-prompt_writer answered after 20s
+2026-12-30 03:45:47,682 INFO Director: ask 031-prompt_writer written (22484 chars, 0 attachments); waiting
+2026-12-30 03:46:07,684 INFO Director: ask 031-prompt_writer answered after 20s
+2026-12-30 03:46:07,820 INFO Director pauses placed: 12
+2026-12-30 03:46:07,821 WARNING Hook narration runs 7.00s, past the 5.3s planned name reveal
+2026-12-30 03:46:07,830 WARNING Beat 6.7 runs 8.2s and has no usable split point; holding the frame
+2026-12-30 03:46:08,378 INFO Archive search (name 'Salt March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:08,742 INFO Archive search (name 'Dandi March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,083 INFO Archive search (name 'Great Salt March') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,373 INFO Archive search (name 'Salt Satyagraha') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:09,674 INFO Archive search (story 'British Empire') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,160 INFO Archive search (story 'Lord Irwin') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,484 INFO Archive search (story 'Sarojini Naidu') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,551 INFO Archive search (story 'Indian National Congress') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,614 INFO Archive search (story 'Jawaharlal Nehru') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:10,614 INFO Archive search: story terms ['British Empire', 'Lord Irwin', 'Sarojini Naidu', 'Indian National Congress', 'Jawaharlal Nehru']
+2026-12-30 03:46:10,925 INFO Archive film search (Dandi March) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,028 INFO Archive film search (Great Salt March) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,087 INFO Archive film search (Salt Satyagraha) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,400 INFO Archive film search (British Empire) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,498 INFO Archive film search (Lord Irwin) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,592 INFO Archive film search (Sarojini Naidu) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,679 INFO Archive film search (Indian National Congress) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:11,796 INFO Archive film search (Jawaharlal Nehru) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2026-12-30 03:46:24,205 INFO Director: ask 032-archive_match written (28769 chars, 0 attachments); waiting
+2026-12-30 03:46:42,207 INFO Director: ask 032-archive_match answered after 18s; notes: ['Left out the collage, undated portrait, and Mithuben Petit crop because no beat is about them. a3 on 3.6 is a looser match: it is a 1930 crowd but its exact place is not stated.']
+2026-12-30 03:47:16,237 INFO Image request ceiling raised from 150 to 179 to hold the plan (93 pictures)
+2026-12-30 03:47:16,253 INFO Director: ask 033-metadata written (183363 chars, 0 attachments); waiting
+2026-12-30 03:47:18,411 WARNING Image provider 1 refused beat ?; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_39de98baa95d48899b68489db06d3f3a.
+2026-12-30 03:47:18,651 WARNING Image provider 1 refused beat 1.1.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_e24e69ba76924d36958b644409df8779.
+2026-12-30 03:47:36,258 INFO Director: ask 033-metadata answered after 20s; notes: ['Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit.']
+2026-12-30 03:48:03,802 WARNING Image provider 1 refused beat 1.10; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b90586e2d9b544ec920588edfaa0a4ba.
