@@ -1,0 +1,312 @@
+{
+  "enabled": true,
+  "candidates": 16,
+  "proposed": [
+    {
+      "beat": "3.1",
+      "title": "File:Marche sel.jpg",
+      "why": "Gandhi with a group of men walking on foot along a path, March 1930, as the march sets out."
+    },
+    {
+      "beat": "3.2",
+      "title": "File:Gandhi during the Salt March.jpg",
+      "why": "Group of mostly younger and older men in light traditional clothing walking together on an open path: the marchers."
+    },
+    {
+      "beat": "3.3",
+      "title": "File:Gandhi during the Salt March 30 C2-12-105 n.jpg",
+      "why": "Marchers with Gandhi and his staff on a tree-lined road, the long walk toward Dandi, March 1930."
+    },
+    {
+      "beat": "3.6",
+      "title": "File:Gandhi Satyagraha.JPG",
+      "why": "Large crowd in light clothing gathered around figures with a banner during the Salt Satyagraha."
+    },
+    {
+      "beat": "3.7",
+      "title": "File:Gandhi Salt March.jpg",
+      "why": "Walkers dressed in white homespun-style clothing, Gandhi in the foreground, matching the White Flowing River."
+    },
+    {
+      "beat": "3.9",
+      "title": "File:Salt March.ogv",
+      "why": "Real 1930 moving footage of the Salt March column on the road."
+    },
+    {
+      "beat": "4.5",
+      "title": "File:Gandhi at Dandi, 5 April 1930.jpg",
+      "why": "Gandhi bending to pick up salt on the beach at Dandi, 5 April 1930."
+    },
+    {
+      "beat": "4.8",
+      "title": "File:Gandhi at Dandi 5 April 1930.jpg",
+      "why": "Second view of Gandhi bending to pick up salt at Dandi with onlookers, the salt-making moment."
+    },
+    {
+      "beat": "4.9",
+      "title": "File:Gandhi et Mme Sarojini Naïdu.jpg",
+      "why": "Sarojini Naidu walking beside Gandhi during the Salt March, April 1930."
+    },
+    {
+      "beat": "6.9",
+      "title": "File:Mahatma & Sarojini Naidu 1930.JPG",
+      "why": "Sarojini Naidu with Gandhi during the Salt Satyagraha of 1930, the leader who warned the satyagrahis."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "3.1",
+      "title": "File:Marche sel.jpg",
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-1.jpg",
+      "shows": "A black-and-white photograph shows Gandhi walking with a group of men along a tree-lined path.",
+      "narration": "On 12 March 1930, they set out on foot from Sabarmati Ashram: Gandhi and 78 marchers.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "3.7",
+      "title": "File:Gandhi Salt March.jpg",
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-4.jpg",
+      "shows": "A black-and-white photograph of a group of Indian people walking, many in light-colored clothing and caps, with some bare-chested.",
+      "narration": "The people who joined wore white khadi, homespun cloth, and the march became known as the White Flowing River.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "4.5",
+      "title": "File:Gandhi at Dandi, 5 April 1930.jpg",
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-5.jpg",
+      "shows": "A man in a dhoti bends down and picks something up from the ground while several people stand around him.",
+      "narration": "The next morning, after a prayer, Gandhi raised a lump of salty mud.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "4.9",
+      "title": "File:Gandhi et Mme Sarojini Naïdu.jpg",
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-7.jpg",
+      "shows": "A black-and-white photograph shows Gandhi walking with a woman in a sari, accompanied by several men.",
+      "narration": "Sarojini Naidu, poet and freedom fighter, shouted, \"Hail, law breaker.\"",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.9",
+      "title": "File:Mahatma & Sarojini Naidu 1930.JPG",
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-8.jpg",
+      "shows": "A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.",
+      "narration": "Imagine hearing her warning, and still stepping forward:",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mahatma_%26_Sarojini_Naidu_1930.JPG",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "3.6",
+      "title": "File:Gandhi Satyagraha.JPG",
+      "verdict": {
+        "shows": "A large crowd in light clothing surrounds several seated figures beneath a prominent portrait or banner.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": false,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.76,
+        "reason": "The crowd is visible, but no drums, cymbals, village officials, or acts of resignation are apparent, and the scene itself does not clearly identify the Salt March."
+      }
+    },
+    {
+      "beat": "3.9",
+      "title": "File:Salt March.ogv",
+      "verdict": {
+        "shows": "Four grainy black-and-white film frames show Indian people in light-colored clothing moving together in a procession, including a close view of several marchers.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "photograph",
+        "confidence": 0.79,
+        "reason": "The frames show a historical-looking procession associated with the Salt March, but do not visibly show a river crossing or the length of the column.",
+        "title_card": false
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 1,
+  "described": 15,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:Marche sel.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Marche_sel.jpg/1920px-Marche_sel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+      "artist": "Yann (talk)",
+      "description": "Gandhi during the Salt March, March 1930.",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 3496,
+      "height": 2348,
+      "date": "1930-03",
+      "object_name": "Marche sel",
+      "relevance_evidence": "Commons says the file depicts Salt March (Q239344)",
+      "seen": {
+        "shows": "A group of men walk along a tree-lined path, with a central older man in light draped clothing using a walking stick and others in simple garments and caps around him.",
+        "kind": "photograph",
+        "period": "1930s",
+        "people": "Several adult and older men, mostly wearing light-colored draped garments, tunics and caps; the central older man carries a walking stick.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-1.jpg",
+      "source_dimensions": [
+        1920,
+        1290
+      ],
+      "match": {
+        "beat_id": "3.1",
+        "why": "Gandhi with a group of men walking on foot along a path, March 1930, as the march sets out.",
+        "shows": "A black-and-white photograph shows Gandhi walking with a group of men along a tree-lined path.",
+        "reason": "The image visibly shows Gandhi walking with a group of marchers, consistent with the Salt March departure described.",
+        "confidence": 0.95
+      }
+    },
+    {
+      "title": "File:Gandhi Salt March.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Gandhi_Salt_March.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg",
+      "artist": "Unknown author",
+      "description": "Gandhi during the Salt March, March-April 1930.",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 640,
+      "height": 455,
+      "date": "1930",
+      "object_name": "Gandhi Salt March",
+      "relevance_evidence": "Filed in the Commons category of Salt March (Salt March)",
+      "seen": {
+        "shows": "A group of people walk outdoors, with a man in a white cap and clothing in the foreground and others gathered behind him.",
+        "kind": "photograph",
+        "period": "1930s",
+        "people": "Several adult men wearing light-colored clothes and caps, some bare-chested, and an adult woman in a dark draped garment are visible.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-4.jpg",
+      "source_dimensions": [
+        640,
+        455
+      ],
+      "match": {
+        "beat_id": "3.7",
+        "why": "Walkers dressed in white homespun-style clothing, Gandhi in the foreground, matching the White Flowing River.",
+        "shows": "A black-and-white photograph of a group of Indian people walking, many in light-colored clothing and caps, with some bare-chested.",
+        "reason": "The image shows a historical procession with many people wearing light-colored clothing, consistent with the line about people joining the Salt March in white cloth.",
+        "confidence": 0.84
+      }
+    },
+    {
+      "title": "File:Gandhi at Dandi, 5 April 1930.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Gandhi_at_Dandi%2C_5_April_1930.jpg/1920px-Gandhi_at_Dandi%2C_5_April_1930.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg",
+      "artist": "Unknown author",
+      "description": "Gandhi at Dandi, South Gujarat, picking salt on the beach at the end of the Salt March, 5 April 1930. Behind him is his second son Manilal Gandhi and Mithuben Petit",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 4416,
+      "height": 6291,
+      "date": "1930-04-05",
+      "object_name": "Gandhi at Dandi, 5 April 1930",
+      "relevance_evidence": "Filed in the Commons category of Salt March (Salt March)",
+      "seen": {
+        "shows": "A black-and-white photograph shows a group of people gathered outdoors as a bald man in a light wrap bends down toward the ground, with others standing around him.",
+        "kind": "photograph",
+        "period": "1930s",
+        "people": "Several adults, mostly men in light-colored traditional clothing and caps; a woman at right wears a light sari and veil.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-5.jpg",
+      "source_dimensions": [
+        1920,
+        2735
+      ],
+      "match": {
+        "beat_id": "4.5",
+        "why": "Gandhi bending to pick up salt on the beach at Dandi, 5 April 1930.",
+        "shows": "A man in a dhoti bends down and picks something up from the ground while several people stand around him.",
+        "reason": "The image shows Gandhi at the beach during the Salt March, bending to pick up salt.",
+        "confidence": 0.97
+      }
+    },
+    {
+      "title": "File:Gandhi et Mme Sarojini Naïdu.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg/1920px-Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg",
+      "artist": "Agence de presse Meurisse",
+      "description": "Gandhi and Mrs Sarojini Naidu. Picture taken during the Salt March.",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 5136,
+      "height": 7000,
+      "date": "1930-04-23",
+      "object_name": "Gandhi et Mme Sarojini Naïdu",
+      "relevance_evidence": "Filed in the Commons category of Salt March (Salt March)",
+      "seen": {
+        "shows": "A black-and-white photograph shows several people walking outdoors, including an elderly, thin man with glasses carrying a staff and a woman in a sari holding a light-colored cloth.",
+        "kind": "photograph",
+        "period": "1930s",
+        "people": "An elderly, thin man with glasses, wearing a light draped garment and carrying a staff, walks beside a middle-aged woman in a dark sari with her head covered; several adult men in light-colored clothing walk behind them.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-7.jpg",
+      "source_dimensions": [
+        1920,
+        2617
+      ],
+      "match": {
+        "beat_id": "4.9",
+        "why": "Sarojini Naidu walking beside Gandhi during the Salt March, April 1930.",
+        "shows": "A black-and-white photograph shows Gandhi walking with a woman in a sari, accompanied by several men.",
+        "reason": "The historical image shows Gandhi and a woman identified as Sarojini Naidu walking together, but it does not visibly show her shouting.",
+        "confidence": 0.91
+      }
+    },
+    {
+      "title": "File:Mahatma & Sarojini Naidu 1930.JPG",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Mahatma_%26_Sarojini_Naidu_1930.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Mahatma_%26_Sarojini_Naidu_1930.JPG",
+      "artist": "",
+      "description": "Mahatma Gandhi, Mithuben Petit and Sarojini Naidu during the Salt Satyagraha of 1930",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 957,
+      "height": 761,
+      "date": "",
+      "object_name": "Mahatma & Sarojini Naidu 1930",
+      "relevance_evidence": "Filed in the Commons category of Salt March (Salt March)",
+      "seen": {
+        "shows": "A black-and-white group photograph shows several people standing together, with an older man holding a staff at the left and a woman in a head covering at the front right.",
+        "kind": "photograph",
+        "period": "1930s",
+        "people": "An older, thin man with a bald head and round glasses wears draped light-colored clothing and holds a staff; a middle-aged woman at the front right wears a sari and head covering; several younger adults, mostly men in light-colored clothing, stand behind them.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-8.jpg",
+      "source_dimensions": [
+        957,
+        761
+      ],
+      "match": {
+        "beat_id": "6.9",
+        "why": "Sarojini Naidu with Gandhi during the Salt Satyagraha of 1930, the leader who warned the satyagrahis.",
+        "shows": "A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.",
+        "reason": "The historical photograph shows Gandhi and a woman associated with the Salt Satyagraha, but it does not visibly depict a warning or anyone stepping forward.",
+        "confidence": 0.89
+      }
+    }
+  ]
+}
