@@ -81,6 +81,36 @@
    "notes": [
     "The source text does not match the stated topic; extraction was kept literal to the supplied sentences."
    ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "009-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 68.008,
+   "notes": [
+    "Facts f265-f269 come from an unrelated Congress article (the Emergency, 1977 elections and later); they are placed last and should not be used in the film.",
+    "Facts f256-f260 and f261-f264 are related-article claims; f261 (independence 1947 as a result) is contested by the main article."
+   ]
+  },
+  {
+   "ask": "010-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 42.006,
+   "notes": []
   }
  ],
  "vision_calls": []

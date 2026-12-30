@@ -1,9 +1,9 @@
-# Run status at 2026-12-30 03:18:16 UTC
+# Run status at 2026-12-30 03:23:19 UTC
 
-- Job running for 5m13s
-- Director deadline in 2h39m
-- Director: running, 7 asks answered
-- Waiting asks: 008-ledger (waiting 0m08s)
+- Job running for 10m16s
+- Director deadline in 2h34m
+- Director: running, 10 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -23,9 +23,9 @@
 - 14. Install Claude Code for OAuth-only tier sessions: completed success (9s)
 - 15. Fetch an earlier run's work to reuse: completed skipped (0s)
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
-- 17. Research the subject: in_progress 
-- 18. Reuse the earlier narration and its facts (same subject): pending 
-- 19. Writer (Claude Opus) writes and checks the narration: pending 
+- 17. Research the subject: completed success (295s)
+- 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
+- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
 - 20. Report the writer session: pending 
 - 21. Act on the writer's verdict: pending 
 - 22. Check the narration is ready: pending 
@@ -40,6 +40,7 @@
 - 31. Report the idea's result on its issue: pending 
 - 32. Ship the logs one last time: pending 
 - 33. Alert on a failure the run could not report itself: pending 
+- 64. Post Writer (Claude Opus) writes and checks the narration: pending 
 - 65. Post Set up Python 3.11: pending 
 - 66. Post Check out the pipeline code: pending 
 **keepalive**: completed skipped
@@ -65,4 +66,9 @@
 2026-12-30 03:17:56Z ask 007-ledger written (5692 chars, 0 attachments); waiting
 2026-12-30 03:18:08Z ask 007-ledger answered after 12s; notes: ['The source text does not match the stated topic; extraction was kept literal to the supplied sentences.']
 2026-12-30 03:18:08Z ask 008-ledger written (5794 chars, 0 attachments); waiting
+2026-12-30 03:18:18Z ask 008-ledger answered after 10s
+2026-12-30 03:18:18Z ask 009-dossier written (132190 chars, 0 attachments); waiting
+2026-12-30 03:19:26Z ask 009-dossier answered after 68s; notes: ['Facts f265-f269 come from an unrelated Congress article (the Emergency, 1977 elections and later); they are placed last and should not be used in the film.', 'Facts f256-f260 and f261-f264 are related-article claims; f261 (independence 1947 as a result) is contested by the main article.']
+2026-12-30 03:19:26Z ask 010-article_sweep written (42085 chars, 0 attachments); waiting
+2026-12-30 03:20:08Z ask 010-article_sweep answered after 42s
 ```
