@@ -1,10 +1,10 @@
-# Run status at 2026-12-30 03:38:29 UTC
+# Run status at 2026-12-30 03:43:33 UTC
 
-- Job running for 25m26s
-- Director deadline in 2h19m
+- Job running for 30m30s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 23 asks answered
-- Waiting asks: 024-shot_cards (waiting 2m39s)
+- Director: running, 26 asks answered
+- Waiting asks: 027-visual_reviewer (waiting 0m38s)
 
 ## Steps
 **film**: in_progress 
@@ -50,12 +50,6 @@
 
 ## Last director events
 ```
-2026-12-30 03:24:59Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:24:59Z ask 012-repair written (133304 chars, 0 attachments); waiting
-2026-12-30 03:26:53Z ask 012-repair answered after 114s; notes: ["The flagged 'possible conflict' (100,000 at Sabarmati, f90, vs 200-250 killed at Peshawar, f145) covers two different events and two different units. Neither figure is narrated, so no change is needed.", "Pinned question replaced: the original borrowed the film's own scenes (Dandi mud, Dharasana). The new one asks about the same theme, defiance versus non-retaliation, in words any viewer can answer.", "Peak lines (the mud, 'shaking the foundations', 8:30 on 6 April, 'Hail, law breaker', Miller's quotes) are untouched.", "The closing consequence and closing line are kept: after the King cut, Nehru's verdict leads straight into the Irwin callback and the early-1931 talks, in order. The last line closes the hook's lump of mud."]
-2026-12-30 03:27:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:27:42Z ask 013-fact_check written (78761 chars, 0 attachments); waiting
-2026-12-30 03:28:54Z ask 013-fact_check answered after 72s
 2026-12-30 03:29:20Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
 2026-12-30 03:29:20Z ask 014-fact_check written (78855 chars, 0 attachments); waiting
 2026-12-30 03:30:34Z ask 014-fact_check answered after 74s; notes: ["Two flags: scene 3 'nobody had broken the law' is absolute; scene 8 King timing ('in the years that followed') is looser than the source's 'more than thirty years later'."]
@@ -80,6 +74,12 @@
 2026-12-30 03:35:43Z ask 023-character_registry written (22603 chars, 0 attachments); waiting
 2026-12-30 03:35:49Z ask 023-character_registry answered after 6s; notes: ['The source states no lasting physical disability or condition for any listed person, so all are omitted.']
 2026-12-30 03:35:49Z ask 024-shot_cards written (70587 chars, 0 attachments); waiting
+2026-12-30 03:41:59Z ask 024-shot_cards answered after 370s; notes: ['Scene 1 shot 1.3 runs 24 words and 8.7 runs 23 words: both stay on one held picture with slow moves, because the clause cannot be cut mid-sentence.', "Dharasana violence is shown restrained (raised clubs, lowered hands, stained cloth, fallen figures at distance) because the narration's own quotation is the peak.", 'Sarojini Naidu, Vithalbhai Patel, Webb Miller, Abbas Tyabji, Kasturba and Martin Luther King Jr. are not in the registry, so they carry character_id null and are named only in role_in_beat.', "Quote carriers used for Gandhi's mud line and Vithalbhai Patel's line; map carriers for the 385 km route and for Dharasana."]
+2026-12-30 03:41:59Z ask 025-visual_director written (30303 chars, 0 attachments); waiting
+2026-12-30 03:42:39Z ask 025-visual_director answered after 40s; notes: ['4.1 moved from extreme_wide to medium inside the crowd.', '4.3, 4.8, 6.9 vary the view: hut edge, top-down pan, ground-level feet and hands.']
+2026-12-30 03:42:39Z ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
+2026-12-30 03:42:55Z ask 026-shot_prompts answered after 16s
+2026-12-30 03:42:55Z ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -108,4 +108,11 @@
 2026-12-30 03:35:43,349 INFO Director: ask 023-character_registry written (22603 chars, 0 attachments); waiting
 2026-12-30 03:35:49,350 INFO Director: ask 023-character_registry answered after 6s; notes: ['The source states no lasting physical disability or condition for any listed person, so all are omitted.']
 2026-12-30 03:35:49,357 INFO Director: ask 024-shot_cards written (70587 chars, 0 attachments); waiting
+2026-12-30 03:41:59,397 INFO Director: ask 024-shot_cards answered after 370s; notes: ['Scene 1 shot 1.3 runs 24 words and 8.7 runs 23 words: both stay on one held picture with slow moves, because the clause cannot be cut mid-sentence.', "Dharasana violence is shown restrained (raised clubs, lowered hands, stained cloth, fallen figures at distance) because the narration's own quotation is the peak.", 'Sarojini Naidu, Vithalbhai Patel, Webb Miller, Abbas Tyabji, Kasturba and Martin Luther King Jr. are not in the registry, so they carry character_id null and are named only in role_in_beat.', "Quote carriers used for Gandhi's mud line and Vithalbhai Patel's line; map carriers for the 385 km route and for Dharasana."]
+2026-12-30 03:41:59,452 WARNING Visual direction validation found 4 issue(s); running one bounded Director repair
+2026-12-30 03:41:59,454 INFO Director: ask 025-visual_director written (30303 chars, 0 attachments); waiting
+2026-12-30 03:42:39,458 INFO Director: ask 025-visual_director answered after 40s; notes: ['4.1 moved from extreme_wide to medium inside the crowd.', '4.3, 4.8, 6.9 vary the view: hut edge, top-down pan, ground-level feet and hands.']
+2026-12-30 03:42:39,546 INFO Director: ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
+2026-12-30 03:42:55,549 INFO Director: ask 026-shot_prompts answered after 16s
+2026-12-30 03:42:55,579 INFO Director: ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
 ```

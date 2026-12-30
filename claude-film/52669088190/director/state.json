@@ -256,6 +256,41 @@
    "notes": [
     "The source states no lasting physical disability or condition for any listed person, so all are omitted."
    ]
+  },
+  {
+   "ask": "024-shot_cards",
+   "stage": "shot_cards",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 370.04,
+   "notes": [
+    "Scene 1 shot 1.3 runs 24 words and 8.7 runs 23 words: both stay on one held picture with slow moves, because the clause cannot be cut mid-sentence.",
+    "Dharasana violence is shown restrained (raised clubs, lowered hands, stained cloth, fallen figures at distance) because the narration's own quotation is the peak.",
+    "Sarojini Naidu, Vithalbhai Patel, Webb Miller, Abbas Tyabji, Kasturba and Martin Luther King Jr. are not in the registry, so they carry character_id null and are named only in role_in_beat.",
+    "Quote carriers used for Gandhi's mud line and Vithalbhai Patel's line; map carriers for the 385 km route and for Dharasana."
+   ]
+  },
+  {
+   "ask": "025-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 40.004,
+   "notes": [
+    "4.1 moved from extreme_wide to medium inside the crowd.",
+    "4.3, 4.8, 6.9 vary the view: hut edge, top-down pan, ground-level feet and hands."
+   ]
+  },
+  {
+   "ask": "026-shot_prompts",
+   "stage": "shot_prompts",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
   }
  ],
  "vision_calls": []
