@@ -7,7 +7,8 @@ name: YouTube upload
 #
 # Runs after each Wednesday and Saturday film (claude-film.yml) once the repository
 # variable YOUTUBE_AUTOPUBLISH is "on", and by hand from the Actions tab for any
-# delivered film (blank folder: the newest one). A rerun skips what is already done.
+# delivered film: paste its Ready for YouTube email as it is into the first box, or give
+# its folder (both blank: the newest film). A rerun skips what is already done.
 #
 # Needs the secrets YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET and YOUTUBE_REFRESH_TOKEN
 # (see scripts/youtube_auth.py in the pipeline code); without them it uploads nothing.
@@ -21,8 +22,12 @@ on:
         required: true
   workflow_dispatch:
     inputs:
+      ready_email:
+        description: Paste the "... is ready for YouTube" email here as it is (its links name the film)
+        type: string
+        default: ''
       storage_folder:
-        description: Film folder in storage, e.g. youtube/2026-12-17-name (blank = newest film)
+        description: Or the film folder, e.g. youtube/2026-12-17-name (both blank = newest film)
         type: string
         default: ''
       dry_run:
@@ -68,9 +73,38 @@ jobs:
           ffmpeg -loglevel error -f lavfi -i color=c=black:s=1080x1920:d=5 -f lavfi -i anullsrc=r=48000:cl=stereo \
             -shortest -c:v libx264 -pix_fmt yuv420p -c:a aac /tmp/test.mp4
 
+      # The pasted email's links look like
+      # https://<account>.blob.core.windows.net/<container>/youtube/<date-name>/<file>;
+      # every link names the same folder. A pasted email that names no folder, or more
+      # than one, stops the run, so a wrong paste never uploads the newest film instead.
+      - name: Find the film's folder
+        id: folder
+        env:
+          READY_EMAIL: ${{ inputs.ready_email }}
+          STORAGE_FOLDER: ${{ inputs.storage_folder }}
+        run: |
+          folder=$(printf '%s' "$STORAGE_FOLDER" | tr -d '[:space:]')
+          if [ -z "$folder" ] && [ -n "$(printf '%s' "$READY_EMAIL" | tr -d '[:space:]')" ]; then
+            found=$(printf '%s' "$READY_EMAIL" | grep -oE '/youtube/[A-Za-z0-9._-]+/' | sort -u)
+            count=$(printf '%s' "$found" | grep -c . || true)
+            if [ "$count" != "1" ]; then
+              echo "::error::The pasted email should link exactly one film folder (youtube/<date-name>/); found $count."
+              exit 1
+            fi
+            folder=${found#/}
+            folder=${folder%/}
+          fi
+          folder=${folder%/}
+          if [ -n "$folder" ] && ! printf '%s' "$folder" | grep -qE '^([A-Za-z0-9._-]+/)?youtube/[A-Za-z0-9._-]+$'; then
+            echo "::error::Not a film folder: $folder (expected youtube/<date-name>)"
+            exit 1
+          fi
+          echo "Film folder: ${folder:-newest film}"
+          echo "storage_folder=$folder" >> "$GITHUB_OUTPUT"
+
       - name: Upload to YouTube as unlisted
         env:
-          STORAGE_FOLDER: ${{ inputs.storage_folder }}
+          STORAGE_FOLDER: ${{ steps.folder.outputs.storage_folder }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
           TEST_ONLY: ${{ inputs.test_only && 'true' || 'false' }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
