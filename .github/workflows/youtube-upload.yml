@@ -1,9 +1,14 @@
 name: YouTube upload
 
-# Uploads a delivered film and its Short to YouTube as UNLISTED, with tags and every
-# translated title and description, its thumbnails, and the events or biopics
-# playlist. Nothing is made public here: the translated thumbnails, the Short's
-# related video, the pinned comment and going public are done in YouTube Studio.
+# Uploads a delivered film and its Short to YouTube, scheduled to go public at 8:00 PM
+# IST (repository variable YOUTUBE_RELEASE_TIME, HH:MM India time; "off" uploads them
+# unlisted). It sets the tags, every translated title and description, the thumbnails,
+# the events or biopics playlist, AI use (Yes) and paid promotion (No). Nothing is made
+# public at once. Left for YouTube Studio before the release: the translated thumbnails,
+# the end screen, the Short's related video, and pinning the comment.
+#
+# Every evening at 8:20 PM and 10:20 PM IST it checks the newest film. Once that film is
+# public it posts each video's comment as the channel (once), so it can be pinned in Studio.
 #
 # Runs after each Wednesday and Saturday film (claude-film.yml) once the repository
 # variable YOUTUBE_AUTOPUBLISH is "on", and by hand from the Actions tab for any
@@ -38,6 +43,14 @@ on:
         description: Upload only a 5-second blank clip, unlisted, titled "test" (checks the sign-in)
         type: boolean
         default: false
+      comments_only:
+        description: Only post the comments of a film already uploaded, if it is public
+        type: boolean
+        default: false
+  schedule:
+    # 8:20 PM and 10:20 PM IST: post the newest film's comments once it is public.
+    - cron: '50 14 * * *'
+    - cron: '50 16 * * *'
 
 permissions:
   contents: read
@@ -102,8 +115,11 @@ jobs:
           echo "Film folder: ${folder:-newest film}"
           echo "storage_folder=$folder" >> "$GITHUB_OUTPUT"
 
-      - name: Upload to YouTube as unlisted
+      - name: Upload to YouTube, scheduled (or post the comments)
         env:
+          # A call from the film run carries the film run's own event (it may be
+          # "schedule") but always a folder; the evening comment runs have none.
+          COMMENTS_ONLY: ${{ ((github.event_name == 'schedule' && inputs.storage_folder == '') || inputs.comments_only) && 'true' || 'false' }}
           STORAGE_FOLDER: ${{ steps.folder.outputs.storage_folder }}
           DRY_RUN: ${{ inputs.dry_run && 'true' || 'false' }}
           TEST_ONLY: ${{ inputs.test_only && 'true' || 'false' }}
@@ -113,6 +129,7 @@ jobs:
           YOUTUBE_PLAYLIST_EVENTS: ${{ vars.YOUTUBE_PLAYLIST_EVENTS }}
           YOUTUBE_PLAYLIST_BIOPICS: ${{ vars.YOUTUBE_PLAYLIST_BIOPICS }}
           YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY }}
+          YOUTUBE_RELEASE_TIME: ${{ vars.YOUTUBE_RELEASE_TIME }}
           YOUTUBE_CATEGORY_ID: ${{ vars.YOUTUBE_CATEGORY_ID }}
           YOUTUBE_SYNTHETIC_MEDIA: ${{ vars.YOUTUBE_SYNTHETIC_MEDIA }}
           AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
@@ -134,5 +151,8 @@ jobs:
           fi
           if [ "$DRY_RUN" = "true" ]; then
             args+=(--dry-run)
+          fi
+          if [ "$COMMENTS_ONLY" = "true" ] && [ "$TEST_ONLY" != "true" ]; then
+            args+=(--comments)
           fi
           python -m code.youtube_publish "${args[@]}"
