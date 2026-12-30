@@ -1,10 +1,10 @@
-# Run status at 2026-12-30 03:33:25 UTC
+# Run status at 2026-12-30 03:38:29 UTC
 
-- Job running for 20m22s
-- Director deadline in 2h24m
+- Job running for 25m26s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 17 asks answered
-- Waiting asks: 018-poster (waiting 0m03s)
+- Director: running, 23 asks answered
+- Waiting asks: 024-shot_cards (waiting 2m39s)
 
 ## Steps
 **film**: in_progress 
@@ -50,18 +50,6 @@
 
 ## Last director events
 ```
-2026-12-30 03:17:56Z ask 006-ledger answered after 16s
-2026-12-30 03:17:56Z ask 007-ledger written (5692 chars, 0 attachments); waiting
-2026-12-30 03:18:08Z ask 007-ledger answered after 12s; notes: ['The source text does not match the stated topic; extraction was kept literal to the supplied sentences.']
-2026-12-30 03:18:08Z ask 008-ledger written (5794 chars, 0 attachments); waiting
-2026-12-30 03:18:18Z ask 008-ledger answered after 10s
-2026-12-30 03:18:18Z ask 009-dossier written (132190 chars, 0 attachments); waiting
-2026-12-30 03:19:26Z ask 009-dossier answered after 68s; notes: ['Facts f265-f269 come from an unrelated Congress article (the Emergency, 1977 elections and later); they are placed last and should not be used in the film.', 'Facts f256-f260 and f261-f264 are related-article claims; f261 (independence 1947 as a result) is contested by the main article.']
-2026-12-30 03:19:26Z ask 010-article_sweep written (42085 chars, 0 attachments); waiting
-2026-12-30 03:20:08Z ask 010-article_sweep answered after 42s
-2026-12-30 03:24:01Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:24:01Z ask 011-table_read written (11384 chars, 0 attachments); waiting
-2026-12-30 03:24:17Z ask 011-table_read answered after 16s
 2026-12-30 03:24:59Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
 2026-12-30 03:24:59Z ask 012-repair written (133304 chars, 0 attachments); waiting
 2026-12-30 03:26:53Z ask 012-repair answered after 114s; notes: ["The flagged 'possible conflict' (100,000 at Sabarmati, f90, vs 200-250 killed at Peshawar, f145) covers two different events and two different units. Neither figure is narrated, so no change is needed.", "Pinned question replaced: the original borrowed the film's own scenes (Dandi mud, Dharasana). The new one asks about the same theme, defiance versus non-retaliation, in words any viewer can answer.", "Peak lines (the mud, 'shaking the foundations', 8:30 on 6 April, 'Hail, law breaker', Miller's quotes) are untouched.", "The closing consequence and closing line are kept: after the King cut, Nehru's verdict leads straight into the Irwin callback and the early-1931 talks, in order. The last line closes the hook's lump of mud."]
@@ -80,6 +68,18 @@
 2026-12-30 03:32:42Z ask 017-screenplay written (24517 chars, 0 attachments); waiting
 2026-12-30 03:33:22Z ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
 2026-12-30 03:33:22Z ask 018-poster written (221414 chars, 0 attachments); waiting
+2026-12-30 03:34:02Z ask 018-poster answered after 40s
+2026-12-30 03:34:02Z ask 019-montage written (516679 chars, 0 attachments); waiting
+2026-12-30 03:34:32Z ask 019-montage answered after 30s; notes: ['Image 1 shows the Dandi shoreline as a wide obstacle shot, with the marchers seen only from behind. It carries no face and no invented action.', 'Image 2 follows f112 exactly: Gandhi raises a lump of salty mud after prayer. It is shot from behind, with no facial close-up and no stated age.', 'Image 3 follows f125: millions made salt, so the picture is a wide coast scene of ordinary villagers boiling seawater. It does not relocate to Dandi and adds no later events.']
+2026-12-30 03:35:11Z ask 020-narration written (1952 chars, 0 attachments); waiting
+2026-12-30 03:35:21Z ask 020-narration answered after 10s
+2026-12-30 03:35:24Z ask 021-character_registry written (15177 chars, 0 attachments); waiting
+2026-12-30 03:35:34Z ask 021-character_registry answered after 10s; notes: ['Sarojini Naidu is named in the story brief but appears in none of the facts, so she is left out.', 'Gandhi is the protagonist, not a secondary person, so he is not listed.']
+2026-12-30 03:35:35Z ask 022-character_registry written (22133 chars, 0 attachments); waiting
+2026-12-30 03:35:43Z ask 022-character_registry answered after 8s; notes: ['The source states no heritage, ethnicity or ancestry for any listed person, so none are included.']
+2026-12-30 03:35:43Z ask 023-character_registry written (22603 chars, 0 attachments); waiting
+2026-12-30 03:35:49Z ask 023-character_registry answered after 6s; notes: ['The source states no lasting physical disability or condition for any listed person, so all are omitted.']
+2026-12-30 03:35:49Z ask 024-shot_cards written (70587 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -93,4 +93,19 @@
 2026-12-30 03:32:42,108 INFO Director: ask 017-screenplay written (24517 chars, 0 attachments); waiting
 2026-12-30 03:33:22,113 INFO Director: ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
 2026-12-30 03:33:22,260 INFO Director: ask 018-poster written (221414 chars, 0 attachments); waiting
+2026-12-30 03:34:02,265 INFO Director: ask 018-poster answered after 40s
+2026-12-30 03:34:02,865 INFO Director: ask 019-montage written (516679 chars, 0 attachments); waiting
+2026-12-30 03:34:32,868 INFO Director: ask 019-montage answered after 30s; notes: ['Image 1 shows the Dandi shoreline as a wide obstacle shot, with the marchers seen only from behind. It carries no face and no invented action.', 'Image 2 follows f112 exactly: Gandhi raises a lump of salty mud after prayer. It is shot from behind, with no facial close-up and no stated age.', 'Image 3 follows f125: millions made salt, so the picture is a wide coast scene of ordinary villagers boiling seawater. It does not relocate to Dandi and adds no later events.']
+2026-12-30 03:34:32,880 INFO Length plan: 272 ledger facts -> 1275 words, 300-360s
+2026-12-30 03:35:11,722 INFO Director: ask 020-narration written (1952 chars, 0 attachments); waiting
+2026-12-30 03:35:21,723 INFO Director: ask 020-narration answered after 10s
+2026-12-30 03:35:21,724 INFO Name reveal ran 3.60s; using 'This was the Salt March, the walk to the sea.'
+2026-12-30 03:35:24,715 WARNING Submitted narration runs 492.1s, outside the 300-360s target; keeping it
+2026-12-30 03:35:24,733 INFO Director: ask 021-character_registry written (15177 chars, 0 attachments); waiting
+2026-12-30 03:35:34,735 INFO Director: ask 021-character_registry answered after 10s; notes: ['Sarojini Naidu is named in the story brief but appears in none of the facts, so she is left out.', 'Gandhi is the protagonist, not a secondary person, so he is not listed.']
+2026-12-30 03:35:35,345 INFO Director: ask 022-character_registry written (22133 chars, 0 attachments); waiting
+2026-12-30 03:35:43,346 INFO Director: ask 022-character_registry answered after 8s; notes: ['The source states no heritage, ethnicity or ancestry for any listed person, so none are included.']
+2026-12-30 03:35:43,349 INFO Director: ask 023-character_registry written (22603 chars, 0 attachments); waiting
+2026-12-30 03:35:49,350 INFO Director: ask 023-character_registry answered after 6s; notes: ['The source states no lasting physical disability or condition for any listed person, so all are omitted.']
+2026-12-30 03:35:49,357 INFO Director: ask 024-shot_cards written (70587 chars, 0 attachments); waiting
 ```
