@@ -120,3 +120,17 @@ one normal final review. The runner verifies the evidence hashes and review-call
 count. This avoids comparing a freshly generated candidate with a baseline that
 received extra review passes. It does not remove stochastic variation or measure
 viewer engagement. No images, voice, publishing or notifications are produced.
+
+## Publishing to YouTube
+
+1. **Upload (API, from Azure):** Actions › **YouTube upload** › Run workflow. Paste the
+   "... is ready for YouTube" email as it is into the first box. Both videos go up unlisted,
+   with titles, descriptions, tags, translations, thumbnails, category and playlist. Needs the
+   secrets `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` and `YOUTUBE_REFRESH_TOKEN`. Tick
+   **test_only** once to check the sign-in.
+2. **Finish in YouTube Studio:** `.claude/skills/youtube-studio-finish/SKILL.md`. Give it the
+   same email in Claude (with Claude in Chrome) or Claude Code. It sets AI use, paid
+   promotion, the translated thumbnails, the 10-second end screen, the Short's related video
+   and the 8:00 PM IST schedule. After 8 PM, give it the email again to post and pin the
+   comments.
+
