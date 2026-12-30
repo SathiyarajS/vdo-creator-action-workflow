@@ -1,0 +1,3979 @@
+{
+  "enabled": true,
+  "source": "model",
+  "editor": "edit_decisions",
+  "applied": [
+    {
+      "shot": "scene-1-1#0",
+      "chosen_by": "claude",
+      "reason": "Hook: the newspaper's mockery is a verbatim quote spoken word for word; set in type it lands the stakes at the start.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-1-1#3",
+      "chosen_by": "claude",
+      "reason": "Circle 1882 as the law is named; this is the target of the whole film.",
+      "proposal_ids": [
+        "number_c1:circle"
+      ]
+    },
+    {
+      "shot": "scene-1-1#10",
+      "chosen_by": "claude",
+      "reason": "Gandhi's reasoning is a spoken verbatim quote; type it as he says it.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    },
+    {
+      "shot": "scene-2-1#1",
+      "chosen_by": "claude",
+      "reason": "Show the count of demands as 'eleven demands' is spoken.",
+      "proposal_ids": [
+        "number_c3"
+      ]
+    },
+    {
+      "shot": "scene-2-1#4",
+      "chosen_by": "claude",
+      "reason": "Irwin's refusal is the turning point to the march; stamp it on 'refused'.",
+      "proposal_ids": [
+        "scene-2-1#4:verdict:0"
+      ]
+    },
+    {
+      "shot": "scene-3-1#0",
+      "chosen_by": "claude",
+      "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking.",
+      "proposal_ids": [
+        "scene-3-1#0:archive_image:0",
+        "number_c4",
+        "foley-footsteps"
+      ]
+    },
+    {
+      "shot": "scene-3-1#2",
+      "chosen_by": "claude",
+      "reason": "Planned map: only Dandi is named, so locate it on the map.",
+      "proposal_ids": [
+        "animate_place_locator"
+      ]
+    },
+    {
+      "shot": "scene-3-1#6",
+      "chosen_by": "claude",
+      "reason": "A real photograph of the white-clad walkers fits the White Flowing River line.",
+      "proposal_ids": [
+        "scene-3-1#6:archive_image:0",
+        "scene-3-1#6:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-3-1#9",
+      "chosen_by": "claude",
+      "reason": "Surat's thirty thousand shown as spoken, beside the crowd.",
+      "proposal_ids": [
+        "number_c8"
+      ]
+    },
+    {
+      "shot": "scene-4-1#0",
+      "chosen_by": "claude",
+      "reason": "The crowd waiting at Dandi: show the number as spoken.",
+      "proposal_ids": [
+        "number_c9"
+      ]
+    },
+    {
+      "shot": "scene-4-1#6",
+      "chosen_by": "claude",
+      "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words.",
+      "proposal_ids": [
+        "scene-4-1#6:archive_image:0",
+        "scene-4-1#6:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-4-1#9",
+      "chosen_by": "claude",
+      "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named.",
+      "proposal_ids": [
+        "scene-4-1#9:archive_image:0",
+        "scene-4-1#9:archive_label:3"
+      ]
+    },
+    {
+      "shot": "scene-5-1#1",
+      "chosen_by": "claude",
+      "reason": "Seven hundred telegrams: the news spreading, shown as the number is spoken.",
+      "proposal_ids": [
+        "number_c12"
+      ]
+    },
+    {
+      "shot": "scene-5-1#4",
+      "chosen_by": "claude",
+      "reason": "The price of a pinch of salt is the payoff against the newspaper's laughter.",
+      "proposal_ids": [
+        "number_c13"
+      ]
+    },
+    {
+      "shot": "scene-5-1#11",
+      "chosen_by": "claude",
+      "reason": "Stamp the censorship the word names; evidence is verified.",
+      "proposal_ids": [
+        "scene-5-1#11:verdict:0"
+      ]
+    },
+    {
+      "shot": "scene-6-1#1",
+      "chosen_by": "claude",
+      "reason": "Planned map: Dharasana lies forty kilometres from Dandi; both places are named in order.",
+      "proposal_ids": [
+        "animate_journey_map"
+      ]
+    },
+    {
+      "shot": "scene-6-1#4",
+      "chosen_by": "claude",
+      "reason": "Gandhi's arrest stamped as it is said.",
+      "proposal_ids": [
+        "scene-6-1#4:verdict:0"
+      ]
+    },
+    {
+      "shot": "scene-6-1#7",
+      "chosen_by": "claude",
+      "reason": "The sentence that passes the lead to Naidu.",
+      "proposal_ids": [
+        "scene-6-1#7:verdict:1"
+      ]
+    },
+    {
+      "shot": "scene-6-1#9",
+      "chosen_by": "claude",
+      "reason": "Real photograph of Naidu with Gandhi as her warning is introduced.",
+      "proposal_ids": [
+        "scene-6-1#9:archive_image:0",
+        "scene-6-1#9:archive_label:2"
+      ]
+    },
+    {
+      "shot": "scene-7-1#10",
+      "chosen_by": "claude",
+      "reason": "The reach of Miller's story, shown as the number is spoken.",
+      "proposal_ids": [
+        "number_c20"
+      ]
+    },
+    {
+      "shot": "scene-8-1#7",
+      "chosen_by": "claude",
+      "reason": "The span of years the march travelled, as said.",
+      "proposal_ids": [
+        "number_c22"
+      ]
+    },
+    {
+      "shot": "scene-8-1#8",
+      "chosen_by": "claude",
+      "reason": "Planned quote carrier: King's words, set in type as they are spoken.",
+      "proposal_ids": [
+        "animate_quote_typography"
+      ]
+    }
+  ],
+  "refused": [],
+  "proposal_receipts": [
+    {
+      "shot": "scene-1-1#0",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f34"
+        ],
+        "anchors": [
+          "It is difficult not to laugh"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Hook: the newspaper's mockery is a verbatim quote spoken word for word; set in type it lands the stakes at the start."
+    },
+    {
+      "shot": "scene-1-1#3",
+      "id": "number_c1:circle",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Circle 1882 as the law is named; this is the target of the whole film."
+    },
+    {
+      "shot": "scene-1-1#10",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f39"
+        ],
+        "anchors": [
+          "salt is perhaps the greatest necessity of life"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Gandhi's reasoning is a spoken verbatim quote; type it as he says it."
+    },
+    {
+      "shot": "scene-2-1#1",
+      "id": "number_c3",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Show the count of demands as 'eleven demands' is spoken."
+    },
+    {
+      "shot": "scene-2-1#4",
+      "id": "scene-2-1#4:verdict:0",
+      "kind": "verdict",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Irwin's refusal is the turning point to the march; stamp it on 'refused'."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "scene-3-1#0:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "number_c4",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking."
+    },
+    {
+      "shot": "scene-3-1#0",
+      "id": "foley-footsteps",
+      "kind": null,
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking."
+    },
+    {
+      "shot": "scene-3-1#2",
+      "id": "animate_place_locator",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f88"
+        ],
+        "anchors": [
+          "Dandi"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Planned map: only Dandi is named, so locate it on the map."
+    },
+    {
+      "shot": "scene-3-1#6",
+      "id": "scene-3-1#6:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A real photograph of the white-clad walkers fits the White Flowing River line."
+    },
+    {
+      "shot": "scene-3-1#6",
+      "id": "scene-3-1#6:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "A real photograph of the white-clad walkers fits the White Flowing River line."
+    },
+    {
+      "shot": "scene-3-1#9",
+      "id": "number_c8",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Surat's thirty thousand shown as spoken, beside the crowd."
+    },
+    {
+      "shot": "scene-4-1#0",
+      "id": "number_c9",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The crowd waiting at Dandi: show the number as spoken."
+    },
+    {
+      "shot": "scene-4-1#6",
+      "id": "scene-4-1#6:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words."
+    },
+    {
+      "shot": "scene-4-1#6",
+      "id": "scene-4-1#6:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words."
+    },
+    {
+      "shot": "scene-4-1#9",
+      "id": "scene-4-1#9:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named."
+    },
+    {
+      "shot": "scene-4-1#9",
+      "id": "scene-4-1#9:archive_label:3",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named."
+    },
+    {
+      "shot": "scene-5-1#1",
+      "id": "number_c12",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Seven hundred telegrams: the news spreading, shown as the number is spoken."
+    },
+    {
+      "shot": "scene-5-1#4",
+      "id": "number_c13",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The price of a pinch of salt is the payoff against the newspaper's laughter."
+    },
+    {
+      "shot": "scene-5-1#11",
+      "id": "scene-5-1#11:verdict:0",
+      "kind": "verdict",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Stamp the censorship the word names; evidence is verified."
+    },
+    {
+      "shot": "scene-6-1#1",
+      "id": "animate_journey_map",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f174"
+        ],
+        "anchors": [
+          "Dharasana",
+          "Dandi"
+        ],
+        "map_style": "paper"
+      },
+      "chosen_by": "claude",
+      "reason": "Planned map: Dharasana lies forty kilometres from Dandi; both places are named in order."
+    },
+    {
+      "shot": "scene-6-1#4",
+      "id": "scene-6-1#4:verdict:0",
+      "kind": "verdict",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Gandhi's arrest stamped as it is said."
+    },
+    {
+      "shot": "scene-6-1#7",
+      "id": "scene-6-1#7:verdict:1",
+      "kind": "verdict",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The sentence that passes the lead to Naidu."
+    },
+    {
+      "shot": "scene-6-1#9",
+      "id": "scene-6-1#9:archive_image:0",
+      "kind": "archive_image",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of Naidu with Gandhi as her warning is introduced."
+    },
+    {
+      "shot": "scene-6-1#9",
+      "id": "scene-6-1#9:archive_label:2",
+      "kind": "archive_label",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "Real photograph of Naidu with Gandhi as her warning is introduced."
+    },
+    {
+      "shot": "scene-7-1#10",
+      "id": "number_c20",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The reach of Miller's story, shown as the number is spoken."
+    },
+    {
+      "shot": "scene-8-1#7",
+      "id": "number_c22",
+      "kind": "callout",
+      "wording": null,
+      "parameters": {},
+      "chosen_by": "claude",
+      "reason": "The span of years the march travelled, as said."
+    },
+    {
+      "shot": "scene-8-1#8",
+      "id": "animate_quote_typography",
+      "kind": "animation",
+      "wording": null,
+      "parameters": {
+        "fact_ids": [
+          "f219"
+        ],
+        "anchors": [
+          "Salt March to the Sea"
+        ]
+      },
+      "chosen_by": "claude",
+      "reason": "Planned quote carrier: King's words, set in type as they are spoken."
+    }
+  ],
+  "proposal_ids": [
+    "animate_quote_typography",
+    "number_c1:circle",
+    "animate_quote_typography",
+    "number_c3",
+    "scene-2-1#4:verdict:0",
+    "scene-3-1#0:archive_image:0",
+    "number_c4",
+    "foley-footsteps",
+    "animate_place_locator",
+    "scene-3-1#6:archive_image:0",
+    "scene-3-1#6:archive_label:2",
+    "number_c8",
+    "number_c9",
+    "scene-4-1#6:archive_image:0",
+    "scene-4-1#6:archive_label:2",
+    "scene-4-1#9:archive_image:0",
+    "scene-4-1#9:archive_label:3",
+    "number_c12",
+    "number_c13",
+    "scene-5-1#11:verdict:0",
+    "animate_journey_map",
+    "scene-6-1#4:verdict:0",
+    "scene-6-1#7:verdict:1",
+    "scene-6-1#9:archive_image:0",
+    "scene-6-1#9:archive_label:2",
+    "number_c20",
+    "number_c22",
+    "animate_quote_typography"
+  ],
+  "repair_rounds": 0,
+  "moving_cuts": 0,
+  "repeated_images_carried": 0,
+  "archive_choices": {
+    "applied": [
+      {
+        "shot": "scene-3-1#0",
+        "id": "scene-3-1#0:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking."
+      },
+      {
+        "shot": "scene-3-1#6",
+        "id": "scene-3-1#6:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "A real photograph of the white-clad walkers fits the White Flowing River line."
+      },
+      {
+        "shot": "scene-4-1#6",
+        "id": "scene-4-1#6:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words."
+      },
+      {
+        "shot": "scene-4-1#9",
+        "id": "scene-4-1#9:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named."
+      },
+      {
+        "shot": "scene-6-1#9",
+        "id": "scene-6-1#9:archive_image:0",
+        "kind": "archive_image",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of Naidu with Gandhi as her warning is introduced."
+      },
+      {
+        "shot": "scene-2-1#4",
+        "id": "scene-2-1#4:verdict:0",
+        "kind": "verdict",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Irwin's refusal is the turning point to the march; stamp it on 'refused'."
+      },
+      {
+        "shot": "scene-5-1#11",
+        "id": "scene-5-1#11:verdict:0",
+        "kind": "verdict",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Stamp the censorship the word names; evidence is verified."
+      },
+      {
+        "shot": "scene-6-1#4",
+        "id": "scene-6-1#4:verdict:0",
+        "kind": "verdict",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Gandhi's arrest stamped as it is said."
+      },
+      {
+        "shot": "scene-6-1#7",
+        "id": "scene-6-1#7:verdict:1",
+        "kind": "verdict",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The sentence that passes the lead to Naidu."
+      },
+      {
+        "shot": "scene-3-1#6",
+        "id": "scene-3-1#6:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "A real photograph of the white-clad walkers fits the White Flowing River line."
+      },
+      {
+        "shot": "scene-4-1#6",
+        "id": "scene-4-1#6:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words."
+      },
+      {
+        "shot": "scene-4-1#9",
+        "id": "scene-4-1#9:archive_label:3",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named."
+      },
+      {
+        "shot": "scene-6-1#9",
+        "id": "scene-6-1#9:archive_label:2",
+        "kind": "archive_label",
+        "wording": null,
+        "parameters": {},
+        "chosen_by": "claude",
+        "reason": "Real photograph of Naidu with Gandhi as her warning is introduced."
+      }
+    ],
+    "rejected": [],
+    "placed": [
+      {
+        "beat": "3.1",
+        "title": "File:Marche sel.jpg",
+        "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-1.jpg",
+        "shows": "A black-and-white photograph shows Gandhi walking with a group of men along a tree-lined path.",
+        "narration": "On 12 March 1930, they set out on foot from Sabarmati Ashram: Gandhi and 78 marchers.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "3.7",
+        "title": "File:Gandhi Salt March.jpg",
+        "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-4.jpg",
+        "shows": "A black-and-white photograph of a group of Indian people walking, many in light-colored clothing and caps, with some bare-chested.",
+        "narration": "The people who joined wore white khadi, homespun cloth, and the march became known as the White Flowing River.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "4.5",
+        "title": "File:Gandhi at Dandi, 5 April 1930.jpg",
+        "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-5.jpg",
+        "shows": "A man in a dhoti bends down and picks something up from the ground while several people stand around him.",
+        "narration": "The next morning, after a prayer, Gandhi raised a lump of salty mud.",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "4.9",
+        "title": "File:Gandhi et Mme Sarojini Naïdu.jpg",
+        "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-7.jpg",
+        "shows": "A black-and-white photograph shows Gandhi walking with a woman in a sari, accompanied by several men.",
+        "narration": "Sarojini Naidu, poet and freedom fighter, shouted, \"Hail, law breaker.\"",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg",
+        "license": "Public domain"
+      },
+      {
+        "beat": "6.9",
+        "title": "File:Mahatma & Sarojini Naidu 1930.JPG",
+        "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/archive-8.jpg",
+        "shows": "A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.",
+        "narration": "Imagine hearing her warning, and still stepping forward:",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mahatma_%26_Sarojini_Naidu_1930.JPG",
+        "license": "Public domain"
+      }
+    ]
+  },
+  "recipes": {
+    "applied": [],
+    "refused": [],
+    "created": []
+  },
+  "explainer_walls": {
+    "applied": [],
+    "refused": []
+  },
+  "music_cue_changes": 0,
+  "held_pictures": {
+    "merged": [],
+    "refused": []
+  },
+  "wide_reveal": {
+    "image": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/media/portrait.jpg",
+    "kept": true
+  },
+  "planned_focus": [],
+  "final_cut": {
+    "applied": [
+      {
+        "shot": "scene-1-1#11",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Scene join: from why salt mattered to the letter to the Viceroy; a soft dissolve lets the argument settle before the story turns to action."
+      },
+      {
+        "shot": "scene-3-1#7",
+        "handover": {
+          "transition": "carry",
+          "direction": "right"
+        },
+        "chosen_by": "claude",
+        "reason": "The singing column walking on flows into the river crossings: one journey, one forward move. Neither picture carries a graphic or archive; the only handover in the film."
+      },
+      {
+        "shot": "scene-3-1#10",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Scene join: weeks of walking melt into the arrival at the sea; a dissolve marks the passage of time."
+      },
+      {
+        "shot": "scene-7-1#11",
+        "transition": "dissolve",
+        "cross_scene_transition": true,
+        "chosen_by": "claude",
+        "reason": "Scene join from the censored story reaching the Senate to the long aftermath; a quiet dissolve, since the cost is about to be weighed."
+      }
+    ],
+    "refused": [],
+    "retakes": [
+      {
+        "shot": "scene-3-1#3",
+        "note": "The words say the marchers slept in the open, but the picture repeats the daytime marching shot used just before it. Show the same white-clad ashram marchers asleep on bare ground under open sky at dusk or night, bedrolls and staves beside them, no tents or buildings, homespun white khadi only, India 1930.",
+        "image": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/images/184ab553af7d7208fe931aa2d7b0253f7394e4533d290312d39b38af619bc30f.jpg"
+      },
+      {
+        "shot": "scene-7-1#1",
+        "note": "The words introduce Webb Miller, a United Press correspondent, but the picture nearly duplicates the clubbing shot before it. Show one Western correspondent in a 1930s suit and hat, taking notes in a small notebook, standing at the edge of the Dharasana salt works watching, with the barbed-wire line and white-clad marchers behind him. Do not show him taking part.",
+        "image": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/images/6a4a2ee8c4bc9a5afd1b82bc07719d5f78286fb5500e2e4192b4e6113077e84e.jpg"
+      }
+    ],
+    "screening": {
+      "sheets": 3,
+      "shots": 96,
+      "not_drawn": []
+    },
+    "intro": {
+      "applied": [
+        {
+          "reveal": "date_strike",
+          "date": "6 APRIL 1930"
+        },
+        {
+          "opening": "freeze"
+        }
+      ],
+      "refused": []
+    },
+    "fit_cards": [
+      6
+    ],
+    "dropped_cards": [
+      5
+    ],
+    "effects": {
+      "applied": [
+        {
+          "effect": "chapter",
+          "scene": "scene-7-1",
+          "title": "DHARASANA"
+        }
+      ],
+      "refused": [
+        {
+          "effect": "story",
+          "shot": "scene-4-1#8",
+          "why": "caption: its word is not spoken in this shot"
+        }
+      ]
+    },
+    "effects_repair": {
+      "applied": [],
+      "refused": [],
+      "declined": true
+    }
+  },
+  "planned_maps": {
+    "maps": [
+      "3.3.1",
+      "6.1.2"
+    ],
+    "carried": [
+      "8.8"
+    ],
+    "pictures_made": [
+      "3.3.2",
+      "6.1.1"
+    ],
+    "failed": []
+  },
+  "explainer_cards": {
+    "placed": [
+      {
+        "scene": 6,
+        "number": "01",
+        "rows": 2,
+        "seconds": 9.1,
+        "dropped_callouts": 0
+      }
+    ],
+    "refused": [
+      {
+        "scene": 2,
+        "why": "a source card or label is on screen then"
+      },
+      {
+        "scene": 5,
+        "why": "the editor dropped it: it added nothing"
+      }
+    ],
+    "trimmed": [
+      {
+        "scene": 6,
+        "rows_left_off": 2
+      }
+    ]
+  },
+  "readability": {
+    "held": [
+      "scene-1-1: year 1.4s -> 1.5s"
+    ],
+    "dropped_short": [],
+    "dropped_repeat": [],
+    "labels_cleared": []
+  },
+  "card_layers": {
+    "layers": 2,
+    "skipped": [],
+    "browser": true
+  },
+  "active_plan": {
+    "stage": "post_readability",
+    "scope": "main_timeline",
+    "render_verified": false,
+    "timing": "segment_local_seconds",
+    "items": [
+      {
+        "kind": "graphic",
+        "name": "name",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "channel_signature",
+        "reason": null,
+        "start": 7.45,
+        "end": 9.95,
+        "text": "THE SALT MARCH",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "hit_low",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 5.483
+      },
+      {
+        "kind": "music",
+        "name": "bgm_intro_name.wav",
+        "segment": "intro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 2.505
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 2.85
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 0.0,
+        "end": 2.85
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 2.85,
+        "end": 4.85
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 2.85,
+        "end": 4.85
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 4.85,
+        "end": 6.0
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0.0,
+        "start": 4.85,
+        "end": 6.0
+      },
+      {
+        "kind": "graphic",
+        "name": "opening",
+        "segment": "intro",
+        "shot": "intro#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "freeze",
+        "start": 4.85,
+        "end": 6.0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 6.0,
+        "end": 10.1
+      },
+      {
+        "kind": "graphic",
+        "name": "split_frame",
+        "segment": "intro",
+        "shot": "intro#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": true,
+        "start": 6.0,
+        "end": 10.1
+      },
+      {
+        "kind": "graphic",
+        "name": "year",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Circle 1882 as the law is named; this is the target of the whole film.",
+        "start": 20.082,
+        "end": 21.582,
+        "text": "1882",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-1-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 49.582,
+        "end": 51.562
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 0.0,
+        "end": 6.176
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 6.176
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#0",
+        "chosen_by": "claude",
+        "reason": "Hook: the newspaper's mockery is a verbatim quote spoken word for word; set in type it lands the stakes at the start.",
+        "value": "quote_typography",
+        "start": 0.0,
+        "end": 6.176
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 6.176,
+        "end": 11.712
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 6.176,
+        "end": 11.712
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 11.712,
+        "end": 18.522
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 11.712,
+        "end": 18.522
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 18.522,
+        "end": 21.622
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 18.522,
+        "end": 21.622
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 21.622,
+        "end": 25.567
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.622,
+        "end": 25.567
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 25.567,
+        "end": 29.972
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.567,
+        "end": 29.972
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 29.972,
+        "end": 37.842
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.972,
+        "end": 37.842
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 37.842,
+        "end": 41.742
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 37.842,
+        "end": 41.742
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 41.742,
+        "end": 46.352000000000004
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 41.742,
+        "end": 46.352000000000004
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 46.352000000000004,
+        "end": 50.962
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 46.352000000000004,
+        "end": 50.962
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 50.962,
+        "end": 56.082
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 50.962,
+        "end": 56.082
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#10",
+        "chosen_by": "claude",
+        "reason": "Gandhi's reasoning is a spoken verbatim quote; type it as he says it.",
+        "value": "quote_typography",
+        "start": 50.962,
+        "end": 56.082
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 56.082,
+        "end": 63.5
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-1-1",
+        "shot": "scene-1-1#11",
+        "chosen_by": "claude",
+        "reason": "Scene join: from why salt mattered to the letter to the Viceroy; a soft dissolve lets the argument settle before the story turns to action.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 56.082,
+        "end": 63.5
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Show the count of demands as 'eleven demands' is spoken.",
+        "start": 8.192,
+        "end": 9.682,
+        "text": "11 DEMANDS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "verdict",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Irwin's refusal is the turning point to the march; stamp it on 'refused'.",
+        "start": 22.162,
+        "end": 24.362,
+        "text": "REFUSED",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-2-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 24.182,
+        "end": 26.792
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 0.0,
+        "end": 4.694
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.694
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.694,
+        "end": 9.782
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.694,
+        "end": 9.782
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 9.782,
+        "end": 14.557
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.782,
+        "end": 14.557
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 14.557,
+        "end": 20.066
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 14.557,
+        "end": 20.066
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 20.066,
+        "end": 26.192
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.066,
+        "end": 26.192
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 26.192,
+        "end": 33.342
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 26.192,
+        "end": 33.342
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 33.342,
+        "end": 39.272
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.342,
+        "end": 39.272
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 39.272,
+        "end": 43.322
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.272,
+        "end": 43.322
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 43.322,
+        "end": 47.372
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.322,
+        "end": 47.372
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 47.372,
+        "end": 51.252
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 47.372,
+        "end": 51.252
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 51.252,
+        "end": 55.2
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-2-1",
+        "shot": "scene-2-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 51.252,
+        "end": 55.2
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The departure: the real photograph of the walkers, the 78 marchers counted as spoken, with footsteps for the visible walking.",
+        "start": 5.452,
+        "end": 7.112,
+        "text": "78 MARCHERS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "A real photograph of the white-clad walkers fits the White Flowing River line.",
+        "start": 34.462,
+        "end": 38.862,
+        "text": "GANDHI SALT MARCH",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Surat's thirty thousand shown as spoken, beside the crowd.",
+        "start": 50.802,
+        "end": 53.561,
+        "text": "30,000 PEOPLE",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "whoosh_fast",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 43.692
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-3-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 53.557,
+        "end": 55.632
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 7.212
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 7.212
+      },
+      {
+        "kind": "archive",
+        "name": "File:Marche sel.jpg",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Marche_sel.jpg",
+        "start": 0.0,
+        "end": 7.212
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 7.212,
+        "end": 12.692
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 7.212,
+        "end": 12.692
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 12.692,
+        "end": 17.636
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.692,
+        "end": 17.636
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#2",
+        "chosen_by": "claude",
+        "reason": "Planned map: only Dandi is named, so locate it on the map.",
+        "value": "place_locator",
+        "start": 12.692,
+        "end": 17.636
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 17.636,
+        "end": 21.992
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.636,
+        "end": 21.992
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 21.992,
+        "end": 26.182
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.992,
+        "end": 26.182
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 26.182,
+        "end": 33.862
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 26.182,
+        "end": 33.862
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 33.862,
+        "end": 39.802
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 33.862,
+        "end": 39.802
+      },
+      {
+        "kind": "archive",
+        "name": "File:Gandhi Salt March.jpg",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_Salt_March.jpg",
+        "start": 33.862,
+        "end": 39.802
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 39.802,
+        "end": 43.792
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "carry",
+        "direction": null,
+        "duration": 0.9,
+        "start": 39.802,
+        "end": 43.792
+      },
+      {
+        "kind": "transition",
+        "name": "continuity",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": null,
+        "direction": null,
+        "duration": 0.9,
+        "start": 39.802,
+        "end": 43.792
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 43.792,
+        "end": 47.447
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.792,
+        "end": 47.447
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 47.447,
+        "end": 53.661
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 47.447,
+        "end": 53.661
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 53.661,
+        "end": 57.86666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-3-1",
+        "shot": "scene-3-1#10",
+        "chosen_by": "claude",
+        "reason": "Scene join: weeks of walking melt into the arrival at the sea; a dissolve marks the passage of time.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 53.661,
+        "end": 57.86666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The crowd waiting at Dandi: show the number as spoken.",
+        "start": 1.312,
+        "end": 3.882,
+        "text": "50,000 PEOPLE",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The real photograph of Gandhi lifting the salty mud at Dandi, matching the words.",
+        "start": 26.032,
+        "end": 30.432,
+        "text": "GANDHI AT DANDI, 5 APRIL",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Verified photograph of Gandhi with Sarojini Naidu as she is named.",
+        "start": 46.172,
+        "end": 50.572,
+        "text": "GANDHI ET MME SAROJINI NAÏDU",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 23.742,
+        "end": 26.032
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-4-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 30.162,
+        "end": 32.512
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.982
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.982
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.982,
+        "end": 8.892
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.982,
+        "end": 8.892
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 8.892,
+        "end": 12.642
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.892,
+        "end": 12.642
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 12.642,
+        "end": 17.302
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 12.642,
+        "end": 17.302
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 17.302,
+        "end": 21.366999999999997
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 17.302,
+        "end": 21.366999999999997
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 21.366999999999997,
+        "end": 25.432
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.366999999999997,
+        "end": 25.432
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 25.432,
+        "end": 31.912
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 25.432,
+        "end": 31.912
+      },
+      {
+        "kind": "archive",
+        "name": "File:Gandhi at Dandi, 5 April 1930.jpg",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_at_Dandi,_5_April_1930.jpg",
+        "start": 25.432,
+        "end": 31.912
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 31.912,
+        "end": 39.062
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.912,
+        "end": 39.062
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 39.062,
+        "end": 45.572
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.062,
+        "end": 45.572
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 45.572,
+        "end": 51.6
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 45.572,
+        "end": 51.6
+      },
+      {
+        "kind": "archive",
+        "name": "File:Gandhi et Mme Sarojini Naïdu.jpg",
+        "segment": "scene-4-1",
+        "shot": "scene-4-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Gandhi_et_Mme_Sarojini_Na%C3%AFdu.jpg",
+        "start": 45.572,
+        "end": 51.6
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Seven hundred telegrams: the news spreading, shown as the number is spoken.",
+        "start": 3.552,
+        "end": 6.752,
+        "text": "700 TELEGRAMS",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The price of a pinch of salt is the payoff against the newspaper's laughter.",
+        "start": 22.522,
+        "end": 25.722,
+        "text": "1,600 RUPEES",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "verdict",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Stamp the censorship the word names; evidence is verified.",
+        "start": 67.602,
+        "end": 69.802,
+        "text": "CENSORED",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-5-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 70.482,
+        "end": 72.082
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 3.166
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 3.166
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 3.166,
+        "end": 8.402
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 3.166,
+        "end": 8.402
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 8.402,
+        "end": 16.152
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.402,
+        "end": 16.152
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 16.152,
+        "end": 20.432
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 16.152,
+        "end": 20.432
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "tilt_down",
+        "start": 20.432,
+        "end": 28.112
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 20.432,
+        "end": 28.112
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 28.112,
+        "end": 32.682
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 28.112,
+        "end": 32.682
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 32.682,
+        "end": 39.292
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 32.682,
+        "end": 39.292
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 39.292,
+        "end": 47.272
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 39.292,
+        "end": 47.272
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 47.272,
+        "end": 52.742
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 47.272,
+        "end": 52.742
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 52.742,
+        "end": 56.142
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 52.742,
+        "end": 56.142
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 56.142,
+        "end": 64.022
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 56.142,
+        "end": 64.022
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 64.022,
+        "end": 68.014
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 64.022,
+        "end": 68.014
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 68.014,
+        "end": 73.8
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-5-1",
+        "shot": "scene-5-1#12",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 68.014,
+        "end": 73.8
+      },
+      {
+        "kind": "graphic",
+        "name": "verdict",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Gandhi's arrest stamped as it is said.",
+        "start": 22.842,
+        "end": 25.042,
+        "text": "ARRESTED",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "verdict",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The sentence that passes the lead to Naidu.",
+        "start": 46.032,
+        "end": 48.232,
+        "text": "SENTENCED",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "archive_caption",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "Real photograph of Naidu with Gandhi as her warning is introduced.",
+        "start": 53.622,
+        "end": 56.782,
+        "text": "MAHATMA & SAROJINI NAIDU",
+        "style": null
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 35.752
+      },
+      {
+        "kind": "sound",
+        "name": "pulse",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 41.482
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 8.667,
+        "end": 10.542
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 27.962,
+        "end": 30.272
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-6-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 51.617,
+        "end": 53.622
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 0.0,
+        "end": 4.292
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.292
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 4.292,
+        "end": 9.942
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.292,
+        "end": 9.942
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#1",
+        "chosen_by": "claude",
+        "reason": "Planned map: Dharasana lies forty kilometres from Dandi; both places are named in order.",
+        "value": "journey_map",
+        "start": 4.292,
+        "end": 9.942
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 9.942,
+        "end": 15.492
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 9.942,
+        "end": 15.492
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 15.492,
+        "end": 22.452
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.492,
+        "end": 22.452
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 22.452,
+        "end": 29.672
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 22.452,
+        "end": 29.672
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 29.672,
+        "end": 35.572
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 29.672,
+        "end": 35.572
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_right",
+        "start": 35.572,
+        "end": 43.162
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.572,
+        "end": 43.162
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 43.162,
+        "end": 48.092
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 43.162,
+        "end": 48.092
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 48.092,
+        "end": 53.022
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 48.092,
+        "end": 53.022
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "drift_left",
+        "start": 53.022,
+        "end": 57.082
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 53.022,
+        "end": 57.082
+      },
+      {
+        "kind": "archive",
+        "name": "File:Mahatma & Sarojini Naidu 1930.JPG",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "media_kind": "photograph",
+        "source_page": "https://commons.wikimedia.org/wiki/File:Mahatma_%26_Sarojini_Naidu_1930.JPG",
+        "start": 53.022,
+        "end": 57.082
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 57.082,
+        "end": 60.742
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 57.082,
+        "end": 60.742
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 60.742,
+        "end": 66.86666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-6-1",
+        "shot": "scene-6-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 60.742,
+        "end": 66.86666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "chapter",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 0.15,
+        "end": 2.6,
+        "text": "DHARASANA",
+        "style": null
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The reach of Miller's story, shown as the number is spoken.",
+        "start": 52.752,
+        "end": 54.317,
+        "text": "1,350 NEWSPAPERS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 9.702,
+        "end": 10.952
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-7-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 34.932,
+        "end": 36.182
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 5.926
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 5.926
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 5.926,
+        "end": 10.932
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 5.926,
+        "end": 10.932
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 10.932,
+        "end": 15.234
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 10.932,
+        "end": 15.234
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 15.234,
+        "end": 21.422
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.234,
+        "end": 21.422
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 21.422,
+        "end": 26.067
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 21.422,
+        "end": 26.067
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 26.067,
+        "end": 31.522
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 26.067,
+        "end": 31.522
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 31.522,
+        "end": 36.252
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 31.522,
+        "end": 36.252
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 36.252,
+        "end": 41.335
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 36.252,
+        "end": 41.335
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 41.335,
+        "end": 45.252
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 41.335,
+        "end": 45.252
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 45.252,
+        "end": 50.816
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#9",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 45.252,
+        "end": 50.816
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 50.816,
+        "end": 54.417
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#10",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 50.816,
+        "end": 54.417
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#11",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 54.417,
+        "end": 58.766666666666666
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-7-1",
+        "shot": "scene-7-1#11",
+        "chosen_by": "claude",
+        "reason": "Scene join from the censored story reaching the Senate to the long aftermath; a quiet dissolve, since the cost is about to be weighed.",
+        "value": "dissolve",
+        "direction": null,
+        "duration": 0.4,
+        "start": 54.417,
+        "end": 58.766666666666666
+      },
+      {
+        "kind": "graphic",
+        "name": "number",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "claude",
+        "reason": "The span of years the march travelled, as said.",
+        "start": 36.652,
+        "end": 39.852,
+        "text": "30 YEARS",
+        "style": null
+      },
+      {
+        "kind": "music",
+        "name": "bgm_main_default.wav",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "music_drop",
+        "name": "drop",
+        "segment": "scene-8-1",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "start": 33.627,
+        "end": 35.732
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 0.0,
+        "end": 4.436
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 0.0,
+        "end": 4.436
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 4.436,
+        "end": 8.872
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 4.436,
+        "end": 8.872
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 8.872,
+        "end": 15.592
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#2",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 8.872,
+        "end": 15.592
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 15.592,
+        "end": 19.122
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#3",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 15.592,
+        "end": 19.122
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 19.122,
+        "end": 23.192
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#4",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 19.122,
+        "end": 23.192
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "pull_out",
+        "start": 23.192,
+        "end": 27.262
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#5",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 23.192,
+        "end": 27.262
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 27.262,
+        "end": 35.132
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#6",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 27.262,
+        "end": 35.132
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "push_in",
+        "start": 35.132,
+        "end": 42.442
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#7",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 35.132,
+        "end": 42.442
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "static",
+        "start": 42.442,
+        "end": 46.86666666666667
+      },
+      {
+        "kind": "transition",
+        "name": "transition",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#8",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "cut",
+        "direction": null,
+        "duration": 0,
+        "start": 42.442,
+        "end": 46.86666666666667
+      },
+      {
+        "kind": "graphic",
+        "name": "animation",
+        "segment": "scene-8-1",
+        "shot": "scene-8-1#8",
+        "chosen_by": "claude",
+        "reason": "Planned quote carrier: King's words, set in type as they are spoken.",
+        "value": "quote_typography",
+        "start": 42.442,
+        "end": 46.86666666666667
+      },
+      {
+        "kind": "music",
+        "name": "bgm_outro.wav",
+        "segment": "outro",
+        "shot": null,
+        "chosen_by": "unattributed",
+        "reason": null,
+        "at": 0
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#0",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 0,
+        "end": 10.6
+      },
+      {
+        "kind": "camera",
+        "name": "move",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "slow push in",
+        "start": 10.6,
+        "end": 17.4
+      },
+      {
+        "kind": "graphic",
+        "name": "text_overlay",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "It began with a lump of salty mud.",
+        "start": 10.6,
+        "end": 17.4
+      },
+      {
+        "kind": "graphic",
+        "name": "text_style",
+        "segment": "outro",
+        "shot": "outro#1",
+        "chosen_by": "unattributed",
+        "reason": null,
+        "value": "question",
+        "start": 10.6,
+        "end": 17.4
+      }
+    ]
+  },
+  "effects_summary": {
+    "on_screen": {
+      "atmosphere": 17,
+      "callout: number": 8,
+      "archive picture": 5,
+      "callout: archive_caption": 4,
+      "callout: verdict": 4,
+      "card": 4,
+      "quote_typography": 3,
+      "callout: chapter": 1,
+      "callout: year": 1,
+      "journey_map": 1,
+      "place_locator": 1
+    },
+    "shots": {
+      "total": 90,
+      "with_something_beyond_a_picture": 38,
+      "share": 0.42,
+      "moving_cuts": {
+        "dissolve": 3
+      },
+      "handovers": {
+        "carry": 1
+      }
+    },
+    "planned": [
+      {
+        "shot": "scene-1-1#10",
+        "planned": "focus pull",
+        "shown": false
+      },
+      {
+        "shot": "scene-1-1#11",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#2",
+        "planned": "map",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#8",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#9",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-3-1#10",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-4-1#4",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-4-1#5",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-5-1#8",
+        "planned": "atmosphere: flicker",
+        "shown": true
+      },
+      {
+        "shot": "scene-6-1#1",
+        "planned": "map",
+        "shown": true
+      },
+      {
+        "shot": "scene-6-1#3",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-6-1#5",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#0",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#1",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#4",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-7-1#5",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#0",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#1",
+        "planned": "atmosphere: dust",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#2",
+        "planned": "atmosphere: mist",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#8",
+        "planned": "quote",
+        "shown": true
+      },
+      {
+        "shot": "scene-8-1#8",
+        "planned": "atmosphere: mist",
+        "shown": false
+      },
+      {
+        "shot": "beat 3.3.2",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      },
+      {
+        "shot": "beat 6.1.1",
+        "planned": "map, archive or quote",
+        "shown": false,
+        "note": "no carrier was placed; its own picture was made instead"
+      }
+    ],
+    "refused": [
+      {
+        "stage": "cards",
+        "what": "explainer card",
+        "where": "scene 2",
+        "why": "a source card or label is on screen then"
+      },
+      {
+        "stage": "cards",
+        "what": "explainer card",
+        "where": "scene 5",
+        "why": "the editor dropped it: it added nothing"
+      },
+      {
+        "stage": "final cut",
+        "what": "story",
+        "where": "scene-4-1#8",
+        "why": "caption: its word is not spoken in this shot"
+      }
+    ],
+    "plain": {
+      "opening": {
+        "story_starts_at": 10.1,
+        "seconds": 30.0,
+        "first_thing_beyond_pictures_after": 0.0
+      },
+      "stretches_with_only_pictures": 4,
+      "longest": [
+        {
+          "scene": "scene-2-1",
+          "from": 22.2,
+          "to": 55.2,
+          "seconds": 33.0
+        },
+        {
+          "scene": "scene-1-1",
+          "from": 20.1,
+          "to": 51.0,
+          "seconds": 30.9
+        },
+        {
+          "scene": "scene-8-1",
+          "from": 8.9,
+          "to": 36.7,
+          "seconds": 27.8
+        }
+      ]
+    },
+    "notes": [],
+    "pauses": 12,
+    "chosen": {
+      "edit_shots_given_choices": 22,
+      "edit_repair_rounds": 0,
+      "final_cut_changes": 4,
+      "final_cut_effects": 1,
+      "final_cut_retakes": 2,
+      "cards_placed": 1,
+      "screening": {
+        "sheets": 3,
+        "shots": 96,
+        "not_drawn": []
+      }
+    },
+    "refused_by_reason": {
+      "a source card or label is on screen then": 1,
+      "the editor dropped it: it added nothing": 1,
+      "caption: its word is not spoken in this shot": 1
+    }
+  }
+}

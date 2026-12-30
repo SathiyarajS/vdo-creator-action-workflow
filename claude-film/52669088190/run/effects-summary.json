@@ -1,0 +1,213 @@
+{
+ "on_screen": {
+  "atmosphere": 17,
+  "callout: number": 8,
+  "archive picture": 5,
+  "callout: archive_caption": 4,
+  "callout: verdict": 4,
+  "card": 4,
+  "quote_typography": 3,
+  "callout: chapter": 1,
+  "callout: year": 1,
+  "journey_map": 1,
+  "place_locator": 1
+ },
+ "shots": {
+  "total": 90,
+  "with_something_beyond_a_picture": 38,
+  "share": 0.42,
+  "moving_cuts": {
+   "dissolve": 3
+  },
+  "handovers": {
+   "carry": 1
+  }
+ },
+ "planned": [
+  {
+   "shot": "scene-1-1#10",
+   "planned": "focus pull",
+   "shown": false
+  },
+  {
+   "shot": "scene-1-1#11",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#2",
+   "planned": "map",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#8",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#9",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-3-1#10",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-4-1#4",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-4-1#5",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-5-1#8",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-6-1#1",
+   "planned": "map",
+   "shown": true
+  },
+  {
+   "shot": "scene-6-1#3",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-6-1#5",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#0",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#1",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#4",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#5",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#0",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#1",
+   "planned": "atmosphere: dust",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#2",
+   "planned": "atmosphere: mist",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#8",
+   "planned": "quote",
+   "shown": true
+  },
+  {
+   "shot": "scene-8-1#8",
+   "planned": "atmosphere: mist",
+   "shown": false
+  },
+  {
+   "shot": "beat 3.3.2",
+   "planned": "map, archive or quote",
+   "shown": false,
+   "note": "no carrier was placed; its own picture was made instead"
+  },
+  {
+   "shot": "beat 6.1.1",
+   "planned": "map, archive or quote",
+   "shown": false,
+   "note": "no carrier was placed; its own picture was made instead"
+  }
+ ],
+ "refused": [
+  {
+   "stage": "cards",
+   "what": "explainer card",
+   "where": "scene 2",
+   "why": "a source card or label is on screen then"
+  },
+  {
+   "stage": "cards",
+   "what": "explainer card",
+   "where": "scene 5",
+   "why": "the editor dropped it: it added nothing"
+  },
+  {
+   "stage": "final cut",
+   "what": "story",
+   "where": "scene-4-1#8",
+   "why": "caption: its word is not spoken in this shot"
+  }
+ ],
+ "plain": {
+  "opening": {
+   "story_starts_at": 10.1,
+   "seconds": 30.0,
+   "first_thing_beyond_pictures_after": 0.0
+  },
+  "stretches_with_only_pictures": 4,
+  "longest": [
+   {
+    "scene": "scene-2-1",
+    "from": 22.2,
+    "to": 55.2,
+    "seconds": 33.0
+   },
+   {
+    "scene": "scene-1-1",
+    "from": 20.1,
+    "to": 51.0,
+    "seconds": 30.9
+   },
+   {
+    "scene": "scene-8-1",
+    "from": 8.9,
+    "to": 36.7,
+    "seconds": 27.8
+   }
+  ]
+ },
+ "notes": [],
+ "pauses": 12,
+ "chosen": {
+  "edit_shots_given_choices": 22,
+  "edit_repair_rounds": 0,
+  "final_cut_changes": 4,
+  "final_cut_effects": 1,
+  "final_cut_retakes": 2,
+  "cards_placed": 1,
+  "screening": {
+   "sheets": 3,
+   "shots": 96,
+   "not_drawn": []
+  }
+ },
+ "refused_by_reason": {
+  "a source card or label is on screen then": 1,
+  "the editor dropped it: it added nothing": 1,
+  "caption: its word is not spoken in this shot": 1
+ }
+}

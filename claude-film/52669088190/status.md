@@ -1,10 +1,10 @@
-# Run status at 2026-12-30 04:03:50 UTC
+# Run status at 2026-12-30 04:08:56 UTC
 
-- Job running for 50m47s
-- Director deadline in 1h54m
+- Job running for 55m53s
+- Director deadline in 1h49m
 - Film run: running
-- Director: running, 37 asks answered
-- Waiting asks: 038-translations (waiting 0m05s)
+- Director: running, 41 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,13 +50,6 @@
 
 ## Last director events
 ```
-2026-12-30 03:35:49Z ask 023-character_registry answered after 6s; notes: ['The source states no lasting physical disability or condition for any listed person, so all are omitted.']
-2026-12-30 03:35:49Z ask 024-shot_cards written (70587 chars, 0 attachments); waiting
-2026-12-30 03:41:59Z ask 024-shot_cards answered after 370s; notes: ['Scene 1 shot 1.3 runs 24 words and 8.7 runs 23 words: both stay on one held picture with slow moves, because the clause cannot be cut mid-sentence.', "Dharasana violence is shown restrained (raised clubs, lowered hands, stained cloth, fallen figures at distance) because the narration's own quotation is the peak.", 'Sarojini Naidu, Vithalbhai Patel, Webb Miller, Abbas Tyabji, Kasturba and Martin Luther King Jr. are not in the registry, so they carry character_id null and are named only in role_in_beat.', "Quote carriers used for Gandhi's mud line and Vithalbhai Patel's line; map carriers for the 385 km route and for Dharasana."]
-2026-12-30 03:41:59Z ask 025-visual_director written (30303 chars, 0 attachments); waiting
-2026-12-30 03:42:39Z ask 025-visual_director answered after 40s; notes: ['4.1 moved from extreme_wide to medium inside the crowd.', '4.3, 4.8, 6.9 vary the view: hut edge, top-down pan, ground-level feet and hands.']
-2026-12-30 03:42:39Z ask 026-shot_prompts written (15999 chars, 0 attachments); waiting
-2026-12-30 03:42:55Z ask 026-shot_prompts answered after 16s
 2026-12-30 03:42:55Z ask 027-visual_reviewer written (165318 chars, 0 attachments); waiting
 2026-12-30 03:44:37Z ask 027-visual_reviewer answered after 102s
 2026-12-30 03:44:37Z ask 028-visual_director written (49324 chars, 0 attachments); waiting
@@ -80,68 +73,75 @@
 2026-12-30 04:01:59Z ask 037-final_cut written (10823 chars, 0 attachments); waiting
 2026-12-30 04:02:07Z ask 037-final_cut answered after 8s; notes: ["The ask has no shot rows, narration or screening frames. The one rejected story caption (scene-4-1#8) can't be checked or corrected, so I left it out. No effects were added."]
 2026-12-30 04:03:45Z ask 038-translations written (5389 chars, 0 attachments); waiting
+2026-12-30 04:04:25Z ask 038-translations answered after 40s
+2026-12-30 04:04:25Z ask 039-translations written (5421 chars, 0 attachments); waiting
+2026-12-30 04:05:01Z ask 039-translations answered after 36s
+2026-12-30 04:05:26Z ask 040-short written (35262 chars, 0 attachments); waiting
+2026-12-30 04:05:48Z ask 040-short answered after 22s; notes: ["Beat 1's 'hundreds' rests on f17 (the beating of hundreds of nonviolent protesters at Dharasana), which no source beat carries, so the hook cites 7.1 and 7.3 for the clubbing and the unraised arms.", "Beat 2's 'salt works at Dharasana' comes from the planned Dharasana Salt Works raid in the f178/f179 context (s184), and its arrests come from f10, f178 and f179.", "Beat 5 is the last beat and delivers the result, so the ending is closure. The emphasis is on 'world', not inside the spoken number, and no screen hides a word."]
+2026-12-30 04:06:03Z ask 041-short_visuals written (110854 chars, 0 attachments); waiting
+2026-12-30 04:06:53Z ask 041-short_visuals answered after 50s; notes: ["short.2.5 and short.2.6 deliberately replace the inherited cards (which repeated 2.1 and 2.2) with listening/speaking views, since those lines are Naidu's quoted warning (f180, f181).", 'Gore is kept out of every picture; the beatings are shown by raised lathis and fallen figures only.', 'Ages: Abbas Tyabji 76 (fact), Naidu about 51 and Webb Miller about 39 from birth years, offered as approximate; no faces claimed as likenesses.']
 ```
 
 ## End of the run log
 ```
-2026-12-30 03:56:54,643 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:56:57,647 INFO Face detected at (808,145) 288x288
-2026-12-30 03:57:00,736 INFO Face detected at (794,51) 490x490
-2026-12-30 03:57:03,932 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:07,106 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:10,105 INFO Face detected at (1085,79) 128x128
-2026-12-30 03:57:13,185 INFO Face detected at (91,370) 314x314
-2026-12-30 03:57:16,401 INFO Face detected at (449,180) 490x490
-2026-12-30 03:57:19,594 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:22,794 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:25,891 INFO Face detected at (748,297) 128x128
-2026-12-30 03:57:29,092 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:32,164 INFO Face detected at (913,277) 126x126
-2026-12-30 03:57:35,423 INFO Face detected at (845,580) 136x136
-2026-12-30 03:57:38,612 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:47,688 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:50,534 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:53,504 INFO Face detected at (1821,645) 218x218
-2026-12-30 03:57:56,571 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:57:59,708 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:02,893 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:05,865 INFO Face detected at (933,42) 281x281
-2026-12-30 03:58:09,040 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:12,182 INFO Face detected at (1075,101) 150x150
-2026-12-30 03:58:15,316 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:18,480 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:21,665 INFO Face detected at (302,134) 135x135
-2026-12-30 03:58:24,900 INFO Face detected at (974,503) 137x137
-2026-12-30 03:58:28,160 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:31,369 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:34,569 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:37,604 INFO Face detected at (593,105) 340x340
-2026-12-30 03:58:40,465 INFO Face detected at (529,114) 434x434
-2026-12-30 03:58:43,384 INFO Face detected at (583,161) 407x407
-2026-12-30 03:58:46,354 INFO Face detected at (1179,255) 135x135
-2026-12-30 03:58:49,550 INFO Face detected at (1366,350) 145x145
-2026-12-30 03:58:52,745 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:58:55,930 INFO Face detected at (1600,185) 139x139
-2026-12-30 03:58:59,019 INFO Face detected at (575,123) 232x232
-2026-12-30 03:59:02,116 INFO Face detected at (1250,405) 442x442
-2026-12-30 03:59:05,260 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:59:08,404 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:59:11,474 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:59:14,506 INFO Face detected at (812,108) 133x133
-2026-12-30 03:59:17,654 INFO No face detected; falling back to upper-third framing
-2026-12-30 03:59:23,364 INFO Director: ask 035-edit_decisions written (210520 chars, 0 attachments); waiting
-2026-12-30 04:00:05,369 INFO Director: ask 035-edit_decisions answered after 42s
-2026-12-30 04:00:05,915 INFO No wide picture in the story scenes; the full-frame reveal keeps its picture
-2026-12-30 04:00:06,111 INFO No face detected; falling back to upper-third framing
-2026-12-30 04:00:06,391 INFO No face detected; falling back to upper-third framing
-2026-12-30 04:00:06,758 INFO No face detected; falling back to upper-third framing
-2026-12-30 04:00:20,614 INFO Director: ask 036-final_cut written (60612 chars, 5 attachments); waiting
-2026-12-30 04:01:26,621 INFO Director: ask 036-final_cut answered after 66s; notes: ['Cards: scene 2 card kept whole (it fits). Scene 5 card dropped (rows spoken over 17 s, over the 16 s limit, no fitting rows). Scene 6 card shown only as its fitting rows, Abbas Tyabji and Kasturba.', 'Retakes: scene-3-1#3 repeated the marching picture against words about sleeping in the open. scene-7-1#1 nearly duplicated the picture before it and did not show Webb Miller.', "Opening: freeze, then date_strike 6 APRIL 1930. The hook is already a frozen lump of salty mud lifted on a beach, and the day the law broke is the film's name-moment.", "One carry handover only (scene 3, journey). The peak scenes 6 to 7 stay on a hard cut. The Dharasana beatings and Miller's sentence get no graphic; picture and silence carry them. 'Feeling' beats get none.", 'Quiet stretches left alone. Existing number graphics (78, 30,000, 50,000, 700, 1,600, 1,350) are kept, since each hangs on its spoken number.']
-2026-12-30 04:01:59,189 INFO Director: ask 037-final_cut written (10823 chars, 0 attachments); waiting
-2026-12-30 04:02:07,190 INFO Director: ask 037-final_cut answered after 8s; notes: ["The ask has no shot rows, narration or screening frames. The one rejected story caption (scene-4-1#8) can't be checked or corrected, so I left it out. No effects were added."]
-2026-12-30 04:02:37,521 WARNING Image provider 1 refused beat thumbnail; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_bfbbc39706e146a59817fa87555bf2fe.
-2026-12-30 04:03:44,800 INFO Description chapters: 9
-2026-12-30 04:03:44,901 INFO Face detected at (767,96) 327x327
-2026-12-30 04:03:45,000 INFO Thumbnail written to /tmp/video-output/runs/20261230T033214Z-e4e71a60183e/thumbnail.jpg (left text)
-2026-12-30 04:03:45,006 INFO Director: ask 038-translations written (5389 chars, 0 attachments); waiting
+2026-12-30 04:06:11,240 - INFO - face_placement.py:63 - Face detected at (477,279) 124x124
+2026-12-30 04:06:11,710 - INFO - render_main.py:812 - Completed segment 1/10
+2026-12-30 04:06:11,717 - INFO - render_main.py:496 - Rendering segment 4/10: scene-3-1 (57.87s)
+2026-12-30 04:06:13,827 - INFO - face_placement.py:63 - Face detected at (279,379) 131x131
+2026-12-30 04:06:19,046 - INFO - face_placement.py:63 - Face detected at (1482,320) 129x129
+2026-12-30 04:06:19,864 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:24,330 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:24,760 - INFO - face_placement.py:63 - Face detected at (847,298) 404x404
+2026-12-30 04:06:25,036 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:31,317 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:35,452 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:36,692 - INFO - face_placement.py:63 - Face detected at (792,336) 126x126
+2026-12-30 04:06:41,539 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:43,352 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:46,856 - INFO - render_main.py:812 - Completed segment 3/10
+2026-12-30 04:06:46,870 - INFO - render_main.py:496 - Rendering segment 5/10: scene-4-1 (51.60s)
+2026-12-30 04:06:47,517 - INFO - face_placement.py:63 - Face detected at (305,237) 144x144
+2026-12-30 04:06:47,561 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:48,293 - INFO - face_placement.py:63 - Face detected at (359,144) 236x236
+2026-12-30 04:06:53,248 INFO Director: ask 041-short_visuals answered after 50s; notes: ["short.2.5 and short.2.6 deliberately replace the inherited cards (which repeated 2.1 and 2.2) with listening/speaking views, since those lines are Naidu's quoted warning (f180, f181).", 'Gore is kept out of every picture; the beatings are shown by raised lathis and fallen figures only.', 'Ages: Abbas Tyabji 76 (fact), Naidu about 51 and Webb Miller about 39 from birth years, offered as approximate; no faces claimed as likenesses.']
+2026-12-30 04:06:53,926 - INFO - face_placement.py:63 - Face detected at (1263,234) 229x229
+2026-12-30 04:06:54,658 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:06:57,666 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:04,139 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:08,233 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:12,894 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:13,523 - INFO - face_placement.py:63 - Face detected at (553,336) 140x140
+2026-12-30 04:07:15,899 - INFO - face_placement.py:63 - Face detected at (478,143) 208x208
+2026-12-30 04:07:18,144 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:20,339 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:26,496 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:34,168 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:37,721 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:38,788 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:40,382 - INFO - render_main.py:812 - Completed segment 2/10
+2026-12-30 04:07:40,404 - INFO - render_main.py:496 - Rendering segment 6/10: scene-5-1 (73.80s)
+2026-12-30 04:07:40,695 - INFO - face_placement.py:63 - Face detected at (794,51) 490x490
+2026-12-30 04:07:45,848 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:46,643 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:46,922 - INFO - face_placement.py:63 - Face detected at (305,237) 144x144
+2026-12-30 04:07:54,772 - INFO - render_main.py:812 - Completed segment 4/10
+2026-12-30 04:07:54,789 - INFO - render_main.py:496 - Rendering segment 7/10: scene-6-1 (66.87s)
+2026-12-30 04:07:54,986 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:07:55,121 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:04,468 - INFO - face_placement.py:63 - Face detected at (1085,79) 128x128
+2026-12-30 04:08:07,146 - INFO - render_main.py:812 - Completed segment 5/10
+2026-12-30 04:08:07,152 - INFO - render_main.py:496 - Rendering segment 8/10: scene-7-1 (58.77s)
+2026-12-30 04:08:07,575 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:08,018 - INFO - face_placement.py:63 - Face detected at (91,370) 314x314
+2026-12-30 04:08:16,190 - INFO - face_placement.py:63 - Face detected at (449,180) 490x490
+2026-12-30 04:08:20,585 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:27,837 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:30,535 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:34,198 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:37,609 - INFO - face_placement.py:63 - Face detected at (748,297) 128x128
+2026-12-30 04:08:41,229 - INFO - face_placement.py:63 - Face detected at (974,503) 137x137
+2026-12-30 04:08:42,365 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:46,942 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:52,955 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:54,661 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 ```

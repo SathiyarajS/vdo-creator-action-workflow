@@ -1,0 +1,150 @@
+{
+  "short_title": "Not One Raised a Hand",
+  "story_warnings": [],
+  "mode": "hybrid_loop",
+  "person_name": "The Salt March",
+  "narration": "Hundreds of marchers were clubbed, and not one raised an arm. Gandhi had been arrested, and so had the two who led after him. Sarojini Naidu took the salt marchers on to the salt works at Dharasana, with a warning: \"You will be beaten, but you must not resist.\" They were clubbed with steel-tipped lathis. Webb Miller, a reporter, saw the survivors march on, without breaking ranks, until they too were struck down. British telegraph operators censored his story. Miller threatened to expose the censorship, and it went through. It appeared in thirteen hundred and fifty newspapers around the world.",
+  "beats": [
+    {
+      "n": 1,
+      "narration": "Hundreds of marchers were clubbed, and not one raised an arm.",
+      "fact_ids": [
+        "f17",
+        "f182",
+        "f184"
+      ],
+      "source_beat_ids": [
+        "7.1",
+        "7.3"
+      ],
+      "beat_role": "hook",
+      "emphasis_word": "arm",
+      "caption_treatment": "impact",
+      "start_char": 0,
+      "end_char": 61
+    },
+    {
+      "n": 2,
+      "narration": "Gandhi had been arrested, and so had the two who led after him. Sarojini Naidu took the salt marchers on to the salt works at Dharasana, with a warning: \"You will be beaten, but you must not resist.\"",
+      "fact_ids": [
+        "f10",
+        "f178",
+        "f179",
+        "f180",
+        "f181"
+      ],
+      "source_beat_ids": [
+        "6.5",
+        "6.7",
+        "6.8",
+        "6.11"
+      ],
+      "beat_role": "context",
+      "emphasis_word": "resist",
+      "caption_treatment": "standard",
+      "start_char": 62,
+      "end_char": 261
+    },
+    {
+      "n": 3,
+      "narration": "They were clubbed with steel-tipped lathis. Webb Miller, a reporter, saw the survivors march on, without breaking ranks, until they too were struck down.",
+      "fact_ids": [
+        "f182",
+        "f183",
+        "f197",
+        "f191"
+      ],
+      "source_beat_ids": [
+        "7.1",
+        "7.2",
+        "7.6"
+      ],
+      "beat_role": "action",
+      "emphasis_word": "ranks",
+      "caption_treatment": "standard",
+      "start_char": 262,
+      "end_char": 415
+    },
+    {
+      "n": 4,
+      "narration": "British telegraph operators censored his story. Miller threatened to expose the censorship, and it went through.",
+      "fact_ids": [
+        "f197",
+        "f198"
+      ],
+      "source_beat_ids": [
+        "7.10",
+        "7.11"
+      ],
+      "beat_role": "pressure",
+      "emphasis_word": "expose",
+      "caption_treatment": "standard",
+      "start_char": 416,
+      "end_char": 528
+    },
+    {
+      "n": 5,
+      "narration": "It appeared in thirteen hundred and fifty newspapers around the world.",
+      "fact_ids": [
+        "f199"
+      ],
+      "source_beat_ids": [
+        "7.12"
+      ],
+      "beat_role": "micro_payoff",
+      "emphasis_word": "world",
+      "caption_treatment": "impact",
+      "start_char": 529,
+      "end_char": 599
+    }
+  ],
+  "ending_mode": "closure",
+  "loop_candidate": false,
+  "loop_seam": "",
+  "loop_type": "continuation",
+  "micro_payoff": "Miller's censored account of the unresisting marchers at Dharasana got through and appeared in thirteen hundred and fifty newspapers around the world.",
+  "larger_curiosity": "",
+  "word_count": 101,
+  "episode": {
+    "source_scene_index": 6,
+    "scene_title": "Midnight in the mango grove",
+    "source_beat_ids": [
+      "6.5",
+      "6.7",
+      "6.8",
+      "6.9",
+      "6.10",
+      "6.11",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.6",
+      "7.10",
+      "7.11",
+      "7.12",
+      "7.13"
+    ],
+    "allowed_fact_ids": [
+      "f10",
+      "f178",
+      "f179",
+      "f180",
+      "f181",
+      "f182",
+      "f197",
+      "f184",
+      "f191",
+      "f198",
+      "f199",
+      "f17",
+      "f183"
+    ],
+    "micro_payoff": "The raid goes ahead as planned, and Naidu sets its terms: they will be beaten and must not even raise a hand.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "word_count_preferred": false,
+  "opening_emotion": "serious",
+  "authored": true,
+  "story_attempts": 1
+}
