@@ -67,3 +67,22 @@
 2026-12-30 03:47:18,651 WARNING Image provider 1 refused beat 1.1.1; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_e24e69ba76924d36958b644409df8779.
 2026-12-30 03:47:36,258 INFO Director: ask 033-metadata answered after 20s; notes: ['Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit.']
 2026-12-30 03:48:03,802 WARNING Image provider 1 refused beat 1.10; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_b90586e2d9b544ec920588edfaa0a4ba.
+2026-12-30 03:49:27,322 WARNING Image provider 1 refused beat 4.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_cf8e9212e94d47228a4d096b342f6be3.
+2026-12-30 03:49:44,296 WARNING Image provider 1 refused beat 4.5; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_5fcd3b5a83c948118310e476d252b946.
+2026-12-30 03:49:45,283 WARNING Image provider 1 refused beat 4.6; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_630c9ba0573f464e9152f2926b25889c.
+2026-12-30 03:50:46,022 WARNING Image provider 1 refused beat 6.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_1786c9214f2340bab8c9d3695306c011.
+2026-12-30 03:50:52,793 WARNING Image provider 1 refused beat 6.4; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_dd06481c3d094cb69c88fc739b7d44d9.
+2026-12-30 03:51:03,522 WARNING Image provider 1 refused beat 6.6; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_5accd196d2ac428db05cf6ac1cb9f541.
+2026-12-30 03:52:43,857 INFO Face detected at (1263,234) 229x229
+2026-12-30 03:52:43,979 INFO Face detected at (712,44) 208x208
+2026-12-30 03:52:45,179 WARNING Image provider 1 refused beat 2.6; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_deb63d79b9fc42918e102e5bd6a4fde2.
+2026-12-30 03:53:00,122 INFO No face detected; falling back to upper-third framing
+2026-12-30 03:53:00,333 INFO No face detected; falling back to upper-third framing
+2026-12-30 03:53:01,890 WARNING Image provider 1 refused beat 4.2; falling back: gpt-image-2 refused the prompt: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_ac2d181a62df4fc1be272b77e5e8c849.
+2026-12-30 03:53:18,398 INFO No face detected; falling back to upper-third framing
+2026-12-30 03:53:18,575 INFO No face detected; falling back to upper-third framing
+2026-12-30 03:53:30,640 INFO Face detected at (808,145) 288x288
+2026-12-30 03:53:30,725 INFO Face detected at (449,180) 490x490
+2026-12-30 03:53:30,798 INFO Face detected at (529,114) 434x434
+2026-12-30 03:53:30,887 INFO Face detected at (593,105) 340x340
+2026-12-30 03:53:31,041 INFO Face detected at (583,161) 407x407
