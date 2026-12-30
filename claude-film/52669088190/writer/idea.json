@@ -7,6 +7,138 @@
   "package_score": 0
  },
  "origin": "director",
+ "hook": "A lump of salty mud, lifted on a beach. How did it set millions breaking the law?",
+ "hook_shape": "detail",
+ "hook_fact_ids": ["f112", "f113", "f7", "f125"],
+ "reveal": "This was the Salt March, the twenty-four-day walk to the sea at Dandi.",
+ "reveal_fact_ids": ["f1", "f2", "f5"],
+ "story_scope": {"scope": "event_sequence",
+  "events": ["the choice of salt and the laughter", "the ignored letter to the Viceroy", "the walk from Sabarmati to Dandi", "the lump of salty mud at Dandi", "millions break the salt laws", "Gandhi's arrest and the Dharasana Satyagraha", "what it cost and what it changed"],
+  "fact_ids": ["f16", "f33", "f34", "f36", "f23", "f38", "f77", "f83", "f84", "f88", "f99", "f102", "f112", "f113", "f125", "f128", "f176", "f180", "f184", "f198", "f199", "f13", "f204"],
+  "reason": "The march alone ends on a gesture; the run from a mocked plan to Dharasana and the Irwin talks gives it real stakes, a cost and a consequence."},
+ "scenes": [
+  {"title": "Difficult not to laugh",
+   "narration": "A prominent newspaper, The Statesman, gave its verdict on Gandhi's plan: \"It is difficult not to laugh.\" The plan was to take on the British Empire over salt.\n\nIndia's Congress had just declared that it wanted complete self-rule, and it had handed Gandhi the job of starting the fight. He chose the 1882 Salt Act. His own side balked. Jawaharlal Nehru was unsure. Sardar Patel wanted a land tax boycott instead. And the Viceroy, Lord Irwin, told London that the prospect of a salt campaign did not keep him awake at night.\n\nAlong India's coast, salt was free, there in the seawater. Yet Indians were forced to buy it from the government, with a tax that hurt the poorest most. Breaking that law was a crime.\n\n\"Next to air and water,\" Gandhi said, \"salt is perhaps the greatest necessity of life.\" Not an abstract right on paper, he reasoned, but something every Indian used every day, a wrong that touched Hindus and Muslims alike.",
+   "fact_ids": ["f25", "f31", "f16", "f21", "f33", "f34", "f36", "f23", "f38", "f22", "f39", "f37", "f44"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "what_it_said", "words": "difficult not to laugh", "why": "The newspaper's own words show how the plan was mocked."},
+    {"job": "what_it_said", "words": "did not keep him awake", "why": "The Viceroy's letter to London is the irony the film returns to."},
+    {"job": "contrast", "words": "salt was free, there in the seawater", "why": "Free sea salt beside taxed government salt is the whole grievance."}
+   ],
+   "explainer": null},
+  {"title": "Bread and stone",
+   "narration": "Before taking a single step, Gandhi offered to call it off.\n\nOn 2 March 1930, he wrote to Lord Irwin with eleven demands. Among them: lower land revenue, cut military spending, a tariff on foreign cloth, and an end to the salt tax. Meet them, and there would be no march.\n\nIrwin ignored the letter and refused to meet him.\n\n\"On bended knees,\" Gandhi said, \"I asked for bread and I have received stone instead.\"\n\nHe said again and again that he expected to be arrested, and Congress stood ready to take charge once it came. He wanted the strictest discipline, so he took his marchers not from the party but from his own ashram, people trained to his standards.\n\nAnd the world was listening. Correspondents from dozens of Indian, European and American newspapers came, and film companies with them.",
+   "fact_ids": ["f77", "f79", "f83", "f84", "f69", "f31", "f71", "f72", "f68", "f70"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "what_it_said", "words": "he wrote to Lord Irwin", "why": "The letter is the offer that was refused."},
+    {"job": "what_it_said", "words": "I asked for bread", "why": "Gandhi's own line turns the offer into defiance."},
+    {"job": "who", "words": "people trained to his standards", "why": "The marchers are chosen, not volunteers off the street."}
+   ],
+   "explainer": {"kind": "checklist", "heading": "eleven demands", "question": "",
+    "rows": [
+     {"text": "lower land revenue", "status": "plain", "note": "", "change": null},
+     {"text": "cut military spending", "status": "plain", "note": "", "change": null},
+     {"text": "a tariff on foreign cloth", "status": "plain", "note": "", "change": null},
+     {"text": "an end to the salt tax", "status": "plain", "note": "", "change": null}
+    ],
+    "pill": "Irwin ignored the letter",
+    "why": "The viewer sees what Gandhi asked for before hearing that it was ignored."}},
+  {"title": "The White Flowing River",
+   "narration": "On 12 March 1930, they set out on foot from Sabarmati Ashram: Gandhi and 78 marchers. Most were between twenty and thirty, from almost every region, caste, creed and religion of India. Ahead lay 385 kilometres to the coastal village of Dandi.\n\nEvery night the marchers slept in the open. From each village they asked only for food, and water to wash with. Crowds met them with drums and cymbals, and village officials resigned, ending their co-operation with British rule.\n\nThe people who joined wore white khadi, homespun cloth, and the march became known as the White Flowing River. Singing the hymn Raghupati Raghava Raja Ram to keep their spirits up, they crossed the Mahi, the Narmada and the Tapi rivers, and the column grew to at least three kilometres long. At Surat, thirty thousand people greeted them.\n\nAnd still, nobody had broken the law.",
+   "fact_ids": ["f88", "f120", "f121","f95", "f96", "f93", "f92", "f89", "f100", "f238", "f245", "f251", "f99", "f101"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "where", "words": "Sabarmati Ashram to Dandi", "why": "The route on foot, past Aslali and Surat, shows the scale of the walk."},
+    {"job": "how_much", "words": "385 kilometres", "why": "The distance is the feat."},
+    {"job": "how_much", "words": "Gandhi and 78 marchers", "why": "Seventy-nine people against what grows to thousands."},
+    {"job": "feeling", "words": "the White Flowing River", "why": "A column of white cloth on the road is the march's image."}
+   ],
+   "explainer": null},
+  {"title": "Shaking the foundations",
+   "narration": "At Dandi, more than fifty thousand people were waiting. Gandhi complimented the government on its \"complete non interference\" throughout the march, and told an Associated Press reporter what he thought it meant: the British Government, powerful though it was, was sensitive to world opinion. Whether it would tolerate countless people breaking the salt laws from tomorrow, he said, remained to be seen.\n\nThe next morning, after a prayer, Gandhi raised a lump of salty mud.\n\n\"With this, I am shaking the foundations of the British Empire.\"\n\nThen he boiled it in seawater. It was 8:30 in the morning on 6 April 1930, and he had made illegal salt.\n\nSarojini Naidu, poet and freedom fighter, shouted, \"Hail, law breaker.\"",
+   "fact_ids": ["f102", "f107", "f108", "f110", "f111", "f112", "f113", "f7", "f115", "f180"],
+   "source_paragraphs": [30, 31],
+   "visuals": [
+    {"job": "how_much", "words": "more than fifty thousand people", "why": "The crowd waiting at the sea shows what 79 walkers became."},
+    {"job": "what_it_said", "words": "shaking the foundations of the British Empire", "why": "Gandhi's words over the mud are the film's turning image."},
+    {"job": "when", "words": "8:30 in the morning on 6 April 1930", "why": "The exact moment the law was broken."}
+   ],
+   "explainer": null},
+  {"title": "A spring released",
+   "narration": "From the post office nearest Dandi, at Jalalpur, about seven hundred telegrams went out, most of them sent by journalists. Gandhi urged his thousands of followers to make salt too, wherever it was convenient. They went much further.\n\nMillions broke the salt laws, making salt or buying it illegally. A pinch made by Gandhi himself sold for 1,600 rupees. This was the idea a newspaper had found laughable. Nehru said it seemed as though a spring had been suddenly released.\n\nGandhi had asked that only men walk the march. But women began making and selling salt all over India. The activist Usha Mehta remembered old aunts and grandmothers carrying pitchers of salt water home to make illegal salt, and then shouting at the top of their voices, \"We have broken the salt law!\"\n\nAnd it spread past salt: British cloth was boycotted, forest laws were defied, and Gujarati peasants refused to pay tax, though it could cost them their crops and land.\n\nThe British answered with mass arrests, and with new laws: they censored letters and declared Congress illegal. None of it slowed the movement down.",
+   "fact_ids": ["f117", "f118", "f114", "f125", "f127", "f46", "f154", "f153", "f156", "f157","f130", "f131", "f132", "f128", "f134", "f135"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_much", "words": "about seven hundred telegrams", "why": "One small post office carries the news to the world."},
+    {"job": "how_much", "words": "1,600 rupees", "why": "A pinch of salt priced like a relic shows what it had come to mean."},
+    {"job": "what_it_said", "words": "We have broken the salt law", "why": "The grandmothers' own shout, word for word."}
+   ],
+   "explainer": {"kind": "checklist", "heading": "spread past salt", "question": "",
+    "rows": [
+     {"text": "British cloth was boycotted", "status": "plain", "note": "", "change": null},
+     {"text": "forest laws were defied", "status": "plain", "note": "", "change": null},
+     {"text": "refused to pay tax", "status": "plain", "note": "Gujarati peasants", "change": null}
+    ],
+    "pill": "None of it slowed",
+    "why": "The viewer sees the salt protest widen into a whole campaign."}},
+  {"title": "Midnight in the mango grove",
+   "narration": "For his next major action, Gandhi chose a raid on the Dharasana Salt Works, forty kilometres south of Dandi.\n\nAround midnight on 4 May, Gandhi was asleep on a cot in a mango grove. The District Magistrate of Surat drove up with two Indian officers and thirty heavily armed constables. Gandhi was arrested under a regulation from 1827 and held without trial.\n\nThe raid had lost its leader days before it began. It went ahead as planned.\n\nAbbas Tyabji, a seventy-six-year-old retired judge, led the march, with Gandhi's wife Kasturba at his side. Both were arrested before they reached Dharasana, and sentenced to three months in prison.\n\nSo the lead passed to Sarojini Naidu. Imagine hearing her warning, and still stepping forward: \"You must not use any violence under any circumstances. You will be beaten, but you must not resist: you must not even raise a hand to ward off blows.\"",
+   "fact_ids": ["f174", "f9","f176", "f10", "f177", "f178", "f179", "f180", "f181"],
+   "source_paragraphs": [44, 45],
+   "visuals": [
+    {"job": "how_much", "words": "thirty heavily armed constables", "why": "Thirty armed men for one sleeping man."},
+    {"job": "who", "words": "Abbas Tyabji, a seventy-six-year-old retired judge", "why": "The viewer needs faces for each leader who stepped in."},
+    {"job": "what_it_said", "words": "You will be beaten, but you must not resist", "why": "Naidu's warning, word for word, sets the peak."}
+   ],
+   "explainer": {"kind": "steps", "heading": "led the march", "question": "",
+    "rows": [
+     {"text": "Gandhi", "status": "plain", "note": "arrested", "change": null},
+     {"text": "Abbas Tyabji", "status": "plain", "note": "arrested", "change": null},
+     {"text": "Kasturba", "status": "plain", "note": "arrested", "change": null},
+     {"text": "Sarojini Naidu", "status": "plain", "note": "the lead", "change": null}
+    ],
+    "pill": "It went ahead",
+    "why": "Three leaders are taken one after another; the card keeps track of who leads at the end."}},
+  {"title": "Not one raised an arm",
+   "narration": "At Dharasana, the marchers were clubbed with steel-tipped lathis, long police clubs.\n\nWebb Miller, a correspondent for United Press, was there. \"Not one of the marchers even raised an arm to fend off the blows,\" he wrote. In two or three minutes, the ground was quilted with bodies. Great patches of blood widened on their white clothes. And the survivors, he wrote, silently and doggedly marched on without breaking ranks, until they too were struck down.\n\nThe watching crowd groaned at every blow. Vithalbhai Patel, a former Speaker of the Assembly, watched the beatings. \"All hope of reconciling India with the British Empire,\" he said, \"is lost forever.\"\n\nThen Miller tried to telegraph his story to England. British telegraph operators censored it. Only when he threatened to expose their censorship was it allowed through.\n\nIt appeared in 1,350 newspapers around the world. A senator read it into the official record of the United States Senate.",
+   "fact_ids": ["f182", "f183", "f184", "f189", "f190", "f191", "f187", "f196", "f197", "f198", "f199", "f17"],
+   "source_paragraphs": [45, 46, 47],
+   "visuals": [
+    {"job": "what_it_said", "words": "Not one of the marchers even raised an arm", "why": "Miller's own sentence is the peak; the picture stays restrained."},
+    {"job": "feeling", "words": "Great patches of blood widened on their white clothes", "why": "The white khadi of the march returns here; let the picture and silence carry it."},
+    {"job": "how_much", "words": "1,350 newspapers around the world", "why": "The censored story reaching the world is the turn."}
+   ],
+   "explainer": null},
+  {"title": "What the salt bought",
+   "narration": "It was not a quick victory. More than sixty thousand Indians were jailed, yet the British made no immediate major concessions. The campaign brought no immediate progress toward self-rule, and it did not attract much Muslim support.\n\nBut the British had been shaken, and their own documents show it. The campaign made them see that their control of India depended entirely on Indians' consent. The Salt March was a significant step in losing it. Nehru felt its lasting importance was in what it changed in Indians themselves, above all the village masses.\n\nAnd it travelled. Decades later, the American civil rights leader Martin Luther King Jr. wrote that he was particularly moved by Gandhi's \"Salt March to the Sea\".",
+   "fact_ids": ["f13", "f206", "f165", "f209", "f210", "f212", "f216", "f219"],
+   "source_paragraphs": [],
+   "visuals": [
+    {"job": "how_much", "words": "More than sixty thousand Indians were jailed", "why": "The cost stays in view before what was won."},
+    {"job": "what_it_said", "words": "Salt March to the Sea", "why": "King's own words carry the march across an ocean and decades."}
+   ],
+   "explainer": null}
+ ],
+ "payoff_scene": 7,
+ "closing": "The Viceroy had written that a salt campaign did not keep him awake at night. By early 1931, Gandhi was released from prison to hold talks with him, for the first time on equal terms. It began with a lump of salty mud.",
+ "closing_fact_ids": ["f36", "f203", "f204", "f112"],
+ "question": "Which takes more courage: breaking an unjust law in public, or refusing to strike back when you are beaten for it?",
+ "title": "A Lump of Mud Against an Empire — The Salt March",
+ "description": "In 1930, a plan to defy British rule over salt was laughed at by newspapers and shrugged off by the Viceroy. Then Gandhi and 78 marchers walked 385 kilometres to the sea at Dandi, raised a lump of salty mud, and millions broke the law. This is the story of the Salt March: the ignored letter, the White Flowing River, the midnight arrest, Sarojini Naidu at Dharasana, and the reporter who would not be silenced.",
+ "tags": ["Salt March", "Dandi March", "Gandhi", "Sarojini Naidu", "Dharasana", "civil disobedience", "Indian independence", "nonviolence", "satyagraha", "history documentary", "Webb Miller", "1930"],
+ "thumbnail_text": "60,000 JAILED FOR SALT",
+ "short": {"title": "Not One Raised a Hand",
+  "description": "Gandhi was in jail, and Sarojini Naidu led the salt marchers to Dharasana with one order: do not resist. A reporter saw what happened, and the censors could not stop him.",
+  "pinned_comment": "Could you have walked forward at Dharasana, knowing you must not even raise a hand?",
+  "beats": [
+   {"label": "hook", "narration": "Hundreds of marchers were clubbed, and not one raised an arm.", "fact_ids": ["f17", "f182", "f184"]},
+   {"label": "context", "narration": "Gandhi had been arrested, and so had the two who led after him. Sarojini Naidu took the salt marchers on to the Dharasana Salt Works, with a warning: \"You will be beaten, but you must not resist.\"", "fact_ids": ["f10", "f178", "f179", "f180", "f181"]},
+   {"label": "action", "narration": "They were clubbed with steel-tipped lathis. Reporter Webb Miller saw the survivors march on, without breaking ranks, until they too were struck down.", "fact_ids": ["f182", "f183", "f184", "f191"]},
+   {"label": "pressure", "narration": "British telegraph operators censored his story. Miller threatened to expose the censorship, and it went through.", "fact_ids": ["f197", "f198"]},
+   {"label": "micro_payoff", "narration": "It appeared in 1,350 newspapers around the world.", "fact_ids": ["f199"]}
+  ]},
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Salt_March",
   "facts": [

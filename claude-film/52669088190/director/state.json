@@ -111,6 +111,29 @@
    "answered": true,
    "seconds": 42.006,
    "notes": []
+  },
+  {
+   "ask": "011-table_read",
+   "stage": "table_read",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.002,
+   "notes": []
+  },
+  {
+   "ask": "012-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 114.012,
+   "notes": [
+    "The flagged 'possible conflict' (100,000 at Sabarmati, f90, vs 200-250 killed at Peshawar, f145) covers two different events and two different units. Neither figure is narrated, so no change is needed.",
+    "Pinned question replaced: the original borrowed the film's own scenes (Dandi mud, Dharasana). The new one asks about the same theme, defiance versus non-retaliation, in words any viewer can answer.",
+    "Peak lines (the mud, 'shaking the foundations', 8:30 on 6 April, 'Hail, law breaker', Miller's quotes) are untouched.",
+    "The closing consequence and closing line are kept: after the King cut, Nehru's verdict leads straight into the Irwin callback and the early-1931 talks, in order. The last line closes the hook's lump of mud."
+   ]
   }
  ],
  "vision_calls": []
