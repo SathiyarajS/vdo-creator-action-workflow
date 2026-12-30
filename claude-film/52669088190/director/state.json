@@ -363,6 +363,15 @@
    "notes": [
     "Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit."
    ]
+  },
+  {
+   "ask": "034-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
   }
  ],
  "vision_calls": [
@@ -546,6 +555,62 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 3.344,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.16,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.686,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.536,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.681,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.959,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.744,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.059,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.422,
    "success": true
   }
  ]

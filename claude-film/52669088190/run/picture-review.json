@@ -1,0 +1,45 @@
+{
+  "checked": 88,
+  "flagged": [
+    {
+      "beat_id": "6.2",
+      "problems": [
+        "exposure (mean 24, clipped 14%)"
+      ]
+    },
+    {
+      "beat_id": "6.3",
+      "problems": [
+        "exposure (mean 27, clipped 21%)"
+      ]
+    },
+    {
+      "beat_id": "6.4",
+      "problems": [
+        "exposure (mean 25, clipped 1%)"
+      ]
+    },
+    {
+      "beat_id": "8.7",
+      "problems": [
+        "exposure (mean 28, clipped 1%)"
+      ]
+    }
+  ],
+  "retakes": [
+    {
+      "beat_id": "7.3.2",
+      "note": "Near copy of the hands in the previous picture. Show the wide scene at Dharasana: marchers in white lying on the ground with blood patches spreading on their white clothes, no close-up of hands.",
+      "image": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/images/2c85b74b2ae4585f695637334148b8452fbbcf916f7afdee0c7ce94a14b68915.jpg"
+    }
+  ],
+  "refused": [],
+  "subjects": 7,
+  "staging": {
+    "pictures": 0,
+    "dropped": [],
+    "attempts": 0,
+    "plates": [],
+    "refused": []
+  }
+}
