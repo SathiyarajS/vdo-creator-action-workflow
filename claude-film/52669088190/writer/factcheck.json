@@ -1,0 +1,33 @@
+{
+ "round": 3,
+ "max_rounds": 3,
+ "flagged": [],
+ "sentence_check": "done",
+ "clean": true,
+ "length": {
+  "words": 1275,
+  "seconds": 522,
+  "target_words": [
+   720,
+   870
+  ],
+  "target_seconds": [
+   300.0,
+   360.0
+  ],
+  "longest_seconds": 540,
+  "verdict": "longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+ },
+ "short_length": {
+  "beats": 5,
+  "words": 100,
+  "seconds": 40,
+  "target_seconds": [
+   30.0,
+   40.0
+  ],
+  "verdict": "fits"
+ },
+ "scope": null,
+ "next": "clean: go on; length: longer than the default: keep it only if every scene earns its time (the story has more real turns, nothing padded)"
+}

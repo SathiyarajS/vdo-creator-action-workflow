@@ -1,9 +1,10 @@
-# Run status at 2026-12-30 03:28:22 UTC
+# Run status at 2026-12-30 03:33:25 UTC
 
-- Job running for 15m19s
-- Director deadline in 2h29m
-- Director: running, 12 asks answered
-- Waiting asks: 013-fact_check (waiting 0m40s)
+- Job running for 20m22s
+- Director deadline in 2h24m
+- Film run: running
+- Director: running, 17 asks answered
+- Waiting asks: 018-poster (waiting 0m03s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (295s)
 - 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (724s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -49,19 +50,6 @@
 
 ## Last director events
 ```
-2026-12-30 03:15:16Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:15:16Z ask 001-suitability written (34353 chars, 0 attachments); waiting
-2026-12-30 03:15:28Z ask 001-suitability answered after 12s
-2026-12-30 03:15:29Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
-2026-12-30 03:15:29Z ask 002-ledger written (30153 chars, 0 attachments); waiting
-2026-12-30 03:15:29Z ask 003-ledger written (32100 chars, 0 attachments); waiting
-2026-12-30 03:15:29Z ask 004-ledger written (22534 chars, 0 attachments); waiting
-2026-12-30 03:16:07Z ask 002-ledger answered after 38s; notes: ['Extraction ask only: no shots, effects or recipes chosen.']
-2026-12-30 03:16:45Z ask 003-ledger answered after 76s
-2026-12-30 03:17:21Z ask 004-ledger answered after 112s
-2026-12-30 03:17:21Z ask 005-ledger written (20568 chars, 0 attachments); waiting
-2026-12-30 03:17:39Z ask 005-ledger answered after 18s; notes: ['Extraction only. No story choices were made.']
-2026-12-30 03:17:40Z ask 006-ledger written (7496 chars, 0 attachments); waiting
 2026-12-30 03:17:56Z ask 006-ledger answered after 16s
 2026-12-30 03:17:56Z ask 007-ledger written (5692 chars, 0 attachments); waiting
 2026-12-30 03:18:08Z ask 007-ledger answered after 12s; notes: ['The source text does not match the stated topic; extraction was kept literal to the supplied sentences.']
@@ -79,4 +67,30 @@
 2026-12-30 03:26:53Z ask 012-repair answered after 114s; notes: ["The flagged 'possible conflict' (100,000 at Sabarmati, f90, vs 200-250 killed at Peshawar, f145) covers two different events and two different units. Neither figure is narrated, so no change is needed.", "Pinned question replaced: the original borrowed the film's own scenes (Dandi mud, Dharasana). The new one asks about the same theme, defiance versus non-retaliation, in words any viewer can answer.", "Peak lines (the mud, 'shaking the foundations', 8:30 on 6 April, 'Hail, law breaker', Miller's quotes) are untouched.", "The closing consequence and closing line are kept: after the King cut, Nehru's verdict leads straight into the Irwin callback and the early-1931 talks, in order. The last line closes the hook's lump of mud."]
 2026-12-30 03:27:42Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
 2026-12-30 03:27:42Z ask 013-fact_check written (78761 chars, 0 attachments); waiting
+2026-12-30 03:28:54Z ask 013-fact_check answered after 72s
+2026-12-30 03:29:20Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
+2026-12-30 03:29:20Z ask 014-fact_check written (78855 chars, 0 attachments); waiting
+2026-12-30 03:30:34Z ask 014-fact_check answered after 74s; notes: ["Two flags: scene 3 'nobody had broken the law' is absolute; scene 8 King timing ('in the years that followed') is looser than the source's 'more than thirty years later'."]
+2026-12-30 03:30:45Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
+2026-12-30 03:30:45Z ask 015-fact_check written (79231 chars, 0 attachments); waiting
+2026-12-30 03:31:45Z ask 015-fact_check answered after 60s; notes: ["Every sentence checked against the facts and article; all are supported. Quotations are accurate, if sometimes trimmed. Minor interpretive phrasing ('wanted' for Patel's suggestion; 'lost its leader' for Dharasana) stays within what the source says."]
+2026-12-30 03:32:14Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
+2026-12-30 03:32:16Z ask 016-idea_check written (109407 chars, 0 attachments); waiting
+2026-12-30 03:32:42Z ask 016-idea_check answered after 26s; notes: ['Narration checked against the facts: no contradictions found, so no corrections. Other parts already land, so no further grip edits.', 'Reveal kept: it names the Salt March and already gives the documented 24-day walk to Dandi.', "No quotation added: Gandhi's and Naidu's documented words are already in their scenes."]
+2026-12-30 03:32:42Z ask 017-screenplay written (24517 chars, 0 attachments); waiting
+2026-12-30 03:33:22Z ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
+2026-12-30 03:33:22Z ask 018-poster written (221414 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2026-12-30 03:32:14,422 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2026-12-30 05:58:03Z
+2026-12-30 03:32:15,147 INFO Run 20261230T033214Z-e4e71a60183e: selected The Salt March
+2026-12-30 03:32:15,617 INFO Verified The Salt March -> Salt March via wikidata Q239344
+2026-12-30 03:32:16,058 INFO Verified source and portrait; generating grounded script
+2026-12-30 03:32:16,064 INFO Director: ask 016-idea_check written (109407 chars, 0 attachments); waiting
+2026-12-30 03:32:42,067 INFO Director: ask 016-idea_check answered after 26s; notes: ['Narration checked against the facts: no contradictions found, so no corrections. Other parts already land, so no further grip edits.', 'Reveal kept: it names the Salt March and already gives the documented 24-day walk to Dandi.', "No quotation added: Gandhi's and Naidu's documented words are already in their scenes."]
+2026-12-30 03:32:42,108 INFO Director: ask 017-screenplay written (24517 chars, 0 attachments); waiting
+2026-12-30 03:33:22,113 INFO Director: ask 017-screenplay answered after 40s; notes: ["Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.", 'Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.', 'Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order.']
+2026-12-30 03:33:22,260 INFO Director: ask 018-poster written (221414 chars, 0 attachments); waiting
 ```
