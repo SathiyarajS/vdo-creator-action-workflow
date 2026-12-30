@@ -37,7 +37,8 @@
     "Archive image at beat 3.7: File:Gandhi Salt March.jpg (shows: A black-and-white photograph of a group of Indian people walking, many in light-colored clothing and caps, with some bare-chested.). Check it matches the narration before publishing.",
     "Archive image at beat 4.5: File:Gandhi at Dandi, 5 April 1930.jpg (shows: A man in a dhoti bends down and picks something up from the ground while several people stand around him.). Check it matches the narration before publishing.",
     "Archive image at beat 4.9: File:Gandhi et Mme Sarojini Naïdu.jpg (shows: A black-and-white photograph shows Gandhi walking with a woman in a sari, accompanied by several men.). Check it matches the narration before publishing.",
-    "Archive image at beat 6.9: File:Mahatma & Sarojini Naidu 1930.JPG (shows: A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.). Check it matches the narration before publishing."
+    "Archive image at beat 6.9: File:Mahatma & Sarojini Naidu 1930.JPG (shows: A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.). Check it matches the narration before publishing.",
+    "Grip images failed: short.2.5, short.3.2"
   ],
   "style_notes": [
     "narration repeats 'a lump of salty mud' across scenes 1, 5, 10",
@@ -865,8 +866,100 @@
     "answered": 42,
     "unanswered": []
   },
-  "elapsed_seconds": 2401.798332049,
+  "elapsed_seconds": 2662.194,
   "peak_rss_mib": 8174.46875,
   "video_retention_days": 28,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 502.0,
+    "still_share": 0.129,
+    "blank": [],
+    "frozen": [
+      {
+        "from": 485.5,
+        "to": 495.5,
+        "scene": "outro"
+      }
+    ]
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 101,
+  "short_story_warnings": [
+    "Short picture short.2.2: removed unsupported age",
+    "Short picture short.2.4: removed unsupported age",
+    "Grip images failed: short.2.5, short.3.2"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 41.01,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 100,
+        "cached": 0,
+        "billable": 100,
+        "usd": 0.4800000000000012,
+        "unpriced": 0
+      },
+      {
+        "provider": "pollinations",
+        "model": "x-ai/grok-imagine-image",
+        "quality": null,
+        "images": 11,
+        "cached": 0,
+        "billable": 11,
+        "usd": 0.0,
+        "unpriced": 11
+      },
+      {
+        "provider": "pollinations",
+        "model": "x-ai/grok-imagine-image-2.0",
+        "quality": null,
+        "images": 1,
+        "cached": 0,
+        "billable": 1,
+        "usd": 0.0,
+        "unpriced": 1
+      }
+    ],
+    "images": 112,
+    "billable_images": 112,
+    "cached_images": 0,
+    "unpriced_images": 12,
+    "known_usd": 0.48,
+    "total_is_partial": true
+  },
+  "stage_seconds": {
+    "narration_packaging": 20.089,
+    "scene_images": 374.808,
+    "picture_review": 49.72,
+    "final_cut": 121.277,
+    "main_render": 411.033,
+    "short_teaser_build": 518.543,
+    "kit_pack": 0.181
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 2353,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 2580,
+      "chapter_count": 9,
+      "batches_planned": 2,
+      "asks": 2,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "split"
+    }
+  }
 }

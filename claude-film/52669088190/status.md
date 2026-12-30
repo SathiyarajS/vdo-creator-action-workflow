@@ -1,9 +1,9 @@
-# Run status at 2026-12-30 04:14:03 UTC
+# Run status at 2026-12-30 04:17:34 UTC
 
-- Job running for 1h01m
-- Director deadline in 1h43m
-- Film run: running
-- Director: running, 42 asks answered
+- Job running for 1h04m
+- Director deadline in 1h40m
+- Film run: not running
+- Director: ended, 42 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -32,9 +32,9 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
-- 27. Keep validated declarative recipes in the library: pending 
+- 25. Wait for the film run: completed success (2721s)
+- 26. Stop tier sessions and archive result records: completed success (0s)
+- 27. Keep validated declarative recipes in the library: in_progress 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
 - 30. Note the delivered film's folder: pending 
@@ -84,30 +84,6 @@
 
 ## End of the run log
 ```
-2026-12-30 04:07:54,789 - INFO - render_main.py:496 - Rendering segment 7/10: scene-6-1 (66.87s)
-2026-12-30 04:07:54,986 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:07:55,121 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:04,468 - INFO - face_placement.py:63 - Face detected at (1085,79) 128x128
-2026-12-30 04:08:07,146 - INFO - render_main.py:812 - Completed segment 5/10
-2026-12-30 04:08:07,152 - INFO - render_main.py:496 - Rendering segment 8/10: scene-7-1 (58.77s)
-2026-12-30 04:08:07,575 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:08,018 - INFO - face_placement.py:63 - Face detected at (91,370) 314x314
-2026-12-30 04:08:16,190 - INFO - face_placement.py:63 - Face detected at (449,180) 490x490
-2026-12-30 04:08:20,585 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:27,837 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:30,535 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:34,198 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:37,609 - INFO - face_placement.py:63 - Face detected at (748,297) 128x128
-2026-12-30 04:08:41,229 - INFO - face_placement.py:63 - Face detected at (974,503) 137x137
-2026-12-30 04:08:42,365 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:46,942 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:52,955 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:54,661 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:08:57,014 - INFO - face_placement.py:63 - Face detected at (1821,645) 218x218
-2026-12-30 04:08:57,685 - INFO - face_placement.py:63 - Face detected at (913,277) 126x126
-2026-12-30 04:09:04,370 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:09:09,830 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2026-12-30 04:09:10,091 - INFO - face_placement.py:63 - Face detected at (845,580) 136x136
 2026-12-30 04:09:15,488 - INFO - face_placement.py:63 - Face detected at (593,105) 340x340
 2026-12-30 04:09:16,801 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-30 04:09:21,474 - INFO - face_placement.py:63 - Face detected at (529,114) 434x434
@@ -144,4 +120,28 @@
 2026-12-30 04:12:17,227 INFO Main final assembly and verification: 42.30s
 ::notice title=Film edit::Edit (edit_decisions, from model): 22 shots given choices, 0 text recipes, 13 archive photos, 0 cut-ins, 2 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 5 made (journey_map, place_locator, quote_typography, quote_typography, quote_typography), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
 2026-12-30 04:13:57,652 INFO Short video encode and mix: 176.45s
+2026-12-30 04:14:04,110 INFO Short mastered to -14.0 LUFS
+2026-12-30 04:14:04,110 INFO Short mastering timing: measure 1.86s, encode 4.26s, verify 0.34s, correction 0.00s
+2026-12-30 04:14:04,110 INFO Derived mini-story Short written to /tmp/video-output/runs/20261230T033214Z-e4e71a60183e/teaser_short.mp4 (41.0s, 12 shots)
+2026-12-30 04:14:04,258 INFO Grip Short built: /tmp/video-output/runs/20261230T033214Z-e4e71a60183e/teaser_short.mp4
+2026-12-30 04:14:04,602 INFO No face detected; falling back to upper-third framing
+::warning title=Cut check::Still for 13%25 of the film%0ANothing moves at 485.5-495.5s (outro)
+2026-12-30 04:16:37,620 INFO Short kit packed: 109 files, 88.1 MiB in 0.18s
+2026-12-30 04:16:37,839 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2026-12-30 04:16:37,839 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2026-12-30 04:16:37,839 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2026-12-30 04:16:37,845 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2026-12-30 04:16:37,845 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2026-12-30 04:17:10,939 INFO Short kit uploaded in 11.74s
+2026-12-30 04:17:12,394 INFO Ready for YouTube: youtube/2026-12-30-the-salt-march
+::warning title=Review note::Idea note (hook): tells a claim the source records as doubted (f112) with no attribution
+::warning title=Review note::Idea note (scene 3): tells a claim the source records as doubted (f120) with no attribution
+::warning title=Review note::Idea note (scene 4): tells a claim the source records as doubted (f110, f111, f112, f113, f115) with no attribution
+::warning title=Review note::Idea note (scene 5): tells a claim the source records as doubted (f114, f117, f118) with no attribution
+::warning title=Review note::Idea note (closing): tells a claim the source records as doubted (f112) with no attribution
+::warning title=Review note::Idea hook still has 17 words for a 10-word montage; the intro timing step will fit it
+::warning title=Review note::visual direction repair requested: 4.3: fourth image in a row in the same kind of place (seashore at dandi); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 4.8: fourth image in a row in the same kind of place (seashore at dandi); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 6.9: fourth image in a row in the same kind of place (road to dharasana); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image
+::warning title=Review note::visual direction repair requested: 4.1: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size
 ```
