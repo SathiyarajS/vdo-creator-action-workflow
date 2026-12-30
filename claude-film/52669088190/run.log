@@ -310,3 +310,44 @@
 2026-12-30 04:08:46,942 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-30 04:08:52,955 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2026-12-30 04:08:54,661 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:08:57,014 - INFO - face_placement.py:63 - Face detected at (1821,645) 218x218
+2026-12-30 04:08:57,685 - INFO - face_placement.py:63 - Face detected at (913,277) 126x126
+2026-12-30 04:09:04,370 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:09,830 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:10,091 - INFO - face_placement.py:63 - Face detected at (845,580) 136x136
+2026-12-30 04:09:15,488 - INFO - face_placement.py:63 - Face detected at (593,105) 340x340
+2026-12-30 04:09:16,801 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:21,474 - INFO - face_placement.py:63 - Face detected at (529,114) 434x434
+2026-12-30 04:09:27,116 - INFO - face_placement.py:63 - Face detected at (583,161) 407x407
+2026-12-30 04:09:29,379 - INFO - render_main.py:812 - Completed segment 6/10
+2026-12-30 04:09:29,387 - INFO - render_main.py:496 - Rendering segment 9/10: scene-8-1 (46.87s)
+2026-12-30 04:09:29,908 - INFO - face_placement.py:63 - Face detected at (1600,185) 139x139
+2026-12-30 04:09:30,369 - INFO - face_placement.py:63 - Face detected at (1179,255) 135x135
+2026-12-30 04:09:36,652 - INFO - face_placement.py:63 - Face detected at (1366,350) 145x145
+2026-12-30 04:09:38,226 - INFO - face_placement.py:63 - Face detected at (575,123) 232x232
+2026-12-30 04:09:41,530 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:42,864 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:45,326 - INFO - face_placement.py:63 - Face detected at (1250,405) 442x442
+2026-12-30 04:09:47,448 - INFO - face_placement.py:63 - Face detected at (1600,185) 139x139
+2026-12-30 04:09:51,952 - INFO - render_main.py:812 - Completed segment 8/10
+2026-12-30 04:09:51,962 - INFO - render_main.py:496 - Rendering segment 10/10: outro (17.40s)
+2026-12-30 04:09:52,468 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:54,463 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:09:58,301 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:10:02,861 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:10:07,127 - INFO - face_placement.py:63 - Face detected at (812,108) 133x133
+2026-12-30 04:10:10,309 INFO Director: ask 042-short_cut written (3305 chars, 2 attachments); waiting
+2026-12-30 04:10:16,080 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:10:20,504 - INFO - render_main.py:812 - Completed segment 10/10
+2026-12-30 04:10:26,313 INFO Director: ask 042-short_cut answered after 16s; notes: ['No animations offered; none added.', 'Retook the two pictures that failed image review (short.2.5, short.3.2).']
+2026-12-30 04:10:32,857 - INFO - render_main.py:812 - Completed segment 9/10
+2026-12-30 04:10:56,515 WARNING Short average shot 3.4s may feel static
+2026-12-30 04:11:01,198 INFO Short music bed at -21.3 dB (24.0 LU under the narration)
+2026-12-30 04:11:08,307 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:11:17,943 - INFO - face_placement.py:63 - Face detected at (933,42) 281x281
+2026-12-30 04:11:25,496 - INFO - face_placement.py:63 - Face detected at (1075,101) 150x150
+2026-12-30 04:11:28,285 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2026-12-30 04:11:34,675 - INFO - render_main.py:812 - Completed segment 7/10
+2026-12-30 04:12:17,227 INFO Main final assembly and verification: 42.30s
+::notice title=Film edit::Edit (edit_decisions, from model): 22 shots given choices, 0 text recipes, 13 archive photos, 0 cut-ins, 2 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 5 made (journey_map, place_locator, quote_typography, quote_typography, quote_typography), 0 rejected%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+2026-12-30 04:13:57,652 INFO Short video encode and mix: 176.45s

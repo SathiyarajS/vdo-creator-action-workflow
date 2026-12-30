@@ -451,6 +451,18 @@
     "Gore is kept out of every picture; the beatings are shown by raised lathis and fallen figures only.",
     "Ages: Abbas Tyabji 76 (fact), Naidu about 51 and Webb Miller about 39 from birth years, offered as approximate; no faces claimed as likenesses."
    ]
+  },
+  {
+   "ask": "042-short_cut",
+   "stage": "short_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 16.004,
+   "notes": [
+    "No animations offered; none added.",
+    "Retook the two pictures that failed image review (short.2.5, short.3.2)."
+   ]
   }
  ],
  "vision_calls": [
@@ -690,6 +702,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.422,
+   "success": true
+  },
+  {
+   "stage": "short_dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 6.115,
+   "success": true
+  },
+  {
+   "stage": "dailies",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 4.156,
    "success": true
   }
  ]

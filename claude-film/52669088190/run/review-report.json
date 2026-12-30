@@ -1,0 +1,872 @@
+{
+  "run_id": "20261230T033214Z-e4e71a60183e",
+  "warnings": [
+    "Idea note (hook): tells a claim the source records as doubted (f112) with no attribution",
+    "Idea note (scene 3): tells a claim the source records as doubted (f120) with no attribution",
+    "Idea note (scene 4): tells a claim the source records as doubted (f110, f111, f112, f113, f115) with no attribution",
+    "Idea note (scene 5): tells a claim the source records as doubted (f114, f117, f118) with no attribution",
+    "Idea note (closing): tells a claim the source records as doubted (f112) with no attribution",
+    "Idea hook still has 17 words for a 10-word montage; the intro timing step will fit it",
+    "visual direction repair requested: 4.3: fourth image in a row in the same kind of place (seashore at dandi); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 4.8: fourth image in a row in the same kind of place (seashore at dandi); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 6.9: fourth image in a row in the same kind of place (road to dharasana); if this beat's facts name another place, time or view (outside, the sky or land the work was about, another person's place, a journey), show it; otherwise vary the view of this place (a different angle, distance or part of it) as a new image",
+    "visual direction repair requested: 4.1: fourth wide picture in a row (information, your choice): a change of size here -- wider to show where we are, closer to show what matters -- gives the eye something new; keep it when the moment needs this size",
+    "1.4: compiled prompt has 63 words; preferred range is 65-105",
+    "2.4: compiled prompt has 62 words; preferred range is 65-105",
+    "5.4: compiled prompt has 64 words; preferred range is 65-105",
+    "6.6: compiled prompt has 109 words; preferred range is 65-105",
+    "6.7: compiled prompt has 109 words; preferred range is 65-105",
+    "8.2: compiled prompt has 63 words; preferred range is 65-105",
+    "montage.2: replaced after visual review: The prompt gives an exact count of marchers ('Five') that no fact supplies; f112 only says Gandhi raised the mud after a prayer.",
+    "Beat 6.4 has event_time 1827, the year of the regulation. The arrest was in May 1930, so the date metadata should read 1930.",
+    "Beat 8.2 sets a New Delhi government building and an event_time of 1931-1934. Neither is in f206. It is a symbolic image, so keep the building generic and the dates unstated.",
+    "Beats 6.1 to 7.6 use barbed wire at Dharasana as a repeated prop. No fact states it, so the film should treat it as a light staging detail, not a documented one.",
+    "Beats 4.7 and 4.8 are very close: the iron pan over a small fire on the sand with a hand at its edge. They are acceptable only because 4.8 shows the finished salt crust. Keep the stages clearly different.",
+    "Beats 1.10 and 2.6 both show Gandhi in the ashram courtyard before the huts, figure left and open space right. Beats 1.3 and 2.7 both show Gandhi with the committee in a half circle. Vary the framing and the light if possible.",
+    "Beats 7.10 and 7.11 both show the telegraph counter with Miller and the operator, and 5.1 is a similar post-office interior. The stages differ (submitting, then blocked), but keep the action distinct.",
+    "Beat 7.8 names Vithalbhai Patel in a long coat and turban. No fact gives his dress or a supplied age or appearance, so treat the wardrobe as generic.",
+    "The emotional contour runs mostly between 2 and 4 for the whole middle of the film, with peaks only at 7.4 to 7.6. Consider letting a quieter beat follow the Dandi peak (4.5 to 4.9).",
+    "Close or face-forward framing is heavy in the Gandhi beats (1.10, 2.6, 4.2, 4.6). Several pictures also repeat the same low-angle, looking-up view. The film is well varied overall, with many objects, hands and environments.",
+    "6.7: compiled prompt has 106 words; preferred range is 65-105",
+    "whole-film visual-world review: setting_mode 'exterior_place' runs for 11 consecutive beats; compare the sequence with the narration",
+    "2.6: protagonist face framing unverified after one repair (no face detected); review this shot before publishing",
+    "4.2: protagonist face framing unverified after one repair (no face detected); review this shot before publishing",
+    "Human review required: source receipts do not establish factual entailment.",
+    "Verify existing music license and attribution before publishing.",
+    "Archive image at beat 3.1: File:Marche sel.jpg (shows: A black-and-white photograph shows Gandhi walking with a group of men along a tree-lined path.). Check it matches the narration before publishing.",
+    "Archive image at beat 3.7: File:Gandhi Salt March.jpg (shows: A black-and-white photograph of a group of Indian people walking, many in light-colored clothing and caps, with some bare-chested.). Check it matches the narration before publishing.",
+    "Archive image at beat 4.5: File:Gandhi at Dandi, 5 April 1930.jpg (shows: A man in a dhoti bends down and picks something up from the ground while several people stand around him.). Check it matches the narration before publishing.",
+    "Archive image at beat 4.9: File:Gandhi et Mme Sarojini Naïdu.jpg (shows: A black-and-white photograph shows Gandhi walking with a woman in a sari, accompanied by several men.). Check it matches the narration before publishing.",
+    "Archive image at beat 6.9: File:Mahatma & Sarojini Naidu 1930.JPG (shows: A black-and-white photograph shows Gandhi holding a walking stick beside a woman in a sari, with several other people standing behind them.). Check it matches the narration before publishing."
+  ],
+  "style_notes": [
+    "narration repeats 'a lump of salty mud' across scenes 1, 5, 10",
+    "narration repeats 'campaign did not keep him' across scenes 2, 10",
+    "narration repeats 'did not keep him awake' across scenes 2, 10",
+    "narration repeats 'not keep him awake at' across scenes 2, 10",
+    "narration repeats 'keep him awake at night' across scenes 2, 10",
+    "narration repeats 'self rule and it' across scenes 2, 9",
+    "scene 1 frame 1: hedge 'perhaps'",
+    "narration repeats 'a lump of salty mud' across scenes 1, 5, 10",
+    "narration repeats 'campaign did not keep him' across scenes 2, 10",
+    "narration repeats 'did not keep him awake' across scenes 2, 10",
+    "narration repeats 'not keep him awake at' across scenes 2, 10",
+    "narration repeats 'keep him awake at night' across scenes 2, 10",
+    "narration repeats 'self rule and it' across scenes 2, 9"
+  ],
+  "first_scene_seconds": 10.1,
+  "average_shot_seconds": 5.2288194444444445,
+  "generated_images": 91,
+  "thumbnail_background": {
+    "path": "/tmp/video-output/runs/20261230T033214Z-e4e71a60183e/images/74c6c057ebd7682fa7a90207784dc2827ee0a9d9684725426b1ad8bb81284147.jpg",
+    "kind": "generated_thumbnail_scene",
+    "provider": "openai",
+    "model": "gpt-image-2",
+    "prompt": "Create a cinematic 16:9 historical thumbnail of The Salt March, an illustrative reconstruction of its defining moment: The Viceroy himself, Lord Irwin, did not take the threat of a salt protest seriously, writing to London, \"At present, the prospect of a salt campaign does not keep me awake at night.\" On 12 March 1930, Gandhi and 78 satyagrahis, among whom were men belonging to almost every region, caste, creed, and religion of India, set out on foot for the coastal village of Dandi in Navsari district of Gujarat, 385 km from their starting point at Sabarmati Ashram. The following morning, after a prayer, Gandhi raised a lump of salty mud and declared, \"With this, I am shaking the foundations of the British Empire.\". Jawaharlal Nehru, a real person at the heart of it, is the dominant subject in the foreground, framed chest-up or closer, face large and sharp enough to read on a phone; age, clothing and setting fit that moment. Express resolve through purposeful posture, a steady natural expression and a clear directional light. Behind them, the event itself fills the frame edge to edge, OUT OF FOCUS with strong shallow depth of field, so it reads as the moment behind the person. No empty, plain or black areas. Visual concept: Gandhi at about sixty, calm and resolute, with the long column of marchers and the sea blurred behind him.. Details: Chest-up portrait of Mahatma Gandhi aged 60 in 1930: thin, bald, round wire glasses, white homespun khadi shawl, calm resolute gaze to camera. Behind him, a soft out-of-focus montage: a long column of white-clad marchers on a dusty road, a vast crowd on a seashore, Sabarmati Ashram buildings, tidal salt flats at dawn. Warm dawn light.. camera: chest-up, slightly low angle, face large on the right. lighting: warm dawn gold and sea haze, darker on the text side. Composition: The person is the one sharp, dominant subject; behind them the whole frame is a softly blurred montage of elements from across their life. Frame the person in the RIGHT THIRD: face centre at 68-72% of the width, the whole head and shoulders right of the 50% centreline, not against the edge. The blurred life montage continues behind x=4.5%-43.5%, y=10.0%-83.0% but darker, hazier and lower in contrast there, for later left text. Keep the face clear of this region with breathing room. No black side panel. Strong visual depth between the sharp foreground person and the blurred backdrop. Keep the face and eyes exceptionally sharp with clean, well-defined silhouette edges; use selective background blur and slightly lower background contrast to make the person immediately noticeable at mobile-feed size. Light the face with a motivated directional key light and natural eye catchlights, and add a clearly visible but refined rim light along the hair, shoulders and outer silhouette, its direction, strength and colour motivated by the setting. Keep the background darker, softer and less detailed than the person, who stands distinctly in front of it. Preserve realistic depth and likeness without an artificial cutout, neon outline, halo, heavy drop shadow, glowing outline or excessive skin retouching. Motivate light and colour from this life's settings and the emotion. Smooth cinematic painterly realism, natural texture and believable anatomy. Do not invent danger, injuries, achievements or historical evidence. ABSOLUTELY NO TEXT ANYWHERE IN THE IMAGE: no letters, words, captions, signage, watermarks or logos.",
+    "seed": 900001,
+    "reference_image": "",
+    "art_direction": {
+      "composition": "person_with_life_backdrop",
+      "text_position": "left",
+      "show_context_badge": false,
+      "camera": "chest-up, slightly low angle, face large on the right",
+      "lighting": "warm dawn gold and sea haze, darker on the text side",
+      "reason": "The lone leader's steady face set against the endless column makes the 78-against-an-empire odds felt at a glance.",
+      "life_elements": [
+        "long column of white-clad marchers on a dusty road",
+        "Sabarmati Ashram buildings",
+        "huge crowd on the Dandi seashore",
+        "tidal salt flats at dawn"
+      ]
+    },
+    "title": "Generated thumbnail scene",
+    "artist": "OpenAI",
+    "license": "AI-generated illustrative composition; review provider terms",
+    "source_page": "https://openai.com/"
+  },
+  "animations": {
+    "enabled": true,
+    "planned": [],
+    "delegated": [],
+    "rejected": [],
+    "resolved": [
+      {
+        "beat_id": "1.1.1",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "1.10",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "3.3.1",
+        "template": "place_locator",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "6.1.2",
+        "template": "journey_map",
+        "replaced": null,
+        "joined_cut_in": false
+      },
+      {
+        "beat_id": "8.8",
+        "template": "quote_typography",
+        "replaced": null,
+        "joined_cut_in": false
+      }
+    ],
+    "resolved_count": 5
+  },
+  "explainers": {
+    "enabled": true,
+    "shots": 0,
+    "graphics": null,
+    "effects": null,
+    "timelines": null,
+    "dropped": null,
+    "notes": []
+  },
+  "duration_seconds": 501.96666666666664,
+  "models": {
+    "script": "gpt-6-luna",
+    "utility": "gpt-6-luna",
+    "ledger": "gpt-6-luna",
+    "arc": "gpt-6-luna",
+    "narration": "gpt-6-luna",
+    "image": "x-ai/grok-imagine-image"
+  },
+  "director": {
+    "stages": [
+      "animation_plan",
+      "edit_plan",
+      "final_cut",
+      "motion_review",
+      "picture_review",
+      "short_cut",
+      "short_visuals",
+      "shot_cards",
+      "visual_director",
+      "visual_editor"
+    ],
+    "all_text": true,
+    "asks": [
+      {
+        "ask": "001-suitability",
+        "stage": "suitability",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.001,
+        "notes": []
+      },
+      {
+        "ask": "002-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 38.005,
+        "notes": [
+          "Extraction ask only: no shots, effects or recipes chosen."
+        ]
+      },
+      {
+        "ask": "003-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 76.009,
+        "notes": []
+      },
+      {
+        "ask": "004-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 112.013,
+        "notes": []
+      },
+      {
+        "ask": "005-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "Extraction only. No story choices were made."
+        ]
+      },
+      {
+        "ask": "006-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "007-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 12.002,
+        "notes": [
+          "The source text does not match the stated topic; extraction was kept literal to the supplied sentences."
+        ]
+      },
+      {
+        "ask": "008-ledger",
+        "stage": "ledger",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "009-dossier",
+        "stage": "dossier",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 68.008,
+        "notes": [
+          "Facts f265-f269 come from an unrelated Congress article (the Emergency, 1977 elections and later); they are placed last and should not be used in the film.",
+          "Facts f256-f260 and f261-f264 are related-article claims; f261 (independence 1947 as a result) is contested by the main article."
+        ]
+      },
+      {
+        "ask": "010-article_sweep",
+        "stage": "article_sweep",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.006,
+        "notes": []
+      },
+      {
+        "ask": "011-table_read",
+        "stage": "table_read",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "012-repair",
+        "stage": "repair",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 114.012,
+        "notes": [
+          "The flagged 'possible conflict' (100,000 at Sabarmati, f90, vs 200-250 killed at Peshawar, f145) covers two different events and two different units. Neither figure is narrated, so no change is needed.",
+          "Pinned question replaced: the original borrowed the film's own scenes (Dandi mud, Dharasana). The new one asks about the same theme, defiance versus non-retaliation, in words any viewer can answer.",
+          "Peak lines (the mud, 'shaking the foundations', 8:30 on 6 April, 'Hail, law breaker', Miller's quotes) are untouched.",
+          "The closing consequence and closing line are kept: after the King cut, Nehru's verdict leads straight into the Irwin callback and the early-1931 talks, in order. The last line closes the hook's lump of mud."
+        ]
+      },
+      {
+        "ask": "013-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 72.009,
+        "notes": []
+      },
+      {
+        "ask": "014-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 74.009,
+        "notes": [
+          "Two flags: scene 3 'nobody had broken the law' is absolute; scene 8 King timing ('in the years that followed') is looser than the source's 'more than thirty years later'."
+        ]
+      },
+      {
+        "ask": "015-fact_check",
+        "stage": "fact_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 60.007,
+        "notes": [
+          "Every sentence checked against the facts and article; all are supported. Quotations are accurate, if sometimes trimmed. Minor interpretive phrasing ('wanted' for Patel's suggestion; 'lost its leader' for Dharasana) stays within what the source says."
+        ]
+      },
+      {
+        "ask": "016-idea_check",
+        "stage": "idea_check",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 26.003,
+        "notes": [
+          "Narration checked against the facts: no contradictions found, so no corrections. Other parts already land, so no further grip edits.",
+          "Reveal kept: it names the Salt March and already gives the documented 24-day walk to Dandi.",
+          "No quotation added: Gandhi's and Naidu's documented words are already in their scenes."
+        ]
+      },
+      {
+        "ask": "017-screenplay",
+        "stage": "screenplay",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": [
+          "Payoff set on scene 7 rather than the Dandi salt moment: Dharasana is where nonviolence is tested under the clubs and the world finally sees it, which answers Gandhi's own scene-4 bet that the Empire was sensitive to world opinion.",
+          "Scene 4 kept as triumph at intensity 8 so the film has a high point before the fall of scenes 6-7; scene 8 is wisdom, not triumph, because the facts say there were no immediate concessions.",
+          "Montage runs setting out (f88), the column grown to at least 3 km (f99), and illegal salt made (f113), in story order."
+        ]
+      },
+      {
+        "ask": "018-poster",
+        "stage": "poster",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": []
+      },
+      {
+        "ask": "019-montage",
+        "stage": "montage",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 30.003,
+        "notes": [
+          "Image 1 shows the Dandi shoreline as a wide obstacle shot, with the marchers seen only from behind. It carries no face and no invented action.",
+          "Image 2 follows f112 exactly: Gandhi raises a lump of salty mud after prayer. It is shot from behind, with no facial close-up and no stated age.",
+          "Image 3 follows f125: millions made salt, so the picture is a wide coast scene of ordinary villagers boiling seawater. It does not relocate to Dandi and adds no later events."
+        ]
+      },
+      {
+        "ask": "020-narration",
+        "stage": "narration",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": []
+      },
+      {
+        "ask": "021-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 10.001,
+        "notes": [
+          "Sarojini Naidu is named in the story brief but appears in none of the facts, so she is left out.",
+          "Gandhi is the protagonist, not a secondary person, so he is not listed."
+        ]
+      },
+      {
+        "ask": "022-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The source states no heritage, ethnicity or ancestry for any listed person, so none are included."
+        ]
+      },
+      {
+        "ask": "023-character_registry",
+        "stage": "character_registry",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 6.001,
+        "notes": [
+          "The source states no lasting physical disability or condition for any listed person, so all are omitted."
+        ]
+      },
+      {
+        "ask": "024-shot_cards",
+        "stage": "shot_cards",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 370.04,
+        "notes": [
+          "Scene 1 shot 1.3 runs 24 words and 8.7 runs 23 words: both stay on one held picture with slow moves, because the clause cannot be cut mid-sentence.",
+          "Dharasana violence is shown restrained (raised clubs, lowered hands, stained cloth, fallen figures at distance) because the narration's own quotation is the peak.",
+          "Sarojini Naidu, Vithalbhai Patel, Webb Miller, Abbas Tyabji, Kasturba and Martin Luther King Jr. are not in the registry, so they carry character_id null and are named only in role_in_beat.",
+          "Quote carriers used for Gandhi's mud line and Vithalbhai Patel's line; map carriers for the 385 km route and for Dharasana."
+        ]
+      },
+      {
+        "ask": "025-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.004,
+        "notes": [
+          "4.1 moved from extreme_wide to medium inside the crowd.",
+          "4.3, 4.8, 6.9 vary the view: hut edge, top-down pan, ground-level feet and hands."
+        ]
+      },
+      {
+        "ask": "026-shot_prompts",
+        "stage": "shot_prompts",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.002,
+        "notes": []
+      },
+      {
+        "ask": "027-visual_reviewer",
+        "stage": "visual_reviewer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 102.012,
+        "notes": []
+      },
+      {
+        "ask": "028-visual_director",
+        "stage": "visual_director",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 32.004,
+        "notes": [
+          "4.3 leaves the interview for the 50,000 gathered at Dandi (f102), so the world-opinion line plays over the multitude, not a second reporter shot.",
+          "4.6 is a deliberate hold of 4.5: the quote is spoken over the raised mud.",
+          "6.9 now shows Sarojini Naidu warning the column (f180), not more hands and feet. 6.11 keeps the hands, so the hands picture appears only there and in 7.3.",
+          "7.9 reuses 7.8: the quote is a hold on the same witness."
+        ]
+      },
+      {
+        "ask": "029-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": []
+      },
+      {
+        "ask": "030-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "031-prompt_writer",
+        "stage": "prompt_writer",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.002,
+        "notes": []
+      },
+      {
+        "ask": "032-archive_match",
+        "stage": "archive_match",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 18.002,
+        "notes": [
+          "Left out the collage, undated portrait, and Mithuben Petit crop because no beat is about them. a3 on 3.6 is a looser match: it is a 1930 crowd but its exact place is not stated."
+        ]
+      },
+      {
+        "ask": "033-metadata",
+        "stage": "metadata",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 20.005,
+        "notes": [
+          "Title is conflict-first with the name last; the name-leading shape was not used because the event, not a person, is the draw. Title runs 71 characters, within the 80 limit."
+        ]
+      },
+      {
+        "ask": "034-picture_review",
+        "stage": "picture_review",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.002,
+        "notes": []
+      },
+      {
+        "ask": "035-edit_decisions",
+        "stage": "edit_decisions",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 42.005,
+        "notes": []
+      },
+      {
+        "ask": "036-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 66.007,
+        "notes": [
+          "Cards: scene 2 card kept whole (it fits). Scene 5 card dropped (rows spoken over 17 s, over the 16 s limit, no fitting rows). Scene 6 card shown only as its fitting rows, Abbas Tyabji and Kasturba.",
+          "Retakes: scene-3-1#3 repeated the marching picture against words about sleeping in the open. scene-7-1#1 nearly duplicated the picture before it and did not show Webb Miller.",
+          "Opening: freeze, then date_strike 6 APRIL 1930. The hook is already a frozen lump of salty mud lifted on a beach, and the day the law broke is the film's name-moment.",
+          "One carry handover only (scene 3, journey). The peak scenes 6 to 7 stay on a hard cut. The Dharasana beatings and Miller's sentence get no graphic; picture and silence carry them. 'Feeling' beats get none.",
+          "Quiet stretches left alone. Existing number graphics (78, 30,000, 50,000, 700, 1,600, 1,350) are kept, since each hangs on its spoken number."
+        ]
+      },
+      {
+        "ask": "037-final_cut",
+        "stage": "final_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 8.001,
+        "notes": [
+          "The ask has no shot rows, narration or screening frames. The one rejected story caption (scene-4-1#8) can't be checked or corrected, so I left it out. No effects were added."
+        ]
+      },
+      {
+        "ask": "038-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 40.005,
+        "notes": []
+      },
+      {
+        "ask": "039-translations",
+        "stage": "translations",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 36.004,
+        "notes": []
+      },
+      {
+        "ask": "040-short",
+        "stage": "short",
+        "tier": "opus",
+        "session": "opus",
+        "answered": true,
+        "seconds": 22.011,
+        "notes": [
+          "Beat 1's 'hundreds' rests on f17 (the beating of hundreds of nonviolent protesters at Dharasana), which no source beat carries, so the hook cites 7.1 and 7.3 for the clubbing and the unraised arms.",
+          "Beat 2's 'salt works at Dharasana' comes from the planned Dharasana Salt Works raid in the f178/f179 context (s184), and its arrests come from f10, f178 and f179.",
+          "Beat 5 is the last beat and delivers the result, so the ending is closure. The emphasis is on 'world', not inside the spoken number, and no screen hides a word."
+        ]
+      },
+      {
+        "ask": "041-short_visuals",
+        "stage": "short_visuals",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 50.021,
+        "notes": [
+          "short.2.5 and short.2.6 deliberately replace the inherited cards (which repeated 2.1 and 2.2) with listening/speaking views, since those lines are Naidu's quoted warning (f180, f181).",
+          "Gore is kept out of every picture; the beatings are shown by raised lathis and fallen figures only.",
+          "Ages: Abbas Tyabji 76 (fact), Naidu about 51 and Webb Miller about 39 from birth years, offered as approximate; no faces claimed as likenesses."
+        ]
+      },
+      {
+        "ask": "042-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 16.004,
+        "notes": [
+          "No animations offered; none added.",
+          "Retook the two pictures that failed image review (short.2.5, short.3.2)."
+        ]
+      }
+    ],
+    "vision_calls": [
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.944,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.407,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.447,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.506,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.826,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.398,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.294,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.546,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.403,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.32,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.737,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.076,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.496,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.635,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.763,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.405,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.4,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.867,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.641,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.903,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.041,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.173,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.356,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.008,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.716,
+        "success": true
+      },
+      {
+        "stage": "archive_judge",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.344,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.16,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 3.686,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.536,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 1.681,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.959,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.744,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.059,
+        "success": true
+      },
+      {
+        "stage": "archive_focus",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.422,
+        "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 6.115,
+        "success": true
+      },
+      {
+        "stage": "dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 4.156,
+        "success": true
+      }
+    ],
+    "answered": 42,
+    "unanswered": []
+  },
+  "elapsed_seconds": 2401.798332049,
+  "peak_rss_mib": 8174.46875,
+  "video_retention_days": 28,
+  "review_status": "pending_manual_review"
+}
