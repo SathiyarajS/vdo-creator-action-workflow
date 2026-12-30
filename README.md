@@ -123,18 +123,20 @@ viewer engagement. No images, voice, publishing or notifications are produced.
 
 ## Publishing to YouTube
 
+Nothing runs on its own. You start each upload.
+
 1. **Upload (API, from Azure):** Actions › **YouTube upload** › Run workflow. Paste the
    "... is ready for YouTube" email as it is into the first box. Both videos go up
-   **scheduled for 8:00 PM IST**, with titles, descriptions, tags, translations, thumbnails,
-   category, playlist, AI use (Yes) and paid promotion (No). The repository variable
-   `YOUTUBE_RELEASE_TIME` (HH:MM, India time) changes the time, and `off` uploads unlisted
-   instead. A film uploaded less than an hour before the release goes out the next day.
+   **private, scheduled for 8:00 PM IST the same day**, with titles, descriptions, tags,
+   translations, thumbnails, category, playlist, AI use (Yes) and paid promotion (No). If
+   you start it less than 15 minutes before 8 PM, or after 8 PM, the videos stay private
+   with no schedule. It never moves the release to another day. The repository variable
+   `YOUTUBE_RELEASE_TIME` (HH:MM, India time) changes the time, and `off` never schedules.
    Needs the secrets `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET` and
    `YOUTUBE_REFRESH_TOKEN`, made with `scripts/youtube_auth.py` in the pipeline code. Tick
    **test_only** once to check the sign-in.
-2. **Comments:** at 8:20 PM and 10:20 PM IST the same workflow posts the newest film's
-   comments as the channel, once the videos are public.
-3. **Before 8 PM, in YouTube Studio:** add the translated thumbnails, the 10-second end
-   screen and the Short's related video. **After 8 PM:** pin the comment. The skill
-   `.claude/skills/youtube-studio-finish/SKILL.md` does these in Claude, with Claude in
-   Chrome, or in Claude Code, when you give it the same email.
+2. **In YouTube Studio, from Claude Code:** the skill
+   `.claude/skills/youtube-studio-finish/SKILL.md`, given the same email, adds the translated
+   thumbnails, the 10-second end screen and the Short's related video. After the release it
+   posts and pins the comment. To post the comment from GitHub instead, run the workflow
+   again with **comments_only** ticked after the release, then pin it in Studio.

@@ -21,23 +21,26 @@ browser, because Google won't let it sign in to the channel.
   Chrome so it downloads to the computer's Downloads folder, and attach from there. Read
   `youtube-upload.json` and `youtube-details.txt` by opening them in a Chrome tab.
 
-**Usual case: the API upload has already run.** The **YouTube upload** workflow in
-SathiyarajS/vdo-creator-action-workflow (Actions › YouTube upload, with the email pasted
-into its first box) uploads both videos from Azure and writes `BASE/youtube-receipt.json`.
-It uploads them **scheduled for 8:00 PM IST** (`release_at` in the receipt, in UTC). It also
-sets the titles, descriptions, tags, translations, main thumbnails, category, audience,
-playlist, AI use (Yes) and paid promotion (No). At 8:20 PM and 10:20 PM IST it posts each
-video's comment as the channel. When the receipt exists:
-- Don't download or upload the videos, and don't change the schedule.
-- Open `main_id` and `short_id` in Studio and, **before the release**, do only:
+**Usual case: the API upload has already run.** The person starts the **YouTube upload**
+workflow in SathiyarajS/vdo-creator-action-workflow by hand (Actions › YouTube upload, with
+the email pasted into its first box). Nothing there runs on its own. The workflow uploads
+both videos from Azure as **private**, scheduled for **8:00 PM IST the same day** (the receipt's
+`release_at`, in UTC). If it was started too late for that, they stay private with no
+schedule, and the receipt says `release_missed: true`. It also sets the titles, descriptions,
+tags, translations, main thumbnails, category, audience, playlist, AI use (Yes) and paid
+promotion (No), and writes `BASE/youtube-receipt.json`. When that receipt exists:
+- Don't download or upload the videos.
+- Open `main_id` and `short_id` in Studio and do:
   - the translated thumbnails (step 2)
   - the end screen (step 1a)
   - the Short's related video, and its thumbnail if the receipt lists it as a problem (step 3)
-- Check (step 6) that the schedule, AI use (Yes) and paid promotion (No) are right. Fix only
-  what's wrong.
-- **After the release** (from about 8:30 PM IST): open each video's comments and **pin** the
-  channel's comment. Don't post it again. If it isn't there by 10:30 PM IST, post it as in
-  step 5, then pin it.
+- **Schedule:** leave an existing schedule alone. If there's none (`release_missed`), ask the
+  person when to release, and never publish at once. Then schedule as in step 4, using the
+  time they give.
+- Check (step 6) that AI use is Yes and paid promotion is No. Fix only what's wrong.
+- **Comments, once the videos are public:** post and pin them as in step 5. If the person
+  ran the workflow with **comments_only** after the release, they're already posted, so
+  only pin them.
 
 The full Studio upload below is for when there is no receipt. If the person would rather use
 the API upload, tell them to run that workflow first.

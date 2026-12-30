@@ -923,7 +923,7 @@ jobs:
               "The directed film failed or timed out before it could report. Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           fi
 
-  # Uploads the delivered film and its Short to YouTube as unlisted, once the repository
+  # Uploads the delivered film and its Short to YouTube as private, once the repository
   # variable YOUTUBE_AUTOPUBLISH is "on". The Ready for YouTube email with the storage
   # links has already gone; this sends a second one with the YouTube links. See
   # youtube-upload.yml.
