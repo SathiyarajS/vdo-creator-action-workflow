@@ -1,4 +1,4 @@
-name: Voice test - Komitas Andrew Multilingual
+name: Voice test - Komitas Omni aliases
 on:
   push:
     branches: [test/komitas-andrew-ipa]
@@ -24,20 +24,9 @@ jobs:
                      'Content-Type': 'application/ssml+xml',
                      'X-Microsoft-OutputFormat': 'riff-24khz-16bit-mono-pcm',
                      'User-Agent': 'LeapLensVoiceTest'}
-          import json
-          voice = 'en-US-AndrewMultilingualNeural'
-          try:
-              req = urllib.request.Request(url.replace('v1','voices/list'), headers=headers)
-              voices = json.load(urllib.request.urlopen(req, timeout=20))
-              print('Andrew locales', [v.get('SecondaryLocaleList') for v in voices if v['ShortName']==voice])
-              print('Armenian voices', [v['ShortName'] for v in voices if v['Locale']=='hy-AM'])
-          except Exception as e:
-              print(e)
-          for label, name in [('Plain','Komitas'),('IPA','<phoneme alphabet="ipa" ph="kɔmiˈtɑs">Komitas</phoneme>'), ('Koh','<phoneme alphabet="ipa" ph="koʊmiˈtɑs">Komitas</phoneme>'), ('Script','Կոմիտաս'),('Lang','<lang xml:lang="hy-AM">Կոմիտաս</lang>'),('Native','Կոմիտաս')]:
-              body = name + ' was a priest and a composer.'
-              if label=='Native':
-                  voice='hy-AM-HaykNeural'
-                  body=name
+          voice = 'en-US-Andrew:DragonHDOmniLatestNeural'
+          for label, alias in [('A','koh-mee-TAHS'),('B','Kohmeetahs'),('C','Komitahs'),('D','Kohmitahs'),('E','Komitás')]:
+              body=f'<sub alias="{alias}">Komitas</sub> was a priest and a composer.'
               ssml = f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="{voice}">{body}</voice></speak>'
               try:
                   with urllib.request.urlopen(urllib.request.Request(url, ssml.encode(), headers), timeout=30) as response:
@@ -50,28 +39,8 @@ jobs:
               except Exception as e:
                   print(label,e)
           PY
-      - name: Check Wikimedia for name pronunciation
-        run: |
-          python3 - <<'PY'
-          import json, urllib.request, urllib.parse
-          def query(host, **params):
-              req=urllib.request.Request('https://'+host+'/w/api.php?'+urllib.parse.urlencode(dict(format='json',**params)),headers={'User-Agent':'LeapLensNameCheck/1.0 (https://github.com/SathiyarajS/video-creator)'})
-              return json.load(urllib.request.urlopen(req,timeout=15))
-          for lang in ['en','hy','fr','ru','de']:
-              try:
-                  pages=query(lang+'.wiktionary.org',action='query',titles='Կոմիտաս|Komitas|Gomidas|Комитас',redirects=1,prop='revisions',rvprop='content',rvslots='main')['query']['pages']
-                  for page in pages.values():
-                      print(lang,page['title'], 'missing' if 'missing' in page else page['revisions'][0]['slots']['main']['*'][:1300])
-              except Exception as e:
-                  print(lang,e)
-          try:
-              claims=query('www.wikidata.org',action='wbgetclaims',entity='Q351670')['claims']
-              print('Wikidata',len(claims),{p:claims.get(p) for p in ['P443','P898']})
-          except Exception as e:
-              print(e)
-          PY
       - uses: actions/upload-artifact@v4
         with:
-          name: Komitas-Multilingual
+          name: Komitas-Omni
           path: Komitas-*.wav
           retention-days: 5
