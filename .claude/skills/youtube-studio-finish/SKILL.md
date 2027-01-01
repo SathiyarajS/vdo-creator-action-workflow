@@ -24,9 +24,11 @@ browser, because Google won't let it sign in to the channel.
 **Usual case: the API upload has already run.** The person starts the **YouTube upload**
 workflow in SathiyarajS/vdo-creator-action-workflow by hand (Actions › YouTube upload, with
 the email pasted into its first box). Nothing there runs on its own. The workflow uploads
-both videos from Azure as **private**, scheduled for **8:00 PM IST the same day** (the receipt's
-`release_at`, in UTC). If it was started too late for that, they stay private with no
-schedule, and the receipt says `release_missed: true`. It also sets the titles, descriptions,
+both videos from Azure as **private**, scheduled for the **Publish at** time chosen when the run
+was started, or **8:00 PM IST the same day** if that was left blank. The time is the receipt's
+`release_at`, in UTC; show it to the person in IST. With "none" chosen, or a blank run
+started too late for 8 PM, the videos stay private with no schedule. In the second case the
+receipt says `release_missed: true`. It also sets the titles, descriptions,
 tags, translations, main thumbnails, category, audience, playlist, AI use (Yes) and paid
 promotion (No), and writes `BASE/youtube-receipt.json`. When that receipt exists:
 - Don't download or upload the videos.
@@ -34,7 +36,7 @@ promotion (No), and writes `BASE/youtube-receipt.json`. When that receipt exists
   - the translated thumbnails (step 2)
   - the end screen (step 1a)
   - the Short's related video, and its thumbnail if the receipt lists it as a problem (step 3)
-- **Schedule:** leave an existing schedule alone. If there's none (`release_missed`), ask the
+- **Schedule:** leave an existing schedule alone. If there's none, ask the
   person when to release, and never publish at once. Then schedule as in step 4, using the
   time they give.
 - Check (step 6) that AI use is Yes and paid promotion is No. Fix only what's wrong.
@@ -166,10 +168,11 @@ Record its id.
 
 ## 4. When to release
 
-The release is at **8:00 PM IST** (Asia/Kolkata), today if it's earlier than 7:00 PM IST now,
-otherwise tomorrow. Get the current IST time with `TZ=Asia/Kolkata date`. Make sure Studio's
-scheduler shows the India Standard Time zone. If it doesn't, convert 8:00 PM IST to the time
-zone it does show.
+The release is at **8:00 PM IST** (Asia/Kolkata) **the same day**, and never another day.
+Get the current IST time with `TZ=Asia/Kolkata date`. If less than 15 minutes are left, or
+8 PM has passed, leave both videos **Private** with no schedule and ask the person when to
+release them. Make sure Studio's scheduler shows the India Standard Time zone. If it
+doesn't, convert 8:00 PM IST to the time zone it does show.
 
 Never choose **Public** (publish now). If scheduling fails, leave the video **Private** and
 report why.

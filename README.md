@@ -126,7 +126,10 @@ viewer engagement. No images, voice, publishing or notifications are produced.
 Nothing runs on its own. You start each upload.
 
 1. **Upload (API, from Azure):** Actions › **YouTube upload** › Run workflow. Paste the
-   "... is ready for YouTube" email as it is into the first box. Both videos go up
+   "... is ready for YouTube" email as it is into the first box. In **Publish at**, choose
+   when they go public, in India time: `2027-01-05 18:30` (or `6:30 PM`), `18:30` for
+   today, or `none` to keep them private. A time that has passed stops the run before
+   anything is uploaded. Left blank, both videos go up
    **private, scheduled for 8:00 PM IST the same day**, with titles, descriptions, tags,
    translations, thumbnails, category, playlist, AI use (Yes) and paid promotion (No). If
    you start it less than 15 minutes before 8 PM, or after 8 PM, the videos stay private

@@ -1,9 +1,10 @@
 name: YouTube upload
 
 # Uploads a delivered film and its Short to YouTube as PRIVATE, scheduled to go public at
-# 8:00 PM IST the same day (repository variable YOUTUBE_RELEASE_TIME, HH:MM India time).
-# Started too close to that time (under 15 minutes) or after it, both stay private with
-# no schedule; it never moves to another day. It sets the tags, every translated title
+# the publish time chosen when the run is started (India time). Left blank, that is 8:00
+# PM IST the same day (repository variable YOUTUBE_RELEASE_TIME); started too close to
+# that (under 15 minutes) or after it, both stay private with no schedule, never moved
+# to another day. A chosen time that has passed stops the run before any upload. It sets the tags, every translated title
 # and description, the thumbnails, the events or biopics playlist, AI use (Yes) and
 # paid promotion (No). Left for YouTube Studio: the translated thumbnails, the end
 # screen, the Short's related video, and the comment (or tick comments_only after the
@@ -29,6 +30,10 @@ on:
     inputs:
       ready_email:
         description: Paste the "... is ready for YouTube" email here as it is (its links name the film)
+        type: string
+        default: ''
+      publish_at:
+        description: 'Publish at, India time: 2027-01-05 18:30 (or 6:30 PM), 18:30 for today, or none to stay private. Blank = 8:00 PM today'
         type: string
         default: ''
       storage_folder:
@@ -124,6 +129,7 @@ jobs:
           YOUTUBE_PLAYLIST_BIOPICS: ${{ vars.YOUTUBE_PLAYLIST_BIOPICS }}
           YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY }}
           YOUTUBE_RELEASE_TIME: ${{ vars.YOUTUBE_RELEASE_TIME }}
+          YOUTUBE_PUBLISH_AT: ${{ inputs.publish_at }}
           YOUTUBE_CATEGORY_ID: ${{ vars.YOUTUBE_CATEGORY_ID }}
           YOUTUBE_SYNTHETIC_MEDIA: ${{ vars.YOUTUBE_SYNTHETIC_MEDIA }}
           AZURE_STORAGE_ACCOUNT_NAME: ${{ secrets.AZURE_STORAGE_ACCOUNT_NAME }}
