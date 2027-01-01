@@ -5,6 +5,11 @@ Runs the weekly documentary pipeline from the private
 This repository holds only the workflow and its settings; the pipeline code stays
 in `video-creator`.
 
+**YT upload automation**, the part that uploads finished films to the owner's YouTube channel,
+uses YouTube API Services: [Privacy policy](PRIVACY.md) · [Terms of use](TERMS.md) ·
+[YouTube Terms of Service](https://www.youtube.com/t/terms) ·
+[Google Privacy Policy](https://policies.google.com/privacy)
+
 ## What a run does
 
 1. Checks out `video-creator` (`main` by default) with a read-only deploy key.

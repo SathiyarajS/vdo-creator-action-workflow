@@ -1,7 +1,27 @@
 # YT upload automation: privacy policy
 
-This is a personal tool used only by its owner to upload their own videos to their own YouTube channel. It uses YouTube API Services to upload videos, set their details, thumbnails and playlists, and post comments on them.
+Last updated: 1 January 2027
 
-It collects no data from anyone else, and doesn't sell or share data. The owner's sign-in token is stored as an encrypted GitHub secret. Upload records, such as video IDs, are kept in the owner's private storage.
+YT upload automation is a personal tool used only by its owner to upload their own videos to their own YouTube channel. It has no other users.
 
-Access can be removed at any time at https://myaccount.google.com/permissions. Google's privacy policy: https://policies.google.com/privacy. Questions: open an issue in this repository.
+## Use of YouTube
+
+This tool uses YouTube API Services. By using it, its user agrees to the [YouTube Terms of Service](https://www.youtube.com/t/terms). Google's handling of data is described in the [Google Privacy Policy](https://policies.google.com/privacy).
+
+With the owner's permission, the tool uploads videos, sets their details, translations, thumbnails and playlists, posts comments on them, and reads back their processing and privacy status.
+
+## What is stored
+
+- **Sign-in token:** kept as an encrypted GitHub secret and used only to act on the owner's channel.
+- **Upload records** (such as video IDs, playlist and release time): kept in the owner's private storage beside the video files.
+
+The tool collects no data from viewers or anyone else. It uses no cookies, shows no ads, and doesn't sell or share data.
+
+## Deletion and removing access
+
+- Upload records are deleted with the video files, by the first film run after they are 28 days old. The owner can delete them sooner from the storage account.
+- The owner can remove the tool's access at any time at [Google's security settings](https://myaccount.google.com/permissions). The saved token then stops working, and the owner deletes it from the GitHub secrets.
+
+## Contact
+
+Open an issue in [this repository](https://github.com/SathiyarajS/vdo-creator-action-workflow/issues).
