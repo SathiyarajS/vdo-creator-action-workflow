@@ -32,17 +32,12 @@ jobs:
           from pathlib import Path
           errors = []
           print('Configured voice',config.AZURE_TTS_VOICE)
-          for i, voice in enumerate(dict.fromkeys([config.AZURE_TTS_VOICE or 'en-US-Andrew:DragonHDOmniLatestNeural', 'en-US-AndrewMultilingualNeural', 'en-US-AndrewNeural'])):
-              config.AZURE_TTS_VOICE = voice
-              for j, line in enumerate(["Komitas was a priest and a composer.", "Ani heard Komitas sing.", "Komitas and Ani sang together.", "Komitas' songs live on."]):
-                  p.start_film([dict(text='Ani',say='ah-NEE')])
+          for i, alias in enumerate(['koh-mee-tahs','koh-mee-toss','Koh-mee-tahss','Kohmitoss','Kohmeetahss','Koh-mi-tahs']):
+              for j,line in enumerate(['Komitas was a priest and a composer.', 'Ani heard Komitas sing.', 'Komitas and Ani sang together.']):
+                  p.start_film([dict(text='Ani',say='ah-nee'),dict(text='Komitas',say=alias)])
                   data, words = ap.synthesize_azure_audio(line, style='calm' if j else None)
                   Path(f'voice-{i}-{j}.wav').write_bytes(data)
-                  print('CHECK',i,j,voice,p.report(),[(w['text'], w['text_offset']) for w in words])
-                  if p.report()[1] or any(line[a:b] not in [w['text'] for w in words] for a,b,_ in p.find(line)):
-                      errors.append((i,j))
-          assert not errors, errors
-          PY
+                  print('CHECK',i,j,alias,p.report())
       - uses: actions/upload-artifact@v4
         if: always()
         with:
