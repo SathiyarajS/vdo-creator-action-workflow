@@ -65,6 +65,7 @@ jobs:
           SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
           EMAIL_TO: ${{ secrets.EMAIL_TO }}
           RUN_ID: ${{ github.run_id }}
+          TARGET_FOLDER: /tmp/voice-test
         run: |
           IFS='|' read -ra parts <<< "$LINES"
           set +e
