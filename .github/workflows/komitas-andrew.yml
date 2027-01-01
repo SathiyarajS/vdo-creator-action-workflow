@@ -1,4 +1,4 @@
-name: Voice test - Komitas Omni aliases
+name: Voice test - Komitas pipeline
 on:
   push:
     branches: [test/komitas-andrew-ipa]
@@ -8,39 +8,44 @@ permissions:
 jobs:
   voice:
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
-      - name: Test Andrew multilingual and Armenian reference
+      - uses: actions/checkout@v4
+        with:
+          repository: SathiyarajS/video-creator
+          ref: e573b8bed05c3e93188b1f3ffca6b123ff914a9f
+          ssh-key: ${{ secrets.VIDEO_CREATOR_DEPLOY_KEY || secrets.VIDEO_CREATOR_WRITE_KEY }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install azure-cognitiveservices-speech==1.43.0 openai==1.73.0 python-dotenv==1.2.2
+      - name: Check spoken names and timing
         env:
           AZURE_TTS_KEY: ${{ secrets.AZURE_TTS_KEY }}
           AZURE_TTS_REGION: ${{ vars.AZURE_TTS_REGION }}
+          AZURE_TTS_VOICE: ${{ vars.AZURE_TTS_VOICE }}
+          TARGET_FOLDER: /tmp/voice-test
         run: |
-          python3 - <<'PY'
-          import os, re, wave, urllib.request
-          region = os.environ['AZURE_TTS_REGION'].strip()
-          assert re.fullmatch('[a-z0-9]+', region)
-          url = f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1'
-          headers = {'Ocp-Apim-Subscription-Key': os.environ['AZURE_TTS_KEY'],
-                     'Content-Type': 'application/ssml+xml',
-                     'X-Microsoft-OutputFormat': 'riff-24khz-16bit-mono-pcm',
-                     'User-Agent': 'LeapLensVoiceTest'}
-          voice = 'en-US-Andrew:DragonHDOmniLatestNeural'
-          for label, alias in [('A','koh-mee-TAHS'),('B','Kohmeetahs'),('C','Komitahs'),('D','Kohmitahs'),('E','Komitás')]:
-              body=f'<sub alias="{alias}">Komitas</sub> was a priest and a composer.'
-              ssml = f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="{voice}">{body}</voice></speak>'
-              try:
-                  with urllib.request.urlopen(urllib.request.Request(url, ssml.encode(), headers), timeout=30) as response:
-                      data=response.read()
-                  import io
-                  with wave.open(io.BytesIO(data)) as wav:
-                      print(label, wav.getnframes()/wav.getframerate())
-                  with open(f'Komitas-{label}.wav','wb') as f:
-                      f.write(data)
-              except Exception as e:
-                  print(label,e)
+          python - <<'PY'
+          from code import config, pronunciation as p, audio_processing as ap
+          from pathlib import Path
+          errors = []
+          print('Configured voice',config.AZURE_TTS_VOICE)
+          for i, voice in enumerate(dict.fromkeys([config.AZURE_TTS_VOICE or 'en-US-Andrew:DragonHDOmniLatestNeural', 'en-US-AndrewMultilingualNeural', 'en-US-AndrewNeural'])):
+              config.AZURE_TTS_VOICE = voice
+              for j, line in enumerate(["Komitas was a priest and a composer.", "Ani heard Komitas sing.", "Komitas and Ani sang together.", "Komitas' songs live on."]):
+                  p.start_film([dict(text='Ani',say='ah-NEE')])
+                  data, words = ap.synthesize_azure_audio(line, style='calm' if j else None)
+                  Path(f'voice-{i}-{j}.wav').write_bytes(data)
+                  print('CHECK',i,j,voice,p.report(),[(w['text'], w['text_offset']) for w in words])
+                  if p.report()[1] or any(line[a:b] not in [w['text'] for w in words] for a,b,_ in p.find(line)):
+                      errors.append((i,j))
+          assert not errors, errors
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
-          name: Komitas-Omni
-          path: Komitas-*.wav
+          name: Komitas-pipeline
+          path: voice-*.wav
           retention-days: 5
