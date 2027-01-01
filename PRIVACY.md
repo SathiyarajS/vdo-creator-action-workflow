@@ -13,13 +13,13 @@ With the owner's permission, the tool uploads videos, sets their details, transl
 ## What is stored
 
 - **Sign-in token:** kept as an encrypted GitHub secret and used only to act on the owner's channel.
-- **Upload records** (such as video IDs, playlist and release time): kept in the owner's private storage beside the video files.
+- **Upload records** (such as video IDs, playlist and release time): kept in the owner's Azure storage beside the video files. Anyone who has a file's exact link can open it. The records hold no passwords, sign-in tokens or viewer data.
 
 The tool collects no data from viewers or anyone else. It uses no cookies, shows no ads, and doesn't sell or share data.
 
 ## Deletion and removing access
 
-- Upload records are deleted with the video files, by the first film run after they are 28 days old. The owner can delete them sooner from the storage account.
+- Upload records are deleted automatically with the video files, no later than the first film run after they are 28 days old. The owner can delete them sooner from the storage account.
 - The owner can remove the tool's access at any time at [Google's security settings](https://myaccount.google.com/permissions). The saved token then stops working, and the owner deletes it from the GitHub secrets.
 
 ## Contact
