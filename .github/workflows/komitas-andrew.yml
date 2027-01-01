@@ -1,0 +1,40 @@
+name: Voice test - Komitas Andrew IPA
+on:
+  push:
+    branches: [test/komitas-andrew-ipa]
+    paths: [.github/workflows/komitas-andrew.yml]
+permissions:
+  contents: read
+jobs:
+  voice:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Voice both lines
+        env:
+          AZURE_TTS_KEY: ${{ secrets.AZURE_TTS_KEY }}
+          AZURE_TTS_REGION: ${{ vars.AZURE_TTS_REGION }}
+        run: |
+          python3 - <<'PY'
+          import os, re, wave, urllib.request
+          region = os.environ['AZURE_TTS_REGION'].strip()
+          assert re.fullmatch('[a-z0-9]+', region)
+          url = f'https://{region}.tts.speech.microsoft.com/cognitiveservices/v1'
+          headers = {'Ocp-Apim-Subscription-Key': os.environ['AZURE_TTS_KEY'],
+                     'Content-Type': 'application/ssml+xml',
+                     'X-Microsoft-OutputFormat': 'riff-24khz-16bit-mono-pcm',
+                     'User-Agent': 'LeapLensVoiceTest'}
+          for label, ipa in [('A','kɔmiˈtɑs'), ('B','koʊmiˈtɑs')]:
+              ssml = f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="en-US-AndrewNeural"><phoneme alphabet="ipa" ph="{ipa}">Komitas</phoneme> was a priest and a composer.</voice></speak>'
+              with urllib.request.urlopen(urllib.request.Request(url, ssml.encode(), headers), timeout=40) as response:
+                  path = f'Komitas-{label}.wav'
+                  with open(path, 'wb') as f:
+                      f.write(response.read())
+                  with wave.open(path) as wav:
+                      print(label, ipa, wav.getnframes()/wav.getframerate())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Komitas-Andrew
+          path: Komitas-*.wav
+          retention-days: 5
