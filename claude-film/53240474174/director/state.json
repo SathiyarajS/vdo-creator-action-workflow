@@ -345,6 +345,106 @@
    "answered": true,
    "seconds": 12.001,
    "notes": []
+  },
+  {
+   "ask": "033-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": []
+  },
+  {
+   "ask": "034-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Shortened to about 55 words; same image, place, child and composition."
+   ]
+  },
+  {
+   "ask": "035-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "Shortened to about 48 words; same image, place, people and composition."
+   ]
+  },
+  {
+   "ask": "036-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "037-visual_reviewer",
+   "stage": "visual_reviewer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 130.015,
+   "notes": []
+  },
+  {
+   "ask": "038-visual_director",
+   "stage": "visual_director",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 52.005,
+   "notes": [
+    "2.2 now shows the father's bench, so 1.5 keeps the child; 3.9 is an explicit reuse of 3.7 for the quote; 1.3/6.3 differ by making 6.3 the closed door with the cane left leaning.",
+    "5.10 is a symbolic window and empty chair, separate from 5.8 and 5.11 slate pictures; no occasion is staged."
+   ]
+  },
+  {
+   "ask": "039-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": [
+    "1.1 and 1.2: no age or appearance supplied for Dufau and Pignier, so none stated beyond the card's 'younger' and 'older'.",
+    "1.5: the supplied physical_condition (blind eyes, cane) conflicts with the beat's age of about three (blind from age five), so it is not shown rather than inventing an aid on a small child."
+   ]
+  },
+  {
+   "ask": "040-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
+  },
+  {
+   "ask": "041-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.002,
+   "notes": []
+  },
+  {
+   "ask": "042-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
   }
  ],
  "vision_calls": []

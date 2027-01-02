@@ -1,10 +1,10 @@
-# Run status at 2027-01-02 03:38:22 UTC
+# Run status at 2027-01-02 03:43:26 UTC
 
-- Job running for 25m27s
-- Director deadline in 2h19m
+- Job running for 30m31s
+- Director deadline in 2h14m
 - Film run: running
-- Director: running, 32 asks answered
-- Waiting asks: 033-prompt_writer (waiting 0m11s)
+- Director: running, 42 asks answered
+- Waiting asks: 043-prompt_writer (waiting 0m07s)
 
 ## Steps
 **film**: in_progress 
@@ -50,26 +50,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:27:37Z ask 018-idea_check answered after 22s
-2027-01-02 03:27:37Z ask 019-screenplay written (16286 chars, 0 attachments); waiting
-2027-01-02 03:28:17Z ask 019-screenplay answered after 40s; notes: ['Payoff is scene 6: the film opens on the 1840 push-out, so its peak lands when the dots come back into the lessons in 1844; scene 7 is the long consequence.', 'Montage: the awl on leather (early concrete moment), a letter read with a single touch (capability), the 1844 reintroduction (threshold).', 'Physical description limited to blindness, which the facts state; no other appearance is given.', 'Scene 3 emotion is struggle but its arc is growth, since the leather alphabet ends it on a gain; scene 7 is loss felt, wisdom earned.']
-2027-01-02 03:28:18Z ask 020-poster written (137101 chars, 0 attachments); waiting
-2027-01-02 03:29:02Z ask 020-poster answered after 44s; notes: ["Hook says 'dropped', matching the film: Dufau opposed the system and it left the lessons in 1840, then returned in 1844.", 'Avoided naming the code or dots on the thumbnail so it stays a human story.']
-2027-01-02 03:29:03Z ask 021-montage written (192271 chars, 0 attachments); waiting
-2027-01-02 03:29:21Z ask 021-montage answered after 18s
-2027-01-02 03:29:21Z ask 022-pronunciation written (8477 chars, 0 attachments); waiting
-2027-01-02 03:29:35Z ask 022-pronunciation answered after 14s
-2027-01-02 03:30:15Z ask 023-character_registry written (11269 chars, 0 attachments); waiting
-2027-01-02 03:30:27Z ask 023-character_registry answered after 12s
-2027-01-02 03:30:28Z ask 024-character_registry written (13944 chars, 0 attachments); waiting
-2027-01-02 03:30:36Z ask 024-character_registry answered after 8s; notes: ['The source gives nationality (Louis Braille was French) and professions only. It states no heritage, ethnicity or ancestry for any listed person, so none are reported.']
-2027-01-02 03:30:36Z ask 025-character_registry written (14414 chars, 0 attachments); waiting
-2027-01-02 03:30:46Z ask 025-character_registry answered after 10s; notes: ['Only Louis Braille has a lasting physical condition stated for himself. Haüy is said to be not blind, and the source says nothing for the others.', 'Years are null because the source gives ages (three, five), not years.']
-2027-01-02 03:30:46Z ask 026-shot_cards written (57788 chars, 0 attachments); waiting
-2027-01-02 03:35:48Z ask 026-shot_cards answered after 302s; notes: ['Scene 1.1 keeps the dateline and the Dufau sentence together (about 22 words) so the year and the name land as one opening beat.', '5.11 holds the whole quotation in one quote beat, longer than 8 seconds, because it must be read word for word.', 'Scene 3 narration says his father makes the leather alphabet while fact f32 names Simon-René; the maker is shown only as hands, unnamed, so neither is contradicted.', 'Barbier and the 1833 meeting are never staged: 5.5 shows a writer at a desk and 5.6 an empty parlour with two chairs.']
-2027-01-02 03:35:48Z ask 027-visual_director written (80718 chars, 0 attachments); waiting
-2027-01-02 03:36:54Z ask 027-visual_director answered after 66s; notes: ['1.5 is a flashback to the workshop, so it becomes a callback to the facts of the awl scene (f13, f14).', '5.9 spans 1829 and 1837, so it is now representative_process, not a literal event.', '2.5 changes to a close view of the bandaging to break the run of workshop images.', '5.10 is now a silhouette from behind, to limit face-led images in scene 5.', 'Continuity_03 is split into three places: village exterior (09), cottage interior (10) and schoolroom (11).']
-2027-01-02 03:36:54Z ask 028-shot_prompts written (35860 chars, 0 attachments); waiting
 2027-01-02 03:37:20Z ask 028-shot_prompts answered after 26s
 2027-01-02 03:37:20Z ask 029-prompt_writer written (8900 chars, 0 attachments); waiting
 2027-01-02 03:37:34Z ask 029-prompt_writer answered after 14s
@@ -80,27 +60,30 @@
 2027-01-02 03:37:58Z ask 032-prompt_writer written (8846 chars, 0 attachments); waiting
 2027-01-02 03:38:10Z ask 032-prompt_writer answered after 12s
 2027-01-02 03:38:10Z ask 033-prompt_writer written (12429 chars, 0 attachments); waiting
+2027-01-02 03:38:24Z ask 033-prompt_writer answered after 14s
+2027-01-02 03:38:24Z ask 034-prompt_writer written (9040 chars, 0 attachments); waiting
+2027-01-02 03:38:34Z ask 034-prompt_writer answered after 10s; notes: ['Shortened to about 55 words; same image, place, child and composition.']
+2027-01-02 03:38:34Z ask 035-prompt_writer written (9164 chars, 0 attachments); waiting
+2027-01-02 03:38:42Z ask 035-prompt_writer answered after 8s; notes: ['Shortened to about 48 words; same image, place, people and composition.']
+2027-01-02 03:38:42Z ask 036-prompt_writer written (10938 chars, 0 attachments); waiting
+2027-01-02 03:38:52Z ask 036-prompt_writer answered after 10s
+2027-01-02 03:38:52Z ask 037-visual_reviewer written (156027 chars, 0 attachments); waiting
+2027-01-02 03:41:02Z ask 037-visual_reviewer answered after 130s
+2027-01-02 03:41:02Z ask 038-visual_director written (71757 chars, 0 attachments); waiting
+2027-01-02 03:41:54Z ask 038-visual_director answered after 52s; notes: ["2.2 now shows the father's bench, so 1.5 keeps the child; 3.9 is an explicit reuse of 3.7 for the quote; 1.3/6.3 differ by making 6.3 the closed door with the cane left leaning.", '5.10 is a symbolic window and empty chair, separate from 5.8 and 5.11 slate pictures; no occasion is staged.']
+2027-01-02 03:41:54Z ask 039-prompt_writer written (15595 chars, 0 attachments); waiting
+2027-01-02 03:42:14Z ask 039-prompt_writer answered after 20s; notes: ["1.1 and 1.2: no age or appearance supplied for Dufau and Pignier, so none stated beyond the card's 'younger' and 'older'.", "1.5: the supplied physical_condition (blind eyes, cane) conflicts with the beat's age of about three (blind from age five), so it is not shown rather than inventing an aid on a small child."]
+2027-01-02 03:42:14Z ask 040-prompt_writer written (27644 chars, 0 attachments); waiting
+2027-01-02 03:42:36Z ask 040-prompt_writer answered after 22s
+2027-01-02 03:42:36Z ask 041-prompt_writer written (24742 chars, 0 attachments); waiting
+2027-01-02 03:42:58Z ask 041-prompt_writer answered after 22s
+2027-01-02 03:42:58Z ask 042-prompt_writer written (22256 chars, 0 attachments); waiting
+2027-01-02 03:43:18Z ask 042-prompt_writer answered after 20s
+2027-01-02 03:43:18Z ask 043-prompt_writer written (23383 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
 ```
-2027-01-02 03:27:14,239 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:27:14,993 INFO Run 20270102T032714Z-1d792982188e: selected Louis Braille
-2027-01-02 03:27:15,430 INFO Verified Louis Braille -> Louis Braille via wikidata Q93182
-2027-01-02 03:27:15,942 INFO No signature for the reveal: No free signature linked to the verified subject
-2027-01-02 03:27:15,942 INFO Verified source and portrait; generating grounded script
-2027-01-02 03:27:15,945 INFO Director: ask 018-idea_check written (47143 chars, 0 attachments); waiting
-2027-01-02 03:27:37,948 INFO Director: ask 018-idea_check answered after 22s
-2027-01-02 03:27:37,959 INFO Director: ask 019-screenplay written (16286 chars, 0 attachments); waiting
-2027-01-02 03:28:17,963 INFO Director: ask 019-screenplay answered after 40s; notes: ['Payoff is scene 6: the film opens on the 1840 push-out, so its peak lands when the dots come back into the lessons in 1844; scene 7 is the long consequence.', 'Montage: the awl on leather (early concrete moment), a letter read with a single touch (capability), the 1844 reintroduction (threshold).', 'Physical description limited to blindness, which the facts state; no other appearance is given.', 'Scene 3 emotion is struggle but its arc is growth, since the leather alphabet ends it on a gain; scene 7 is loss felt, wisdom earned.']
-2027-01-02 03:28:17,966 INFO Story scope: event_sequence (writer) -- the awl accident and blindness; the school and Haüy's raised-letter books; Barbier's twelve-dot code reworked to six; publication, music and refinement; the system pushed out in 1840; its return in 1844; illness, death and later worldwide use -- The film is about one code and the fight to keep it: it needs the accident that sent him to the school, the invention, the ban and the return, and nothing of his later career beyond that.
-2027-01-02 03:28:18,194 INFO Director: ask 020-poster written (137101 chars, 0 attachments); waiting
-2027-01-02 03:29:02,199 INFO Director: ask 020-poster answered after 44s; notes: ["Hook says 'dropped', matching the film: Dufau opposed the system and it left the lessons in 1840, then returned in 1844.", 'Avoided naming the code or dots on the thumbnail so it stays a human story.']
-2027-01-02 03:29:03,173 INFO Director: ask 021-montage written (192271 chars, 0 attachments); waiting
-2027-01-02 03:29:21,175 INFO Director: ask 021-montage answered after 18s
-2027-01-02 03:29:21,195 INFO Length plan: 103 ledger facts -> 975 words, 300-360s
-2027-01-02 03:29:21,484 INFO Director: ask 022-pronunciation written (8477 chars, 0 attachments); waiting
-2027-01-02 03:29:35,486 INFO Director: ask 022-pronunciation answered after 14s
 2027-01-02 03:29:38,170 WARNING TTS with names word offsets did not map; trying fallback
 2027-01-02 03:29:38,170 WARNING Names in the SSML at [(191, 222), (223, 254)]; Azure reported: [('His', 178, 3), ('name', 182, 4), ('was', 187, 3), ('loo-ee', -1, 6), ('">Louis <sub alias="brye', -1, 24), ('">Braille.', -1, 10)]
 2027-01-02 03:29:38,170 WARNING Pronunciation NOT applied for: Braille, Louis
@@ -141,4 +124,24 @@
 2027-01-02 03:37:58,583 INFO Director: ask 032-prompt_writer written (8846 chars, 0 attachments); waiting
 2027-01-02 03:38:10,584 INFO Director: ask 032-prompt_writer answered after 12s
 2027-01-02 03:38:10,586 INFO Director: ask 033-prompt_writer written (12429 chars, 0 attachments); waiting
+2027-01-02 03:38:24,588 INFO Director: ask 033-prompt_writer answered after 14s
+2027-01-02 03:38:24,596 INFO Director: ask 034-prompt_writer written (9040 chars, 0 attachments); waiting
+2027-01-02 03:38:34,597 INFO Director: ask 034-prompt_writer answered after 10s; notes: ['Shortened to about 55 words; same image, place, child and composition.']
+2027-01-02 03:38:34,600 INFO Director: ask 035-prompt_writer written (9164 chars, 0 attachments); waiting
+2027-01-02 03:38:42,601 INFO Director: ask 035-prompt_writer answered after 8s; notes: ['Shortened to about 48 words; same image, place, people and composition.']
+2027-01-02 03:38:42,604 INFO Director: ask 036-prompt_writer written (10938 chars, 0 attachments); waiting
+2027-01-02 03:38:52,605 INFO Director: ask 036-prompt_writer answered after 10s
+2027-01-02 03:38:52,612 INFO Director: ask 037-visual_reviewer written (156027 chars, 0 attachments); waiting
+2027-01-02 03:41:02,628 INFO Director: ask 037-visual_reviewer answered after 130s
+2027-01-02 03:41:02,631 INFO Director: ask 038-visual_director written (71757 chars, 0 attachments); waiting
+2027-01-02 03:41:54,637 INFO Director: ask 038-visual_director answered after 52s; notes: ["2.2 now shows the father's bench, so 1.5 keeps the child; 3.9 is an explicit reuse of 3.7 for the quote; 1.3/6.3 differ by making 6.3 the closed door with the cane left leaning.", '5.10 is a symbolic window and empty chair, separate from 5.8 and 5.11 slate pictures; no occasion is staged.']
+2027-01-02 03:41:54,655 INFO Director: ask 039-prompt_writer written (15595 chars, 0 attachments); waiting
+2027-01-02 03:42:14,656 INFO Director: ask 039-prompt_writer answered after 20s; notes: ["1.1 and 1.2: no age or appearance supplied for Dufau and Pignier, so none stated beyond the card's 'younger' and 'older'.", "1.5: the supplied physical_condition (blind eyes, cane) conflicts with the beat's age of about three (blind from age five), so it is not shown rather than inventing an aid on a small child."]
+2027-01-02 03:42:14,659 INFO Director: ask 040-prompt_writer written (27644 chars, 0 attachments); waiting
+2027-01-02 03:42:36,661 INFO Director: ask 040-prompt_writer answered after 22s
+2027-01-02 03:42:36,663 INFO Director: ask 041-prompt_writer written (24742 chars, 0 attachments); waiting
+2027-01-02 03:42:58,665 INFO Director: ask 041-prompt_writer answered after 22s
+2027-01-02 03:42:58,667 INFO Director: ask 042-prompt_writer written (22256 chars, 0 attachments); waiting
+2027-01-02 03:43:18,669 INFO Director: ask 042-prompt_writer answered after 20s
+2027-01-02 03:43:18,672 INFO Director: ask 043-prompt_writer written (23383 chars, 0 attachments); waiting
 ```
