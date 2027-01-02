@@ -1,0 +1,154 @@
+{
+ "on_screen": {
+  "atmosphere": 4,
+  "callout: stamp": 3,
+  "focus pull": 3,
+  "archive picture": 2,
+  "callout: number": 2,
+  "callout: archive_caption": 1,
+  "place_locator": 1,
+  "quote_typography": 1
+ },
+ "shots": {
+  "total": 66,
+  "with_something_beyond_a_picture": 15,
+  "share": 0.23,
+  "moving_cuts": {
+   "dissolve": 4
+  },
+  "handovers": {}
+ },
+ "planned": [
+  {
+   "shot": "scene-1-1#3",
+   "planned": "atmosphere: dust",
+   "shown": false
+  },
+  {
+   "shot": "scene-1-1#4",
+   "planned": "focus pull",
+   "shown": true
+  },
+  {
+   "shot": "scene-2-1#0",
+   "planned": "map",
+   "shown": true
+  },
+  {
+   "shot": "scene-2-1#5",
+   "planned": "focus pull",
+   "shown": true
+  },
+  {
+   "shot": "scene-2-1#6",
+   "planned": "focus pull",
+   "shown": true
+  },
+  {
+   "shot": "scene-4-1#6",
+   "planned": "graphic: compare",
+   "shown": false
+  },
+  {
+   "shot": "scene-5-1#4",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-5-1#5",
+   "planned": "graphic: time",
+   "shown": true,
+   "as": [
+    "callout: number"
+   ]
+  },
+  {
+   "shot": "scene-5-1#6",
+   "planned": "graphic: time",
+   "shown": false
+  },
+  {
+   "shot": "scene-5-1#9",
+   "planned": "quote",
+   "shown": true
+  },
+  {
+   "shot": "scene-6-1#5",
+   "planned": "atmosphere: flicker",
+   "shown": true
+  },
+  {
+   "shot": "scene-7-1#2",
+   "planned": "atmosphere: dust",
+   "shown": true
+  }
+ ],
+ "refused": [
+  {
+   "stage": "cards",
+   "what": "explainer card",
+   "where": "scene 4",
+   "why": "the editor dropped it: it added nothing"
+  },
+  {
+   "stage": "final cut",
+   "what": "story",
+   "where": "scene-3-1#6",
+   "why": "counter: 3 is not spoken in this shot"
+  },
+  {
+   "stage": "readability",
+   "what": "callout",
+   "where": "scene-1-1: archive_caption LOUIS BRAILLE",
+   "why": "said the same thing twice"
+  }
+ ],
+ "plain": {
+  "opening": {
+   "story_starts_at": 9.3,
+   "seconds": 30.0,
+   "first_thing_beyond_pictures_after": 0.5
+  },
+  "stretches_with_only_pictures": 3,
+  "longest": [
+   {
+    "scene": "scene-3-1",
+    "from": 0.5,
+    "to": 60.6,
+    "seconds": 60.1
+   },
+   {
+    "scene": "scene-4-1",
+    "from": 0.5,
+    "to": 51.4,
+    "seconds": 50.9
+   },
+   {
+    "scene": "scene-2-1",
+    "from": 0.0,
+    "to": 29.6,
+    "seconds": 29.6
+   }
+  ]
+ },
+ "notes": [],
+ "pauses": 13,
+ "chosen": {
+  "edit_shots_given_choices": 10,
+  "edit_repair_rounds": 0,
+  "final_cut_changes": 4,
+  "final_cut_effects": 0,
+  "final_cut_retakes": 4,
+  "cards_placed": 0,
+  "screening": {
+   "sheets": 2,
+   "shots": 72,
+   "not_drawn": []
+  }
+ },
+ "refused_by_reason": {
+  "the editor dropped it: it added nothing": 1,
+  "counter: 3 is not spoken in this shot": 1,
+  "said the same thing twice": 1
+ }
+}

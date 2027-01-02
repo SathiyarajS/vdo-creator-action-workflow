@@ -1,0 +1,132 @@
+{
+  "enabled": true,
+  "candidates": 6,
+  "proposed": [
+    {
+      "beat": "7.2",
+      "title": "File:Testament de Louis Braille 26 décembre 1851- Archives nationales - MC-ET-XCVII-915- page 1.jpg",
+      "why": "Braille's own will, dated 26 December 1851, a real document made weeks before he died in the infirmary in 1852."
+    },
+    {
+      "beat": "6.3",
+      "title": "File:Engraving of Louis Braille by Henri Thiriat.jpg",
+      "why": "Engraved portrait of the adult Braille, for the beat about him sick and shut out of his school in his thirties."
+    },
+    {
+      "beat": "1.3",
+      "title": "File:Louis Braille.jpg",
+      "why": "Portrait of the adult Braille, the inventor working in the school rooms in 1840."
+    }
+  ],
+  "placed": [
+    {
+      "beat": "1.3",
+      "title": "File:Louis Braille.jpg",
+      "path": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/media/archive-2.jpg",
+      "shows": "An engraved oval portrait of an adult man in a formal coat.",
+      "narration": "Dufau opposes it. And in these same rooms works its inventor.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Braille.jpg",
+      "license": "Public domain"
+    },
+    {
+      "beat": "6.3",
+      "title": "File:Engraving of Louis Braille by Henri Thiriat.jpg",
+      "path": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/media/archive-1.jpg",
+      "shows": "An engraved oval portrait of Louis Braille in a buttoned coat, with a caption identifying him.",
+      "narration": "He is sick, and his code is shut out of his own school.",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg",
+      "license": "Public domain"
+    }
+  ],
+  "rejected": [
+    {
+      "beat": "7.2",
+      "title": "File:Testament de Louis Braille 26 décembre 1851- Archives nationales - MC-ET-XCVII-915- page 1.jpg",
+      "verdict": {
+        "shows": "An aged handwritten legal document is open across two pages, with cursive writing and seals on the right-hand page.",
+        "matches_narration": false,
+        "person_at_this_time": false,
+        "right_subject": true,
+        "period_ok": true,
+        "watermark_or_modern_overlay": false,
+        "kind": "document",
+        "confidence": 0.98,
+        "reason": "The image shows Louis Braille’s will, a historical document, rather than the infirmary or his death."
+      }
+    }
+  ],
+  "notes": [],
+  "clip_candidates": 0,
+  "described": 6,
+  "paired_by": "model",
+  "final_credits": [
+    {
+      "title": "File:Louis Braille.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Louis_Braille.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Louis_Braille.jpg",
+      "artist": "Unknown author",
+      "description": "Louis Braille",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 474,
+      "height": 647,
+      "date": "unknown (this print: 1925)",
+      "object_name": "Louis Braille",
+      "relevance_evidence": "Commons says the file depicts Louis Braille (Q93182)",
+      "seen": {
+        "shows": "An oval monochrome portrait of a seated man wearing a dark coat, buttoned waistcoat, and neckcloth, against a dark background.",
+        "kind": "drawing",
+        "period": "1920s",
+        "people": "One adult man with short, curled hair, wearing a dark coat, buttoned waistcoat, and neckcloth.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/media/archive-2.jpg",
+      "source_dimensions": [
+        474,
+        647
+      ],
+      "match": {
+        "beat_id": "1.3",
+        "why": "Portrait of the adult Braille, the inventor working in the school rooms in 1840.",
+        "shows": "An engraved oval portrait of an adult man in a formal coat.",
+        "reason": "The portrait depicts adult Louis Braille, the inventor named in the narration, though it does not show him working or the rooms themselves.",
+        "confidence": 0.87
+      }
+    },
+    {
+      "title": "File:Engraving of Louis Braille by Henri Thiriat.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg/1920px-Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Engraving_of_Louis_Braille_by_Henri_Thiriat.jpg",
+      "artist": "Henri Thiriat",
+      "description": "Engraving of Louis Braille by Henri Thiriat",
+      "license": "Public domain",
+      "license_url": "",
+      "kind": "archival",
+      "width": 2012,
+      "height": 2600,
+      "date": "1887",
+      "object_name": "Engraving of Louis Braille by Henri Thiriat",
+      "relevance_evidence": "Commons says the file depicts Louis Braille (Q93182)",
+      "seen": {
+        "shows": "An engraved oval bust portrait of a man in a buttoned coat and high-collared shirt, with a printed caption beneath it.",
+        "kind": "drawing",
+        "period": "1880s",
+        "people": "One adult man with short, wavy hair, wearing formal clothing with a high collar and buttoned coat.",
+        "modern": false
+      },
+      "path": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/media/archive-1.jpg",
+      "source_dimensions": [
+        1920,
+        2481
+      ],
+      "match": {
+        "beat_id": "6.3",
+        "why": "Engraved portrait of the adult Braille, for the beat about him sick and shut out of his school in his thirties.",
+        "shows": "An engraved oval portrait of Louis Braille in a buttoned coat, with a caption identifying him.",
+        "reason": "It depicts the adult Louis Braille, but shows no visible sign of illness or exclusion from school.",
+        "confidence": 0.94
+      }
+    }
+  ]
+}

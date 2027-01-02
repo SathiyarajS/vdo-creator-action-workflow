@@ -182,3 +182,140 @@
 2027-01-02 03:52:43,858 INFO No face detected; falling back to upper-third framing
 2027-01-02 03:52:51,795 INFO Director: ask 048-final_cut written (49141 chars, 4 attachments); waiting
 2027-01-02 03:53:29,798 INFO Director: ask 048-final_cut answered after 38s; notes: ['Retakes fix ages: the boy at three and five is drawn as a ten-year-old.', 'Scene 4 explainer card dropped: the inserts already show twelve dots, six dots and the slate, and a card would shrink them.', 'Planned compare and time graphics left to the pictures, which already carry them (cards side by side; 4 YEARS graphic).', 'Intro: mystery opening into mosaic reveal, since the film is a biopic with a real portrait.']
+2027-01-02 03:54:22,803 INFO Face detected at (151,168) 185x185
+2027-01-02 03:54:22,808 INFO Director: ask 049-final_cut written (9314 chars, 0 attachments); waiting
+2027-01-02 03:54:30,809 INFO Director: ask 049-final_cut answered after 8s; notes: ["The story effect on scene-3-1#6 was refused because 3 is not spoken in that shot. The ask does not include that shot's words, so I cannot correct the counter without inventing a number. I left the shot plain."]
+2027-01-02 03:54:46,281 INFO Director: ask 050-metadata written (5376 chars, 0 attachments); waiting
+2027-01-02 03:54:54,282 INFO Director: ask 050-metadata answered after 8s
+2027-01-02 03:54:54,284 INFO Description chapters: 8
+2027-01-02 03:54:54,358 INFO Face detected at (675,128) 372x372
+2027-01-02 03:54:54,408 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail.jpg (left text)
+2027-01-02 03:54:54,412 INFO Director: ask 051-translations written (3058 chars, 0 attachments); waiting
+2027-01-02 03:55:36,416 INFO Director: ask 051-translations answered after 42s
+2027-01-02 03:55:36,492 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:36,538 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_es.jpg (left text)
+2027-01-02 03:55:36,615 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:36,661 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_pt.jpg (left text)
+2027-01-02 03:55:36,736 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:36,786 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_hi.jpg (left text)
+2027-01-02 03:55:36,860 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:36,906 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_id.jpg (left text)
+2027-01-02 03:55:36,982 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:37,028 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_de.jpg (left text)
+2027-01-02 03:55:37,104 INFO Face detected at (675,128) 372x372
+2027-01-02 03:55:37,157 INFO Thumbnail written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/thumbnail_fr.jpg (left text)
+2027-01-02 03:55:37,157 INFO Language versions: es, pt, hi, id, de, fr
+2027-01-02 03:55:37,160 INFO Effects on screen: 15 of 66 shots show something beyond a picture and its camera move (23%).
+2027-01-02 03:55:37,160 INFO   By kind: 4 atmosphere, 3 callout: stamp, 3 focus pull, 2 archive picture, 2 callout: number, 1 callout: archive_caption, 1 place_locator, 1 quote_typography
+2027-01-02 03:55:37,160 INFO   Moving cuts and handovers: 4 dissolve
+2027-01-02 03:55:37,160 INFO Planned in the shot cards: 12 (9 reached the screen), and 13 pauses.
+2027-01-02 03:55:37,160 INFO   not shown: atmosphere: dust on scene-1-1#3
+2027-01-02 03:55:37,160 INFO   not shown: graphic: compare on scene-4-1#6
+2027-01-02 03:55:37,160 INFO   not shown: graphic: time on scene-5-1#6
+2027-01-02 03:55:37,160 INFO Chosen: the edit gave 10 shots choices (0 repair rounds); the final cut made 4 changes, 0 effects, 4 retakes; 0 cards placed.
+2027-01-02 03:55:37,160 INFO Asked for but not shown: 3.
+2027-01-02 03:55:37,161 INFO   1x the editor dropped it: it added nothing -- explainer card scene 4
+2027-01-02 03:55:37,161 INFO   1x counter: 3 is not spoken in this shot -- story scene-3-1#6
+2027-01-02 03:55:37,161 INFO   1x said the same thing twice -- callout scene-1-1: archive_caption LOUIS BRAILLE
+2027-01-02 03:55:37,161 INFO Opening: something beyond pictures arrives 0.5 s into the story.
+2027-01-02 03:55:37,161 INFO Plain stretches (25 s or more of only pictures): 3, longest 60.1 s in scene-3-1, 50.9 s in scene-4-1, 29.6 s in scene-2-1.
+::notice title=Film effects::Effects on screen: 15 of 66 shots show something beyond a picture and its camera move (23%25).%0A  By kind: 4 atmosphere, 3 callout: stamp, 3 focus pull, 2 archive picture, 2 callout: number, 1 callout: archive_caption, 1 place_locator, 1 quote_typography%0A  Moving cuts and handovers: 4 dissolve%0APlanned in the shot cards: 12 (9 reached the screen), and 13 pauses.%0A  not shown: atmosphere: dust on scene-1-1#3%0A  not shown: graphic: compare on scene-4-1#6%0A  not shown: graphic: time on scene-5-1#6%0AChosen: the edit gave 10 shots choices (0 repair rounds); the final cut made 4 changes, 0 effects, 4 retakes; 0 cards placed.%0AAsked for but not shown: 3.%0A  1x the editor dropped it: it added nothing -- explainer card scene 4%0A  1x counter: 3 is not spoken in this shot -- story scene-3-1#6%0A  1x said the same thing twice -- callout scene-1-1: archive_caption LOUIS BRAILLE%0AOpening: something beyond pictures arrives 0.5 s into the story.%0APlain stretches (25 s or more of only pictures): 3, longest 60.1 s in scene-3-1, 50.9 s in scene-4-1, 29.6 s in scene-2-1.
+2027-01-02 03:55:37,183 INFO Rendering 72 shots over 364.9 seconds
+2027-01-02 03:55:37,184 INFO Rendering 9 segments with 3 workers
+2027-01-02 03:55:37,188 INFO Short episode: scene 2 (The Awl), beats 2.6, 2.7, 2.8, 2.9, 2.10, 2.11, 2.12
+2027-01-02 03:55:37,191 INFO Director: ask 052-short written (129979 chars, 0 attachments); waiting
+2027-01-02 03:55:37,933 - INFO - render_main.py:496 - Rendering segment 3/9: scene-2-1 (51.47s)
+2027-01-02 03:55:37,975 - INFO - render_main.py:496 - Rendering segment 1/9: intro (9.30s)
+2027-01-02 03:55:38,051 - INFO - render_main.py:496 - Rendering segment 2/9: scene-1-1 (36.37s)
+2027-01-02 03:55:38,246 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:38,350 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:38,368 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:40,340 - INFO - face_placement.py:63 - Face detected at (900,166) 242x242
+2027-01-02 03:55:42,654 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:43,626 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:47,801 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:53,596 - INFO - face_placement.py:63 - Face detected at (595,136) 277x277
+2027-01-02 03:55:54,530 - INFO - render_main.py:812 - Completed segment 1/9
+2027-01-02 03:55:54,533 - INFO - render_main.py:496 - Rendering segment 4/9: scene-3-1 (60.60s)
+2027-01-02 03:55:54,799 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:57,332 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:55:57,996 - INFO - face_placement.py:63 - Face detected at (1277,81) 124x124
+2027-01-02 03:56:00,763 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:03,295 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:04,966 - INFO - face_placement.py:63 - Face detected at (1257,91) 149x149
+2027-01-02 03:56:05,207 INFO Director: ask 052-short answered after 28s; notes: ["The submitted beats tell the invention (twelve dots down to six), not the episode's 1840 'Pushed Out' conflict, so the micro_payoff is the single-touch result and its lasting use, the last beat, hence closure.", "Opening emotion 'impressed' rather than 'serious': the hook is a discovery told plainly, not hardship material.", "Beat 3 is context: Barbier's twelve-dot code is the raw material the action in beat 4 reworks; attribution stays with Barbier (f44, f45).", "Beat 5 'still used worldwide, virtually unchanged' rests on f2 via source beat 7.5."]
+2027-01-02 03:56:06,094 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:06,235 - INFO - face_placement.py:63 - Face detected at (655,151) 271x271
+2027-01-02 03:56:09,125 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:10,157 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:10,374 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:13,921 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:14,738 WARNING styled (intrigued) TTS with names word offsets did not map; trying fallback
+2027-01-02 03:56:14,738 WARNING Names in the SSML at [(219, 251), (252, 287), (394, 425), (426, 457)]; Azure reported: [('Then', 214, 4), ('sharl', -1, 5), ('">Charles <sub alias="bar-byay', -1, 30), ('">Barbier wrote', -1, 15), ('to', 294, 2), ('the', 297, 3), ('school', 301, 6), ('with', 308, 4), ('his', 313, 3), ('code', 317, 4), (':', 321, 1), ('up', 323, 2), ('to', 326, 2), ('twelve', 329, 6), ('raised', 336, 6), ('dots', 343, 4), ('in', 348, 2), ('two', 351, 3), ('columns', 355, 7), (',', 362, 1), ('read', 364, 4), ('entirely', 369, 8), ('by', 378, 2), ('the', 381, 3), ('fingers', 385, 7), ('.', 392, 1), ('loo-ee', -1, 6), ('">Louis <sub alias="brye', -1, 24), ('">Braille reworked', -1, 18), ('it', 467, 2), ('.', 469, 1), ('Uniform', 471, 7), ('columns', 479, 7), ('for', 487, 3), ('each', 491, 4), ('letter', 496, 6), ('.', 502, 1), ('Six', 504, 3), ('dots', 508, 4), (',', 512, 1)]
+2027-01-02 03:56:14,738 WARNING Pronunciation NOT applied for: Barbier, Braille, Charles, Louis
+2027-01-02 03:56:16,232 - INFO - face_placement.py:63 - Face detected at (530,192) 397x397
+2027-01-02 03:56:16,958 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:17,134 - INFO - render_main.py:812 - Completed segment 2/9
+2027-01-02 03:56:17,140 - INFO - render_main.py:496 - Rendering segment 5/9: scene-4-1 (56.20s)
+2027-01-02 03:56:17,337 - INFO - face_placement.py:63 - Face detected at (853,115) 288x288
+2027-01-02 03:56:20,767 - INFO - face_placement.py:63 - Face detected at (400,99) 233x233
+2027-01-02 03:56:21,016 INFO Director: ask 053-short_visuals written (103142 chars, 0 attachments); waiting
+2027-01-02 03:56:21,902 - INFO - face_placement.py:63 - Face detected at (855,115) 253x253
+2027-01-02 03:56:26,033 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:26,280 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:29,729 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:29,777 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:32,865 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:33,392 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:37,061 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:37,313 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:39,578 - INFO - face_placement.py:63 - Face detected at (461,170) 425x425
+2027-01-02 03:56:40,096 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:42,998 - INFO - render_main.py:812 - Completed segment 4/9
+2027-01-02 03:56:43,002 - INFO - render_main.py:496 - Rendering segment 6/9: scene-5-1 (50.00s)
+2027-01-02 03:56:43,181 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:43,246 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:46,758 - INFO - face_placement.py:63 - Face detected at (458,110) 346x346
+2027-01-02 03:56:46,881 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:49,818 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:50,607 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:54,565 - INFO - face_placement.py:63 - Face detected at (890,326) 157x157
+2027-01-02 03:56:54,715 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:56,366 - INFO - face_placement.py:63 - Face detected at (1257,391) 511x511
+2027-01-02 03:56:58,260 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:56:59,702 - INFO - face_placement.py:63 - Face detected at (953,296) 135x135
+2027-01-02 03:57:02,189 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:03,031 INFO Director: ask 053-short_visuals answered after 42s; notes: ["short.1.1: the line says 'A blind boy', so the inherited card (Braille aged 31) is replaced by a blind schoolboy of about twelve; no single year is claimed.", 'short.1.2, 3.2, 4.1, 5.1 are object shots with no faces; short.2.3 and 2.4 are illustrative scenes of the process the facts describe, not archival evidence.', "short.3.3 keeps the classroom listening view of 3.1 because the words stay on the same moment; the framing is tightened on the boy's hands and face instead of changing the scene."]
+2027-01-02 03:57:03,665 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:04,239 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:05,044 - INFO - render_main.py:812 - Completed segment 5/9
+2027-01-02 03:57:05,049 - INFO - render_main.py:496 - Rendering segment 7/9: scene-6-1 (50.10s)
+2027-01-02 03:57:05,360 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:06,803 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:08,587 - INFO - render_main.py:812 - Completed segment 3/9
+2027-01-02 03:57:08,591 - INFO - render_main.py:496 - Rendering segment 8/9: scene-7-1 (33.40s)
+2027-01-02 03:57:08,925 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:09,027 - INFO - face_placement.py:63 - Face detected at (1082,128) 149x149
+2027-01-02 03:57:10,069 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:14,113 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:14,250 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:15,167 - INFO - face_placement.py:63 - Face detected at (304,3) 195x195
+2027-01-02 03:57:20,352 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:24,866 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:27,290 - INFO - face_placement.py:63 - Face detected at (546,134) 250x250
+2027-01-02 03:57:27,611 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:30,465 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:33,021 - INFO - face_placement.py:63 - Face detected at (927,142) 228x228
+2027-01-02 03:57:34,126 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:36,892 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:37,352 - INFO - render_main.py:812 - Completed segment 6/9
+2027-01-02 03:57:37,356 - INFO - render_main.py:496 - Rendering segment 9/9: outro (17.50s)
+2027-01-02 03:57:37,570 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:39,087 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:39,138 - INFO - render_main.py:812 - Completed segment 8/9
+2027-01-02 03:57:41,839 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:44,219 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
+2027-01-02 03:57:46,493 - INFO - render_main.py:812 - Completed segment 7/9
+2027-01-02 03:57:48,323 - INFO - render_main.py:812 - Completed segment 9/9
+2027-01-02 03:58:02,316 INFO Main final assembly and verification: 13.70s
+::notice title=Film edit::Edit (edit_decisions, from model): 10 shots given choices, 0 text recipes, 7 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 2 made (place_locator, quote_typography), 1 rejected: 1x quantity change needs one compatible A-to-B numeric phrase%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
