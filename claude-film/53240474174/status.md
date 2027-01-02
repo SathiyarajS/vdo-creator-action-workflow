@@ -1,10 +1,10 @@
-# Run status at 2027-01-02 03:33:18 UTC
+# Run status at 2027-01-02 03:38:22 UTC
 
-- Job running for 20m23s
-- Director deadline in 2h24m
+- Job running for 25m27s
+- Director deadline in 2h19m
 - Film run: running
-- Director: running, 25 asks answered
-- Waiting asks: 026-shot_cards (waiting 2m32s)
+- Director: running, 32 asks answered
+- Waiting asks: 033-prompt_writer (waiting 0m11s)
 
 ## Steps
 **film**: in_progress 
@@ -50,20 +50,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:20:47Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:20:47Z ask 014-table_read written (8269 chars, 0 attachments); waiting
-2027-01-02 03:21:09Z ask 014-table_read answered after 22s
-2027-01-02 03:22:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:22:05Z ask 015-repair written (72173 chars, 0 attachments); waiting
-2027-01-02 03:23:43Z ask 015-repair answered after 98s; notes: ['The hook, the name reveal and the 1840 first scene all raise the same question as the title: the school dropping his code. Scene 6 answers it with the 1844 return, so I made no hook or title change.', "Description: 'Blinded at three' overstated the source (one eye at three, fully blind by five), and 'rival' was a characterisation the source never makes. Both are replaced with documented conduct.", "I kept 'He could let the work go. He doesn't.': it frames a documented course of action (f10) and states no motive."]
-2027-01-02 03:24:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:24:17Z ask 016-fact_check written (42525 chars, 0 attachments); waiting
-2027-01-02 03:25:07Z ask 016-fact_check answered after 50s; notes: ['Only two sentences fail: the army/night-writing assumption and the 1815 Barbier book appear nowhere in the facts or article. Both sit in scene 4 and should be cut or rewritten.', "Scene 3's 'never write by themselves' and 'his father makes him an alphabet' are slightly stronger than the source ('could not hope to write'; 'provided ... an alphabet made from bits of thick leather'). I kept them supported."]
-2027-01-02 03:25:31Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:25:31Z ask 017-fact_check written (42450 chars, 0 attachments); waiting
-2027-01-02 03:26:19Z ask 017-fact_check answered after 48s
-2027-01-02 03:27:14Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:27:15Z ask 018-idea_check written (47143 chars, 0 attachments); waiting
 2027-01-02 03:27:37Z ask 018-idea_check answered after 22s
 2027-01-02 03:27:37Z ask 019-screenplay written (16286 chars, 0 attachments); waiting
 2027-01-02 03:28:17Z ask 019-screenplay answered after 40s; notes: ['Payoff is scene 6: the film opens on the 1840 push-out, so its peak lands when the dots come back into the lessons in 1844; scene 7 is the long consequence.', 'Montage: the awl on leather (early concrete moment), a letter read with a single touch (capability), the 1844 reintroduction (threshold).', 'Physical description limited to blindness, which the facts state; no other appearance is given.', 'Scene 3 emotion is struggle but its arc is growth, since the leather alphabet ends it on a gain; scene 7 is loss felt, wisdom earned.']
@@ -80,6 +66,20 @@
 2027-01-02 03:30:36Z ask 025-character_registry written (14414 chars, 0 attachments); waiting
 2027-01-02 03:30:46Z ask 025-character_registry answered after 10s; notes: ['Only Louis Braille has a lasting physical condition stated for himself. Haüy is said to be not blind, and the source says nothing for the others.', 'Years are null because the source gives ages (three, five), not years.']
 2027-01-02 03:30:46Z ask 026-shot_cards written (57788 chars, 0 attachments); waiting
+2027-01-02 03:35:48Z ask 026-shot_cards answered after 302s; notes: ['Scene 1.1 keeps the dateline and the Dufau sentence together (about 22 words) so the year and the name land as one opening beat.', '5.11 holds the whole quotation in one quote beat, longer than 8 seconds, because it must be read word for word.', 'Scene 3 narration says his father makes the leather alphabet while fact f32 names Simon-René; the maker is shown only as hands, unnamed, so neither is contradicted.', 'Barbier and the 1833 meeting are never staged: 5.5 shows a writer at a desk and 5.6 an empty parlour with two chairs.']
+2027-01-02 03:35:48Z ask 027-visual_director written (80718 chars, 0 attachments); waiting
+2027-01-02 03:36:54Z ask 027-visual_director answered after 66s; notes: ['1.5 is a flashback to the workshop, so it becomes a callback to the facts of the awl scene (f13, f14).', '5.9 spans 1829 and 1837, so it is now representative_process, not a literal event.', '2.5 changes to a close view of the bandaging to break the run of workshop images.', '5.10 is now a silhouette from behind, to limit face-led images in scene 5.', 'Continuity_03 is split into three places: village exterior (09), cottage interior (10) and schoolroom (11).']
+2027-01-02 03:36:54Z ask 028-shot_prompts written (35860 chars, 0 attachments); waiting
+2027-01-02 03:37:20Z ask 028-shot_prompts answered after 26s
+2027-01-02 03:37:20Z ask 029-prompt_writer written (8900 chars, 0 attachments); waiting
+2027-01-02 03:37:34Z ask 029-prompt_writer answered after 14s
+2027-01-02 03:37:34Z ask 030-prompt_writer written (16582 chars, 0 attachments); waiting
+2027-01-02 03:37:46Z ask 030-prompt_writer answered after 12s
+2027-01-02 03:37:46Z ask 031-prompt_writer written (9024 chars, 0 attachments); waiting
+2027-01-02 03:37:58Z ask 031-prompt_writer answered after 12s
+2027-01-02 03:37:58Z ask 032-prompt_writer written (8846 chars, 0 attachments); waiting
+2027-01-02 03:38:10Z ask 032-prompt_writer answered after 12s
+2027-01-02 03:38:10Z ask 033-prompt_writer written (12429 chars, 0 attachments); waiting
 ```
 
 ## End of the run log
@@ -126,4 +126,19 @@
 2027-01-02 03:30:36,485 INFO Director: ask 025-character_registry written (14414 chars, 0 attachments); waiting
 2027-01-02 03:30:46,486 INFO Director: ask 025-character_registry answered after 10s; notes: ['Only Louis Braille has a lasting physical condition stated for himself. Haüy is said to be not blind, and the source says nothing for the others.', 'Years are null because the source gives ages (three, five), not years.']
 2027-01-02 03:30:46,491 INFO Director: ask 026-shot_cards written (57788 chars, 0 attachments); waiting
+2027-01-02 03:35:48,514 INFO Director: ask 026-shot_cards answered after 302s; notes: ['Scene 1.1 keeps the dateline and the Dufau sentence together (about 22 words) so the year and the name land as one opening beat.', '5.11 holds the whole quotation in one quote beat, longer than 8 seconds, because it must be read word for word.', 'Scene 3 narration says his father makes the leather alphabet while fact f32 names Simon-René; the maker is shown only as hands, unnamed, so neither is contradicted.', 'Barbier and the 1833 meeting are never staged: 5.5 shows a writer at a desk and 5.6 an empty parlour with two chairs.']
+2027-01-02 03:35:48,531 WARNING Visual direction validation found 15 issue(s); running one bounded Director repair
+2027-01-02 03:35:48,533 INFO Director: ask 027-visual_director written (80718 chars, 0 attachments); waiting
+2027-01-02 03:36:54,538 INFO Director: ask 027-visual_director answered after 66s; notes: ['1.5 is a flashback to the workshop, so it becomes a callback to the facts of the awl scene (f13, f14).', '5.9 spans 1829 and 1837, so it is now representative_process, not a literal event.', '2.5 changes to a close view of the bandaging to break the run of workshop images.', '5.10 is now a silhouette from behind, to limit face-led images in scene 5.', 'Continuity_03 is split into three places: village exterior (09), cottage interior (10) and schoolroom (11).']
+2027-01-02 03:36:54,566 INFO Director: ask 028-shot_prompts written (35860 chars, 0 attachments); waiting
+2027-01-02 03:37:20,568 INFO Director: ask 028-shot_prompts answered after 26s
+2027-01-02 03:37:20,572 INFO Director: ask 029-prompt_writer written (8900 chars, 0 attachments); waiting
+2027-01-02 03:37:34,574 INFO Director: ask 029-prompt_writer answered after 14s
+2027-01-02 03:37:34,576 INFO Director: ask 030-prompt_writer written (16582 chars, 0 attachments); waiting
+2027-01-02 03:37:46,577 INFO Director: ask 030-prompt_writer answered after 12s
+2027-01-02 03:37:46,579 INFO Director: ask 031-prompt_writer written (9024 chars, 0 attachments); waiting
+2027-01-02 03:37:58,581 INFO Director: ask 031-prompt_writer answered after 12s
+2027-01-02 03:37:58,583 INFO Director: ask 032-prompt_writer written (8846 chars, 0 attachments); waiting
+2027-01-02 03:38:10,584 INFO Director: ask 032-prompt_writer answered after 12s
+2027-01-02 03:38:10,586 INFO Director: ask 033-prompt_writer written (12429 chars, 0 attachments); waiting
 ```
