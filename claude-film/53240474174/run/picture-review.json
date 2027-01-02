@@ -1,0 +1,114 @@
+{
+  "checked": 66,
+  "flagged": [
+    {
+      "beat_id": "montage-2",
+      "problems": [
+        "exposure (mean 49, clipped 21%)"
+      ]
+    },
+    {
+      "beat_id": "1.1.2",
+      "problems": [
+        "exposure (mean 32, clipped 30%)"
+      ]
+    },
+    {
+      "beat_id": "2.5",
+      "problems": [
+        "exposure (mean 51, clipped 21%)"
+      ]
+    },
+    {
+      "beat_id": "2.6",
+      "problems": [
+        "exposure (mean 22, clipped 38%)"
+      ]
+    },
+    {
+      "beat_id": "3.8",
+      "problems": [
+        "exposure (mean 56, clipped 22%)"
+      ]
+    },
+    {
+      "beat_id": "3.11",
+      "problems": [
+        "exposure (mean 55, clipped 23%)"
+      ]
+    },
+    {
+      "beat_id": "4.4",
+      "problems": [
+        "exposure (mean 53, clipped 21%)"
+      ]
+    },
+    {
+      "beat_id": "4.7.2",
+      "problems": [
+        "exposure (mean 42, clipped 20%)"
+      ]
+    },
+    {
+      "beat_id": "5.5",
+      "problems": [
+        "exposure (mean 15, clipped 54%)"
+      ]
+    },
+    {
+      "beat_id": "6.2.1",
+      "problems": [
+        "exposure (mean 22, clipped 14%)"
+      ]
+    },
+    {
+      "beat_id": "6.2.2",
+      "problems": [
+        "exposure (mean 30, clipped 26%)"
+      ]
+    },
+    {
+      "beat_id": "6.5",
+      "problems": [
+        "exposure (mean 30, clipped 19%)"
+      ]
+    },
+    {
+      "beat_id": "7.3",
+      "problems": [
+        "exposure (mean 26, clipped 31%)"
+      ]
+    }
+  ],
+  "retakes": [
+    {
+      "beat_id": "3.8",
+      "note": "The boy wears modern-looking dark sunglasses; remove them and show a plain early-1800s schoolboy with bare or softly closed eyes tracing a letter, in better light.",
+      "image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/4c1cd9ac081bb30892cddec3f568aeb04f68ec1422757083a32c4c147e4108e4.jpg"
+    },
+    {
+      "beat_id": "3.6.2",
+      "note": "Show three heavy books clearly on the shelf at the front of the room, so it says 'three books' instead of repeating the previous picture.",
+      "image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/b0da60fdce73919128fda9cd0cbbe29a20100f83449064398af800c4cb629a85.jpg"
+    },
+    {
+      "beat_id": "5.6.2",
+      "note": "Show Louis as a young full professor teaching pupils in a lit classroom, not another empty room copying the previous picture.",
+      "image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/236d19dcdca410ce3a7472476f471d2ae330a82dc6b2c53c14f357ed059cfc52.jpg"
+    },
+    {
+      "beat_id": "6.3.2",
+      "note": "Show Louis, ill but determined, at a desk with his dot paper and slate in a lit room, not a near copy of the previous empty door picture.",
+      "image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/e1255b3826a8f0959e50b048ccb707db9e1f99d9763094353a593301825355d2.jpg"
+    }
+  ],
+  "refused": [],
+  "subjects": 62,
+  "staging": {
+    "pictures": 0,
+    "dropped": [],
+    "attempts": 0,
+    "plates": [],
+    "refused": []
+  }
+}

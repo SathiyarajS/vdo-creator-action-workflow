@@ -474,6 +474,41 @@
    "notes": [
     "Left out the 1909 bust (made long after his death) and the second page of the will (no beat is about its content). Portraits show an adult, so childhood beats got nothing. The 1887 engraving and 1925 print are later renderings, so I kept them to adult beats only."
    ]
+  },
+  {
+   "ask": "046-picture_review",
+   "stage": "picture_review",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 48.004,
+   "notes": []
+  },
+  {
+   "ask": "047-edit_decisions",
+   "stage": "edit_decisions",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 28.003,
+   "notes": [
+    "Skipped a 1833 stamp on scene-5-1#0 and a 1852 stamp on scene-7-1#0: the words there say 1829-era publishing and age forty, so those dates would mislead.",
+    "Grief beats left plain."
+   ]
+  },
+  {
+   "ask": "048-final_cut",
+   "stage": "final_cut",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 38.003,
+   "notes": [
+    "Retakes fix ages: the boy at three and five is drawn as a ten-year-old.",
+    "Scene 4 explainer card dropped: the inserts already show twelve dots, six dots and the slate, and a card would shrink them.",
+    "Planned compare and time graphics left to the pictures, which already carry them (cards side by side; 4 YEARS graphic).",
+    "Intro: mystery opening into mosaic reveal, since the film is a biopic with a real portrait."
+   ]
   }
  ],
  "vision_calls": [
@@ -545,6 +580,20 @@
    "model": "gpt-6-luna",
    "provider": "openai",
    "seconds": 2.577,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.717,
+   "success": true
+  },
+  {
+   "stage": "archive_focus",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 3.077,
    "success": true
   }
  ]
