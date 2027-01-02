@@ -152,6 +152,49 @@
    "answered": true,
    "seconds": 22.003,
    "notes": []
+  },
+  {
+   "ask": "015-repair",
+   "stage": "repair",
+   "tier": "opus",
+   "session": "opus",
+   "answered": true,
+   "seconds": 98.01,
+   "notes": [
+    "The hook, the name reveal and the 1840 first scene all raise the same question as the title: the school dropping his code. Scene 6 answers it with the 1844 return, so I made no hook or title change.",
+    "Description: 'Blinded at three' overstated the source (one eye at three, fully blind by five), and 'rival' was a characterisation the source never makes. Both are replaced with documented conduct.",
+    "I kept 'He could let the work go. He doesn't.': it frames a documented course of action (f10) and states no motive."
+   ]
+  },
+  {
+   "ask": "016-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 50.006,
+   "notes": [
+    "Only two sentences fail: the army/night-writing assumption and the 1815 Barbier book appear nowhere in the facts or article. Both sit in scene 4 and should be cut or rewritten.",
+    "Scene 3's 'never write by themselves' and 'his father makes him an alphabet' are slightly stronger than the source ('could not hope to write'; 'provided ... an alphabet made from bits of thick leather'). I kept them supported."
+   ]
+  },
+  {
+   "ask": "017-fact_check",
+   "stage": "fact_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 48.006,
+   "notes": []
+  },
+  {
+   "ask": "018-idea_check",
+   "stage": "idea_check",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
   }
  ],
  "vision_calls": []

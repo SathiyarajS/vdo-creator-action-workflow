@@ -1,9 +1,10 @@
-# Run status at 2027-01-02 03:23:12 UTC
+# Run status at 2027-01-02 03:28:15 UTC
 
-- Job running for 10m17s
-- Director deadline in 2h34m
-- Director: running, 14 asks answered
-- Waiting asks: 015-repair (waiting 1m06s)
+- Job running for 15m20s
+- Director deadline in 2h29m
+- Film run: running
+- Director: running, 18 asks answered
+- Waiting asks: 019-screenplay (waiting 0m37s)
 
 ## Steps
 **film**: in_progress 
@@ -25,13 +26,13 @@
 - 16. Start the Opus, Sonnet and Haiku workers: completed success (2s)
 - 17. Research the subject: completed success (211s)
 - 18. Reuse the earlier narration and its facts (same subject): completed skipped (0s)
-- 19. Writer (Claude Opus) writes and checks the narration: in_progress 
-- 20. Report the writer session: pending 
-- 21. Act on the writer's verdict: pending 
-- 22. Check the narration is ready: pending 
-- 23. Post the idea's changes on its issue: pending 
-- 24. Start the film run (waits on the director): pending 
-- 25. Wait for the film run: pending 
+- 19. Writer (Claude Opus) writes and checks the narration: completed success (561s)
+- 20. Report the writer session: completed success (0s)
+- 21. Act on the writer's verdict: completed success (0s)
+- 22. Check the narration is ready: completed success (0s)
+- 23. Post the idea's changes on its issue: completed skipped (0s)
+- 24. Start the film run (waits on the director): completed success (0s)
+- 25. Wait for the film run: in_progress 
 - 26. Stop tier sessions and archive result records: pending 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
@@ -49,17 +50,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:14:36Z ask 003-ledger written (7046 chars, 0 attachments); waiting
-2027-01-02 03:14:36Z ask 002-ledger written (29358 chars, 0 attachments); waiting
-2027-01-02 03:15:12Z ask 002-ledger answered after 36s
-2027-01-02 03:15:24Z ask 003-ledger answered after 48s; notes: ['All sentences in s102-s112 describe posthumous honours rather than acts of Braille; they are tagged as reactions or events, and the honours are split into separate atomic facts.']
-2027-01-02 03:15:24Z ask 004-ledger written (10579 chars, 0 attachments); waiting
-2027-01-02 03:15:36Z ask 004-ledger answered after 12s
-2027-01-02 03:15:37Z ask 005-ledger written (6227 chars, 0 attachments); waiting
-2027-01-02 03:15:51Z ask 005-ledger answered after 14s; notes: ["Pignier's claim and the embroidered story are kept as claims, with the correction from s9 kept separate."]
-2027-01-02 03:15:51Z ask 006-ledger written (4899 chars, 0 attachments); waiting
-2027-01-02 03:15:59Z ask 006-ledger answered after 8s; notes: ['Extracted one fact; s10 skipped as a bibliographic reference.']
-2027-01-02 03:15:59Z ask 007-ledger written (3971 chars, 0 attachments); waiting
 2027-01-02 03:16:11Z ask 007-ledger answered after 12s; notes: ['The invention is tagged turning_point because the source states it as the act that let people with visual impairments read and write. Nothing beyond the sentence was added.']
 2027-01-02 03:16:11Z ask 008-ledger written (3807 chars, 0 attachments); waiting
 2027-01-02 03:16:19Z ask 008-ledger answered after 8s; notes: ['No facts returned: both SOURCE sentences are pure description of the writing system, so they fall under the skip rule.']
@@ -79,4 +69,27 @@
 2027-01-02 03:21:09Z ask 014-table_read answered after 22s
 2027-01-02 03:22:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
 2027-01-02 03:22:05Z ask 015-repair written (72173 chars, 0 attachments); waiting
+2027-01-02 03:23:43Z ask 015-repair answered after 98s; notes: ['The hook, the name reveal and the 1840 first scene all raise the same question as the title: the school dropping his code. Scene 6 answers it with the 1844 return, so I made no hook or title change.', "Description: 'Blinded at three' overstated the source (one eye at three, fully blind by five), and 'rival' was a characterisation the source never makes. Both are replaced with documented conduct.", "I kept 'He could let the work go. He doesn't.': it frames a documented course of action (f10) and states no motive."]
+2027-01-02 03:24:17Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:24:17Z ask 016-fact_check written (42525 chars, 0 attachments); waiting
+2027-01-02 03:25:07Z ask 016-fact_check answered after 50s; notes: ['Only two sentences fail: the army/night-writing assumption and the 1815 Barbier book appear nowhere in the facts or article. Both sit in scene 4 and should be cut or rewritten.', "Scene 3's 'never write by themselves' and 'his father makes him an alphabet' are slightly stronger than the source ('could not hope to write'; 'provided ... an alphabet made from bits of thick leather'). I kept them supported."]
+2027-01-02 03:25:31Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:25:31Z ask 017-fact_check written (42450 chars, 0 attachments); waiting
+2027-01-02 03:26:19Z ask 017-fact_check answered after 48s
+2027-01-02 03:27:14Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:27:15Z ask 018-idea_check written (47143 chars, 0 attachments); waiting
+2027-01-02 03:27:37Z ask 018-idea_check answered after 22s
+2027-01-02 03:27:37Z ask 019-screenplay written (16286 chars, 0 attachments); waiting
+```
+
+## End of the run log
+```
+2027-01-02 03:27:14,239 INFO Director: run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:27:14,993 INFO Run 20270102T032714Z-1d792982188e: selected Louis Braille
+2027-01-02 03:27:15,430 INFO Verified Louis Braille -> Louis Braille via wikidata Q93182
+2027-01-02 03:27:15,942 INFO No signature for the reveal: No free signature linked to the verified subject
+2027-01-02 03:27:15,942 INFO Verified source and portrait; generating grounded script
+2027-01-02 03:27:15,945 INFO Director: ask 018-idea_check written (47143 chars, 0 attachments); waiting
+2027-01-02 03:27:37,948 INFO Director: ask 018-idea_check answered after 22s
+2027-01-02 03:27:37,959 INFO Director: ask 019-screenplay written (16286 chars, 0 attachments); waiting
 ```
