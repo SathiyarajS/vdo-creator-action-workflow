@@ -132,6 +132,26 @@
    "answered": true,
    "seconds": 34.004,
    "notes": []
+  },
+  {
+   "ask": "013-ask_source",
+   "stage": "ask_source",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "The article says the system was reintroduced in 1844, which implies it had stopped. It gives no detail on what Braille or the students did in between, so the answer says so instead of guessing."
+   ]
+  },
+  {
+   "ask": "014-table_read",
+   "stage": "table_read",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.003,
+   "notes": []
   }
  ],
  "vision_calls": []

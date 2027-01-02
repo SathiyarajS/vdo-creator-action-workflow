@@ -1,9 +1,9 @@
-# Run status at 2027-01-02 03:18:08 UTC
+# Run status at 2027-01-02 03:23:12 UTC
 
-- Job running for 5m13s
-- Director deadline in 2h39m
-- Director: running, 12 asks answered
-- Waiting asks: none
+- Job running for 10m17s
+- Director deadline in 2h34m
+- Director: running, 14 asks answered
+- Waiting asks: 015-repair (waiting 1m06s)
 
 ## Steps
 **film**: in_progress 
@@ -49,10 +49,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:14:25Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
-2027-01-02 03:14:25Z ask 001-suitability written (14595 chars, 0 attachments); waiting
-2027-01-02 03:14:35Z ask 001-suitability answered after 10s
-2027-01-02 03:14:36Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
 2027-01-02 03:14:36Z ask 003-ledger written (7046 chars, 0 attachments); waiting
 2027-01-02 03:14:36Z ask 002-ledger written (29358 chars, 0 attachments); waiting
 2027-01-02 03:15:12Z ask 002-ledger answered after 36s
@@ -75,4 +71,12 @@
 2027-01-02 03:17:17Z ask 011-dossier answered after 40s
 2027-01-02 03:17:17Z ask 012-article_sweep written (19013 chars, 0 attachments); waiting
 2027-01-02 03:17:51Z ask 012-article_sweep answered after 34s
+2027-01-02 03:18:25Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:18:25Z ask 013-ask_source written (13605 chars, 0 attachments); waiting
+2027-01-02 03:18:33Z ask 013-ask_source answered after 8s; notes: ['The article says the system was reintroduced in 1844, which implies it had stopped. It gives no detail on what Braille or the students did in between, so the answer says so instead of guessing.']
+2027-01-02 03:20:47Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:20:47Z ask 014-table_read written (8269 chars, 0 attachments); waiting
+2027-01-02 03:21:09Z ask 014-table_read answered after 22s
+2027-01-02 03:22:05Z run started; stages animation_plan,edit_plan,final_cut,motion_review,picture_review,short_cut,short_visuals,shot_cards,visual_director,visual_editor; deadline 2027-01-02 05:57:55Z
+2027-01-02 03:22:05Z ask 015-repair written (72173 chars, 0 attachments); waiting
 ```

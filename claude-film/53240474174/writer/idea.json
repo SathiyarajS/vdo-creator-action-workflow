@@ -6,6 +6,135 @@
   "package_score": 0
  },
  "origin": "director",
+ "hook": "He gave the blind a way to read with one touch. His own school stopped teaching it.",
+ "hook_shape": "feat",
+ "hook_fact_ids": ["f55", "f71", "f72"],
+ "reveal": "His name was Louis Braille.",
+ "reveal_fact_ids": ["f1"],
+ "story_scope": {
+  "scope": "event_sequence",
+  "events": ["the awl accident and blindness", "the school and Haüy's raised-letter books", "Barbier's twelve-dot code reworked to six", "publication, music and refinement", "the system pushed out in 1840", "its return in 1844", "illness, death and later worldwide use"],
+  "fact_ids": ["f14", "f15", "f19", "f20", "f29", "f31", "f32", "f43", "f45", "f52", "f55", "f62", "f54", "f71", "f72", "f76", "f77", "f11", "f85"],
+  "reason": "The film is about one code and the fight to keep it: it needs the accident that sent him to the school, the invention, the ban and the return, and nothing of his later career beyond that."
+ },
+ "scenes": [
+  {
+   "title": "Pushed Out",
+   "narration": "Paris, 1840. An ambitious younger teacher, Pierre-Armand Dufau, forces the principal of the Royal Institute for Blind Youth out of his job. That principal, Dr. Alexandre-René Pignier, had let a new reading system be taught here. Dufau opposes it. And in these same rooms works its inventor. He is thirty-one, blind since he was a small child, and he began building this code as a student at this very school. To see what he stood to lose, go back twenty-eight years, to a harness-maker's workshop east of Paris.",
+   "fact_ids": ["f71", "f70", "f7", "f19", "f103"],
+   "source_paragraphs": [22],
+   "visuals": [
+    {"job": "when", "words": "Paris, 1840", "why": "The film opens in the middle of the story; the viewer must hold the year."},
+    {"job": "who", "words": "Pierre-Armand Dufau", "why": "The rival is named once; a name on screen fixes who he is."},
+    {"job": "who", "words": "Dr. Alexandre-René Pignier", "why": "The principal who is pushed out; his face against Dufau's."},
+    {"job": "when", "words": "go back twenty-eight years", "why": "The jump back in time must be unmistakable."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "The Awl",
+   "narration": "Coupvray, a small town about twenty miles east of Paris. As soon as Louis can walk, he plays in his father's workshop. At three, he tries to make holes in a piece of leather with an awl, a sharp pointed tool. He squints close and presses down hard. The awl glances off the tough leather and into his eye. A local doctor patches it, and a surgeon in Paris is lined up for the next day. Nothing can save the eye. The wound becomes badly infected, and in time the other eye fails too. By five, he is completely blind. He is so young that at first he doesn't understand. He keeps asking why it is always dark. His parents do something unusual for the time: they raise him like any other child, and he thrives. His father cuts him canes, and the boy learns the village and country paths. Teachers and priests notice his mind.",
+   "fact_ids": ["f12", "f13", "f14", "f15", "f16", "f17", "f18", "f19", "f20", "f21", "f22", "f23"],
+   "source_paragraphs": [5, 6],
+   "visuals": [
+    {"job": "where", "words": "Coupvray, twenty miles east of Paris", "why": "Places the village against the city the story returns to."},
+    {"job": "feeling", "words": "why it is always dark", "why": "A child's question; the picture and silence carry it, no graphic."},
+    {"job": "contrast", "words": "His father cuts him canes", "why": "The same workshop that hurt him now helps him walk."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Three Books",
+   "narration": "At ten, he leaves home for that school in Paris. It is underfunded and ramshackle, but here blind children can learn together, and he makes friends for life. They learn to read from the books of the founder, Valentin Haüy: raised Latin letters, made by pressing wet paper against copper wire. The books are heavy, fragile and expensive. When the school first opened, it had three of them in all. Think of that. And each holds very little. And there is a deeper problem. The children can trace letters, slowly, but they can never write by themselves. As one author put it, it was \"talking to the fingers with the language of the eye.\" So his father makes him an alphabet out of thick leather, and letter by slow letter, the boy writes his first sentences home. Leather again. This time, it gives him words.",
+   "fact_ids": ["f26", "f27", "f28", "f29", "f30", "f31", "f32", "f33", "f34", "f35"],
+   "source_paragraphs": [7, 9, 10],
+   "visuals": [
+    {"job": "how_much", "words": "three of them in all", "why": "The size of the whole library when the school opened is the point."},
+    {"job": "how_it_worked", "words": "wet paper pressed against copper wire", "why": "Shows why the books were so heavy and so few."},
+    {"job": "what_it_said", "words": "talking to the fingers with the language of the eye", "why": "The author's line, word for word, names the flaw."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "Twelve Dots",
+   "narration": "When Louis is twelve, he learns of another way. A man named Charles Barbier has written to the school to introduce his code: raised dots, up to twelve of them in two columns, pressed into thick paper, and read entirely by the fingers. For years, people assumed Barbier made it for the army to use at night. His own 1815 book says he meant it for the blind. So Louis goes to work on it. He makes it simpler and faster. He gives each letter uniform columns. He cuts twelve dots down to six, small enough to read as a letter with a single touch. He writes with Barbier's own tools, a slate and a stylus, and solders metal strips across the slate to keep his lines straight. At sixteen, he shows the system to his classmates. Without Barbier's idea and tools, none of this would exist. But it was the student who made it fit a fingertip.",
+   "fact_ids": ["f43", "f44", "f45", "f46", "f51", "f52", "f55", "f56", "f57", "f9", "f96"],
+   "source_paragraphs": [13, 15, 16, 34],
+   "visuals": [
+    {"job": "how_it_worked", "words": "twelve dots down to six", "why": "The viewer must see the two cells side by side to grasp the change."},
+    {"job": "contrast", "words": "for the army to use at night", "why": "The old belief against what Barbier's own book says."},
+    {"job": "how_it_worked", "words": "solders metal strips across the slate", "why": "Shows the modest tool that kept blind writing straight."}
+   ],
+   "explainer": {
+    "kind": "steps",
+    "heading": "simpler and faster",
+    "question": "",
+    "rows": [
+     {"text": "up to twelve", "status": "plain", "note": "two columns", "change": null},
+     {"text": "uniform columns", "status": "done", "note": "", "change": null},
+     {"text": "twelve dots down to six", "status": "done", "note": "", "change": null},
+     {"text": "a single touch", "status": "done", "note": "", "change": null}
+    ],
+    "pill": "made it fit a fingertip",
+    "why": "The viewer cannot follow how Barbier's code became Braille's without seeing each change in order."
+   }
+  },
+  {
+   "title": "Words and Music",
+   "narration": "At twenty, he publishes his first book on the system: a method for writing words, music and plainsong by means of dots. He is a gifted cellist and organist, and he plans the music code to be \"flexible enough to meet the unique requirements of any instrument.\" Yet that first book is printed in Haüy's raised letters, the old way. So he keeps refining. His first version mixed dots and dashes; by the second edition, he throws the dashes out, because they are too hard to read. Later writers would tell of a hostile meeting between the boy and Barbier. In fact, the two did not meet until 1833, four years after Louis published. By then, he was a full professor. And in his own words, he said what all of it was for: \"We do not need pity, nor do we need to be reminded we are vulnerable. We must be treated as equals – and communication is the way this can be brought about.\"",
+   "fact_ids": ["f62", "f60", "f61", "f40", "f63", "f53", "f54", "f97", "f98", "f99", "f100", "f38", "f49", "f50"],
+   "source_paragraphs": [15, 18, 40],
+   "visuals": [
+    {"job": "contrast", "words": "first printed in Haüy's raised letters", "why": "The irony only lands if the viewer sees the old letters carrying the new idea."},
+    {"job": "contrast", "words": "did not meet until 1833", "why": "The legend against the date that undoes it."},
+    {"job": "what_it_said", "words": "We must be treated as equals", "why": "His own words, on screen as spoken."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "The Return",
+   "narration": "Back in 1840, the principal who backed him is gone, and the dots are out of the lessons. And Louis is ill. A persistent respiratory illness, long believed to be tuberculosis, is wearing him down, and there is no cure. He could let the work go. He doesn't. He spends the rest of his life refining and extending the system. And he is not alone. Another teacher, Joseph Guadet, backs him. Four years later, the school opens a new building on the Boulevard des Invalides. With it, Louis Braille's system comes back into the lessons. The dots are back where they began.",
+   "fact_ids": ["f70", "f71", "f73", "f74", "f75", "f10", "f72"],
+   "source_paragraphs": [22, 23],
+   "visuals": [
+    {"job": "who", "words": "Another teacher, Joseph Guadet", "why": "The ally who stayed; collective credit for the return."},
+    {"job": "when", "words": "Four years later", "why": "The span the system was shut out is the stake."},
+    {"job": "feeling", "words": "comes back into the lessons", "why": "The peak: held picture and music, no graphic."}
+   ],
+   "explainer": null
+  },
+  {
+   "title": "What Was Left",
+   "narration": "But the illness does not let go. By forty, he has to give up teaching. When it turns dangerous, he is taken into the school's own infirmary, and he dies there, two days after his forty-third birthday. Even then, most educators leave his system unused for many years. But the dots outlast the neglect. They are adapted for languages around the world, recognized as a revolutionary invention, and still used worldwide, virtually unchanged. A hundred years after his death, his remains are moved to the Panthéon in Paris.",
+   "fact_ids": ["f76", "f77", "f11", "f2", "f84"],
+   "source_paragraphs": [3, 23, 26],
+   "visuals": [
+    {"job": "how_much", "words": "two days after his forty-third birthday", "why": "How short the life was, against how long the system has lasted."},
+    {"job": "where", "words": "the Panthéon in Paris", "why": "The place of honour the closing turns away from."}
+   ],
+   "explainer": null
+  }
+ ],
+ "payoff_scene": 6,
+ "closing": "But his hands were left in Coupvray, buried near the home where a small boy once pressed an awl into leather. Those were the hands that turned twelve dots into six.",
+ "closing_fact_ids": ["f85", "f14", "f52"],
+ "question": "Which tool or system do you use every day that someone had to fight to keep alive?",
+ "title": "His Own School Dropped His Reading Code for the Blind — Louis Braille",
+ "description": "Blinded at three by an awl in his father's workshop, Louis Braille turned a twelve-dot code into six dots a blind reader could feel with one touch. Then the school where he built it stopped teaching it. This is the story of the code, the rival who pushed it out, and the return that kept it alive.",
+ "tags": ["Louis Braille", "braille", "history of braille", "blindness", "inventors", "French history", "Charles Barbier", "biography", "documentary", "accessibility history"],
+ "thumbnail_text": "12 DOTS TO 6",
+ "short": {
+  "title": "Twelve Dots Down to Six",
+  "description": "A blind student in Paris took a twelve-dot code and cut it to six dots a finger could read in one touch.",
+  "pinned_comment": "What everyday thing would you redesign if you could cut it in half?",
+  "beats": [
+   {"label": "hook", "narration": "A blind boy cut a twelve-dot code down to six.", "fact_ids": ["f52"]},
+   {"label": "context", "narration": "His school in Paris taught reading from heavy books of raised letters. The children could trace them, slowly, but they couldn't write by themselves.", "fact_ids": ["f29", "f31"]},
+   {"label": "action", "narration": "Then Charles Barbier wrote to the school with his code: up to twelve raised dots in two columns, read entirely by the fingers.", "fact_ids": ["f44", "f45"]},
+   {"label": "pivot", "narration": "Louis Braille reworked it. Uniform columns for each letter. Six dots, not twelve.", "fact_ids": ["f51", "f52"]},
+   {"label": "micro_payoff", "narration": "Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It's still used worldwide, virtually unchanged.", "fact_ids": ["f55", "f9", "f2"]}
+  ]
+ },
  "ledger": {
   "source_url": "https://en.wikipedia.org/wiki/Louis_Braille",
   "facts": [
