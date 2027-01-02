@@ -445,7 +445,107 @@
    "answered": true,
    "seconds": 20.002,
    "notes": []
+  },
+  {
+   "ask": "043-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 22.004,
+   "notes": []
+  },
+  {
+   "ask": "044-prompt_writer",
+   "stage": "prompt_writer",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 20.002,
+   "notes": []
+  },
+  {
+   "ask": "045-archive_match",
+   "stage": "archive_match",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.001,
+   "notes": [
+    "Left out the 1909 bust (made long after his death) and the second page of the will (no beat is about its content). Portraits show an adult, so childhood beats got nothing. The 1887 engraving and 1925 print are later renderings, so I kept them to adult beats only."
+   ]
   }
  ],
- "vision_calls": []
+ "vision_calls": [
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.113,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.529,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.574,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.617,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.521,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.052,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.023,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 1.518,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.411,
+   "success": true
+  },
+  {
+   "stage": "archive_judge",
+   "model": "gpt-6-luna",
+   "provider": "openai",
+   "seconds": 2.577,
+   "success": true
+  }
+ ]
 }

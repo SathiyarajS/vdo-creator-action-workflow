@@ -1,10 +1,10 @@
-# Run status at 2027-01-02 03:43:26 UTC
+# Run status at 2027-01-02 03:48:30 UTC
 
-- Job running for 30m31s
-- Director deadline in 2h14m
+- Job running for 35m35s
+- Director deadline in 2h09m
 - Film run: running
-- Director: running, 42 asks answered
-- Waiting asks: 043-prompt_writer (waiting 0m07s)
+- Director: running, 45 asks answered
+- Waiting asks: none
 
 ## Steps
 **film**: in_progress 
@@ -50,11 +50,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:37:20Z ask 028-shot_prompts answered after 26s
-2027-01-02 03:37:20Z ask 029-prompt_writer written (8900 chars, 0 attachments); waiting
-2027-01-02 03:37:34Z ask 029-prompt_writer answered after 14s
-2027-01-02 03:37:34Z ask 030-prompt_writer written (16582 chars, 0 attachments); waiting
-2027-01-02 03:37:46Z ask 030-prompt_writer answered after 12s
 2027-01-02 03:37:46Z ask 031-prompt_writer written (9024 chars, 0 attachments); waiting
 2027-01-02 03:37:58Z ask 031-prompt_writer answered after 12s
 2027-01-02 03:37:58Z ask 032-prompt_writer written (8846 chars, 0 attachments); waiting
@@ -80,41 +75,15 @@
 2027-01-02 03:42:58Z ask 042-prompt_writer written (22256 chars, 0 attachments); waiting
 2027-01-02 03:43:18Z ask 042-prompt_writer answered after 20s
 2027-01-02 03:43:18Z ask 043-prompt_writer written (23383 chars, 0 attachments); waiting
+2027-01-02 03:43:40Z ask 043-prompt_writer answered after 22s
+2027-01-02 03:43:40Z ask 044-prompt_writer written (21035 chars, 0 attachments); waiting
+2027-01-02 03:44:00Z ask 044-prompt_writer answered after 20s
+2027-01-02 03:44:09Z ask 045-archive_match written (16420 chars, 0 attachments); waiting
+2027-01-02 03:44:23Z ask 045-archive_match answered after 14s; notes: ['Left out the 1909 bust (made long after his death) and the second page of the will (no beat is about its content). Portraits show an adult, so childhood beats got nothing. The 1887 engraving and 1925 print are later renderings, so I kept them to adult beats only.']
 ```
 
 ## End of the run log
 ```
-2027-01-02 03:29:38,170 WARNING TTS with names word offsets did not map; trying fallback
-2027-01-02 03:29:38,170 WARNING Names in the SSML at [(191, 222), (223, 254)]; Azure reported: [('His', 178, 3), ('name', 182, 4), ('was', 187, 3), ('loo-ee', -1, 6), ('">Louis <sub alias="brye', -1, 24), ('">Braille.', -1, 10)]
-2027-01-02 03:29:38,170 WARNING Pronunciation NOT applied for: Braille, Louis
-2027-01-02 03:29:46,636 WARNING styled (serious) TTS with names word offsets did not map; trying fallback
-2027-01-02 03:29:46,636 WARNING Names in the SSML at [(255, 301), (302, 334), (432, 490), (491, 526), (573, 605)]; Azure reported: [('Paris', 212, 5), (',', 217, 1), ('1840', 219, 4), ('.', 223, 1), ('An', 225, 2), ('ambitious', 228, 9), ('younger', 238, 7), ('teacher', 246, 7), (',', 253, 1), ('pyair-ar-mahn', -1, 13), ('">Pierre-Armand <sub alias="doo-foh', -1, 35), ('">Dufau,', -1, 8), ('forces', 336, 6), ('the', 343, 3), ('principal', 347, 9), ('of', 357, 2), ('the', 360, 3), ('Royal', 364, 5), ('Institute', 370, 9), ('for', 380, 3), ('Blind', 384, 5), ('Youth', 390, 5), ('out', 396, 3), ('of', 400, 2), ('his', 403, 3), ('job', 407, 3), ('.', 410, 1), ('That', 412, 4), ('principal', 417, 9), (',', 426, 1), ('Dr.', 428, 3), ('ah-lek-sahn-druh-ruh-nay', -1, 24), ('">Alexandre-René <sub alias="peen-yay', -1, 37), ('">Pignier,', -1, 10), ('had', 528, 3), ('let', 532, 3), ('a', 536, 1), ('new', 538, 3), ('reading', 542, 7), ('system', 550, 6)]
-2027-01-02 03:29:46,637 WARNING Pronunciation NOT applied for: Alexandre-René, Dufau, Pierre-Armand, Pignier
-2027-01-02 03:29:48,260 INFO Estimated timings for 1 untimed word(s): can
-2027-01-02 03:29:52,124 WARNING styled (serious) TTS with names word offsets did not map; trying fallback
-2027-01-02 03:29:52,124 WARNING Names in the SSML at [(420, 460), (461, 491)]; Azure reported: [('At', 212, 2), ('ten', 215, 3), (',', 218, 1), ('he', 220, 2), ('leaves', 223, 6), ('home', 230, 4), ('for', 235, 3), ('that', 239, 4), ('school', 244, 6), ('in', 251, 2), ('Paris', 254, 5), ('.', 259, 1), ('It', 261, 2), ('is', 264, 2), ('underfunded', 267, 11), ('and', 279, 3), ('ramshackle', 283, 10), (',', 293, 1), ('but', 295, 3), ('here', 299, 4), ('blind', 304, 5), ('children', 310, 8), ('can', 319, 3), ('learn', 323, 5), ('together', 329, 8), (',', 337, 1), ('and', 339, 3), ('he', 343, 2), ('makes', 346, 5), ('friends', 352, 7), ('for', 360, 3), ('life', 364, 4), ('.', 368, 1), ('They', 370, 4), ('learn', 375, 5), ('to', 381, 2), ('read', 384, 4), ('from', 389, 4), ('the', 394, 3), ('books', 398, 5)]
-2027-01-02 03:29:52,124 WARNING Pronunciation NOT applied for: Haüy, Valentin
-2027-01-02 03:29:54,416 WARNING styled (confident) TTS with names word offsets did not map; trying fallback
-2027-01-02 03:29:54,416 WARNING Names in the SSML at [(219, 250), (300, 332), (333, 368), (528, 563), (613, 644), (837, 872), (1037, 1072)]; Azure reported: [('When', 214, 4), ('loo-ee', -1, 6), ('">Louis is', -1, 10), ('twelve', 254, 6), (',', 260, 1), ('he', 262, 2), ('learns', 265, 6), ('of', 272, 2), ('another', 275, 7), ('way', 283, 3), ('.', 286, 1), ('A', 288, 1), ('man', 290, 3), ('named', 294, 5), ('sharl', -1, 5), ('">Charles <sub alias="bar-byay', -1, 30), ('">Barbier has', -1, 13), ('written', 373, 7), ('to', 381, 2), ('the', 384, 3), ('school', 388, 6), ('to', 395, 2), ('introduce', 398, 9), ('his', 408, 3), ('code', 412, 4), (':', 416, 1), ('raised', 418, 6), ('dots', 425, 4), (',', 429, 1), ('up', 431, 2), ('to', 434, 2), ('twelve', 437, 6), ('of', 444, 2), ('them', 447, 4), ('in', 452, 2), ('two', 455, 3), ('columns', 459, 7), (',', 466, 1), ('pressed', 468, 7), ('into', 476, 4)]
-2027-01-02 03:29:54,416 WARNING Pronunciation NOT applied for: Barbier, Charles, Louis
-2027-01-02 03:30:00,443 INFO Estimated timings for 1 untimed word(s): published
-2027-01-02 03:30:05,910 WARNING styled (determined) TTS with names word offsets did not map; trying fallback
-2027-01-02 03:30:05,910 WARNING Names in the SSML at [(308, 339), (754, 794), (809, 840), (841, 872)]; Azure reported: [('Back', 215, 4), ('in 1840', 220, 7), (',', 227, 1), ('the', 229, 3), ('principal', 233, 9), ('who', 243, 3), ('backed', 247, 6), ('him', 254, 3), ('is', 258, 2), ('gone', 261, 4), (',', 265, 1), ('and', 267, 3), ('the', 271, 3), ('dots', 275, 4), ('are', 280, 3), ('out', 284, 3), ('of', 288, 2), ('the', 291, 3), ('lessons', 295, 7), ('.', 302, 1), ('And', 304, 3), ('loo-ee', -1, 6), ('">Louis is', -1, 10), ('ill', 343, 3), ('.', 346, 1), ('A', 348, 1), ('persistent', 350, 10), ('respiratory', 361, 11), ('illness', 373, 7), (',', 380, 1), ('long', 382, 4), ('believed', 387, 8), ('to', 396, 2), ('be', 399, 2), ('tuberculosis', 402, 12), (',', 414, 1), ('is', 416, 2), ('wearing', 419, 7), ('him', 427, 3), ('down', 431, 4)]
-2027-01-02 03:30:05,910 WARNING Pronunciation NOT applied for: Braille, Invalides, Louis
-2027-01-02 03:30:08,805 INFO Estimated timings for 1 untimed word(s): in
-2027-01-02 03:30:15,838 INFO Director: ask 023-character_registry written (11269 chars, 0 attachments); waiting
-2027-01-02 03:30:27,840 INFO Director: ask 023-character_registry answered after 12s
-2027-01-02 03:30:28,482 INFO Director: ask 024-character_registry written (13944 chars, 0 attachments); waiting
-2027-01-02 03:30:36,483 INFO Director: ask 024-character_registry answered after 8s; notes: ['The source gives nationality (Louis Braille was French) and professions only. It states no heritage, ethnicity or ancestry for any listed person, so none are reported.']
-2027-01-02 03:30:36,485 INFO Director: ask 025-character_registry written (14414 chars, 0 attachments); waiting
-2027-01-02 03:30:46,486 INFO Director: ask 025-character_registry answered after 10s; notes: ['Only Louis Braille has a lasting physical condition stated for himself. Haüy is said to be not blind, and the source says nothing for the others.', 'Years are null because the source gives ages (three, five), not years.']
-2027-01-02 03:30:46,491 INFO Director: ask 026-shot_cards written (57788 chars, 0 attachments); waiting
-2027-01-02 03:35:48,514 INFO Director: ask 026-shot_cards answered after 302s; notes: ['Scene 1.1 keeps the dateline and the Dufau sentence together (about 22 words) so the year and the name land as one opening beat.', '5.11 holds the whole quotation in one quote beat, longer than 8 seconds, because it must be read word for word.', 'Scene 3 narration says his father makes the leather alphabet while fact f32 names Simon-René; the maker is shown only as hands, unnamed, so neither is contradicted.', 'Barbier and the 1833 meeting are never staged: 5.5 shows a writer at a desk and 5.6 an empty parlour with two chairs.']
-2027-01-02 03:35:48,531 WARNING Visual direction validation found 15 issue(s); running one bounded Director repair
-2027-01-02 03:35:48,533 INFO Director: ask 027-visual_director written (80718 chars, 0 attachments); waiting
-2027-01-02 03:36:54,538 INFO Director: ask 027-visual_director answered after 66s; notes: ['1.5 is a flashback to the workshop, so it becomes a callback to the facts of the awl scene (f13, f14).', '5.9 spans 1829 and 1837, so it is now representative_process, not a literal event.', '2.5 changes to a close view of the bandaging to break the run of workshop images.', '5.10 is now a silhouette from behind, to limit face-led images in scene 5.', 'Continuity_03 is split into three places: village exterior (09), cottage interior (10) and schoolroom (11).']
-2027-01-02 03:36:54,566 INFO Director: ask 028-shot_prompts written (35860 chars, 0 attachments); waiting
-2027-01-02 03:37:20,568 INFO Director: ask 028-shot_prompts answered after 26s
 2027-01-02 03:37:20,572 INFO Director: ask 029-prompt_writer written (8900 chars, 0 attachments); waiting
 2027-01-02 03:37:34,574 INFO Director: ask 029-prompt_writer answered after 14s
 2027-01-02 03:37:34,576 INFO Director: ask 030-prompt_writer written (16582 chars, 0 attachments); waiting
@@ -144,4 +113,35 @@
 2027-01-02 03:42:58,667 INFO Director: ask 042-prompt_writer written (22256 chars, 0 attachments); waiting
 2027-01-02 03:43:18,669 INFO Director: ask 042-prompt_writer answered after 20s
 2027-01-02 03:43:18,672 INFO Director: ask 043-prompt_writer written (23383 chars, 0 attachments); waiting
+2027-01-02 03:43:40,675 INFO Director: ask 043-prompt_writer answered after 22s
+2027-01-02 03:43:40,678 INFO Director: ask 044-prompt_writer written (21035 chars, 0 attachments); waiting
+2027-01-02 03:44:00,680 INFO Director: ask 044-prompt_writer answered after 20s
+2027-01-02 03:44:00,707 INFO Story scope: event_sequence (writer) -- the awl accident and blindness; the school and Haüy's raised-letter books; Barbier's twelve-dot code reworked to six; publication, music and refinement; the system pushed out in 1840; its return in 1844; illness, death and later worldwide use -- The film is about one code and the fight to keep it: it needs the accident that sent him to the school, the invention, the ban and the return, and nothing of his later career beyond that.
+::notice title=Film story::Story scope: event_sequence (writer) -- the awl accident and blindness; the school and Haüy's raised-letter books; Barbier's twelve-dot code reworked to six; publication, music and refinement; the system pushed out in 1840; its return in 1844; illness, death and later worldwide use -- The film is about one code and the fight to keep it: it needs the accident that sent him to the school, the invention, the ban and the return, and nothing of his later career beyond that.
+2027-01-02 03:44:00,850 INFO Director pauses placed: 13
+2027-01-02 03:44:00,850 WARNING Hook narration runs 6.50s, past the 5.3s planned name reveal
+2027-01-02 03:44:00,853 WARNING Beat 3.8 runs 7.6s and has no usable split point; holding the frame
+2027-01-02 03:44:01,690 INFO Archive search (name 'Louis Braille') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:01,987 INFO Archive search (story 'Armand Dufau') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:02,300 INFO Archive search (story 'Royal Institute') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:02,506 INFO Archive search (story 'Blind Youth') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:02,633 INFO Archive search (story 'Valentin Ha') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:02,833 INFO Archive search (story 'Charles Barbier') failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:02,833 INFO Archive search: story terms ['Armand Dufau', 'Royal Institute', 'Blind Youth', 'Valentin Ha', 'Charles Barbier']
+2027-01-02 03:44:03,087 INFO Archive film search (Louis Braille) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:03,338 INFO Archive film search (Armand Dufau) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:03,408 INFO Archive film search (Royal Institute) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:03,566 INFO Archive film search (Blind Youth) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:03,665 INFO Archive film search (Valentin Ha) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:03,766 INFO Archive film search (Charles Barbier) failed: Commons API query failed (cirrussearch-too-busy-error: Search is currently too busy. Please try again later.)
+2027-01-02 03:44:09,710 INFO Director: ask 045-archive_match written (16420 chars, 0 attachments); waiting
+2027-01-02 03:44:23,712 INFO Director: ask 045-archive_match answered after 14s; notes: ['Left out the 1909 bust (made long after his death) and the second page of the will (no beat is about its content). Portraits show an adult, so childhood beats got nothing. The 1887 engraving and 1925 print are later renderings, so I kept them to adult beats only.']
+2027-01-02 03:48:04,262 INFO Face detected at (595,136) 277x277
+2027-01-02 03:48:04,385 INFO No face detected; falling back to upper-third framing
+2027-01-02 03:48:15,608 INFO Face detected at (655,151) 271x271
+2027-01-02 03:48:15,663 INFO Face detected at (547,172) 451x451
+2027-01-02 03:48:15,721 INFO Face detected at (560,194) 366x366
+2027-01-02 03:48:15,842 INFO No face detected; falling back to upper-third framing
+2027-01-02 03:48:27,329 INFO Face detected at (853,115) 288x288
+2027-01-02 03:48:27,432 INFO No face detected; falling back to upper-third framing
 ```
