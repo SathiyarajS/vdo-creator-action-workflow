@@ -1,0 +1,138 @@
+{
+ "status": "running",
+ "stages": [
+  "animation_plan",
+  "edit_plan",
+  "final_cut",
+  "motion_review",
+  "picture_review",
+  "short_cut",
+  "short_visuals",
+  "shot_cards",
+  "visual_director",
+  "visual_editor"
+ ],
+ "log": [
+  {
+   "ask": "001-suitability",
+   "stage": "suitability",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": []
+  },
+  {
+   "ask": "002-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 36.005,
+   "notes": []
+  },
+  {
+   "ask": "003-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 48.007,
+   "notes": [
+    "All sentences in s102-s112 describe posthumous honours rather than acts of Braille; they are tagged as reactions or events, and the honours are split into separate atomic facts."
+   ]
+  },
+  {
+   "ask": "004-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": []
+  },
+  {
+   "ask": "005-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 14.002,
+   "notes": [
+    "Pignier's claim and the embroidered story are kept as claims, with the correction from s9 kept separate."
+   ]
+  },
+  {
+   "ask": "006-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "Extracted one fact; s10 skipped as a bibliographic reference."
+   ]
+  },
+  {
+   "ask": "007-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 12.001,
+   "notes": [
+    "The invention is tagged turning_point because the source states it as the act that let people with visual impairments read and write. Nothing beyond the sentence was added."
+   ]
+  },
+  {
+   "ask": "008-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": [
+    "No facts returned: both SOURCE sentences are pure description of the writing system, so they fall under the skip rule."
+   ]
+  },
+  {
+   "ask": "009-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 10.001,
+   "notes": [
+    "Split the compound sentence s1 into attendance (1819) and later teaching; the date belongs only to attendance."
+   ]
+  },
+  {
+   "ask": "010-ledger",
+   "stage": "ledger",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 8.001,
+   "notes": []
+  },
+  {
+   "ask": "011-dossier",
+   "stage": "dossier",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 40.005,
+   "notes": []
+  },
+  {
+   "ask": "012-article_sweep",
+   "stage": "article_sweep",
+   "tier": "sonnet",
+   "session": "sonnet",
+   "answered": true,
+   "seconds": 34.004,
+   "notes": []
+  }
+ ],
+ "vision_calls": []
+}
