@@ -1,0 +1,2469 @@
+{
+  "mode": "hybrid_loop",
+  "person_name": "Louis Braille",
+  "narration": "A blind boy cut a twelve-dot code down to six. His school in Paris taught reading from heavy books of raised letters. The children could trace them, slowly, but they couldn't write by themselves. Then Charles Barbier wrote to the school with his code: up to twelve raised dots in two columns, read entirely by the fingers. Louis Braille reworked it. Uniform columns for each letter. Six dots, not twelve. Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It is still used worldwide, virtually unchanged.",
+  "beats": [
+    {
+      "order": 0,
+      "global_beat_id": "short.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.6",
+        "4.3",
+        "1.4"
+      ],
+      "narration": "A blind boy cut a twelve-dot code down to six.",
+      "source_narration": "A blind boy cut a twelve-dot code down to six.",
+      "audio_start": 0.062,
+      "audio_end": 3.312,
+      "actual_seconds": 3.25,
+      "estimated_seconds": 3.25,
+      "short_role": "hook",
+      "emphasis_word": "six",
+      "beat": {
+        "n": 1,
+        "narration": "A blind boy cut a twelve-dot code down to six.",
+        "fact_ids": [
+          "f52",
+          "f45",
+          "f7",
+          "f5"
+        ],
+        "source_beat_ids": [
+          "4.6",
+          "4.3",
+          "1.4"
+        ],
+        "beat_role": "hook",
+        "emphasis_word": "six",
+        "caption_treatment": "impact",
+        "start_char": 0,
+        "end_char": 46
+      }
+    },
+    {
+      "order": 1,
+      "global_beat_id": "short.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "3.1",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "narration": "His school in Paris taught reading from heavy books of raised letters. The children could trace them, slowly, but they couldn't write by themselves.",
+      "source_narration": "His school in Paris taught reading from heavy books of raised letters. The children could trace them, slowly, but they couldn't write by themselves.",
+      "audio_start": 3.312,
+      "audio_end": 12.282,
+      "actual_seconds": 8.97,
+      "estimated_seconds": 8.97,
+      "short_role": "pressure",
+      "emphasis_word": "write",
+      "beat": {
+        "n": 2,
+        "narration": "His school in Paris taught reading from heavy books of raised letters. The children could trace them, slowly, but they couldn't write by themselves.",
+        "fact_ids": [
+          "f25",
+          "f29",
+          "f30",
+          "f31"
+        ],
+        "source_beat_ids": [
+          "3.1",
+          "3.3",
+          "3.4",
+          "3.5",
+          "3.8"
+        ],
+        "beat_role": "pressure",
+        "emphasis_word": "write",
+        "caption_treatment": "standard",
+        "start_char": 47,
+        "end_char": 195
+      }
+    },
+    {
+      "order": 2,
+      "global_beat_id": "short.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "narration": "Then Charles Barbier wrote to the school with his code: up to twelve raised dots in two columns, read entirely by the fingers.",
+      "source_narration": "Then Charles Barbier wrote to the school with his code: up to twelve raised dots in two columns, read entirely by the fingers.",
+      "audio_start": 12.5105,
+      "audio_end": 20.1405,
+      "actual_seconds": 7.629999999999999,
+      "estimated_seconds": 7.629999999999999,
+      "short_role": "context",
+      "emphasis_word": "twelve",
+      "beat": {
+        "n": 3,
+        "narration": "Then Charles Barbier wrote to the school with his code: up to twelve raised dots in two columns, read entirely by the fingers.",
+        "fact_ids": [
+          "f43",
+          "f44",
+          "f45"
+        ],
+        "source_beat_ids": [
+          "4.1",
+          "4.2",
+          "4.3"
+        ],
+        "beat_role": "context",
+        "emphasis_word": "twelve",
+        "caption_treatment": "standard",
+        "start_char": 196,
+        "end_char": 322
+      }
+    },
+    {
+      "order": 3,
+      "global_beat_id": "short.4",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6"
+      ],
+      "narration": "Louis Braille reworked it. Uniform columns for each letter. Six dots, not twelve.",
+      "source_narration": "Louis Braille reworked it. Uniform columns for each letter. Six dots, not twelve.",
+      "audio_start": 20.9505,
+      "audio_end": 27.1205,
+      "actual_seconds": 6.169999999999998,
+      "estimated_seconds": 6.169999999999998,
+      "short_role": "action",
+      "emphasis_word": "Six",
+      "beat": {
+        "n": 4,
+        "narration": "Louis Braille reworked it. Uniform columns for each letter. Six dots, not twelve.",
+        "fact_ids": [
+          "f46",
+          "f51",
+          "f52"
+        ],
+        "source_beat_ids": [
+          "4.4",
+          "4.5",
+          "4.6"
+        ],
+        "beat_role": "action",
+        "emphasis_word": "Six",
+        "caption_treatment": "standard",
+        "start_char": 323,
+        "end_char": 404
+      }
+    },
+    {
+      "order": 4,
+      "global_beat_id": "short.5",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "source_beat_ids": [
+        "4.6",
+        "4.10",
+        "4.8",
+        "7.5"
+      ],
+      "narration": "Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It is still used worldwide, virtually unchanged.",
+      "source_narration": "Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It is still used worldwide, virtually unchanged.",
+      "audio_start": 28.0205,
+      "audio_end": 37.1305,
+      "actual_seconds": 9.11,
+      "estimated_seconds": 9.11,
+      "short_role": "micro_payoff",
+      "emphasis_word": "touch",
+      "beat": {
+        "n": 5,
+        "narration": "Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It is still used worldwide, virtually unchanged.",
+        "fact_ids": [
+          "f55",
+          "f9",
+          "f2"
+        ],
+        "source_beat_ids": [
+          "4.6",
+          "4.10",
+          "4.8",
+          "7.5"
+        ],
+        "beat_role": "micro_payoff",
+        "emphasis_word": "touch",
+        "caption_treatment": "impact",
+        "start_char": 405,
+        "end_char": 545
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "short.1.1",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.6",
+        "4.3",
+        "1.4"
+      ],
+      "longform_beat_id": "1.4",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/ababcc20f8d22755be44e2223555f91005c3b866c76c4fe461391918ca67b86a.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a blind schoolboy rests his fingertips on a sheet of embossed dots at a desk",
+        "supported_setting": "a plain study room at the Royal Institute for Blind Youth, Paris, early 1820s",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille as a blind schoolboy of about twelve, seated at a desk"
+          }
+        ],
+        "must_show": [
+          "blind boy at desk",
+          "fingertips on dotted paper",
+          "slate beside him"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "sunglasses",
+          "anything from a later era",
+          "adult Braille"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f5",
+          "f7"
+        ],
+        "event_fact_ids": [
+          "f5",
+          "f7"
+        ]
+      },
+      "continuity_id": "continuity_01",
+      "fact_ids": [
+        "f5",
+        "f7"
+      ],
+      "narration_excerpt": "A blind boy cut a",
+      "start_char": 0,
+      "end_char": 17,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "one quiet figure in a large bare room",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A blind French schoolboy of about twelve, in a plain dark early-nineteenth-century school jacket, sits at a wooden desk in a quiet stone study room. His head is slightly tilted, eyes closed, fingertips resting on a sheet of thick paper pricked with abstract dots. A slate lies beside him. Soft window light, warm muted tones, face and hands centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.01,
+      "timeline_start": 0.0,
+      "source_audio_start": 0.062,
+      "source_audio_end": 1.072,
+      "emphasis_word": "six",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "1.4",
+        "place": "a dormitory-study room of the Royal Institute, Paris",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": "to_person",
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A man in a dark frock coat sits alone at a plain wooden desk in a bare school room, unseeing eyes turned slightly upward. His fingertips rest on a small sheet of paper beside a slate. Empty benches fill the soft background.",
+        "fact_ids": [
+          "f7",
+          "f5"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_01",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged 31, blind, seated at his desk with fingertips on paper"
+          }
+        ],
+        "supported_action": "resting his fingertips on a dotted sheet at his desk",
+        "supported_setting": "a study room at the Royal Institute, 1840",
+        "must_show": [
+          "blind man at desk",
+          "slate",
+          "paper under fingertips"
+        ],
+        "may_stage": [
+          "empty benches"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "sunglasses"
+        ],
+        "visual_tension": "one quiet figure in a large bare room",
+        "visual_change": "from corridor to seated close view of the inventor",
+        "composition_hook": "the man at centre-left with open space behind him",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f7",
+          "f5"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille as a blind schoolboy of about twelve, seated at a desk"
+        }
+      ],
+      "film_visual_prompt": "Medium close view of Louis Braille, a blind man in a dark frock coat and waistcoat, seated at a wooden desk at centre left. His fingertips rest on a sheet of paper beside a slate. Behind him a large bare study room with empty benches and worn stone walls, with open floor between him and the room. Soft even daylight from a tall window. Louis Braille (A boy, later a man, blind in both eyes from age five; blind eyes; uses a cane to get around). Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/ababcc20f8d22755be44e2223555f91005c3b866c76c4fe461391918ca67b86a.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/7a42115ed0f5f79e89ad09aa8cb88544599bb3c9535f0696040ba378d27d901c.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A blind French schoolboy of about twelve, in a plain dark early-nineteenth-century school jacket, sits at a wooden desk in a quiet stone study room. His head is slightly tilted, eyes closed, fingertips resting on a sheet of thick paper pricked with abstract dots. A slate lies beside him. Soft window light, warm muted tones, face and hands centred. Must show: blind boy at desk; fingertips on dotted paper; slate beside him. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1958937010,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.1.2",
+      "source_beat_id": "short.1",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.6",
+        "4.3",
+        "1.4"
+      ],
+      "longform_beat_id": "4.6",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/8037bb9fe0bffb1686d4112437a23a8b76817ee07b6a106cabbf088a7367c2d4.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "two embossed dot cells side by side show twelve dots reduced to six",
+        "supported_setting": "a calm empty desk at the Royal Institute",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "none; two embossed cells"
+          }
+        ],
+        "must_show": [
+          "twelve-dot cell",
+          "six-dot cell",
+          "empty calm desk"
+        ],
+        "must_not_show": [
+          "letters",
+          "readable writing",
+          "hands",
+          "text"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1821,
+          "end_year": 1829,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f52",
+          "f45"
+        ],
+        "event_fact_ids": [
+          "f52",
+          "f45"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f52",
+        "f45"
+      ],
+      "narration_excerpt": "twelve-dot code down to six.",
+      "start_char": 18,
+      "end_char": 46,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "big cell against small",
+      "focal_anchor": "left",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close overhead view of an empty wooden desk in soft window light. On thick cream paper lie two embossed dot patterns: a larger cell of twelve raised dots in two columns at the top, and a smaller cell of six raised dots beneath it, clearly fewer. Gentle shadows on each dot, quiet period atmosphere, both cells centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.2399999999999998,
+      "timeline_start": 1.01,
+      "source_audio_start": 1.072,
+      "source_audio_end": 3.312,
+      "emphasis_word": "six",
+      "short_role": "hook",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.6",
+        "place": "a desk at the Royal Institute",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": "compare",
+        "lighting": "even",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "On a plain wooden desk, a thick paper sheet shows two embossed dot cells side by side: a tall cell of twelve raised dots on the right and a small compact cell of six dots on the left. The rest of the desk is calm and empty.",
+        "fact_ids": [
+          "f52",
+          "f55"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_04",
+        "visual_job": "reveal",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "none; two embossed cells"
+          }
+        ],
+        "supported_action": "two dot cells show the reduction from twelve to six",
+        "supported_setting": "a desk at the Royal Institute",
+        "must_show": [
+          "twelve-dot cell",
+          "six-dot cell",
+          "empty calm desk"
+        ],
+        "may_stage": [
+          "wood grain"
+        ],
+        "must_not_show": [
+          "letters",
+          "readable writing",
+          "hands"
+        ],
+        "visual_tension": "big cell against small",
+        "visual_change": "from work in progress to the result",
+        "composition_hook": "two cells side by side, empty space on one side",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "left",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f52",
+          "f55"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "none; two embossed cells"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. On the left of a calm, empty dark wooden desk, two embossed dot cells sit side by side on pale thick paper: a tall cell of twelve dots in two columns of six, and beside it a smaller cell of six dots in two columns of three. The right half of the frame is bare wood grain under soft window light. Close view. Even light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/8037bb9fe0bffb1686d4112437a23a8b76817ee07b6a106cabbf088a7367c2d4.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/3923b73390c0a26c057ce9a9e90e8f16b9ab476a7b87550d58505de6ddccfbdf.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close overhead view of an empty wooden desk in soft window light. On thick cream paper lie two embossed dot patterns: a larger cell of twelve raised dots in two columns at the top, and a smaller cell of six raised dots beneath it, clearly fewer. Gentle shadows on each dot, quiet period atmosphere, both cells centred. Must show: twelve-dot cell; six-dot cell; empty calm desk. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1520359645,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.1",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "longform_beat_id": "3.1",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/13ad9116ed92e529ae9f3868ca77a8ef2b9c389facee1f59c24fe995b52a18c0.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a boy walks away from his home carrying a bundle and cane while his parents watch",
+        "supported_setting": "a village lane at Coupvray, February 1819",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged ten, leaving home with a bundle and cane, seen from behind"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "his parents watching from the doorway"
+          }
+        ],
+        "must_show": [
+          "boy from behind",
+          "bundle",
+          "cane",
+          "parents at doorway"
+        ],
+        "must_not_show": [
+          "face",
+          "coach",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1809,
+          "end_year": 1819,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f25"
+        ],
+        "event_fact_ids": [
+          "f25"
+        ]
+      },
+      "continuity_id": "continuity_09",
+      "fact_ids": [
+        "f25"
+      ],
+      "narration_excerpt": "His school in Paris taught reading from heavy books of raised letters.",
+      "start_char": 47,
+      "end_char": 117,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "wide",
+      "setting_mode": "exterior_place",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "isolation",
+      "emotional_evidence": "the gap between a small figure and the doorway widens",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A ten-year- in a simple wool coat and cap walks away down a cold village lane in rural France in February 1819, seen from behind, a small bundle over his shoulder, a wooden cane in his hand. Far ahead of him, a man and woman in plain peasant clothes stand in a stone cottage doorway watching. Pale winter light. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.940000000000001,
+      "timeline_start": 3.2499999999999996,
+      "source_audio_start": 3.312,
+      "source_audio_end": 8.252,
+      "emphasis_word": "write",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "offered_sfx_hint": "footsteps",
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.1",
+        "place": "a lane outside the Braille family home, Coupvray",
+        "camera_angle": "from_behind",
+        "movement": "pull back",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "fact_ids": [
+          "f25",
+          "f26"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_09",
+        "visual_job": "orient",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged ten, leaving home with a bundle and cane, seen from behind"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "his parents watching from the doorway"
+          }
+        ],
+        "supported_action": "a boy walks away from his home",
+        "supported_setting": "a village lane at Coupvray, February 1819",
+        "must_show": [
+          "boy from behind",
+          "bundle",
+          "parents at doorway"
+        ],
+        "may_stage": [
+          "stone cottage"
+        ],
+        "must_not_show": [
+          "face",
+          "coach"
+        ],
+        "visual_tension": "the gap between a small figure and the doorway widens",
+        "visual_change": "new scene begins outdoors at home",
+        "composition_hook": "boy small in the lane, cottage receding",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "exterior_place",
+        "face_required": false,
+        "shot_scale": "wide",
+        "focal_anchor": "center_right",
+        "visual_emotion": "isolation",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f25",
+          "f26"
+        ],
+        "view_direction": "back"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 0-10",
+          "life_stage": "child",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille, aged ten, leaving home with a bundle and cane, seen from behind"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "his parents watching from the doorway"
+        }
+      ],
+      "film_visual_prompt": "Seen from behind. Louis Braille, a boy of about nine to ten, blind in both eyes, seen from behind as a small figure in a plain smock walking down a dirt village lane, a bundle on his back and a hewn wooden cane in his hand. Far behind him, a stone cottage with a tiled roof; his two parents stand at its wooden doorstep. Low stone walls and hedgerows line the lane. Louis Braille (A boy, later a man, blind in both eyes from age five; blind eyes; uses a cane to get around). Wide view. View direction: back; same supported people and action. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/13ad9116ed92e529ae9f3868ca77a8ef2b9c389facee1f59c24fe995b52a18c0.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/826f671c1fb9cd7fe9cca7f7839c7d0211cdb5a3392ae54b11f677eb5425a779.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A ten-year- in a simple wool coat and cap walks away down a cold village lane in rural France in February 1819, seen from behind, a small bundle over his shoulder, a wooden cane in his hand. Far ahead of him, a man and woman in plain peasant clothes stand in a stone cottage doorway watching. Pale winter light. Must show: boy from behind; bundle; cane; parents at doorway. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1597441238,
+      "image_review": "passed",
+      "director_retake": "The words are a school in Paris and heavy books of raised letters; the current picture is a boy walking in snow with a bag. Show a 19th-century Paris school corridor or desk with a child carrying or opening a large heavy embossed book."
+    },
+    {
+      "shot_id": "short.2.2",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "longform_beat_id": "3.3",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/b757f3361de2bb30fa199fc139d6853a1c0a77b691f79a89a8c25d75893cad95.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "blind pupils trace raised letters in a large book with their fingertips",
+        "supported_setting": "a classroom at the Royal Institute for Blind Youth, Paris, 1819",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged ten, among the pupils"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "blind pupils reading by touch"
+          }
+        ],
+        "must_show": [
+          "large open book",
+          "fingertips on raised letters",
+          "row of pupils"
+        ],
+        "must_not_show": [
+          "readable letters",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1819,
+          "end_year": 1833,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f29",
+          "f30"
+        ],
+        "event_fact_ids": [
+          "f29",
+          "f30"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f29",
+        "f30"
+      ],
+      "narration_excerpt": "The children could trace them,",
+      "start_char": 118,
+      "end_char": 148,
+      "subject_class": "people",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "small_group",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "many fingers on one heavy book",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a plain early-nineteenth-century Paris classroom, a row of blind schoolboys in dark jackets sit at a long table, each moving fingertips slowly over the heavy embossed pages of a large open book, the raised shapes abstract and unreadable. Faces calm, heads tilted, hands clearly visible at the centre. Soft side light from a tall window. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.2199999999999989,
+      "timeline_start": 8.190000000000001,
+      "source_audio_start": 8.252,
+      "source_audio_end": 9.472,
+      "emphasis_word": "write",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.3",
+        "place": "a classroom of the Royal Institute, Paris",
+        "camera_angle": "high",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Schoolchildren sit in a row at a long wooden desk, each child's fingertips tracing large raised letter forms on the heavy page of an open oversized volume. Heads are tilted down in concentration, worn benches and a plain plaster wall behind.",
+        "fact_ids": [
+          "f29"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged ten, among the pupils"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "blind pupils reading by touch"
+          }
+        ],
+        "supported_action": "tracing raised letters with fingertips",
+        "supported_setting": "a classroom at the Royal Institute, 1819",
+        "must_show": [
+          "large open book",
+          "fingertips on raised letters",
+          "row of pupils"
+        ],
+        "may_stage": [
+          "benches"
+        ],
+        "must_not_show": [
+          "readable letters"
+        ],
+        "visual_tension": "many fingers on one heavy book",
+        "visual_change": "from courtyard to a lesson",
+        "composition_hook": "open book at centre, children around it",
+        "subject_mode": "other_person",
+        "subject_class": "people",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 1,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f29"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille, aged ten, among the pupils"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "blind pupils reading by touch"
+        }
+      ],
+      "film_visual_prompt": "Seen from a high angle, looking down. A row of blind pupils in plain dark jackets sits on plain benches around one large open book at the centre of a table. Many small fingertips rest on its raised dots and ridges. Heads are tilted, faces turned slightly away. Patched plaster wall behind, soft window light on worn floorboards. Medium view. Soft, diffused light. Distinct faces, poses and clothing; no duplicated figures. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/b757f3361de2bb30fa199fc139d6853a1c0a77b691f79a89a8c25d75893cad95.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/50882ccb47e65bbb35fab325ae9d2fe00349c50b75964a375bb72ca6ed39af97.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a plain early-nineteenth-century Paris classroom, a row of blind schoolboys in dark jackets sit at a long table, each moving fingertips slowly over the heavy embossed pages of a large open book, the raised shapes abstract and unreadable. Faces calm, heads tilted, hands clearly visible at the centre. Soft side light from a tall window. Must show: large open book; fingertips on raised letters; row of pupils. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 756148656,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.2.3",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "longform_beat_id": "3.4",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/9ddaf75d1eeca6fc8dd8867bd8da0742805e80173a06fca149ac09c4554f600f.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a craftsman's hands press wet paper onto copper wire letter forms",
+        "supported_setting": "a printing table at the Royal Institute, early nineteenth century",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a craftsman shown only by hands pressing wet paper"
+          }
+        ],
+        "must_show": [
+          "wet paper",
+          "copper wire letter forms",
+          "pressing hands"
+        ],
+        "must_not_show": [
+          "readable text",
+          "printing press",
+          "face"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1819,
+          "end_year": 1833,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f31"
+        ],
+        "event_fact_ids": [
+          "f31"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f31"
+      ],
+      "narration_excerpt": "slowly,",
+      "start_char": 149,
+      "end_char": 156,
+      "subject_class": "process",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "neutral",
+      "emotional_evidence": "slow, laborious craft",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a worn wooden workbench where a craftsman's two hands, sleeves rolled, press a sheet of damp heavy paper down onto abstract shapes formed from copper wire. The paper takes on faint raised ridges. Warm lamp light, small copper glints, slow careful labour, hands centred, no face. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.08,
+      "timeline_start": 9.41,
+      "source_audio_start": 9.472,
+      "source_audio_end": 10.552,
+      "emphasis_word": "write",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.4",
+        "place": "a workshop of the Royal Institute, Paris",
+        "camera_angle": "overhead",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "content_prompt": "A craftsman's hands press a sheet of damp paper down onto a frame of bent copper wire shaped into large letter forms on a wooden table. The paper molds around the wire ridges, copper glinting at its edges.",
+        "fact_ids": [
+          "f31"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a craftsman shown by hands pressing wet paper"
+          }
+        ],
+        "supported_action": "pressing wet paper onto copper wire",
+        "supported_setting": "a printing table at the Royal Institute",
+        "must_show": [
+          "wet paper",
+          "copper wire letter forms",
+          "pressing hands"
+        ],
+        "may_stage": [
+          "wooden table"
+        ],
+        "must_not_show": [
+          "readable text",
+          "printing press"
+        ],
+        "visual_tension": "slow, laborious craft",
+        "visual_change": "from reading to how the books are made",
+        "composition_hook": "wire and paper centred, hands at edges",
+        "subject_mode": "object",
+        "subject_class": "process",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "neutral",
+        "emotional_intensity": 1,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f31"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a craftsman shown only by hands pressing wet paper"
+        }
+      ],
+      "film_visual_prompt": "Seen from directly above. A damp sheet of paper laid over thin copper wire bent into letter forms on a wooden table. Two pairs of hands at the left and right edges press the paper down flat. The wire's shapes begin to show through the wet paper in the centre. Close view. Hard side light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/9ddaf75d1eeca6fc8dd8867bd8da0742805e80173a06fca149ac09c4554f600f.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/70550e80ef5f6893b589f0b71d015b90ffe61c0b2848e3f48a7638c0a074e241.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a worn wooden workbench where a craftsman's two hands, sleeves rolled, press a sheet of damp heavy paper down onto abstract shapes formed from copper wire. The paper takes on faint raised ridges. Warm lamp light, small copper glints, slow careful labour, hands centred, no face. Must show: wet paper; copper wire letter forms; pressing hands. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 692894371,
+      "image_review": "passed",
+      "director_retake": "The word is 'slowly'; the current hands on clay and copper wire do not match. Show a child's fingertips tracing raised letters on a page, close and slow."
+    },
+    {
+      "shot_id": "short.2.4",
+      "source_beat_id": "short.2",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "3.1",
+        "3.3",
+        "3.4",
+        "3.5",
+        "3.8"
+      ],
+      "longform_beat_id": "3.5",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/c91ba4757329fb16cc87dcf4514504ae1ba0f4f22b7894e97df125e43c3782da.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a blind schoolboy carries a huge heavy raised-letter book with careful steps",
+        "supported_setting": "a corridor at the Royal Institute, Paris, 1819",
+        "subject_mode": "other_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "an anonymous pupil carrying a heavy raised-letter volume"
+          }
+        ],
+        "must_show": [
+          "huge heavy volume",
+          "boy straining",
+          "careful steps"
+        ],
+        "must_not_show": [
+          "readable letters",
+          "text",
+          "anything from a later era"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1819,
+          "end_year": 1833,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f31",
+          "f30"
+        ],
+        "event_fact_ids": [
+          "f31",
+          "f30"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f31",
+        "f30"
+      ],
+      "narration_excerpt": "but they couldn't write by themselves.",
+      "start_char": 157,
+      "end_char": 195,
+      "subject_class": "object",
+      "subject_mode": "other_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "pressure",
+      "emotional_evidence": "the weight of one book against a small body",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A young blind schoolboy in a dark period jacket walks carefully along a narrow stone corridor, hugging an enormous heavy book against his chest, arms straining, one foot feeling ahead. The book's cover is plain and blank. Cool daylight from a distant window, modest shabby walls, boy and book centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.7300000000000004,
+      "timeline_start": 10.49,
+      "source_audio_start": 10.552,
+      "source_audio_end": 12.282,
+      "emphasis_word": "write",
+      "short_role": "pressure",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "3.5",
+        "place": "a corridor of the Royal Institute, Paris",
+        "camera_angle": "straight_on",
+        "movement": "static",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A boy in a dark jacket carries an enormous thick volume in both arms, leaning back under its weight as he walks carefully along a plain school corridor. The volume's thick pages bulge from its binding; his feet feel for the floor.",
+        "fact_ids": [
+          "f30"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_constraint",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a pupil carrying a heavy raised-letter volume"
+          }
+        ],
+        "supported_action": "carrying a huge heavy book with care",
+        "supported_setting": "a corridor at the Royal Institute, 1819",
+        "must_show": [
+          "huge heavy volume",
+          "boy straining",
+          "careful steps"
+        ],
+        "may_stage": [
+          "plaster wall"
+        ],
+        "must_not_show": [
+          "readable letters"
+        ],
+        "visual_tension": "the weight of one book against a small body",
+        "visual_change": "from making the book to carrying it",
+        "composition_hook": "book dominates the frame, boy behind it",
+        "subject_mode": "other_person",
+        "subject_class": "object",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center",
+        "visual_emotion": "pressure",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f30"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "an anonymous pupil carrying a heavy raised-letter volume"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. In a plain corridor with patched plaster walls and worn floorboards, a small pupil in a dark jacket carries an enormous thick volume in both arms. The book fills most of the frame and hides his torso; his legs and bent knees show beneath it, taking slow careful steps. Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/c91ba4757329fb16cc87dcf4514504ae1ba0f4f22b7894e97df125e43c3782da.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/ff6acd1e3a7c26305666f7c0073456bca15ad894654c14fc9426382c12e8ad47.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A young blind schoolboy in a dark period jacket walks carefully along a narrow stone corridor, hugging an enormous heavy book against his chest, arms straining, one foot feeling ahead. The book's cover is plain and blank. Cool daylight from a distant window, modest shabby walls, boy and book centred. Must show: huge heavy volume; boy straining; careful steps. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 368756962,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.1",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "longform_beat_id": "4.1",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/2085885509f982271ffc95519398e601ec2a9592fee8a6cfc6e6e4ad7427ff5b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a boy listens as a teacher reads out a letter",
+        "supported_setting": "a classroom at the Royal Institute, Paris, 1821",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, listening"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a teacher reading out a letter"
+          }
+        ],
+        "must_show": [
+          "blind boy listening",
+          "teacher",
+          "folded letter"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "Barbier himself",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "year",
+          "year": 1821,
+          "precision": "year"
+        },
+        "fact_ids": [
+          "f43",
+          "f44"
+        ],
+        "event_fact_ids": [
+          "f43",
+          "f44"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f43",
+        "f44"
+      ],
+      "narration_excerpt": "Then Charles Barbier wrote to the school with his code:",
+      "start_char": 196,
+      "end_char": 251,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "a quiet moment before a turn",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a plain Paris classroom in 1821, a twelve-year-old blind boy in a dark school jacket sits with head tilted, listening intently. Beside him a teacher in a dark frock coat holds an unfolded letter, blank to the viewer, and reads aloud. Soft window light, muted warm tones, both faces and the letter inside the centre. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 3.209999999999999,
+      "timeline_start": 12.219999999999999,
+      "source_audio_start": 12.5105,
+      "source_audio_end": 15.7205,
+      "emphasis_word": "twelve",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.1",
+        "place": "a classroom of the Royal Institute, Paris",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A twelve-year-old boy in a dark school jacket stands in a plain classroom, head tilted toward a teacher in a frock coat who reads aloud from a folded letter. Benches and a plaster wall recede behind them; the boy listens intently.",
+        "fact_ids": [
+          "f43"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, listening"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a teacher reading out a letter"
+          }
+        ],
+        "supported_action": "a boy listens as a teacher reads",
+        "supported_setting": "a classroom at the Royal Institute, 1821",
+        "must_show": [
+          "boy listening",
+          "teacher",
+          "folded letter"
+        ],
+        "may_stage": [
+          "benches"
+        ],
+        "must_not_show": [
+          "readable writing"
+        ],
+        "visual_tension": "a quiet moment before a turn",
+        "visual_change": "new scene in the classroom",
+        "composition_hook": "boy's listening face centre-left",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "1821",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f43"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 11-12",
+          "life_stage": "child",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille, aged twelve, listening"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a teacher reading out a letter"
+        }
+      ],
+      "film_visual_prompt": "Louis Braille, a boy of about eleven or twelve, blind, sits centre-left on a plain wooden bench in a bare plaster classroom, head tilted toward a voice, eyes unfocused, hands still on his knees. A teacher in a dark frock coat stands beside him holding a folded letter. Worn floorboards, patched walls, soft window light. Louis Braille (A boy, later a man, blind in both eyes from age five; blind eyes; uses a cane to get around). Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/2085885509f982271ffc95519398e601ec2a9592fee8a6cfc6e6e4ad7427ff5b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/a2693448a748d83c0536ac01010122ddc3ab8c2ed7da3e2e435aaa4079b64058.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. In a plain Paris classroom in 1821, a twelve-year-old blind boy in a dark school jacket sits with head tilted, listening intently. Beside him a teacher in a dark frock coat holds an unfolded letter, blank to the viewer, and reads aloud. Soft window light, muted warm tones, both faces and the letter inside the centre. Must show: blind boy listening; teacher; folded letter. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1067280251,
+      "image_review": "passed_after_repair"
+    },
+    {
+      "shot_id": "short.3.2",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "longform_beat_id": "4.2",
+      "source_asset_id": "short.3.2",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "new",
+      "visual_card": {
+        "supported_action": "a letter with a wax seal lies on an office desk as a hand receives it",
+        "supported_setting": "an office at the Royal Institute, Paris, 1821",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a school official's hand receiving a letter"
+          }
+        ],
+        "must_show": [
+          "folded letter",
+          "wax seal",
+          "desk"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "Barbier himself",
+          "text"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1821,
+          "end_year": 1829,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f44",
+          "f45"
+        ],
+        "event_fact_ids": [
+          "f44",
+          "f45"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f44",
+        "f45"
+      ],
+      "narration_excerpt": "up to twelve raised dots in two columns,",
+      "start_char": 252,
+      "end_char": 292,
+      "subject_class": "document",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "a letter carrying an unknown idea",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a dark wooden office desk in 1821. A folded letter with a red wax seal rests on the blotter beside an inkwell and quill, while an official's hand in a dark sleeve reaches in to take it. The paper's face is blank. Warm window light, quiet stillness, letter and hand centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": true,
+      "vertical_regen_reason": "no rendered long-form asset for this beat",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 2.74,
+      "timeline_start": 15.43,
+      "source_audio_start": 15.7205,
+      "source_audio_end": 18.4605,
+      "emphasis_word": "twelve",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.2",
+        "place": "the school office at the Royal Institute",
+        "camera_angle": "overhead",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A folded, sealed letter and an open leather satchel of papers lie on a dark wooden office desk, beside a quill and an inkwell. A teacher's hand lifts the letter's edge, wax seal visible.",
+        "fact_ids": [
+          "f44"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "introduce_person",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a school official's hand receiving a letter"
+          }
+        ],
+        "supported_action": "a letter arrives on the desk",
+        "supported_setting": "an office at the Royal Institute, 1821",
+        "must_show": [
+          "folded letter",
+          "wax seal",
+          "desk"
+        ],
+        "may_stage": [
+          "inkwell"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "Barbier himself"
+        ],
+        "visual_tension": "a letter carrying an unknown idea",
+        "visual_change": "from boy to the letter",
+        "composition_hook": "letter centred on the dark desk",
+        "subject_mode": "object",
+        "subject_class": "document",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f44"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a school official's hand receiving a letter"
+        }
+      ],
+      "film_visual_prompt": "Seen from directly above. A folded letter sealed with a dark red wax seal lies centred on a dark worn wooden desk in a modest office with patched plaster behind. A school official's hand in a dark coat sleeve has just set it down at the desk edge. A small inkwell stands to one side. Soft window light falls across the paper. Close view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": null,
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/578cbadcdfc0c052814b10078025345cc57b7cb5138df5f04f827f0ef8bea446.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a dark wooden office desk in 1821. A folded letter with a red wax seal rests on the blotter beside an inkwell and quill, while an official's hand in a dark sleeve reaches in to take it. The paper's face is blank. Warm window light, quiet stillness, letter and hand centred. Must show: folded letter; wax seal; desk. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 693010981,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.3.3",
+      "source_beat_id": "short.3",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ],
+      "longform_beat_id": "4.1",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/2085885509f982271ffc95519398e601ec2a9592fee8a6cfc6e6e4ad7427ff5b.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a boy listens as a teacher reads out a letter describing a code read by fingers",
+        "supported_setting": "a classroom at the Royal Institute, Paris, 1821",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, listening"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a teacher reading out a letter"
+          }
+        ],
+        "must_show": [
+          "blind boy listening",
+          "teacher",
+          "folded letter"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "anything from a later era"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1821,
+          "end_year": 1829,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f45",
+          "f44"
+        ],
+        "event_fact_ids": [
+          "f45",
+          "f44"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f45",
+        "f44"
+      ],
+      "narration_excerpt": "read entirely by the fingers.",
+      "start_char": 293,
+      "end_char": 322,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium_close",
+      "setting_mode": "interior_institution",
+      "face_required": true,
+      "crowd_treatment": "none",
+      "visual_emotion": "discovery",
+      "emotional_evidence": "a quiet moment before a turn",
+      "focal_anchor": "center_left",
+      "protected_regions": [
+        "face"
+      ],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Closer on the same 1821 classroom moment: a twelve-year-old blind boy in a dark school jacket, head raised and lips slightly parted, his fingertips resting thoughtfully on the desk edge as the teacher beside him, holding a blank folded letter, reads aloud. Soft window light, muted warm palette, boy's face and hands centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.6799999999999997,
+      "timeline_start": 18.17,
+      "source_audio_start": 18.4605,
+      "source_audio_end": 20.1405,
+      "emphasis_word": "twelve",
+      "short_role": "context",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.1",
+        "place": "a classroom of the Royal Institute, Paris",
+        "camera_angle": "eye_level",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "A twelve-year-old boy in a dark school jacket stands in a plain classroom, head tilted toward a teacher in a frock coat who reads aloud from a folded letter. Benches and a plaster wall recede behind them; the boy listens intently.",
+        "fact_ids": [
+          "f43"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_turn",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, listening"
+          },
+          {
+            "character_id": null,
+            "role_in_beat": "a teacher reading out a letter"
+          }
+        ],
+        "supported_action": "a boy listens as a teacher reads",
+        "supported_setting": "a classroom at the Royal Institute, 1821",
+        "must_show": [
+          "boy listening",
+          "teacher",
+          "folded letter"
+        ],
+        "may_stage": [
+          "benches"
+        ],
+        "must_not_show": [
+          "readable writing"
+        ],
+        "visual_tension": "a quiet moment before a turn",
+        "visual_change": "new scene in the classroom",
+        "composition_hook": "boy's listening face centre-left",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": true,
+        "shot_scale": "medium_close",
+        "focal_anchor": "center_left",
+        "visual_emotion": "discovery",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": {
+          "text": "1821",
+          "type": "date"
+        },
+        "event_fact_ids": [
+          "f43"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 11-20",
+          "life_stage": "youth",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille, aged twelve, listening"
+        },
+        {
+          "character_id": null,
+          "role_in_beat": "a teacher reading out a letter"
+        }
+      ],
+      "film_visual_prompt": "Louis Braille, a boy of about eleven or twelve, blind, sits centre-left on a plain wooden bench in a bare plaster classroom, head tilted toward a voice, eyes unfocused, hands still on his knees. A teacher in a dark frock coat stands beside him holding a folded letter. Worn floorboards, patched walls, soft window light. Louis Braille (A boy, later a man, blind in both eyes from age five; blind eyes; uses a cane to get around). Medium-close view. Soft, diffused light. Full head and shoulders in frame. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/2085885509f982271ffc95519398e601ec2a9592fee8a6cfc6e6e4ad7427ff5b.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/80a96a79119f1da8cf411d7ca336d59064277731c387a7db74faf7306e493d31.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Closer on the same 1821 classroom moment: a twelve-year-old blind boy in a dark school jacket, head raised and lips slightly parted, his fingertips resting thoughtfully on the desk edge as the teacher beside him, holding a blank folded letter, reads aloud. Soft window light, muted warm palette, boy's face and hands centred. Must show: blind boy listening; teacher; folded letter. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 652570391,
+      "image_review": "failed",
+      "director_retake": "The picture failed review. Show a blind boy at a school desk with a teacher reading a letter aloud beside him, faces clear and hands in view, tall and bold."
+    },
+    {
+      "shot_id": "short.4.1",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6"
+      ],
+      "longform_beat_id": "4.5",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/327efcabeea10aec0f414d5d2c7d81bdcea99866b881b61bfe68fd20a190b899.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a hand presses dots with a stylus into evenly spaced cells on a slate",
+        "supported_setting": "a desk at the Royal Institute, Paris",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille shown only by his hand holding a stylus"
+          }
+        ],
+        "must_show": [
+          "stylus",
+          "slate",
+          "evenly spaced dot cells"
+        ],
+        "must_not_show": [
+          "face",
+          "readable writing",
+          "text"
+        ],
+        "time_scope": "representative_period",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1821,
+          "end_year": 1829,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f51",
+          "f52"
+        ],
+        "event_fact_ids": [
+          "f51",
+          "f52"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f51",
+        "f52"
+      ],
+      "narration_excerpt": "Louis Braille reworked it.",
+      "start_char": 323,
+      "end_char": 349,
+      "subject_class": "process",
+      "subject_mode": "object",
+      "shot_scale": "close",
+      "setting_mode": "interior_work",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "precision in small movements",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a young hand in a plain dark sleeve holding a small pointed stylus, pressing it through a metal slate onto thick paper. Neat evenly spaced cells of raised dots are already formed in tidy rows. Warm lamp glow on a wooden desk, gentle shadows on the dots, hand and slate centred, no face. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 1.9899999999999984,
+      "timeline_start": 19.849999999999998,
+      "source_audio_start": 20.9505,
+      "source_audio_end": 22.9405,
+      "emphasis_word": "Six",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.5",
+        "place": "a study room at the Royal Institute, Paris",
+        "camera_angle": "overhead",
+        "movement": "drift left",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "hard_side",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "content_prompt": "A young hand drives a pointed stylus through a slate's guide opening, pressing small dots into a strip of thick paper. Rows of evenly spaced, identical dot cells run across the strip in neat columns.",
+        "fact_ids": [
+          "f51",
+          "f52"
+        ],
+        "evidence_mode": "representative_process",
+        "time_scope": "representative_period",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, shown by his hand with the stylus"
+          }
+        ],
+        "supported_action": "pressing dots with a stylus in even cells",
+        "supported_setting": "a desk at the Royal Institute",
+        "must_show": [
+          "stylus",
+          "slate",
+          "evenly spaced dot cells"
+        ],
+        "may_stage": [
+          "paper strip"
+        ],
+        "must_not_show": [
+          "face",
+          "readable writing"
+        ],
+        "visual_tension": "precision in small movements",
+        "visual_change": "from the boy bending to the work itself",
+        "composition_hook": "stylus tip centre, dot rows drifting away",
+        "subject_mode": "object",
+        "subject_class": "process",
+        "setting_mode": "interior_work",
+        "face_required": false,
+        "shot_scale": "close",
+        "focal_anchor": "center",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 2,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f51",
+          "f52"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 11-20",
+          "life_stage": "youth",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille shown only by his hand holding a stylus"
+        }
+      ],
+      "film_visual_prompt": "Seen from directly above. A metal stylus tip centred on a slate, pressing into a strip of paper held beneath it. Evenly spaced dot cells run in rows across the paper and drift away into soft distance. A hand grips the stylus at the frame edge. Worn wooden desk, soft window light. Close view. Hard side light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/327efcabeea10aec0f414d5d2c7d81bdcea99866b881b61bfe68fd20a190b899.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/849032c48a6550348202079899c6cf9a77fa6004d4776e22d1d219850b236639.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a young hand in a plain dark sleeve holding a small pointed stylus, pressing it through a metal slate onto thick paper. Neat evenly spaced cells of raised dots are already formed in tidy rows. Warm lamp glow on a wooden desk, gentle shadows on the dots, hand and slate centred, no face. Must show: stylus; slate; evenly spaced dot cells. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1537650076,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.4.2",
+      "source_beat_id": "short.4",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.4",
+        "4.5",
+        "4.6"
+      ],
+      "longform_beat_id": "4.4",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/11926dab1ab62d0179cc32fb4d49308ebddd95b38386e98395227f27097239f3.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "a boy bends over a dotted sheet working with slate and stylus",
+        "supported_setting": "a study room at the Royal Institute, Paris, 1821",
+        "subject_mode": "main_person",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, starting work on the code"
+          }
+        ],
+        "must_show": [
+          "boy bent over work",
+          "dotted sheet",
+          "slate and stylus"
+        ],
+        "must_not_show": [
+          "face",
+          "readable writing",
+          "text"
+        ],
+        "time_scope": "single_moment",
+        "event_time": {
+          "kind": "range",
+          "start_year": 1821,
+          "end_year": 1829,
+          "precision": "bounded"
+        },
+        "fact_ids": [
+          "f46",
+          "f52"
+        ],
+        "event_fact_ids": [
+          "f46",
+          "f52"
+        ]
+      },
+      "continuity_id": "continuity_04",
+      "fact_ids": [
+        "f46",
+        "f52"
+      ],
+      "narration_excerpt": "Uniform columns for each letter. Six dots, not twelve.",
+      "start_char": 350,
+      "end_char": 404,
+      "subject_class": "person",
+      "subject_mode": "main_person",
+      "shot_scale": "medium",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "resolve",
+      "emotional_evidence": "quiet resolve at the desk",
+      "focal_anchor": "center_right",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A twelve-year- in a dark school jacket bends over a wooden desk in a quiet study room in 1821, seen from behind and slightly above so his face is hidden. His hands hold a stylus and slate over a sheet of thick paper with neat raised dots. Soft window light, warm muted tones, hands and sheet centred. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "medium_close",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 4.18,
+      "timeline_start": 21.84,
+      "source_audio_start": 22.9405,
+      "source_audio_end": 27.1205,
+      "emphasis_word": "Six",
+      "short_role": "action",
+      "is_micro_payoff": false,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "4.4",
+        "place": "a study room at the Royal Institute, Paris",
+        "camera_angle": "over_the_shoulder",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "new",
+        "content_prompt": "Over the shoulder of a boy in a dark jacket bent over a plain desk, a sheet of thick dotted paper lies under both hands, a slate and a pointed stylus waiting beside it. Empty benches and a window fill the background.",
+        "fact_ids": [
+          "f44",
+          "f46"
+        ],
+        "evidence_mode": "literal_event",
+        "time_scope": "single_moment",
+        "continuity_id": "continuity_04",
+        "visual_job": "show_method",
+        "supported_subjects": [
+          {
+            "character_id": "char_001",
+            "role_in_beat": "Louis Braille, aged twelve, starting work on the code"
+          }
+        ],
+        "supported_action": "working over a dotted sheet with slate and stylus",
+        "supported_setting": "a study room at the Royal Institute, 1821",
+        "must_show": [
+          "bent boy",
+          "dotted sheet",
+          "slate and stylus"
+        ],
+        "may_stage": [
+          "window"
+        ],
+        "must_not_show": [
+          "face",
+          "readable writing"
+        ],
+        "visual_tension": "quiet resolve at the desk",
+        "visual_change": "from paper detail to the boy committing to the work",
+        "composition_hook": "boy's shoulder foreground, desk centre",
+        "subject_mode": "main_person",
+        "subject_class": "person",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "medium",
+        "focal_anchor": "center_right",
+        "visual_emotion": "resolve",
+        "emotional_intensity": 3,
+        "visual_strategy": "new_image",
+        "reuse_beat_id": null,
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f44",
+          "f46"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": "char_001",
+          "name": "Louis Braille",
+          "role_summary": "documentary subject: French educator and inventor of braille, a tactile reading and writing system used worldwide for visually impaired people (context only; wardrobe and setting come from the scene, not this summary)",
+          "gender": "male",
+          "age_display": "about 11-20",
+          "life_stage": "youth",
+          "appearance_reference": "A boy, later a man, blind in both eyes from age five.",
+          "physical_condition": "blind eyes; uses a cane to get around",
+          "role_in_beat": "Louis Braille, aged twelve, starting work on the code"
+        }
+      ],
+      "film_visual_prompt": "An over-the-shoulder view. Louis Braille, a youth of about eleven to twenty, seen from behind and the side, bends over an old wooden desk in a plain study room, his dark-jacketed shoulder filling the foreground. Centre-right on the desk lie a dotted sheet, a slate and a stylus in his hand. A window gives soft plain light. Louis Braille (A boy, later a man, blind in both eyes from age five; blind eyes; uses a cane to get around). Medium view. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/11926dab1ab62d0179cc32fb4d49308ebddd95b38386e98395227f27097239f3.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/e82159cbd5b3ec37d23e51e9d5c2e7fe8d25d7042bda9a4d53f31c6076df7d45.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. A twelve-year- in a dark school jacket bends over a wooden desk in a quiet study room in 1821, seen from behind and slightly above so his face is hidden. His hands hold a stylus and slate over a sheet of thick paper with neat raised dots. Soft window light, warm muted tones, hands and sheet centred. Must show: boy bent over work; dotted sheet; slate and stylus. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 1016518304,
+      "image_review": "passed"
+    },
+    {
+      "shot_id": "short.5.1",
+      "source_beat_id": "short.5",
+      "source_segment": "short",
+      "longform_beat_ids": [
+        "4.6",
+        "4.10",
+        "4.8",
+        "7.5"
+      ],
+      "longform_beat_id": "7.5",
+      "source_asset_id": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/9cfb7dd2399ad791db004058948399c0ad27948d37431dc26201b9ad517207cf.jpg",
+      "source_image": null,
+      "coverage_source_image": null,
+      "coverage_variant": false,
+      "asset_action": "reuse",
+      "visual_card": {
+        "supported_action": "fingertips glide across rows of six-dot cells, reading by touch",
+        "supported_setting": "a reading desk",
+        "subject_mode": "object",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a reader's hand on the dots"
+          }
+        ],
+        "must_show": [
+          "fingertips",
+          "rows of six-dot cells"
+        ],
+        "must_not_show": [
+          "readable writing",
+          "text",
+          "face"
+        ],
+        "time_scope": "cross_time_context",
+        "event_time": {
+          "kind": "unknown"
+        },
+        "fact_ids": [
+          "f55",
+          "f2"
+        ],
+        "event_fact_ids": [
+          "f55",
+          "f2"
+        ]
+      },
+      "continuity_id": "continuity_06",
+      "fact_ids": [
+        "f55",
+        "f2"
+      ],
+      "narration_excerpt": "Now a letter could be read with a single touch. At sixteen, he showed it to his classmates. It is still used worldwide, virtually unchanged.",
+      "start_char": 405,
+      "end_char": 545,
+      "subject_class": "object",
+      "subject_mode": "object",
+      "shot_scale": "macro",
+      "setting_mode": "interior_institution",
+      "face_required": false,
+      "crowd_treatment": "none",
+      "visual_emotion": "triumph",
+      "emotional_evidence": "the same dots, unchanged",
+      "focal_anchor": "center",
+      "protected_regions": [],
+      "visual_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a reader's fingertips resting lightly on a page of raised dots arranged in tidy rows of six-dot cells, one finger touching a single cell. Warm soft desk light, gentle shadows on each dot, timeless neutral surface, hand and rows centred, no face. 9:16 vertical composition.",
+      "vertical_strategy": "vertical_regen",
+      "force_vertical_regen": false,
+      "vertical_regen_reason": "",
+      "coverage_framing": null,
+      "framing": "detail",
+      "motion": "nearly_static",
+      "repeats_previous_master": false,
+      "zoom_from": 1.0,
+      "zoom_to": 1.035,
+      "duration": 9.11,
+      "timeline_start": 26.019999999999996,
+      "source_audio_start": 28.0205,
+      "source_audio_end": 37.1305,
+      "emphasis_word": "touch",
+      "short_role": "micro_payoff",
+      "is_micro_payoff": true,
+      "transition": "cut",
+      "transition_seconds": 0.0,
+      "film_visual_card": {
+        "beat_id": "7.5",
+        "place": "a classroom in the new building, Paris",
+        "camera_angle": "straight_on",
+        "movement": "slow push in",
+        "pause_before": null,
+        "atmosphere": null,
+        "focus": null,
+        "graphic": null,
+        "lighting": "soft",
+        "looks_at": null,
+        "seen_by": null,
+        "coverage": "insert",
+        "content_prompt": "A child's fingertips rest lightly on a sheet of thick paper pressed with neat rows of six-dot cells, soft light rounding each raised dot. Only the child's hand and the paper fill the frame, calm and still.",
+        "fact_ids": [
+          "f2",
+          "f11"
+        ],
+        "evidence_mode": "interpretive_symbolic",
+        "time_scope": "cross_time_context",
+        "continuity_id": "continuity_06",
+        "visual_job": "callback",
+        "supported_subjects": [
+          {
+            "character_id": null,
+            "role_in_beat": "a reader's hand on the dots"
+          }
+        ],
+        "supported_action": "fingertips reading dotted rows, unchanged",
+        "supported_setting": "a reading desk",
+        "must_show": [
+          "fingertips",
+          "rows of six-dot cells"
+        ],
+        "may_stage": [
+          "desk"
+        ],
+        "must_not_show": [
+          "readable writing"
+        ],
+        "visual_tension": "the same dots, unchanged",
+        "visual_change": "callback to the fingertips on the dots",
+        "composition_hook": "hand and dots centred",
+        "subject_mode": "object",
+        "subject_class": "object",
+        "setting_mode": "interior_institution",
+        "face_required": false,
+        "shot_scale": "macro",
+        "focal_anchor": "center",
+        "visual_emotion": "triumph",
+        "emotional_intensity": 4,
+        "visual_strategy": "reuse_asset",
+        "reuse_beat_id": "6.9",
+        "editorial_overlay": null,
+        "event_fact_ids": [
+          "f2",
+          "f11"
+        ],
+        "view_direction": "front"
+      },
+      "resolved_characters": [
+        {
+          "character_id": null,
+          "role_in_beat": "a reader's hand on the dots"
+        }
+      ],
+      "film_visual_prompt": "Seen straight on. A child's fingertips rest lightly on a sheet of thick paper pressed with neat rows of six-dot cells, soft light rounding each raised dot. Only the child's hand and the paper fill the frame, calm and still. Macro detail. Soft, diffused light. One continuous view of one instant. Cinematic semi-realistic digital illustration, fine painterly detail, natural anatomy, layered depth, filmic light. No text or watermark. 16:9.",
+      "film_source_image": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/9cfb7dd2399ad791db004058948399c0ad27948d37431dc26201b9ad517207cf.jpg",
+      "short_picture": true,
+      "vertical_asset": "/tmp/video-output/runs/20270102T032714Z-1d792982188e/images/e87adea31be131af444367a1db92f8c89584656590763feaf4c88df54eabcdf9.jpg",
+      "vertical_prompt": "Vertical 9:16 smooth cinematic painterly realism, no visible brush strokes, no text, no logos. Close view of a reader's fingertips resting lightly on a page of raised dots arranged in tidy rows of six-dot cells, one finger touching a single cell. Warm soft desk light, gentle shadows on each dot, timeless neutral surface, hand and rows centred, no face. Must show: fingertips; rows of six-dot cells. Keep the focal subject and any faces whole, inside the central vertical safe area. Cinematic semi-realistic digital illustration, natural anatomy and materials, filmic light, smooth texture-free finish. No text or watermark. 9:16 vertical composition.",
+      "vertical_seed": 716957075,
+      "image_review": "passed"
+    }
+  ],
+  "duration_seconds": 35.13,
+  "loop_candidate": false,
+  "ending_mode": "closure",
+  "loop_type": "continuation",
+  "loop_seam": "",
+  "micro_payoff": "Braille's six-dot cell lets a letter be read with a single touch; he shows it to his classmates at sixteen, and it is still used worldwide, virtually unchanged.",
+  "larger_curiosity": "",
+  "word_count": 96,
+  "episode": {
+    "source_scene_index": 1,
+    "scene_title": "Pushed Out",
+    "source_beat_ids": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5",
+      "2.6",
+      "2.7",
+      "2.8",
+      "2.9",
+      "2.10",
+      "2.11",
+      "2.12",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6",
+      "3.7",
+      "3.8",
+      "3.9",
+      "3.10",
+      "3.11",
+      "3.12",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7",
+      "4.8",
+      "4.9",
+      "4.10",
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5",
+      "5.6",
+      "5.7",
+      "5.8",
+      "5.9",
+      "5.10",
+      "5.11",
+      "6.1",
+      "6.2",
+      "6.3",
+      "6.4",
+      "6.5",
+      "6.6",
+      "6.7",
+      "6.8",
+      "6.9",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6"
+    ],
+    "allowed_fact_ids": [
+      "f71",
+      "f70",
+      "f95",
+      "f7",
+      "f5",
+      "f13",
+      "f14",
+      "f12",
+      "f15",
+      "f16",
+      "f17",
+      "f18",
+      "f19",
+      "f20",
+      "f21",
+      "f22",
+      "f23",
+      "f25",
+      "f26",
+      "f27",
+      "f28",
+      "f29",
+      "f31",
+      "f30",
+      "f35",
+      "f32",
+      "f33",
+      "f43",
+      "f44",
+      "f45",
+      "f46",
+      "f51",
+      "f52",
+      "f55",
+      "f57",
+      "f9",
+      "f96",
+      "f62",
+      "f40",
+      "f61",
+      "f63",
+      "f99",
+      "f100",
+      "f38",
+      "f53",
+      "f54",
+      "f49",
+      "f50",
+      "f73",
+      "f74",
+      "f10",
+      "f72",
+      "f76",
+      "f77",
+      "f11",
+      "f2",
+      "f84"
+    ],
+    "micro_payoff": "The film's conflict is set: the inventor works in the same rooms where his system is now opposed.",
+    "withheld_payoff": ""
+  },
+  "curiosity_context": {},
+  "visual_reuse": {
+    "reused_assets": 0,
+    "vertical_crops": 0,
+    "vertical_regenerations": 12
+  },
+  "model_edit": true,
+  "music": "body",
+  "text_choices": [],
+  "music_cues": [],
+  "sound": {
+    "sfx": [],
+    "ambience": null
+  },
+  "image_review": {
+    "checked": 12,
+    "unchecked": [],
+    "failed": [
+      "short.3.3"
+    ],
+    "remade": [
+      {
+        "id": "short.3.1",
+        "passed": true
+      }
+    ]
+  },
+  "director": {
+    "moving_cuts": 0,
+    "retakes": [
+      {
+        "shot_id": "short.2.1",
+        "note": "The words are a school in Paris and heavy books of raised letters; the current picture is a boy walking in snow with a bag. Show a 19th-century Paris school corridor or desk with a child carrying or opening a large heavy embossed book."
+      },
+      {
+        "shot_id": "short.2.3",
+        "note": "The word is 'slowly'; the current hands on clay and copper wire do not match. Show a child's fingertips tracing raised letters on a page, close and slow."
+      },
+      {
+        "shot_id": "short.3.3",
+        "note": "The picture failed review. Show a blind boy at a school desk with a teacher reading a letter aloud beside him, faces clear and hands in view, tall and bold."
+      }
+    ],
+    "applied": [],
+    "refused": [],
+    "offered": []
+  },
+  "cta": {
+    "enabled": false,
+    "duration_seconds": 0,
+    "on_live_footage": false
+  },
+  "grounded_digits": [
+    "4",
+    "40"
+  ],
+  "story": {
+    "micro_payoff": "Braille's six-dot cell lets a letter be read with a single touch; he shows it to his classmates at sixteen, and it is still used worldwide, virtually unchanged.",
+    "larger_curiosity": "",
+    "loop_type": "continuation",
+    "loop_seam": ""
+  },
+  "short_id": "20270102T032714Z-1d792982188e_short_01",
+  "source_video_id": "20270102T032714Z-1d792982188e",
+  "related_video_target": "pending",
+  "static_end_card": false
+}

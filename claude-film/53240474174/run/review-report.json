@@ -85,7 +85,8 @@
     "6.8: compiled prompt has 122 words, outside the safe range 55-110",
     "Human review required: source receipts do not establish factual entailment.",
     "Verify existing music license and attribution before publishing.",
-    "Archive image at beat 1.3: File:Louis Braille.jpg (shows: An engraved oval portrait of an adult man in a formal coat.). Check it matches the narration before publishing."
+    "Archive image at beat 1.3: File:Louis Braille.jpg (shows: An engraved oval portrait of an adult man in a formal coat.). Check it matches the narration before publishing.",
+    "Grip images failed: short.3.3"
   ],
   "style_notes": [
     "narration repeats 'his own school' across scenes 1, 7",
@@ -743,6 +744,18 @@
           "short.1.2, 3.2, 4.1, 5.1 are object shots with no faces; short.2.3 and 2.4 are illustrative scenes of the process the facts describe, not archival evidence.",
           "short.3.3 keeps the classroom listening view of 3.1 because the words stay on the same moment; the framing is tightened on the boy's hands and face instead of changing the scene."
         ]
+      },
+      {
+        "ask": "054-short_cut",
+        "stage": "short_cut",
+        "tier": "sonnet",
+        "session": "sonnet",
+        "answered": true,
+        "seconds": 14.001,
+        "notes": [
+          "No animations are offered and no custom shot is needed, so the cuts stay plain and the hook and loop stay clean.",
+          "Retakes: 2.1 and 2.3 do not match their words; 3.3 failed image review."
+        ]
       }
     ],
     "vision_calls": [
@@ -829,13 +842,99 @@
         "provider": "openai",
         "seconds": 3.077,
         "success": true
+      },
+      {
+        "stage": "short_dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 5.703,
+        "success": true
+      },
+      {
+        "stage": "dailies",
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "seconds": 2.901,
+        "success": true
       }
     ],
-    "answered": 53,
+    "answered": 54,
     "unanswered": []
   },
-  "elapsed_seconds": 1847.109833386,
+  "elapsed_seconds": 2078.057,
   "peak_rss_mib": 3053.41796875,
   "video_retention_days": 28,
-  "review_status": "pending_manual_review"
+  "review_status": "pending_manual_review",
+  "cut_check": {
+    "seconds": 365.0,
+    "still_share": 0.223,
+    "blank": [],
+    "frozen": [
+      {
+        "from": 348.0,
+        "to": 357.0,
+        "scene": "outro"
+      }
+    ]
+  },
+  "short_story_attempts": 1,
+  "short_visual_attempts": 1,
+  "short_repaired_visual_beats": [],
+  "short_duration_repair": false,
+  "short_word_count": 96,
+  "short_story_warnings": [
+    "Short picture short.2.1: removed unsupported age",
+    "Short picture short.4.2: removed unsupported age",
+    "Grip images failed: short.3.3"
+  ],
+  "short_visual_warnings": [],
+  "short_duration_seconds": 35.13,
+  "image_spend": {
+    "rows": [
+      {
+        "provider": "openai",
+        "model": "gpt-image-2",
+        "quality": "low",
+        "images": 94,
+        "cached": 0,
+        "billable": 94,
+        "usd": 0.45120000000000104,
+        "unpriced": 0
+      }
+    ],
+    "images": 94,
+    "billable_images": 94,
+    "cached_images": 0,
+    "unpriced_images": 0,
+    "known_usd": 0.4512,
+    "total_is_partial": false
+  },
+  "stage_seconds": {
+    "narration_packaging": 0.0,
+    "scene_images": 248.859,
+    "picture_review": 109.467,
+    "final_cut": 107.385,
+    "main_render": 145.133,
+    "short_teaser_build": 376.0,
+    "kit_pack": 0.071
+  },
+  "packaging": {
+    "grouped_attempt": {
+      "payload_chars": 1194,
+      "chapter_count": 8,
+      "batches_planned": 2,
+      "asks": 0,
+      "valid_locales": 0,
+      "status": "size_guard"
+    },
+    "localization": {
+      "payload_chars": 1475,
+      "chapter_count": 8,
+      "batches_planned": 1,
+      "asks": 1,
+      "valid_locales": 6,
+      "status": "completed",
+      "path": "translation_batch"
+    }
+  }
 }

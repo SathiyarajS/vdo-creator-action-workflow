@@ -319,3 +319,31 @@
 2027-01-02 03:57:48,323 - INFO - render_main.py:812 - Completed segment 9/9
 2027-01-02 03:58:02,316 INFO Main final assembly and verification: 13.70s
 ::notice title=Film edit::Edit (edit_decisions, from model): 10 shots given choices, 0 text recipes, 7 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 2 made (place_locator, quote_typography), 1 rejected: 1x quantity change needs one compatible A-to-B numeric phrase%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+::warning title=Cut check::Still for 22%25 of the film%0ANothing moves at 348.0-357.0s (outro)
+2027-01-02 03:59:54,299 INFO Director: ask 054-short_cut written (1641 chars, 2 attachments); waiting
+2027-01-02 04:00:08,300 INFO Director: ask 054-short_cut answered after 14s; notes: ['No animations are offered and no custom shot is needed, so the cuts stay plain and the hook and loop stay clean.', 'Retakes: 2.1 and 2.3 do not match their words; 3.3 failed image review.']
+2027-01-02 04:00:49,156 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
+2027-01-02 04:01:50,774 INFO Short video encode and mix: 61.62s
+2027-01-02 04:01:52,900 INFO Short mastered to -14.0 LUFS
+2027-01-02 04:01:52,900 INFO Short mastering timing: measure 0.65s, encode 1.35s, verify 0.13s, correction 0.00s
+2027-01-02 04:01:52,900 INFO Derived mini-story Short written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/teaser_short.mp4 (35.1s, 12 shots)
+2027-01-02 04:01:53,076 INFO Grip Short built: /tmp/video-output/runs/20270102T032714Z-1d792982188e/teaser_short.mp4
+2027-01-02 04:01:53,139 INFO Face detected at (370,412) 294x294
+2027-01-02 04:01:53,260 INFO Short kit packed: 84 files, 51.4 MiB in 0.07s
+2027-01-02 04:01:53,350 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2027-01-02 04:01:53,350 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2027-01-02 04:01:53,350 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2027-01-02 04:01:53,354 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2027-01-02 04:01:53,354 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2027-01-02 04:02:12,712 INFO Short kit uploaded in 4.22s
+2027-01-02 04:02:15,829 INFO Ready for YouTube: youtube/2027-01-02-louis-braille
+::warning title=Review note::Idea note (scene 3): 'it had three of them in all' when the school opened is not in the FACTS; it is not contradicted, so kept as written.
+::warning title=Review note::Idea hook still has 17 words for a 15-word montage; the intro timing step will fit it
+::warning title=Review note::film grammar: 4.7: third overhead shot in its scene changed to straight_on
+::warning title=Review note::visual direction repair requested: 1.5: cites ['f13', 'f14'] which are not this scene's facts (['f5', 'f6', 'f7', 'f70', 'f71', 'f95']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 2.6: cites ['f5'] which are not this scene's facts (['f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f3', 'f4']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 5.8: cites ['f10'] which are not this scene's facts (['f100', 'f38', 'f40', 'f49', 'f50', 'f53', 'f54', 'f61', 'f62', 'f63', 'f99']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 5.9: spans separate events [1829, 1837] as a 'representative_period' while claiming evidence_mode 'literal_event'. A period shot is representative, not a literal depiction of one documented action.
+::warning title=Review note::visual direction repair requested: 6.1: cites ['f70'] which are not this scene's facts (['f10', 'f71', 'f72', 'f73', 'f74']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 2.1: continuity profile 'continuity_03' joins separate places ('the village of Coupvray and the family cottage, early 1810s to 1820s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.11: continuity profile 'continuity_03' joins separate places ('the village of Coupvray and the family cottage, early 1810s to 1820s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.

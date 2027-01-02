@@ -1,9 +1,9 @@
-# Run status at 2027-01-02 03:58:38 UTC
+# Run status at 2027-01-02 04:02:33 UTC
 
-- Job running for 45m43s
-- Director deadline in 1h59m
-- Film run: running
-- Director: running, 53 asks answered
+- Job running for 49m38s
+- Director deadline in 1h55m
+- Film run: not running
+- Director: ended, 54 asks answered
 - Waiting asks: none
 
 ## Steps
@@ -32,8 +32,8 @@
 - 22. Check the narration is ready: completed success (0s)
 - 23. Post the idea's changes on its issue: completed skipped (0s)
 - 24. Start the film run (waits on the director): completed success (0s)
-- 25. Wait for the film run: in_progress 
-- 26. Stop tier sessions and archive result records: pending 
+- 25. Wait for the film run: completed success (2120s)
+- 26. Stop tier sessions and archive result records: in_progress 
 - 27. Keep validated declarative recipes in the library: pending 
 - 28. Propose new Python effects for review: pending 
 - 29. Propose kept HTML animations for review: pending 
@@ -50,8 +50,6 @@
 
 ## Last director events
 ```
-2027-01-02 03:41:54Z ask 039-prompt_writer written (15595 chars, 0 attachments); waiting
-2027-01-02 03:42:14Z ask 039-prompt_writer answered after 20s; notes: ["1.1 and 1.2: no age or appearance supplied for Dufau and Pignier, so none stated beyond the card's 'younger' and 'older'.", "1.5: the supplied physical_condition (blind eyes, cane) conflicts with the beat's age of about three (blind from age five), so it is not shown rather than inventing an aid on a small child."]
 2027-01-02 03:42:14Z ask 040-prompt_writer written (27644 chars, 0 attachments); waiting
 2027-01-02 03:42:36Z ask 040-prompt_writer answered after 22s
 2027-01-02 03:42:36Z ask 041-prompt_writer written (24742 chars, 0 attachments); waiting
@@ -80,38 +78,12 @@
 2027-01-02 03:56:05Z ask 052-short answered after 28s; notes: ["The submitted beats tell the invention (twelve dots down to six), not the episode's 1840 'Pushed Out' conflict, so the micro_payoff is the single-touch result and its lasting use, the last beat, hence closure.", "Opening emotion 'impressed' rather than 'serious': the hook is a discovery told plainly, not hardship material.", "Beat 3 is context: Barbier's twelve-dot code is the raw material the action in beat 4 reworks; attribution stays with Barbier (f44, f45).", "Beat 5 'still used worldwide, virtually unchanged' rests on f2 via source beat 7.5."]
 2027-01-02 03:56:21Z ask 053-short_visuals written (103142 chars, 0 attachments); waiting
 2027-01-02 03:57:03Z ask 053-short_visuals answered after 42s; notes: ["short.1.1: the line says 'A blind boy', so the inherited card (Braille aged 31) is replaced by a blind schoolboy of about twelve; no single year is claimed.", 'short.1.2, 3.2, 4.1, 5.1 are object shots with no faces; short.2.3 and 2.4 are illustrative scenes of the process the facts describe, not archival evidence.', "short.3.3 keeps the classroom listening view of 3.1 because the words stay on the same moment; the framing is tightened on the boy's hands and face instead of changing the scene."]
+2027-01-02 03:59:54Z ask 054-short_cut written (1641 chars, 2 attachments); waiting
+2027-01-02 04:00:08Z ask 054-short_cut answered after 14s; notes: ['No animations are offered and no custom shot is needed, so the cuts stay plain and the hook and loop stay clean.', 'Retakes: 2.1 and 2.3 do not match their words; 3.3 failed image review.']
 ```
 
 ## End of the run log
 ```
-2027-01-02 03:56:21,016 INFO Director: ask 053-short_visuals written (103142 chars, 0 attachments); waiting
-2027-01-02 03:56:21,902 - INFO - face_placement.py:63 - Face detected at (855,115) 253x253
-2027-01-02 03:56:26,033 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:26,280 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:29,729 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:29,777 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:32,865 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:33,392 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:37,061 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:37,313 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:39,578 - INFO - face_placement.py:63 - Face detected at (461,170) 425x425
-2027-01-02 03:56:40,096 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:42,998 - INFO - render_main.py:812 - Completed segment 4/9
-2027-01-02 03:56:43,002 - INFO - render_main.py:496 - Rendering segment 6/9: scene-5-1 (50.00s)
-2027-01-02 03:56:43,181 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:43,246 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:46,758 - INFO - face_placement.py:63 - Face detected at (458,110) 346x346
-2027-01-02 03:56:46,881 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:49,818 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:50,607 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:54,565 - INFO - face_placement.py:63 - Face detected at (890,326) 157x157
-2027-01-02 03:56:54,715 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:56,366 - INFO - face_placement.py:63 - Face detected at (1257,391) 511x511
-2027-01-02 03:56:58,260 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:56:59,702 - INFO - face_placement.py:63 - Face detected at (953,296) 135x135
-2027-01-02 03:57:02,189 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
-2027-01-02 03:57:03,031 INFO Director: ask 053-short_visuals answered after 42s; notes: ["short.1.1: the line says 'A blind boy', so the inherited card (Braille aged 31) is replaced by a blind schoolboy of about twelve; no single year is claimed.", 'short.1.2, 3.2, 4.1, 5.1 are object shots with no faces; short.2.3 and 2.4 are illustrative scenes of the process the facts describe, not archival evidence.', "short.3.3 keeps the classroom listening view of 3.1 because the words stay on the same moment; the framing is tightened on the boy's hands and face instead of changing the scene."]
-2027-01-02 03:57:03,665 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2027-01-02 03:57:04,239 - INFO - face_placement.py:66 - No face detected; falling back to upper-third framing
 2027-01-02 03:57:05,044 - INFO - render_main.py:812 - Completed segment 5/9
 2027-01-02 03:57:05,049 - INFO - render_main.py:496 - Rendering segment 7/9: scene-6-1 (50.10s)
@@ -144,4 +116,32 @@
 2027-01-02 03:57:48,323 - INFO - render_main.py:812 - Completed segment 9/9
 2027-01-02 03:58:02,316 INFO Main final assembly and verification: 13.70s
 ::notice title=Film edit::Edit (edit_decisions, from model): 10 shots given choices, 0 text recipes, 7 archive photos, 0 cut-ins, 0 HTML card layers, 0 moving cuts, 0 refused (0 repair rounds)%0AAnimations: 0 planned, 2 made (place_locator, quote_typography), 1 rejected: 1x quantity change needs one compatible A-to-B numeric phrase%0AExplainer graphics: 0 graphics, 0 timelines/walls, 0 effects%0ASettings: PIPELINE=v2, ANIMATIONS=on, ANIMATION_LIMIT=(default), ANIMATION_TEMPLATES=(default), EXPLAINERS=(default), EDIT_PLAN_MODEL=(default), STRUCTURED_OUTPUTS=(default), DIRECTOR_DIR=/home/runner/work/vdo-creator-action-workflow/vdo-creator-action-workflow/work/director
+::warning title=Cut check::Still for 22%25 of the film%0ANothing moves at 348.0-357.0s (outro)
+2027-01-02 03:59:54,299 INFO Director: ask 054-short_cut written (1641 chars, 2 attachments); waiting
+2027-01-02 04:00:08,300 INFO Director: ask 054-short_cut answered after 14s; notes: ['No animations are offered and no custom shot is needed, so the cuts stay plain and the hook and loop stay clean.', 'Retakes: 2.1 and 2.3 do not match their words; 3.3 failed image review.']
+2027-01-02 04:00:49,156 INFO Short music bed at -21.6 dB (24.0 LU under the narration)
+2027-01-02 04:01:50,774 INFO Short video encode and mix: 61.62s
+2027-01-02 04:01:52,900 INFO Short mastered to -14.0 LUFS
+2027-01-02 04:01:52,900 INFO Short mastering timing: measure 0.65s, encode 1.35s, verify 0.13s, correction 0.00s
+2027-01-02 04:01:52,900 INFO Derived mini-story Short written to /tmp/video-output/runs/20270102T032714Z-1d792982188e/teaser_short.mp4 (35.1s, 12 shots)
+2027-01-02 04:01:53,076 INFO Grip Short built: /tmp/video-output/runs/20270102T032714Z-1d792982188e/teaser_short.mp4
+2027-01-02 04:01:53,139 INFO Face detected at (370,412) 294x294
+2027-01-02 04:01:53,260 INFO Short kit packed: 84 files, 51.4 MiB in 0.07s
+2027-01-02 04:01:53,350 INFO Published YouTube asset motivational_video.mp4 -> /tmp/video-output/motivational_video.mp4
+2027-01-02 04:01:53,350 INFO Published YouTube asset thumbnail.jpg -> /tmp/video-output/thumbnail.jpg
+2027-01-02 04:01:53,350 INFO Published YouTube asset metadata.json -> /tmp/video-output/metadata.json
+2027-01-02 04:01:53,354 INFO Published YouTube asset teaser_short.mp4 -> /tmp/video-output/teaser_short.mp4
+2027-01-02 04:01:53,354 INFO Published YouTube asset short_thumbnail.jpg -> /tmp/video-output/short_thumbnail.jpg
+2027-01-02 04:02:12,712 INFO Short kit uploaded in 4.22s
+2027-01-02 04:02:15,829 INFO Ready for YouTube: youtube/2027-01-02-louis-braille
+::warning title=Review note::Idea note (scene 3): 'it had three of them in all' when the school opened is not in the FACTS; it is not contradicted, so kept as written.
+::warning title=Review note::Idea hook still has 17 words for a 15-word montage; the intro timing step will fit it
+::warning title=Review note::film grammar: 4.7: third overhead shot in its scene changed to straight_on
+::warning title=Review note::visual direction repair requested: 1.5: cites ['f13', 'f14'] which are not this scene's facts (['f5', 'f6', 'f7', 'f70', 'f71', 'f95']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 2.6: cites ['f5'] which are not this scene's facts (['f12', 'f13', 'f14', 'f15', 'f16', 'f17', 'f18', 'f19', 'f20', 'f21', 'f22', 'f23', 'f3', 'f4']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 5.8: cites ['f10'] which are not this scene's facts (['f100', 'f38', 'f40', 'f49', 'f50', 'f53', 'f54', 'f61', 'f62', 'f63', 'f99']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 5.9: spans separate events [1829, 1837] as a 'representative_period' while claiming evidence_mode 'literal_event'. A period shot is representative, not a literal depiction of one documented action.
+::warning title=Review note::visual direction repair requested: 6.1: cites ['f70'] which are not this scene's facts (['f10', 'f71', 'f72', 'f73', 'f74']); only a visual_job of 'callback' may reach into another scene
+::warning title=Review note::visual direction repair requested: 2.1: continuity profile 'continuity_03' joins separate places ('the village of Coupvray and the family cottage, early 1810s to 1820s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
+::warning title=Review note::visual direction repair requested: 2.11: continuity profile 'continuity_03' joins separate places ('the village of Coupvray and the family cottage, early 1810s to 1820s'); a profile is one physical world, not one scene. Add a profile for the single place this beat shows and use its id.
 ```
